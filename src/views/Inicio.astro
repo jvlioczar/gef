@@ -32,7 +32,7 @@ const imagemPorta = async (slug) => ({ src: await versao(porSlug[slug].print, 12
 const portas = [
   { href: rota(lang, 'projetos'), icone: 'projetos', titulo: t.nav.projetos, contagem: t.obras(projetos.length), descricao: t.inicio.portas.projetos, ...(await imagemPorta('cuphead')) },
   { href: rota(lang, 'pessoas'), icone: 'pessoas', titulo: t.nav.pessoas, contagem: t.pessoas.contagem(new Set(projetos.flatMap((p) => p.autoriaPessoas)).size), descricao: t.inicio.portas.pessoas, ...(await imagemPorta('anatomia-de-um-crime')) },
-  { href: rota(lang, 'lugares'), icone: 'lugares', titulo: t.nav.lugares, contagem: t.inicio.portas.lugaresContagem, descricao: t.inicio.portas.lugares, ...(await imagemPorta('kurzgesagt')) },
+  { href: rota(lang, 'aprender'), icone: 'aprender', titulo: t.nav.aprender, contagem: t.inicio.portas.aprenderContagem, descricao: t.inicio.portas.aprender, ...(await imagemPorta('kurzgesagt')) },
   { href: rota(lang, 'glossario'), icone: 'glossario', titulo: t.nav.glossario, contagem: t.inicio.esteticas(esteticas.length), descricao: t.inicio.portas.glossario, ...(await imagemPorta('prenda-me-se-for-capaz')) },
 ];
 

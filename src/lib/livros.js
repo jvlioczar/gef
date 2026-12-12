@@ -1,4 +1,4 @@
-// Os livros de Lugares (Aprender → Livros de design e Livros de arte), em src/data/livros.json.
+// Os livros da seção Aprender (Estudar → Livros de design e Livros de arte), em src/data/livros.json.
 // Cada livro traz o "por quê" nos dois idiomas e, quando existe, a edição brasileira.
 // O build falha se um livro vier incompleto, como acontece com as obras.
 import { z } from 'astro/zod';
@@ -25,7 +25,7 @@ for (const l of livros) {
   vistos.add(l.slug);
 }
 
-// Código de catálogo dos Lugares (L-001…): primeiro os de design, depois os de arte, na ordem do arquivo.
+// Código dos livros (L-001…): primeiro os de design, depois os de arte, na ordem do arquivo.
 const ordenados = [...livros.filter((l) => l.tipo === 'design'), ...livros.filter((l) => l.tipo === 'arte')];
 
 export function livrosDe(lang) {

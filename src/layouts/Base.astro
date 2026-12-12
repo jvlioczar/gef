@@ -36,7 +36,7 @@ const indiceBusca = {
   disciplinas: disciplinas.map((d) => ({ nome: d.nome, outroNome: d.outroNome, familia: familias.find((f) => f.slug === d.familia)?.nome, href: d.href })),
 };
 
-const nav = ['projetos', 'pessoas', 'lugares', 'glossario'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
+const nav = ['projetos', 'pessoas', 'aprender', 'glossario'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
 ---
 <!doctype html>
 <html lang={locais[lang].html}>

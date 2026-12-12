@@ -4,13 +4,14 @@ const caminhos = {
   inicio: { en: '/', pt: '/pt/' },
   projetos: { en: '/projects/', pt: '/pt/projetos/' },
   pessoas: { en: '/people/', pt: '/pt/pessoas/' },
-  lugares: { en: '/places/', pt: '/pt/lugares/' },
-  glossario: { en: '/places/glossary/', pt: '/pt/lugares/glossario/' },
-  livros: { en: '/places/books/', pt: '/pt/lugares/livros/' },
+  aprender: { en: '/learn/', pt: '/pt/aprender/' },
+  glossario: { en: '/learn/glossary/', pt: '/pt/aprender/glossario/' },
+  livros: { en: '/learn/books/', pt: '/pt/aprender/livros/' },
+  redes: { en: '/learn/networks/', pt: '/pt/aprender/redes/' },
   sobre: { en: '/about/', pt: '/pt/sobre/' },
 };
 
-// rota('en', 'glossario', 'rubber-hose') → /places/glossary/rubber-hose/
+// rota('en', 'glossario', 'rubber-hose') → /learn/glossary/rubber-hose/
 export function rota(lang, chave, slug) {
   const base = caminhos[chave][lang];
   return slug ? `${base}${slug}/` : base;

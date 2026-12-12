@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "behance",
+    "grupo": "portfolio",
+    "nome": "Behance",
+    "link": "https://www.behance.net",
+    "ano": 2005,
+    "dono": "Adobe",
+    "preco": "freemium",
+    "porque": {
+      "pt": "Portfólio de projetos inteiros: cada trabalho vira uma página, que os outros seguem e comentam. É da Adobe desde 2012; a conta usa o Adobe ID e sincroniza com o Adobe Portfolio.",
+      "en": "A portfolio of whole projects: each piece of work becomes a page that others follow and comment on. Owned by Adobe since 2012; accounts use your Adobe ID and sync with Adobe Portfolio."
+    }
+  },
+  {
+    "slug": "dribbble",
+    "grupo": "portfolio",
+    "nome": "Dribbble",
+    "link": "https://dribbble.com",
+    "ano": 2009,
+    "dono": "Tiny",
+    "preco": "freemium",
+    "porque": {
+      "pt": "Feita para mostrar design digital em shots, recortes de um projeto, e para contratar designers. Os shots começaram com 400 × 300 px; o limite caiu em 2018.",
+      "en": "Built for showing digital design as shots, slices of a project, and for hiring designers. Shots started at 400 × 300 px; the limit was lifted in 2018."
+    }
+  },
+  {
+    "slug": "deviantart",
+    "grupo": "portfolio",
+    "nome": "DeviantArt",
+    "link": "https://www.deviantart.com",
+    "ano": 2000,
+    "dono": "Wix",
+    "preco": "freemium",
+    "porque": {
+      "pt": "A comunidade mais antiga da lista, aberta a ilustração, fan art, fotografia e escrita, com grupos e crítica. Depois dos protestos de 2022, as obras dos membros ficam marcadas como fora do treino de IA de terceiros.",
+      "en": "The oldest community on this list, open to illustration, fan art, photography and writing, with groups and critique. Since the 2022 backlash, members’ work is tagged as off-limits to third-party AI training."
+    }
+  },
+  {
+    "slug": "artstation",
+    "grupo": "portfolio",
+    "nome": "ArtStation",
+    "link": "https://www.artstation.com",
+    "ano": 2014,
+    "dono": null,
+    "preco": "freemium",
+    "porque": {
+      "pt": "O portfólio dos artistas profissionais de games, cinema e entretenimento, de concept art a 3D. Em 2022, os artistas encheram a página inicial com o protesto “No to AI Generated Images”.",
+      "en": "The portfolio site for professional artists in games, film and entertainment, from concept art to 3D. In 2022, artists filled its front page with the “No to AI Generated Images” protest."
+    }
+  },
+  {
+    "slug": "cara",
+    "grupo": "portfolio",
+    "nome": "Cara",
+    "link": "https://cara.app",
+    "ano": 2023,
+    "dono": null,
+    "preco": "gratuito",
+    "porque": {
+      "pt": "Criada pela fotógrafa Jingna Zhang, filtra imagens geradas por IA. Em junho de 2024, depois do anúncio da Meta sobre treinar IA com posts, foi de 40 mil para 650 mil usuários em uma semana.",
+      "en": "Created by photographer Jingna Zhang, it filters out AI-generated images. In June 2024, after Meta announced it would train AI on posts, it grew from 40,000 to 650,000 users in a week."
+    }
+  },
+  {
+    "slug": "the-dots",
+    "grupo": "portfolio",
+    "nome": "The Dots",
+    "link": "https://the-dots.com",
+    "ano": 2014,
+    "dono": null,
+    "preco": null,
+    "porque": {
+      "pt": "Rede profissional de criativos, chamada de “LinkedIn dos criativos”: perfil, projetos e vagas. Cada projeto credita a equipe inteira que o fez, não só quem postou.",
+      "en": "A professional network for creatives, often called “the LinkedIn for creatives”: profiles, projects and jobs. Each project credits the whole team that made it, not just whoever posted it."
+    }
+  },
+  {
+    "slug": "flickr",
+    "grupo": "fotografia",
+    "nome": "Flickr",
+    "link": "https://www.flickr.com",
+    "ano": 2004,
+    "dono": "SmugMug",
+    "preco": "freemium",
+    "porque": {
+      "pt": "Hospedagem de fotos em que cada imagem pode levar uma licença Creative Commons. No The Commons, aberto em 2008 com a Biblioteca do Congresso dos EUA, mais de 100 instituições publicam acervos históricos.",
+      "en": "Photo hosting where each image can carry a Creative Commons licence. In The Commons, opened in 2008 with the US Library of Congress, more than 100 institutions publish historical collections."
+    }
+  },
+  {
+    "slug": "glass",
+    "grupo": "fotografia",
+    "nome": "Glass",
+    "link": "https://glass.photo",
+    "ano": 2021,
+    "dono": null,
+    "preco": "pago",
+    "porque": {
+      "pt": "Rede de fotografia sem anúncios e sem contagem pública de curtidas; cada foto mostra os dados da câmera. Para publicar, é preciso assinar: a conta gratuita só navega.",
+      "en": "A photography network with no ads and no public like counts; every photo shows its camera data. Posting takes a paid membership: free accounts can only browse."
+    }
+  },
+  {
+    "slug": "vsco",
+    "grupo": "fotografia",
+    "nome": "VSCO",
+    "link": "https://www.vsco.co",
+    "ano": 2011,
+    "dono": null,
+    "preco": "freemium",
+    "porque": {
+      "pt": "Começou com presets que imitam filme fotográfico e virou app de edição com comunidade. Desde 2024 tem o VSCO Hub, para contratar fotógrafos.",
+      "en": "It began with presets that emulate photographic film and grew into an editing app with a community. Since 2024 it has VSCO Hub, for hiring photographers."
+    }
+  },
+  {
+    "slug": "instagram",
+    "grupo": "fotografia",
+    "nome": "Instagram",
+    "link": "https://www.instagram.com",
+    "ano": 2010,
+    "dono": "Meta",
+    "preco": "gratuito",
+    "porque": {
+      "pt": "Fotos e vídeos curtos, em posts, stories e reels. Até 2015 só aceitava imagem quadrada; desde janeiro de 2025 a grade do perfil é vertical (3:4) e corta as prévias.",
+      "en": "Photos and short videos, as posts, stories and reels. Until 2015 it only took square images; since January 2025 the profile grid is vertical (3:4) and crops the previews."
+    }
+  },
+  {
+    "slug": "vimeo",
+    "grupo": "video",
+    "nome": "Vimeo",
+    "link": "https://vimeo.com",
+    "ano": 2004,
+    "dono": "Bending Spoons",
+    "preco": "freemium",
+    "porque": {
+      "pt": "Hospedagem de vídeo em alta qualidade, sem anúncios na página nem no vídeo incorporado: a receita vem das assinaturas.",
+      "en": "High-quality video hosting with no ads on the page or in embedded videos: the money comes from subscriptions."
+    }
+  },
+  {
+    "slug": "youtube",
+    "grupo": "video",
+    "nome": "YouTube",
+    "link": "https://www.youtube.com",
+    "ano": 2005,
+    "dono": "Google",
+    "preco": "gratuito",
+    "porque": {
+      "pt": "Vídeo para todo tipo de público, do tutorial ao portfólio. Quem publica pode escolher a licença Creative Commons (CC BY), e a busca filtra os vídeos com essa licença.",
+      "en": "Video for every kind of audience, from tutorials to portfolios. Uploaders can choose a Creative Commons (CC BY) licence, and search can filter for it."
+    }
+  }
+]

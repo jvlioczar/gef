@@ -1,0 +1,21 @@
+---
+// Uma rede social para criativos: nome grande, domínio, o porquê e, embaixo, desde quando e quanto custa.
+import { ArrowUpRight } from 'lucide-react';
+import { caber } from '../lib/titulos.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang, rede } = Astro.props;
+const t = textos[lang].paginas.redes;
+---
+<a href={rede.link} target="_blank" rel="noopener" class="rede @container flex h-full flex-col rounded-[14px] bg-prancheta p-7 transition-colors duration-300 hover:bg-superficie" aria-label={t.abrir(rede.nome)}>
+  <span class="flex items-start justify-between gap-3">
+    <span class="rede-nome titulo block leading-[0.95] transition-colors duration-300" style={caber(rede.nome, 'clamp(28px,3vw,44px)', { icone: true })}>{rede.nome}</span>
+    <ArrowUpRight size={20} strokeWidth={1.75} class="rede-seta mt-1 shrink-0 text-grafite transition-transform duration-300" aria-hidden="true" />
+  </span>
+  <span class="mono mt-2 block text-grafite">{rede.dominio}</span>
+  <span class="mt-7 block flex-1 text-[15px] leading-snug text-papel/85">{rede.porque}</span>
+  <span class="mono mt-7 flex flex-wrap justify-between gap-x-4 gap-y-1 border-t border-linha pt-4 text-grafite">
+    <span>{t.desde(rede.ano)}{rede.dono && ` · ${rede.dono}`}</span>
+    {rede.preco && <span>{t.preco[rede.preco]}</span>}
+  </span>
+</a>

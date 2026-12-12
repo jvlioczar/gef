@@ -11,14 +11,16 @@
 
 const n = (v) => Math.round(v * 1000) / 1000;
 const circulo = (cx, cy, r) => `M${n(cx - r)} ${n(cy)}a${n(r)} ${n(r)} 0 1 0 ${n(2 * r)} 0a${n(r)} ${n(r)} 0 1 0 ${n(-2 * r)} 0Z`;
-const elipse = (cx, cy, rx, ry) => `M${n(cx - rx)} ${n(cy)}a${n(rx)} ${n(ry)} 0 1 0 ${n(2 * rx)} 0a${n(rx)} ${n(ry)} 0 1 0 ${n(-2 * rx)} 0Z`;
 const retangulo = (x, y, w, h) => `M${n(x)} ${n(y)}h${n(w)}v${n(h)}h${n(-w)}Z`;
 const poligono = (...p) => 'M' + p.reduce((a, v, i) => a + (i % 2 ? ` ${n(v)}` : (i ? 'L' : '') + n(v)), '') + 'Z';
 const meioCirculo = (cx, cy, r) => `M${n(cx - r)} ${n(cy)}A${n(r)} ${n(r)} 0 0 1 ${n(cx + r)} ${n(cy)}Z`;
-// Alfinete: círculo + o quadrante de um quadrado girado 45° (a ponta).
-const alfinete = (cx, cy, r) => {
-  const d = r * Math.SQRT1_2, ponta = cy + r * Math.SQRT2;
-  return `M${n(cx + d)} ${n(cy + d)}L${n(cx)} ${n(ponta)}L${n(cx - d)} ${n(cy + d)}A${n(r)} ${n(r)} 0 1 1 ${n(cx + d)} ${n(cy + d)}Z`;
+// Borla do capelo: cordão fino que alarga na franja, pendurado em (ax, ay).
+// `graus` é o balanço: 0 cai reto, positivo vai para dentro do chapéu.
+const borla = (ax, ay, graus, comprimento = 8) => {
+  const t = (graus * Math.PI) / 180;
+  const ponto = (s, w) => [ax - s * Math.sin(t) + w * Math.cos(t), ay + s * Math.cos(t) + w * Math.sin(t)];
+  const franja = comprimento - 3;
+  return poligono(...[[0, -0.7], [0, 0.7], [franja, 0.7], [franja, 1.4], [comprimento, 1.4], [comprimento, -1.4], [franja, -1.4], [franja, -0.7]].flatMap(([a, w]) => ponto(a, w)));
 };
 // Páginas do livro: quadrados inclinados, a borda de fora mais alta.
 const paginaEsquerda = (t) => poligono(1, t, 11, t + 2, 11, t + 16, 1, t + 14);
@@ -47,9 +49,12 @@ const desenhos = {
     circulo(12 - dx, 8, 5.5), circulo(12 + dx, 8, 5.5),
     meioCirculo(12 - dx, 23, 7), meioCirculo(12 + dx, 23, 7),
   ].join(''),
-  // Alfinete com furo, cravado numa sombra elíptica.
-  lugares: ({ altura, sombra }) => [
-    alfinete(12, altura, 8), circulo(12, altura, 2.8), elipse(12, 20.8, sombra, 2.2),
+  // Capelo: a placa em losango por cima do corpo. Onde se cruzam, a cor inverte e sobra uma
+  // fresta em V entre os dois. A borla pende da ponta direita. `alto` ergue a placa e a borla.
+  aprender: ({ alto, giro }) => [
+    poligono(1, 8.5 - alto, 12, 3 - alto, 23, 8.5 - alto, 12, 14 - alto),
+    'M5.5 11V17.5A6.5 3 0 0 0 18.5 17.5V11Z',
+    borla(21.2, 8.5 - alto, giro, 9),
   ].join(''),
   // Livro aberto com uma página no meio da virada (dobradiça na lombada, x = 12).
   glossario: ({ borda }) => [
@@ -63,7 +68,7 @@ const parametros = {
   // quadro: o instante que a folha da marca mostra como hover (opcional).
   projetos: { repouso: { giro: 0 }, hover: { giro: 1 }, quadro: { giro: 0.5 } },
   pessoas: { repouso: { dx: 4 }, hover: { dx: 2.6 } },
-  lugares: { repouso: { altura: 10, sombra: 9 }, hover: { altura: 8.5, sombra: 6.5 } },
+  aprender: { repouso: { alto: 0, giro: 0 }, hover: { alto: 1.6, giro: 12 } },
   glossario: { repouso: { borda: 19 }, hover: { borda: 5 } },
   sobre: { repouso: { abertura: 7.5, pupila: 3.5 }, hover: { abertura: 4, pupila: 2.4 } },
 };
@@ -71,12 +76,12 @@ const parametros = {
 const textos = {
   projetos: ['Projetos', 'Quadrado, círculo, quarto de círculo e triângulo numa grade 2 × 2: a vitrine. No hover, as peças giram no sentido horário e, onde se cruzam no caminho, a cor inverte.'],
   pessoas: ['Pessoas', 'Duas pessoas lado a lado. Onde se encontram, a cor inverte e sobra uma lente entre as cabeças. No hover, elas se aproximam.'],
-  lugares: ['Lugares', 'Um alfinete cravado no chão: a ponta inverte onde entra na sombra. No hover, ele sobe e a sombra encolhe.'],
+  aprender: ['Aprender', 'Um capelo de formatura: a placa em losango por cima do corpo; onde se cruzam, a cor inverte e sobra uma fresta em V. No hover, o chapéu sobe, como no lançamento da formatura, e a borla balança.'],
   glossario: ['Glossário', 'Um livro aberto com uma página no meio da virada; onde ela cobre a outra, a cor inverte. No hover, a página termina de virar.'],
   sobre: ['Sobre', 'O olho do favicon: uma lente de dois arcos com a pupila vazada. No hover, ele aperta a vista, como quem confere o kerning.'],
 };
 
-export const ordemIcones = ['projetos', 'pessoas', 'lugares', 'glossario', 'sobre'];
+export const ordemIcones = ['projetos', 'pessoas', 'aprender', 'glossario', 'sobre'];
 
 export const icones = Object.fromEntries(ordemIcones.map((chave) => [chave, {
   nome: textos[chave][0],

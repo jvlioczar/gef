@@ -6,11 +6,11 @@ import { textos } from '../i18n/textos.js';
 
 // O glossário não tem card aqui (pedido do Julio em 2026-12-12): ele tem lugar próprio no menu.
 const { lang } = Astro.props;
-const t = textos[lang].paginas.lugares;
+const t = textos[lang].paginas.aprender;
 ---
-<Base lang={lang} titulo={t.titulo} atual="lugares" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'lugares')}>
+<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'aprender')}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
-    <CabecalhoSecao titulo={t.titulo} icone="lugares" intro={t.intro} />
+    <CabecalhoSecao titulo={t.titulo} icone="aprender" intro={t.intro} />
 
     <div class="mt-14 grid gap-6 md:grid-cols-3">
       {t.grupos.map((g) => (
@@ -20,12 +20,12 @@ const t = textos[lang].paginas.lugares;
             {g.tipos.map((tipo) => (
               <li class="titulo text-[20px]">
                 {tipo.pagina
-                  ? <a href={`${rota(lang, tipo.pagina)}#${tipo.ancora}`} class="text-papel hover:text-selecao">{tipo.nome}</a>
+                  ? <a href={`${rota(lang, tipo.pagina)}${tipo.ancora ? `#${tipo.ancora}` : ''}`} class="text-papel hover:text-selecao">{tipo.nome}</a>
                   : <span class="text-papel/50">{tipo.nome}</span>}
               </li>
             ))}
           </ul>
-          <p class="mt-8 text-[15px] text-grafite">{g.tipos.some((tipo) => tipo.pagina) ? t.prontos : t.emCuradoria}</p>
+          <p class="mt-8 text-[15px] text-grafite">{g.nota}</p>
         </div>
       ))}
     </div>

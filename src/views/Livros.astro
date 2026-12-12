@@ -1,5 +1,5 @@
 ---
-// Lugares → Aprender: os livros de design e de arte, em duas estantes.
+// Aprender → Estudar: os livros de design e de arte, em duas estantes.
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import Livro from '../components/Livro.astro';
@@ -16,10 +16,10 @@ const estantes = [
   { id: t.ancoras.arte, nome: t.arte, livros: livros.filter((l) => l.tipo === 'arte') },
 ];
 ---
-<Base lang={lang} titulo={t.titulo} atual="lugares" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'livros')}>
+<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'livros')}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
-    <p class="mono text-grafite"><a href={rota(lang, 'lugares')} class="hover:text-papel">{tt.nav.lugares}</a> / {tt.paginas.lugares.grupos[0].nome}</p>
-    <CabecalhoSecao titulo={t.titulo} icone="lugares" intro={t.intro} class="mt-4" />
+    <p class="mono text-grafite"><a href={rota(lang, 'aprender')} class="hover:text-papel">{tt.nav.aprender}</a> / {tt.paginas.aprender.grupos[0].nome}</p>
+    <CabecalhoSecao titulo={t.titulo} icone="aprender" intro={t.intro} class="mt-4" />
 
     {estantes.map((e) => (
       <section id={e.id} class="mt-20 scroll-mt-28 border-t border-linha pt-10" aria-labelledby={`${e.id}-titulo`}>

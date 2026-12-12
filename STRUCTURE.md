@@ -84,7 +84,7 @@ PROJETOS  ──feito por──▶  PESSOAS
 - Estética → todas as obras do catálogo marcadas com ela (§4.3)
 
 **Duas portas de entrada para o mesmo conteúdo:**
-1. **Por eixo:** Projetos, Pessoas, Lugares.
+1. **Por eixo:** Projetos, Pessoas, Aprender (até 2026-12-12, Lugares).
 2. **Por disciplina:** uma página por disciplina reúne os projetos, as pessoas e os lugares daquele assunto. A página "Branding" mostra as identidades irretocáveis, quem as fez e onde aprender. É a página que as pessoas vão encontrar no Google ("referências de branding").
 
 ---
@@ -137,11 +137,11 @@ PROJETOS  ──feito por──▶  PESSOAS
 - **Sintografia** e **Vibe coding** formam a família Criação com IA. A régua é a mesma de todo o catálogo: só entra o irretocável, com crédito de quem dirigiu. Storytelling entra em Conteúdo & Social.
 - As marcadas com ⚠ se sobrepõem a outras (Design digital × UI/UX × Interatividade; Design futuro × Impacto social; Storytelling × Vídeo × Criação de conteúdo; Sintografia × Ilustração 2D/3D; Vibe coding × UI/UX). Sem um escopo de uma linha para cada, a curadoria fica inconsistente. As propostas acima são só um ponto de partida.
 
-### 4.2 Lugares: 7 tipos em 4 grupos
+### 4.2 Aprender (ex-Lugares): 7 tipos em 4 grupos
 
 | Grupo | Tipos |
 |---|---|
-| **Aprender** | Cursos · Livros de design · Livros de arte |
+| **Estudar** | Cursos · Livros de design · Livros de arte |
 | **Descobrir** | Sites de design · Sites de arte |
 | **Conectar** | Redes sociais para criativos |
 | **Entender** | Glossário (§4.4) |
@@ -176,7 +176,7 @@ São 155 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro 
 
 Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e os 38 termos da Biblioteca de Design.
 
-### 4.4 Glossário (em Lugares → Entender)
+### 4.4 Glossário (em Aprender → Entender)
 
 O glossário reúne **as estéticas, as 30 disciplinas** e, depois do lançamento, termos técnicos (kerning, grid, retícula…). É rápido e direto: cada verbete cabe numa tela de celular sem rolar.
 
@@ -219,8 +219,8 @@ Um verbete sem obra no catálogo mostra: *"Ainda nenhuma obra irretocável nesta
 | Premiado | com link para o prêmio |
 | Brasil | autoria brasileira; vira filtro, um diferencial para o público em português |
 | Autoral | projeto pessoal, sem cliente (entra se for irretocável) |
-| Gratuito | só Lugares |
-| Em português | só Lugares: curso ou livro com versão em PT |
+| Gratuito | só Aprender |
+| Em português | só Aprender: curso ou livro com versão em PT |
 
 ---
 
@@ -360,7 +360,7 @@ Vetos automáticos:
 **Volume no lançamento (meta, não cota):**
 - Projetos: até 8 por disciplina, cerca de 180
 - Pessoas e estúdios: até 4 por disciplina, cerca de 90
-- Lugares: cerca de 10 por tipo, cerca de 60
+- Aprender: cerca de 10 por tipo, cerca de 60
 - Glossário: as estéticas que tiverem pelo menos uma obra, mais as 29 disciplinas
 
 ---
@@ -403,16 +403,17 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Projetos | `/projects/` | `/pt/projetos/` |
 | Ficha de projeto | `/projects/<slug>/` | `/pt/projetos/<slug>/` |
 | Pessoas | `/people/` | `/pt/pessoas/` |
-| Lugares | `/places/` | `/pt/lugares/` |
-| Livros | `/places/books/` | `/pt/lugares/livros/` |
-| Glossário | `/places/glossary/` | `/pt/lugares/glossario/` |
-| Verbete | `/places/glossary/<slug-en>/` | `/pt/lugares/glossario/<slug>/` |
-| Disciplina (30) | `/places/glossary/<slug-en>/` | `/pt/lugares/glossario/<slug>/` |
+| Aprender | `/learn/` | `/pt/aprender/` |
+| Livros | `/learn/books/` | `/pt/aprender/livros/` |
+| Redes | `/learn/networks/` | `/pt/aprender/redes/` |
+| Glossário | `/learn/glossary/` | `/pt/aprender/glossario/` |
+| Verbete | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
+| Disciplina (30) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
 
-- Os livros têm uma página só, com as duas estantes (design e arte); cada livro abre o link direto, com o "por quê" no próprio card. Os outros Lugares (cursos, sites, redes) seguem sem página no lançamento.
+- Os livros têm uma página só, com as duas estantes (design e arte); cada livro abre o link direto, com o "por quê" no próprio card. As redes sociais também têm uma página só, em três grupos (portfólio e comunidade, fotografia, vídeo). Os outros tipos de Aprender (cursos, sites) seguem sem página no lançamento.
 - O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
-- Cada idioma tem os seus endereços. Em inglês, o verbete sai do nome em inglês (`/places/glossary/cave-art/`), e a ficha de projeto usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design` em inglês, `?d=design-grafico` em português). Cada página aponta para a sua versão no outro idioma (botão PT/EN no topo, link no rodapé e `hreflang`).
+- Cada idioma tem os seus endereços. Em inglês, o verbete sai do nome em inglês (`/learn/glossary/cave-art/`), e a ficha de projeto usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design` em inglês, `?d=design-grafico` em português). Cada página aponta para a sua versão no outro idioma (botão PT/EN no topo, link no rodapé e `hreflang`).
 - As rotas são arquivos curtos em `src/pages/` (EN) e `src/pages/pt/` (PT). Todos chamam a mesma view, em `src/views/`, com `lang`.
 - Total: cerca de 450 páginas por idioma.
 - **A home é sinalização** (lição do How To Make Friends): prancheta, três portas, as famílias, a seleção do mês. Sem blocos longos de texto.
@@ -505,7 +506,7 @@ Um ícone para cada seção, na linha das marcas modernistas (referência: logob
 |---|---|---|---|
 | Projetos | quadrado, círculo, quarto de círculo e triângulo numa grade 2 × 2: a vitrine | as peças, quando se cruzam no meio do giro | as peças giram para a próxima casa, no sentido horário |
 | Pessoas | duas figuras (círculo + meio círculo) lado a lado | a lente entre as cabeças e entre os ombros | elas se aproximam |
-| Lugares | alfinete (círculo + quadrado a 45°) com furo, cravado numa sombra elíptica | a ponta, onde entra na sombra | o alfinete sobe e a sombra encolhe |
+| Aprender | capelo de formatura: placa em losango por cima do corpo, com a borla pendurada na ponta | a fresta em V onde a placa cobre o corpo (e o trecho do cordão sobre a placa) | o chapéu sobe, como no lançamento da formatura, e a borla balança para dentro |
 | Glossário | livro aberto (dois quadrados inclinados) com uma página no meio da virada | o trecho onde a página cobre a outra | a página termina de virar |
 | Sobre | o olho do favicon: lente de dois arcos com a pupila | a pupila, vazada na lente | o olho aperta a vista, e a pupila encolhe |
 
@@ -521,6 +522,7 @@ Histórico:
 - **Primeira versão:** primitivas soltas. A vitrine 2 × 2, a figura, o alfinete e o livro.
 - **Projetos, ida e volta:** na segunda versão, Projetos virou a caixa de seleção da marca com uma obra redonda. Voltou à vitrine 2 × 2, que ficou melhor. É o único ícone em que a inversão aparece só em movimento.
 - **Problema do Glossário:** começou como um triângulo em forma de A, mas ao lado da palavra se lia "A Glossário"; virou o livro.
+- **Lugares → Aprender (2026-12-12):** o alfinete deu lugar ao capelo de formatura, quando a seção mudou de nome.
 
 ### Componentes
 
@@ -577,7 +579,7 @@ O rigor está na seleção; a graça está no jeito de falar. A diagramação im
 | Rolagem | Títulos revelados por máscara; números de catálogo contam | CSS scroll-driven onde houver; Motion useInView como reserva |
 | Lista de disciplinas | Lista tipográfica grande; um print da disciplina segue o cursor com mola e troca com crossfade | Motion: spring |
 | Antes/depois | Divisor arrastável com mola; funciona no teclado | Motion: drag |
-| Livros (Lugares) | Capa em 3D com lombada; gira no hover | CSS 3D |
+| Livros (Aprender) | Capa em 3D com lombada; gira no hover | CSS 3D |
 | ⌘K | A paleta abre com mola; resultados em cascata | Motion |
 | Modo cliente | O logo infla com mola exagerada; a fonte troca; os comentários caem do topo | Motion |
 
@@ -752,3 +754,5 @@ gef/
 - **2026-12-12:** Overpainting entra em Textura e técnica, depois de Colagem, com verbete checado (ArtReview, Wikipedia, LUMA Arles). São 155 estéticas.
 - **2026-12-12:** Projetos sem número (pedido do Julio): o código 01.014 sai dos cards, da lista, da busca, da prancheta e da página do projeto. A etiqueta azul da seleção mostra o nome de arquivo da obra, como `monument_valley_for_review`.
 - **2026-12-12:** Lugares ganha a página Livros (`/places/books/`, `/pt/lugares/livros/`): 10 livros de design e 10 de arte, os que mais aparecem nas listas de leitura essencial, com o "por quê" nos dois idiomas e a edição brasileira quando ela existe (só na versão em português). Dados em `src/data/livros.json`, validados em `src/lib/livros.js`. Capa tipográfica em 3D desenhada pelo site (não reproduz a capa original), com lombada, que gira no hover. Saíram *Don't Make Me Think* (só aparece em listas de UX) e *Point and Line to Plane* (pouca presença em listas); entraram *Making and Breaking the Grid* e *On Photography*. Fontes das escolhas: Creative Boom, Five Books, Gizmodo, Sessions College, Eye, The Guardian (100 maiores livros de não ficção, 2011), lista de leitura de Paul Rand, Core77, Yale University Press. Em Lugares, Livros de design e Livros de arte viram links.
+- **2026-12-12:** Lugares vira **Aprender** (EN: **Learn**), com ícone novo: o capelo de formatura, na regra da família (a placa em losango cobre o corpo e a fresta em V inverte; no hover o chapéu sobe e a borla balança). Endereços novos: `/learn/` e `/pt/aprender/`, com livros e glossário dentro (`/learn/books/`, `/learn/glossary/…`). Os endereços antigos (`/places/…`, `/pt/lugares/…`) redirecionam para os novos (`redirects` no astro.config.mjs), porque já estavam publicados. Dentro de Aprender, o grupo que se chamava Aprender virou Estudar (EN: Study).
+- **2026-12-12:** Aprender → Conectar ganha a página Redes (`/learn/networks/`, `/pt/aprender/redes/`), com as 12 redes escolhidas pelo Julio, em três grupos: Portfólio e comunidade (Behance, Dribbble, DeviantArt, ArtStation, Cara, The Dots), Fotografia (Flickr, Glass, VSCO, Instagram) e Vídeo (Vimeo, YouTube). Cada card traz domínio, o porquê nos dois idiomas, ano de lançamento, dono atual (quando não é independente) e preço para quem publica. Dados em `src/data/redes.json`, validados em `src/lib/redes.js`; fatos checados em 2026-12-12 (Wikipedia, TechCrunch, Kotaku, PetaPixel, SEC, páginas das próprias redes). ArtStation fica sem dono no card: a Epic anunciou a venda para a KitBash em agosto de 2026, sem data de fechamento confirmada. The Dots fica sem preço: não deu para confirmar quanto custa para quem publica. Em Aprender, cada grupo tem a própria nota.

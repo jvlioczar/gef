@@ -26,7 +26,7 @@ const grupos = gruposEsteticas.map((g) => ({
 ---
 <Base lang={lang} titulo={t.titulo} atual="glossario" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'glossario')}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
-    <p class="mono text-grafite"><a href={rota(lang, 'lugares')} class="hover:text-papel">{tt.nav.lugares}</a> / {tt.paginas.lugares.entender}</p>
+    <p class="mono text-grafite"><a href={rota(lang, 'aprender')} class="hover:text-papel">{tt.nav.aprender}</a> / {tt.paginas.aprender.entender}</p>
     <CabecalhoSecao titulo={t.titulo} icone="glossario" intro={t.intro(esteticas.length, disciplinas.length)} class="mt-4" larguraIntro="max-w-[38ch]" />
 
     <p class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-grafite">

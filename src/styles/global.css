@@ -102,7 +102,11 @@
     white-space: nowrap;
   }
 
-  /* Livro da estante (Lugares): capa e lombada em 3D. Em repouso mostra a lombada;
+  /* Card de rede social (Aprender → Conectar): no hover, o nome fica azul e a seta sai na diagonal. */
+  .rede:hover .rede-nome, .rede:focus-visible .rede-nome { color: var(--color-selecao); }
+  .rede:hover .rede-seta, .rede:focus-visible .rede-seta { transform: translate(3px, -3px); color: var(--color-papel); }
+
+  /* Livro da estante (Aprender): capa e lombada em 3D. Em repouso mostra a lombada;
      no hover ou no foco, gira de frente. A capa é tipográfica, na cor do livro. */
   .livro-cena { perspective: 1100px; padding-left: 9%; }
   .livro-objeto {
