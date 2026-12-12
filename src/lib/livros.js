@@ -25,13 +25,12 @@ for (const l of livros) {
   vistos.add(l.slug);
 }
 
-// Código dos livros (L-001…): primeiro os de design, depois os de arte, na ordem do arquivo.
+// Primeiro os de design, depois os de arte, na ordem do arquivo. Livros não têm número (pedido do Julio em 2026-12-12).
 const ordenados = [...livros.filter((l) => l.tipo === 'design'), ...livros.filter((l) => l.tipo === 'arte')];
 
 export function livrosDe(lang) {
-  return ordenados.map((l, i) => ({
+  return ordenados.map((l) => ({
     ...l,
-    codigo: `L-${String(i + 1).padStart(3, '0')}`,
     autoriaTexto: l.autoria.join(', '),
     porque: l.porque[lang],
     tinta: tintaSobre(l.cor),

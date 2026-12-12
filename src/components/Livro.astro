@@ -12,11 +12,8 @@ const t = textos[lang].paginas.livros;
   <span class="livro-cena block" aria-hidden="true">
     <span class="livro-objeto block" style={`--capa:${livro.cor};--tinta:${livro.tinta}`}>
       <span class="livro-capa @container flex flex-col justify-between">
-        <span class="mono opacity-70">{livro.codigo}</span>
-        <span>
-          <span class="titulo block leading-[0.95]" style={caber(livro.titulo, '13cqi')}>{livro.titulo}</span>
-          <span class="mt-[6cqi] block text-[max(10px,6cqi)] leading-tight opacity-80">{livro.autoriaTexto}</span>
-        </span>
+        <span class="block text-[max(10px,6cqi)] leading-tight opacity-80">{livro.autoriaTexto}</span>
+        <span class="titulo block leading-[0.95]" style={caber(livro.titulo, '13cqi')}>{livro.titulo}</span>
       </span>
       <span class="livro-lombada"><span>{livro.titulo}</span></span>
     </span>
