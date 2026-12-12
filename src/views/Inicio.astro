@@ -43,10 +43,10 @@ const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
 <Base lang={lang} alternativa={rota(outroIdioma(lang), 'inicio')}>
   <section class="margem @container pb-14 pt-[clamp(48px,9vh,110px)]">
     <div class="relative">
-      <!-- A marca do site (o olho na caixa de seleção) vem antes do nome; no hero não há cursor piscando.
-           A fonte sai da largura disponível: marca + nome medem cerca de 10,5 em e cabem numa linha. -->
-      <h1 class="titulo hero-letras com-icone overflow-hidden whitespace-nowrap pt-[0.14em] text-[min(210px,100cqi/10.6)] leading-[0.86]" aria-label="Good Eye For">
-        <span class="hero-marca" aria-hidden="true" style="animation-delay:40ms"><Marca /></span>
+      <!-- O olho da marca (sem a caixa de seleção) vem antes do nome; no hero não há cursor piscando.
+           A fonte sai da largura disponível: olho + nome medem cerca de 10,7 em e cabem numa linha. -->
+      <h1 class="titulo hero-letras com-icone overflow-hidden whitespace-nowrap pt-[0.14em] text-[min(210px,100cqi/10.9)] leading-[0.86]" aria-label="Good Eye For">
+        <span class="hero-marca" aria-hidden="true" style="animation-delay:40ms"><Marca olho /></span>
         {letras.map((l, i) => <span aria-hidden="true" style={`animation-delay:${80 + i * 45}ms`}>{l}</span>)}
       </h1>
       <svg class="hero-caixa pointer-events-none absolute -inset-[12px] size-[calc(100%+24px)] overflow-visible" aria-hidden="true">

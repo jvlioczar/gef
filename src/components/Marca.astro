@@ -2,18 +2,25 @@
 // A marca: o olho do favicon dentro da caixa de seleção, com as quatro alças da bézier.
 // O mesmo desenho do public/favicon.svg, sem o fundo. No hover de um ancestral .com-icone,
 // o olho aperta a vista (ver .icone no global.css).
+// Com `olho`, só o olho, sem caixa nem alças (é como ele aparece no hero da home).
 import { olhoMarca, estiloIcone } from '../data/icones.js';
 
-const { class: classe = '' } = Astro.props;
+const { class: classe = '', olho = false } = Astro.props;
 ---
-<svg viewBox="4 4 24 24" width="1em" height="1em" class:list={['icone marca', classe]} aria-hidden="true" focusable="false">
-  <rect class="marca-caixa" x="7" y="7" width="18" height="18" />
-  <g class="marca-alcas">
-    <rect x="5" y="5" width="4" height="4" /><rect x="23" y="5" width="4" height="4" />
-    <rect x="5" y="23" width="4" height="4" /><rect x="23" y="23" width="4" height="4" />
-  </g>
-  <path class="marca-olho" fill-rule="evenodd" d={olhoMarca.d} style={estiloIcone(olhoMarca)} />
-</svg>
+{olho ? (
+  <svg viewBox="9 9 14 14" width="1em" height="1em" class:list={['icone marca', classe]} aria-hidden="true" focusable="false">
+    <path class="marca-olho" fill-rule="evenodd" d={olhoMarca.d} style={estiloIcone(olhoMarca)} />
+  </svg>
+) : (
+  <svg viewBox="4 4 24 24" width="1em" height="1em" class:list={['icone marca', classe]} aria-hidden="true" focusable="false">
+    <rect class="marca-caixa" x="7" y="7" width="18" height="18" />
+    <g class="marca-alcas">
+      <rect x="5" y="5" width="4" height="4" /><rect x="23" y="5" width="4" height="4" />
+      <rect x="5" y="23" width="4" height="4" /><rect x="23" y="23" width="4" height="4" />
+    </g>
+    <path class="marca-olho" fill-rule="evenodd" d={olhoMarca.d} style={estiloIcone(olhoMarca)} />
+  </svg>
+)}
 
 <style>
   .marca-caixa { fill: none; stroke: var(--color-selecao); stroke-width: 1.6; }

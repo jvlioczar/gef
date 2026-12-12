@@ -145,12 +145,12 @@ export const textos = {
         design: {
           titulo: 'Livros de design',
           descricao: 'Os livros de design que mais aparecem nas listas de leitura essencial.',
-          intro: 'Os dez livros de design que mais aparecem nas listas de leitura essencial: grid, tipografia, história, marca e uso. Poucos, de propósito.',
+          intro: 'Os livros de design que mais aparecem nas listas de leitura essencial: grid, tipografia, história, marca e uso. Poucos, de propósito.',
         },
         arte: {
           titulo: 'Livros de arte',
           descricao: 'Os livros de arte que mais aparecem nas listas de leitura essencial.',
-          intro: 'Os dez livros de arte que mais aparecem nas listas de leitura essencial: história da arte, cor, percepção e o ofício de quem cria. Poucos, de propósito.',
+          intro: 'Os livros de arte que mais aparecem nas listas de leitura essencial: história da arte, cor, percepção e o ofício de quem cria. Poucos, de propósito.',
         },
         outra: { design: 'Ver os livros de arte', arte: 'Ver os livros de design' },
         emPortugues: (titulo, editora, ano) => `Em português: ${titulo} (${editora}${ano ? `, ${ano}` : ''})`,
@@ -229,7 +229,7 @@ export const textos = {
       lema: 'The perfect visual catalog.',
       lemaResto: 'Only flawless work gets in. The rest goes back for revisions.',
       comentarioHero: 'Can you make the logo bigger?',
-      numeros: { obras: 'works', disciplinas: 'disciplines', esteticas: 'aesthetics', logos: 'logos enlarged' },
+      numeros: { obras: 'works', disciplinas: 'disciplines', esteticas: 'styles', logos: 'logos enlarged' },
       manifesto: 'Not Pinterest. Not a portfolio. The reference folder every designer wishes they had. Every work needed a yes from two longtime graphic designers. From both: one yes doesn’t count.',
       porOndeComecar: 'Where to start',
       portas: {
@@ -341,12 +341,12 @@ export const textos = {
         design: {
           titulo: 'Design books',
           descricao: 'The design books that show up most on essential reading lists.',
-          intro: 'The ten design books that show up most on essential reading lists: grids, type, history, branding and use. Few, on purpose.',
+          intro: 'The design books that show up most on essential reading lists: grids, type, history, branding and use. Few, on purpose.',
         },
         arte: {
           titulo: 'Art books',
           descricao: 'The art books that show up most on essential reading lists.',
-          intro: 'The ten art books that show up most on essential reading lists: art history, color, perception and the craft of making. Few, on purpose.',
+          intro: 'The art books that show up most on essential reading lists: art history, color, perception and the craft of making. Few, on purpose.',
         },
         outra: { design: 'See the art books', arte: 'See the design books' },
         emPortugues: (titulo, editora, ano) => `In Portuguese: ${titulo} (${editora}${ano ? `, ${ano}` : ''})`,

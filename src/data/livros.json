@@ -194,6 +194,25 @@
     }
   },
   {
+    "slug": "the-non-designers-design-book",
+    "tipo": "design",
+    "titulo": "The Non-Designer’s Design Book",
+    "autoria": [
+      "Robin Williams"
+    ],
+    "ano": 1994,
+    "link": "https://pearson.com/en-gb/subject-catalog/p/Williams-Non-Designer-s-Design-Book-The-4th-Edition/P200000000691/9780133966343",
+    "cor": "#3FA7D6",
+    "porque": {
+      "pt": "Ensina design para quem nunca estudou, a partir de quatro princípios: contraste, repetição, alinhamento e proximidade. A quarta edição, de 2014, ganhou um capítulo sobre os fundamentos da tipografia.",
+      "en": "Teaches design to people who never studied it, through four principles: contrast, repetition, alignment and proximity. The fourth edition, from 2014, added a chapter on the fundamentals of typography."
+    },
+    "em_portugues": {
+      "titulo": "Design para quem não é designer",
+      "editora": "Callis"
+    }
+  },
+  {
     "slug": "the-story-of-art",
     "tipo": "arte",
     "titulo": "The Story of Art",
