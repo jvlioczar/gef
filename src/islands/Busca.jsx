@@ -46,8 +46,8 @@ function Busca({ lang, indice }) {
   const resultados = useMemo(() => {
     const q = normalizar(termo.trim());
     const bate = (...campos) => !q || q.split(/\s+/).every((p) => campos.some((c) => normalizar(String(c)).includes(p)));
-    const obras = indice.obras.filter((o) => bate(o.titulo, o.autoria, o.codigo, o.disciplina)).slice(0, q ? 8 : 5)
-      .map((o) => ({ tipo: t.obras, rotulo: o.titulo, detalhe: `${o.codigo}  ${o.autoria}`, href: o.href }));
+    const obras = indice.obras.filter((o) => bate(o.titulo, o.autoria, o.disciplina)).slice(0, q ? 8 : 5)
+      .map((o) => ({ tipo: t.obras, rotulo: o.titulo, detalhe: o.autoria, href: o.href }));
     // Sem termo, sugere estéticas que já têm obras; com termo, procura em todas (nome nos dois idiomas).
     const esteticas = indice.esteticas.filter((e) => (q ? bate(e.nome, e.outroNome) : e.obras > 0)).slice(0, q ? 6 : 3)
       .map((e) => ({ tipo: t.esteticas, rotulo: e.nome, detalhe: e.obras > 0 ? t.comObras(e.obras) : t.soVerbete, href: e.href }));

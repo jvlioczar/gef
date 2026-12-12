@@ -1,0 +1,33 @@
+---
+// Um livro da estante: capa tipográfica em 3D, com lombada, que gira de frente no hover.
+// A capa não reproduz a original: é desenhada pelo site, na cor do livro.
+import { ArrowUpRight } from 'lucide-react';
+import { caber } from '../lib/titulos.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang, livro } = Astro.props;
+const t = textos[lang].paginas.livros;
+---
+<a href={livro.link} target="_blank" rel="noopener" class="livro @container block" aria-label={t.abrir(livro.titulo)}>
+  <span class="livro-cena block" aria-hidden="true">
+    <span class="livro-objeto block" style={`--capa:${livro.cor};--tinta:${livro.tinta}`}>
+      <span class="livro-capa @container flex flex-col justify-between">
+        <span class="mono opacity-70">{livro.codigo}</span>
+        <span>
+          <span class="titulo block leading-[0.95]" style={caber(livro.titulo, '13cqi')}>{livro.titulo}</span>
+          <span class="mt-[6cqi] block text-[max(10px,6cqi)] leading-tight opacity-80">{livro.autoriaTexto}</span>
+        </span>
+      </span>
+      <span class="livro-lombada"><span>{livro.titulo}</span></span>
+    </span>
+  </span>
+  <span class="mt-7 block">
+    <span class="flex items-start justify-between gap-3">
+      <span class="titulo block leading-[1.05]" style={caber(livro.titulo, '16px', { icone: true })}>{livro.titulo}</span>
+      <ArrowUpRight size={16} strokeWidth={1.75} class="mt-0.5 shrink-0 text-grafite" aria-hidden="true" />
+    </span>
+    <span class="mt-1.5 block text-[14px] text-grafite">{livro.autoriaTexto} · {livro.ano}</span>
+    <span class="mt-3 block text-[15px] leading-snug text-papel/85">{livro.porque}</span>
+    {livro.emPortugues && <span class="mono mt-3 block text-grafite">{t.emPortugues(livro.emPortugues.titulo, livro.emPortugues.editora, livro.emPortugues.ano)}</span>}
+  </span>
+</a>

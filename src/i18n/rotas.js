@@ -6,6 +6,7 @@ const caminhos = {
   pessoas: { en: '/people/', pt: '/pt/pessoas/' },
   lugares: { en: '/places/', pt: '/pt/lugares/' },
   glossario: { en: '/places/glossary/', pt: '/pt/lugares/glossario/' },
+  livros: { en: '/places/books/', pt: '/pt/lugares/livros/' },
   sobre: { en: '/about/', pt: '/pt/sobre/' },
 };
 

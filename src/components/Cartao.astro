@@ -14,8 +14,7 @@ const tinta = tintaSobre(obra.cor);
       {src ? (
         <img src={src} alt={t.alt(obra.titulo, obra.autoriaTexto)} loading="lazy" class="print size-full object-cover" style={`object-position:${obra.foco};background-color:${obra.corCarregando}`} />
       ) : (
-        <div class="print flex size-full flex-col justify-between p-4" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={t.pendenteRotulo(obra.titulo)}>
-          <span class="mono opacity-80">{obra.codigo}</span>
+        <div class="print flex size-full flex-col justify-end p-4" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={t.pendenteRotulo(obra.titulo)}>
           <span><span class="titulo block text-[17px] leading-[0.95]">{obra.titulo}</span><span class="mono mt-2 block opacity-70">{t.pendente}</span></span>
         </div>
       )}
@@ -23,7 +22,7 @@ const tinta = tintaSobre(obra.cor);
     <span class="selecao" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
   </div>
   <p class="mono mt-4 flex gap-4 text-grafite">
-    <span class="text-papel">{obra.codigo}</span><span>{obra.disciplina.nome}</span><span class="ml-auto">{obra.ano}</span>
+    <span class="text-papel">{obra.disciplina.nome}</span><span class="ml-auto">{obra.ano}</span>
   </p>
   <h3 class="titulo mt-2 text-[17px] leading-[1.05]">{obra.titulo}</h3>
   <p class="mt-1.5 text-[14px] text-grafite">{obra.autoriaTexto}</p>

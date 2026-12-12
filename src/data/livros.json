@@ -1,0 +1,391 @@
+[
+  {
+    "slug": "grid-systems-in-graphic-design",
+    "tipo": "design",
+    "titulo": "Grid Systems in Graphic Design",
+    "autoria": [
+      "Josef Müller-Brockmann"
+    ],
+    "ano": 1981,
+    "link": "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann",
+    "cor": "#D52B1E",
+    "porque": {
+      "pt": "O manual do grid suíço: como construir uma grade e organizar texto e imagem nela. Escrito para designers gráficos, tipógrafos e designers de espaços, saiu em alemão e inglês na mesma edição.",
+      "en": "The Swiss grid manual: how to build a grid and organize text and image on it. Written for graphic designers, typographers and three-dimensional designers, it came out in German and English in one edition."
+    },
+    "em_portugues": null
+  },
+  {
+    "slug": "the-elements-of-typographic-style",
+    "tipo": "design",
+    "titulo": "The Elements of Typographic Style",
+    "autoria": [
+      "Robert Bringhurst"
+    ],
+    "ano": 1992,
+    "link": "https://en.wikipedia.org/wiki/The_Elements_of_Typographic_Style",
+    "cor": "#1F3A5F",
+    "porque": {
+      "pt": "Um panorama da história da tipografia junto com regras práticas para compor texto. É a referência que mais aparece quando o assunto é tipografia.",
+      "en": "A historical overview of typography alongside practical rules for setting text. It is the reference that comes up most whenever typography is the subject."
+    },
+    "em_portugues": {
+      "titulo": "Elementos do estilo tipográfico",
+      "editora": "Ubu",
+      "ano": 2022
+    }
+  },
+  {
+    "slug": "thinking-with-type",
+    "tipo": "design",
+    "titulo": "Thinking with Type",
+    "autoria": [
+      "Ellen Lupton"
+    ],
+    "ano": 2004,
+    "link": "https://en.wikipedia.org/wiki/Ellen_Lupton",
+    "cor": "#F2B705",
+    "porque": {
+      "pt": "Letra, texto e grid explicados com exemplos: famílias tipográficas, kerning, espacejamento, alinhamento e princípios da Gestalt. A terceira edição é de 2024.",
+      "en": "Letter, text and grid explained with examples: type families, kerning, tracking, alignment and Gestalt principles. The third edition came out in 2024."
+    },
+    "em_portugues": {
+      "titulo": "Pensar com tipos",
+      "editora": "Olhares",
+      "ano": 2024
+    }
+  },
+  {
+    "slug": "meggs-history-of-graphic-design",
+    "tipo": "design",
+    "titulo": "Meggs’ History of Graphic Design",
+    "autoria": [
+      "Philip B. Meggs"
+    ],
+    "ano": 1983,
+    "link": "https://www.wiley.com/en-us/Meggs%27+History+of+Graphic+Design%2C+7th+Edition-p-9781119743293",
+    "cor": "#2E6B4F",
+    "porque": {
+      "pt": "A história do design gráfico da pré-história até hoje. A primeira edição, de 1983, se chamava A History of Graphic Design; a sétima saiu em 2025.",
+      "en": "The history of graphic design from prehistory to the present day. The first edition, in 1983, was called A History of Graphic Design; the seventh came out in 2025."
+    },
+    "em_portugues": {
+      "titulo": "História do design gráfico",
+      "editora": "Cosac Naify",
+      "ano": 2009
+    }
+  },
+  {
+    "slug": "the-design-of-everyday-things",
+    "tipo": "design",
+    "titulo": "The Design of Everyday Things",
+    "autoria": [
+      "Don Norman"
+    ],
+    "ano": 1988,
+    "link": "https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/",
+    "cor": "#EDE8DC",
+    "porque": {
+      "pt": "Defende que objeto difícil de usar é falha de design, não de quem usa, e apresenta princípios como controles visíveis, mapeamentos naturais e restrições. Saiu primeiro como The Psychology of Everyday Things.",
+      "en": "Argues that an object that is hard to use is a design failure, not the user’s, and sets out principles such as visible controls, natural mappings and constraints. First published as The Psychology of Everyday Things."
+    },
+    "em_portugues": {
+      "titulo": "O design do dia a dia",
+      "editora": "Anfiteatro",
+      "ano": 2006
+    }
+  },
+  {
+    "slug": "thoughts-on-design",
+    "tipo": "design",
+    "titulo": "Thoughts on Design",
+    "autoria": [
+      "Paul Rand"
+    ],
+    "ano": 1947,
+    "link": "https://en.wikipedia.org/wiki/Paul_Rand",
+    "cor": "#F05A28",
+    "porque": {
+      "pt": "Paul Rand explica o próprio jeito de projetar, em que forma e função andam juntas. Escrito em 1947 e reeditado em 2014.",
+      "en": "Paul Rand explains his own way of designing, where form and function go together. Written in 1947 and reissued in 2014."
+    },
+    "em_portugues": null
+  },
+  {
+    "slug": "designing-brand-identity",
+    "tipo": "design",
+    "titulo": "Designing Brand Identity",
+    "autoria": [
+      "Alina Wheeler"
+    ],
+    "ano": 2003,
+    "link": "https://www.wiley.com/en-us/Designing+Brand+Identity%3A+A+Comprehensive+Guide+to+the+World+of+Brands+and+Branding%2C+6th+Edition-p-9781119984818",
+    "cor": "#5B3A8E",
+    "porque": {
+      "pt": "Como se constrói uma marca, dos conceitos à estratégia e à execução. Aparece em quase toda lista de leitura de design gráfico; a sexta edição é de 2024.",
+      "en": "How a brand is built, from core concepts through strategy and execution. It shows up on almost every graphic design reading list; the sixth edition came out in 2024."
+    },
+    "em_portugues": {
+      "titulo": "Design de identidade da marca",
+      "editora": "Bookman",
+      "ano": 2019
+    }
+  },
+  {
+    "slug": "making-and-breaking-the-grid",
+    "tipo": "design",
+    "titulo": "Making and Breaking the Grid",
+    "autoria": [
+      "Timothy Samara"
+    ],
+    "ano": 2002,
+    "link": "https://www.quarto.com/books/9780760381939/making-and-breaking-the-grid-third-edition",
+    "cor": "#0098A6",
+    "porque": {
+      "pt": "Primeiro mostra como montar grids, depois como quebrá-los de propósito, com layouts reais como exemplo. A terceira edição é de 2023.",
+      "en": "First it shows how to build grids, then how to break them on purpose, with real layouts as examples. The third edition came out in 2023."
+    },
+    "em_portugues": {
+      "titulo": "Grid: construção e desconstrução",
+      "editora": "Cosac Naify",
+      "ano": 2007
+    }
+  },
+  {
+    "slug": "universal-principles-of-design",
+    "tipo": "design",
+    "titulo": "Universal Principles of Design",
+    "autoria": [
+      "William Lidwell",
+      "Kritina Holden",
+      "Jill Butler"
+    ],
+    "ano": 2003,
+    "link": "https://quarto.com/books/9780760375167/universal-principles-of-design-updated-and-expanded-third-edition",
+    "cor": "#D9C9A3",
+    "porque": {
+      "pt": "Uma referência de leis, diretrizes e conceitos que valem para todo tipo de design, cada um com exemplos visuais. A terceira edição, de 2023, reúne 200.",
+      "en": "A reference of laws, guidelines and concepts that apply across design, each with visual examples. The third edition, from 2023, has 200 of them."
+    },
+    "em_portugues": {
+      "titulo": "Princípios universais do design",
+      "editora": "Bookman",
+      "ano": 2010
+    }
+  },
+  {
+    "slug": "design-as-art",
+    "tipo": "design",
+    "titulo": "Design as Art",
+    "autoria": [
+      "Bruno Munari"
+    ],
+    "ano": 1966,
+    "link": "https://www.penguin.co.uk/books/19371/design-as-art-by-munari-bruno/9780141035819",
+    "cor": "#8DB33A",
+    "porque": {
+      "pt": "Bruno Munari escreve sobre design visual, gráfico e industrial e sobre o lugar do design nos objetos do dia a dia. Saiu em italiano em 1966, como Arte come mestiere.",
+      "en": "Bruno Munari writes about visual, graphic and industrial design and the place of design in everyday objects. It first came out in Italian in 1966, as Arte come mestiere."
+    },
+    "em_portugues": {
+      "titulo": "Design como arte",
+      "editora": "Cobogó",
+      "ano": 2024
+    }
+  },
+  {
+    "slug": "the-story-of-art",
+    "tipo": "arte",
+    "titulo": "The Story of Art",
+    "autoria": [
+      "E. H. Gombrich"
+    ],
+    "ano": 1950,
+    "link": "https://en.wikipedia.org/wiki/The_Story_of_Art",
+    "cor": "#B3261E",
+    "porque": {
+      "pt": "A história da arte da Antiguidade à arte moderna, escrita primeiro para leitores jovens. Mais de 8 milhões de exemplares, em mais de 30 línguas.",
+      "en": "Art history from antiquity to modern art, first written for younger readers. More than 8 million copies, in over 30 languages."
+    },
+    "em_portugues": {
+      "titulo": "A história da arte",
+      "editora": "LTC"
+    }
+  },
+  {
+    "slug": "ways-of-seeing",
+    "tipo": "arte",
+    "titulo": "Ways of Seeing",
+    "autoria": [
+      "John Berger"
+    ],
+    "ano": 1972,
+    "link": "https://www.penguin.co.uk/books/56465/ways-of-seeing-by-berger-john/9780141035796",
+    "cor": "#E8C547",
+    "porque": {
+      "pt": "Sete ensaios sobre como a pintura, a publicidade e as imagens de mulheres carregam valores sociais e políticos. Saiu junto com a série da BBC.",
+      "en": "Seven essays on how painting, advertising and images of women carry social and political values. Published alongside the BBC series."
+    },
+    "em_portugues": {
+      "titulo": "Modos de ver",
+      "editora": "Fósforo",
+      "ano": 2023
+    }
+  },
+  {
+    "slug": "art-and-visual-perception",
+    "tipo": "arte",
+    "titulo": "Art and Visual Perception",
+    "autoria": [
+      "Rudolf Arnheim"
+    ],
+    "ano": 1954,
+    "link": "https://www.ucpress.edu/books/art-and-visual-perception-second-edition/paper",
+    "cor": "#2F4B7C",
+    "porque": {
+      "pt": "Como o olho organiza o que vê, explicado pela psicologia: equilíbrio, forma, espaço, luz, cor e movimento. Está na lista de leitura de Paul Rand.",
+      "en": "How the eye organizes what it sees, explained through psychology: balance, shape, space, light, color and movement. It is on Paul Rand’s reading list."
+    },
+    "em_portugues": {
+      "titulo": "Arte e percepção visual",
+      "editora": "Cengage",
+      "ano": 2016
+    }
+  },
+  {
+    "slug": "interaction-of-color",
+    "tipo": "arte",
+    "titulo": "Interaction of Color",
+    "autoria": [
+      "Josef Albers"
+    ],
+    "ano": 1963,
+    "link": "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/",
+    "cor": "#E0662C",
+    "porque": {
+      "pt": "Exercícios que mostram como uma cor muda conforme a cor ao lado. Mais de meio milhão de exemplares, entre os mais vendidos da Yale University Press.",
+      "en": "Exercises that show how a color changes with the color next to it. More than half a million copies, one of Yale University Press’s all-time bestsellers."
+    },
+    "em_portugues": {
+      "titulo": "A interação da cor",
+      "editora": "WMF Martins Fontes",
+      "ano": 2009
+    }
+  },
+  {
+    "slug": "concerning-the-spiritual-in-art",
+    "tipo": "arte",
+    "titulo": "Concerning the Spiritual in Art",
+    "autoria": [
+      "Wassily Kandinsky"
+    ],
+    "ano": 1911,
+    "link": "https://www.penguin.co.uk/books/312277/concerning-the-spiritual-in-art-by-kandinsky-wassily/9780241384800",
+    "cor": "#3E2A6E",
+    "porque": {
+      "pt": "Kandinsky defende que cor e forma agem por si, sem representar objetos, e divide a pintura em impressões, improvisações e composições.",
+      "en": "Kandinsky argues that color and form act on their own, without depicting objects, and divides painting into impressions, improvisations and compositions."
+    },
+    "em_portugues": {
+      "titulo": "Do espiritual na arte",
+      "editora": "Martins Fontes"
+    }
+  },
+  {
+    "slug": "the-shock-of-the-new",
+    "tipo": "arte",
+    "titulo": "The Shock of the New",
+    "autoria": [
+      "Robert Hughes"
+    ],
+    "ano": 1980,
+    "link": "https://en.wikipedia.org/wiki/The_Shock_of_the_New",
+    "cor": "#C8C2B4",
+    "porque": {
+      "pt": "Robert Hughes conta a arte moderna dos impressionistas em diante. É o livro da série da BBC em oito episódios.",
+      "en": "Robert Hughes tells the story of modern art from the Impressionists onward. It is the book of the eight-part BBC series."
+    },
+    "em_portugues": null
+  },
+  {
+    "slug": "lives-of-the-artists",
+    "tipo": "arte",
+    "titulo": "Lives of the Artists",
+    "autoria": [
+      "Giorgio Vasari"
+    ],
+    "ano": 1550,
+    "link": "https://www.penguin.co.uk/books/35128/lives-of-the-artists/9780140445008.html",
+    "cor": "#7A5C2E",
+    "porque": {
+      "pt": "Biografias dos artistas do Renascimento italiano, escritas por um pintor e arquiteto da época. Costuma ser tratado como o primeiro grande livro de história da arte.",
+      "en": "Biographies of the artists of the Italian Renaissance, written by a painter and architect of the time. Often regarded as the first major book of art history."
+    },
+    "em_portugues": {
+      "titulo": "Vidas dos artistas",
+      "editora": "WMF Martins Fontes",
+      "ano": 2011
+    }
+  },
+  {
+    "slug": "the-artists-way",
+    "tipo": "arte",
+    "titulo": "The Artist’s Way",
+    "autoria": [
+      "Julia Cameron"
+    ],
+    "ano": 1992,
+    "link": "https://www.penguinrandomhouse.com/books/349644/the-artists-way-by-julia-cameron/9780143129257/",
+    "cor": "#F2D7C9",
+    "porque": {
+      "pt": "Um programa de 12 semanas, com leituras, exercícios e tarefas diárias, para destravar a criatividade. Mais de 4 milhões de exemplares vendidos.",
+      "en": "A 12-week program of readings, exercises and daily tasks for unblocking creativity. Over four million copies sold."
+    },
+    "em_portugues": {
+      "titulo": "O caminho do artista",
+      "editora": "Sextante",
+      "ano": 2017
+    }
+  },
+  {
+    "slug": "art-and-fear",
+    "tipo": "arte",
+    "titulo": "Art & Fear",
+    "autoria": [
+      "David Bayles",
+      "Ted Orland"
+    ],
+    "ano": 1993,
+    "link": "https://profilebooks.com/work/art-fear/",
+    "cor": "#2B2B2B",
+    "porque": {
+      "pt": "Como a arte se faz, por que muitas vezes não se faz e quais obstáculos levam tanta gente a desistir. Curto e direto, para quem cria.",
+      "en": "How art gets made, why it often doesn’t, and the obstacles that make so many people quit. Short and direct, for people who make things."
+    },
+    "em_portugues": {
+      "titulo": "Arte e medo",
+      "editora": "Seiva",
+      "ano": 2024
+    }
+  },
+  {
+    "slug": "on-photography",
+    "tipo": "arte",
+    "titulo": "On Photography",
+    "autoria": [
+      "Susan Sontag"
+    ],
+    "ano": 1977,
+    "link": "https://en.wikipedia.org/wiki/On_Photography",
+    "cor": "#D9D4C7",
+    "porque": {
+      "pt": "Ensaios sobre o que a fotografia faz com o nosso jeito de ver o mundo. Ganhou o prêmio de crítica do National Book Critics Circle.",
+      "en": "Essays on what photography does to the way we see the world. It won the National Book Critics Circle Award for Criticism."
+    },
+    "em_portugues": {
+      "titulo": "Sobre fotografia",
+      "editora": "Companhia das Letras",
+      "ano": 2004
+    }
+  }
+]

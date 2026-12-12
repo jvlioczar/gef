@@ -1231,6 +1231,17 @@
     "piada": "Cutting is easy. Finding the studio scissors is the hard part.",
     "nota": "Picasso glued oilcloth printed with chair caning onto Still Life with Chair Caning (1912), considered the first Cubist collage. The name comes from the French coller, “to glue.”"
   },
+  "overpainting": {
+    "epoca": "since the 1950s",
+    "definicao": "Paint applied on top of an image that already exists, a photograph or another painting, which ends up partly covered and partly showing.",
+    "sinais": [
+      "a photo or painting you can still recognize under the paint",
+      "smears, brushstrokes or scrapes covering part of the image",
+      "the contrast between a precise image and a loose gesture on top"
+    ],
+    "piada": "The final version is the previous one with paint on top. Like every final version.",
+    "nota": "Arnulf Rainer painted over existing works, his own and other people’s, from the 1950s on; he started by buying old paintings at flea markets because he had no money. Gerhard Richter has painted over photographs since the late 1980s, often with paint left over from his abstract canvases."
+  },
   "papercraft": {
     "epoca": "an age-old technique; Japanese origami dates back to the 6th century",
     "definicao": "A world built from folded, cut and stacked paper, with thin edges and soft shadows between the layers.",
@@ -1307,6 +1318,28 @@
     ],
     "piada": "Every pixel exactly where it belongs. Then the client asks to “smooth out the edges.”",
     "nota": "The term appeared in print in 1982, in a letter by Adele Goldberg and Robert Flegal of Xerox PARC. The indie comeback includes Fez (2012), Undertale (2015) and Stardew Valley (2016)."
+  },
+  "vetorial": {
+    "epoca": "since 1987, with Adobe Illustrator",
+    "definicao": "An image built from geometric shapes, with points, lines and Bézier curves instead of pixels: scale it as big as you like and it stays sharp.",
+    "sinais": [
+      "clean edges that never go jagged when enlarged",
+      "areas of flat color or smooth gradients",
+      "perfect curves, drawn with anchor points and handles"
+    ],
+    "piada": "We asked for the logo as a vector. We got a JPEG pasted into a Word doc.",
+    "nota": "Adobe Illustrator 1.0 shipped in January 1987 and already drew with lines and Bézier curves. On the web, the standard for vector images is SVG, from the W3C."
+  },
+  "vexel": {
+    "epoca": "2000s; the name dates from 2003",
+    "definicao": "A pixel image that imitates vector art: flat shapes stacked in layers, drawn in a bitmap program such as Photoshop.",
+    "sinais": [
+      "layers of cut-out shapes, one on top of another",
+      "shadows and highlights in bands of tone instead of a continuous gradient",
+      "looks like a vector, but turns pixelated when enlarged"
+    ],
+    "piada": "Looks like a vector, made in Photoshop, and the client wants it on a billboard.",
+    "nota": "The name blends vector and pixel. Seth Woolley suggested it on a forum on June 27, 2003."
   },
   "low-poly": {
     "epoca": "1990s out of technical limits, a deliberate style since c. 2013",

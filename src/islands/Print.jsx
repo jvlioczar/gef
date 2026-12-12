@@ -23,10 +23,9 @@ export default function Print({ obra }) {
     <div
       role="img"
       aria-label={t.pendenteRotulo(obra.titulo)}
-      className="print flex size-full flex-col justify-between p-4"
+      className="print flex size-full flex-col justify-end p-4"
       style={{ backgroundColor: obra.cor, color: tinta }}
     >
-      <span className="mono opacity-80">{obra.codigo}</span>
       <span>
         <span className="titulo block text-[clamp(14px,1.25vw,19px)] leading-[0.95]">{obra.titulo}</span>
         <span className="mono mt-2 block opacity-70">{t.pendente}</span>

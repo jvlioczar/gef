@@ -30,7 +30,7 @@ const imagemOg = new URL(imagem ?? `/og/${lang}.jpg`, Astro.site).href;
 const imagemOgAlt = imagem ? imagemAlt : `Good Eye For · ${t.inicio.lema}`;
 
 const indiceBusca = {
-  obras: projetos.map((p) => ({ titulo: p.titulo, autoria: p.autoriaTexto, codigo: p.codigo, disciplina: p.disciplina.nome, href: p.href })),
+  obras: projetos.map((p) => ({ titulo: p.titulo, autoria: p.autoriaTexto, disciplina: p.disciplina.nome, href: p.href })),
   // Todas as estéticas entram, procuradas pelo nome nos dois idiomas; cada uma leva ao seu verbete.
   esteticas: esteticas.map((e) => ({ nome: e.nome, outroNome: e.outroNome, obras: obrasComEstetica(e.slug).length, href: hrefEstetica(e.slug) })),
   disciplinas: disciplinas.map((d) => ({ nome: d.nome, outroNome: d.outroNome, familia: familias.find((f) => f.slug === d.familia)?.nome, href: d.href })),

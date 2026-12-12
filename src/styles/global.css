@@ -102,6 +102,54 @@
     white-space: nowrap;
   }
 
+  /* Livro da estante (Lugares): capa e lombada em 3D. Em repouso mostra a lombada;
+     no hover ou no foco, gira de frente. A capa é tipográfica, na cor do livro. */
+  .livro-cena { perspective: 1100px; padding-left: 9%; }
+  .livro-objeto {
+    --lombada: 11%;
+    position: relative;
+    aspect-ratio: 2 / 3;
+    transform-style: preserve-3d;
+    transform: rotateY(26deg);
+    transition: transform 0.8s var(--ease-mola);
+  }
+  .livro:hover .livro-objeto, .livro:focus-visible .livro-objeto { transform: rotateY(4deg) translateY(-6px); }
+  .livro:focus-visible { outline: none; }
+  .livro:focus-visible .livro-capa { box-shadow: 0 0 0 2px var(--color-selecao); }
+  .livro-capa {
+    position: absolute;
+    inset: 0;
+    padding: 9%;
+    background: linear-gradient(90deg, rgb(0 0 0 / 0.18), transparent 7%), var(--capa);
+    color: var(--tinta);
+    border-radius: 2px 4px 4px 2px;
+    box-shadow: 18px 22px 40px rgb(0 0 0 / 0.45);
+  }
+  .livro-lombada {
+    position: absolute;
+    top: 0;
+    right: 100%;
+    width: var(--lombada);
+    height: 100%;
+    transform-origin: right center;
+    transform: rotateY(-90deg);
+    background: color-mix(in oklab, var(--capa) 72%, black);
+    color: var(--tinta);
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+  }
+  .livro-lombada > span {
+    writing-mode: vertical-rl;
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 9px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    opacity: 0.8;
+  }
+
   /* Print em cinza até ser selecionado. */
   .print {
     filter: grayscale(1) contrast(1.04) brightness(0.82);

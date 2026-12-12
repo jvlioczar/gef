@@ -152,7 +152,7 @@ Candidatos para depois do lançamento: podcasts, newsletters, museus e acervos, 
 
 Cada projeto leva de **1 a 3 estéticas**, a principal primeiro. As pessoas herdam as estéticas recorrentes dos projetos delas (cálculo automático). Cada estética tem um verbete no glossário, e o verbete mostra sozinho todas as obras do catálogo que a usam.
 
-São 152 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
+São 155 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
 
 **1. Antes de 1900:** Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts
 
@@ -168,7 +168,7 @@ São 152 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro 
 
 **7. Ilustração e traço:** Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground
 
-**8. Textura e técnica (quando a técnica vira estética):** Risografia · Serigrafia · Letterpress · Retícula / halftone · Xerox · Colagem · Papercraft · Aquarela · Guache · Grão de filme · Glitch · Dithering · Pixel art · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado
+**8. Textura e técnica (quando a técnica vira estética):** Risografia · Serigrafia · Letterpress · Retícula / halftone · Xerox · Colagem · Overpainting · Papercraft · Aquarela · Guache · Grão de filme · Glitch · Dithering · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado
 
 **9. Atitude e tom:** Maximalismo · Rústico · Artesanal / handmade · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Brega / kitsch · Vernacular popular brasileiro (letreiros pintados à mão) · Tropical · Neon noturno · Corporativo · Lúdico
 
@@ -226,7 +226,7 @@ Um verbete sem obra no catálogo mostra: *"Ainda nenhuma obra irretocável nesta
 
 ## 5. Ficha de cada item
 
-Toda obra recebe um **código de catálogo**, como num museu: número da disciplina + sequência. `01.014` = Branding, obra 14. Lugares levam `L-007`. Pessoas não mostram número (desde 2026-12-12). O código é para exibição; o endereço estável é o slug.
+Projetos e Pessoas não mostram número (desde 2026-12-12). A etiqueta azul da seleção, onde ficava o código de catálogo, mostra um nome de arquivo: `monument_valley_for_review` (o slug com sublinhados + `_for_review`). Os livros de Lugares levam `L-001` na capa. O endereço estável é o slug.
 
 **Obrigatórios** (o build falha sem eles): print, texto alternativo, link, crédito, disciplina principal, pelo menos 1 estética, "por quê" nos dois idiomas, aprovação de Julio e de Tainá.
 
@@ -404,12 +404,13 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Ficha de projeto | `/projects/<slug>/` | `/pt/projetos/<slug>/` |
 | Pessoas | `/people/` | `/pt/pessoas/` |
 | Lugares | `/places/` | `/pt/lugares/` |
+| Livros | `/places/books/` | `/pt/lugares/livros/` |
 | Glossário | `/places/glossary/` | `/pt/lugares/glossario/` |
 | Verbete | `/places/glossary/<slug-en>/` | `/pt/lugares/glossario/<slug>/` |
 | Disciplina (30) | `/places/glossary/<slug-en>/` | `/pt/lugares/glossario/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
 
-- Os outros Lugares (cursos, livros, sites, redes) não têm página própria no lançamento: o card abre o link direto, com o "por quê" no próprio card.
+- Os livros têm uma página só, com as duas estantes (design e arte); cada livro abre o link direto, com o "por quê" no próprio card. Os outros Lugares (cursos, sites, redes) seguem sem página no lançamento.
 - O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
 - Cada idioma tem os seus endereços. Em inglês, o verbete sai do nome em inglês (`/places/glossary/cave-art/`), e a ficha de projeto usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design` em inglês, `?d=design-grafico` em português). Cada página aponta para a sua versão no outro idioma (botão PT/EN no topo, link no rodapé e `hreflang`).
 - As rotas são arquivos curtos em `src/pages/` (EN) e `src/pages/pt/` (PT). Todos chamam a mesma view, em `src/views/`, com `lang`.
@@ -454,7 +455,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 O site se comporta como a ferramenta que todo designer abre de manhã:
 - a home é uma **prancheta infinita**: arrasta, dá zoom e tem minimapa;
 - cada obra é um **frame**;
-- passar o mouse **seleciona**: contorno, quatro alças e uma etiqueta com código, disciplina e ano;
+- passar o mouse **seleciona**: contorno, quatro alças e uma etiqueta com o nome de arquivo da obra (`monument_valley_for_review`);
 - a busca é uma **paleta de comandos** (⌘K);
 - os filtros funcionam como **camadas**;
 - o humor entra como **comentários do cliente**: alfinetes amarelos espalhados pela prancheta ("dá pra deixar mais moderno?", "aumenta o logo?"), que se ligam e desligam.
@@ -523,7 +524,7 @@ Histórico:
 
 ### Componentes
 
-- **Card:** print em cima e, embaixo, a etiqueta mono (código · disciplina · ano), o nome da obra e a autoria.
+- **Card:** print em cima e, embaixo, a etiqueta mono (disciplina · ano), o nome da obra e a autoria.
 - **Ficha (etiqueta de museu):** título, autoria, cliente, ano, país, disciplina, estéticas (cada uma linka para o verbete), selos, "por quê", fontes e "Ver projeto ↗" (sai do site).
 - **Ícones Lucide** em traço fino (1,5), sempre com rótulo nas ações principais.
 - **Topo:** o logo fica à esquerda. O menu das seções e a busca ficam à direita. No celular, o menu é a barra de quatro colunas embaixo do logo.
@@ -747,3 +748,7 @@ gef/
 - **2026-12-12:** imagens de compartilhamento (Open Graph, 1200 × 630): `public/og/en.jpg` e `public/og/pt.jpg`, geradas por `tools/og.mjs` no desenho da prancheta (prints em cinza, um selecionado em cor com a caixa azul, a marca e o lema). A ficha de cada obra usa o próprio print recortado do topo. Rodar a ferramenta de novo se a marca ou o lema mudarem.
 - **2026-12-12:** em Pessoas, a coluna de obras deixa de mostrar o código de cada obra e ganha o rótulo "Projetos em destaque" (EN: "Featured projects").
 - **2026-12-12:** limpeza do código: saíram exportações, props, classes e atributos sem uso; o cabeçalho das páginas de seção virou `CabecalhoSecao.astro`, a grade de obras virou `GradeObras.astro`, o link sublinhado do texto corrido virou a classe `.sublinhado`, e a autoria em texto (`autoriaTexto`) sai pronta de `dados.js`. O `sharp` passou a constar no package.json, porque as ferramentas o usam.
+- **2026-12-12:** duas estéticas novas em Textura e técnica, depois de Pixel art: Vetorial (Vector art) e Vexel, com verbete checado (Wikipedia, Envato Tuts+, Smashing Magazine). São 154 estéticas.
+- **2026-12-12:** Overpainting entra em Textura e técnica, depois de Colagem, com verbete checado (ArtReview, Wikipedia, LUMA Arles). São 155 estéticas.
+- **2026-12-12:** Projetos sem número (pedido do Julio): o código 01.014 sai dos cards, da lista, da busca, da prancheta e da página do projeto. A etiqueta azul da seleção mostra o nome de arquivo da obra, como `monument_valley_for_review`.
+- **2026-12-12:** Lugares ganha a página Livros (`/places/books/`, `/pt/lugares/livros/`): 10 livros de design e 10 de arte, os que mais aparecem nas listas de leitura essencial, com o "por quê" nos dois idiomas e a edição brasileira quando ela existe (só na versão em português). Dados em `src/data/livros.json`, validados em `src/lib/livros.js`. Capa tipográfica em 3D desenhada pelo site (não reproduz a capa original), com lombada, que gira no hover. Saíram *Don't Make Me Think* (só aparece em listas de UX) e *Point and Line to Plane* (pouca presença em listas); entraram *Making and Breaking the Grid* e *On Photography*. Fontes das escolhas: Creative Boom, Five Books, Gizmodo, Sessions College, Eye, The Guardian (100 maiores livros de não ficção, 2011), lista de leitura de Paul Rand, Core77, Yale University Press. Em Lugares, Livros de design e Livros de arte viram links.

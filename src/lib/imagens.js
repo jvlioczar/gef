@@ -19,7 +19,7 @@ export async function paraIlha(obra, largura = 720) {
   return {
     lang: obra.lang,
     slug: obra.slug,
-    codigo: obra.codigo,
+    arquivo: obra.arquivo,
     titulo: obra.titulo,
     autoria: obra.autoriaTexto,
     ano: obra.ano,

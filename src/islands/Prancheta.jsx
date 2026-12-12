@@ -75,7 +75,7 @@ function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, comentario, comentari
               transition={{ duration: 0.2 }}
               aria-hidden="true"
             >
-              {obra.codigo}&nbsp;&nbsp;{obra.disciplina}&nbsp;&nbsp;{obra.ano}
+              {obra.arquivo}
             </motion.span>
             <motion.span
               className="absolute left-0 top-[calc(100%+14px)] w-[max(100%,260px)]"

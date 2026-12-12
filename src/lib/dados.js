@@ -186,17 +186,17 @@ function montar(lang) {
   const seloPorSlug = Object.fromEntries(selos.map((s) => [s.slug, s]));
   const projetosRota = rota(lang, 'projetos');
 
-  const contagemPorDisciplina = {};
   const projetos = projetosBase.map((base) => {
     const p = en ? { ...base, ...projetosEn[base.slug], slug: base.slug } : base;
     const principal = disciplinaPorSlug[p.disciplinas[0]];
-    contagemPorDisciplina[principal.slug] = (contagemPorDisciplina[principal.slug] ?? 0) + 1;
     const url = urlProjeto(lang, p.slug);
     return {
       ...p,
       lang,
       url,
-      codigo: `${principal.n}.${String(contagemPorDisciplina[principal.slug]).padStart(3, '0')}`,
+      // Projetos não têm número (pedido do Julio em 2026-12-12). A etiqueta azul da seleção
+      // mostra um nome de arquivo, como monument_valley_for_review.
+      arquivo: `${p.slug.replace(/-/g, '_')}_for_review`,
       disciplina: principal,
       disciplinasObj: p.disciplinas.map((s) => disciplinaPorSlug[s]),
       familia: familiaPorSlug[principal.familia],

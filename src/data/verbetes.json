@@ -2453,6 +2453,29 @@
     "verificado_em": "2026-12-12"
   },
   {
+    "slug": "overpainting",
+    "epoca": "desde os anos 1950",
+    "definicao": "Pintura aplicada por cima de uma imagem que já existe, uma foto ou outra pintura, que fica em parte coberta e em parte à mostra.",
+    "sinais": [
+      "uma foto ou pintura reconhecível por baixo da tinta",
+      "manchas, pinceladas ou raspados cobrindo parte da imagem",
+      "o contraste entre a imagem precisa e o gesto solto por cima"
+    ],
+    "piada": "A versão final é a anterior com tinta por cima. Como toda versão final.",
+    "nota": "Arnulf Rainer pintou por cima de obras, dele e de outros, a partir dos anos 1950; começou comprando quadros velhos em feiras, por falta de dinheiro. Gerhard Richter pinta sobre fotos desde o fim dos anos 1980, muitas vezes com a tinta que sobrava das telas abstratas.",
+    "veja_tambem": [
+      "colagem",
+      "expressionismo-abstrato",
+      "analogico"
+    ],
+    "fontes": [
+      "https://artreview.com/arnulf-rainer-artist-who-painted-over-existing-images-1929-2025/",
+      "https://en.wikipedia.org/wiki/Arnulf_Rainer",
+      "https://luma.org/en/arles/whats-on/overpainted-photographs-gerhard-richter"
+    ],
+    "verificado_em": "2026-12-12"
+  },
+  {
     "slug": "papercraft",
     "epoca": "técnica de sempre, o origami japonês vem do século VI",
     "definicao": "Mundo montado em papel dobrado, recortado e empilhado, com bordas finas e sombras suaves entre as camadas.",
@@ -2600,6 +2623,51 @@
     ],
     "fontes": [
       "https://en.wikipedia.org/wiki/Pixel_art"
+    ],
+    "verificado_em": "2026-12-12"
+  },
+  {
+    "slug": "vetorial",
+    "epoca": "desde 1987, com o Adobe Illustrator",
+    "definicao": "Imagem feita de formas geométricas, com pontos, linhas e curvas de Bézier em vez de pixels: amplia o quanto quiser sem perder nitidez.",
+    "sinais": [
+      "bordas limpas, que não serrilham ao ampliar",
+      "áreas de cor chapada ou degradê liso",
+      "curvas perfeitas, desenhadas com pontos e alças"
+    ],
+    "piada": "Pedimos o logo em vetor. Chegou um JPG colado num Word.",
+    "nota": "O Adobe Illustrator 1.0 saiu em janeiro de 1987 e já desenhava com linhas e curvas de Bézier. Na web, o padrão para imagem vetorial é o SVG, do W3C.",
+    "veja_tambem": [
+      "vexel",
+      "ilustracao-flat",
+      "line-art"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Vector_graphics",
+      "https://en.wikipedia.org/wiki/Adobe_Illustrator"
+    ],
+    "verificado_em": "2026-12-12"
+  },
+  {
+    "slug": "vexel",
+    "epoca": "anos 2000; o nome é de 2003",
+    "definicao": "Imagem em pixels que imita a arte vetorial: formas chapadas empilhadas em camadas, desenhadas num programa de bitmap como o Photoshop.",
+    "sinais": [
+      "camadas de formas recortadas, umas sobre as outras",
+      "sombras e brilhos em faixas de tom, em vez de degradê contínuo",
+      "cara de vetor, mas pixeliza quando amplia"
+    ],
+    "piada": "Parece vetor, foi feito no Photoshop, e o cliente quer em outdoor.",
+    "nota": "O nome junta vector e pixel. Foi sugerido por Seth Woolley num fórum, em 27 de junho de 2003.",
+    "veja_tambem": [
+      "vetorial",
+      "pintura-digital",
+      "pixel-art"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Vexel",
+      "https://design.tutsplus.com/articles/what-is-vexel-art--vector-4915",
+      "https://www.smashingmagazine.com/2009/07/03/50-beautiful-examples-of-vexel-artworks-and-tutorials/"
     ],
     "verificado_em": "2026-12-12"
   },

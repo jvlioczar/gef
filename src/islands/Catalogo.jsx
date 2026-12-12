@@ -28,8 +28,7 @@ function Card({ obra }) {
           <span className="selecao" aria-hidden="true"><i /><i /><i /><i /></span>
         </div>
         <p className="mono mt-4 flex gap-4 text-grafite">
-          <span className="text-papel">{obra.codigo}</span>
-          <span>{obra.disciplina}</span>
+          <span className="text-papel">{obra.disciplina}</span>
           <span className="ml-auto">{obra.ano}</span>
         </p>
         <h3 className="titulo mt-2 text-[17px] leading-[1.05]">{obra.titulo}</h3>
@@ -137,11 +136,10 @@ function Catalogo({ lang, obras, familias, esteticas, selos }) {
                     onPointerEnter={() => setAtivaLista(o.slug)}
                     onFocus={() => setAtivaLista(o.slug)}
                     onBlur={() => setAtivaLista(null)}
-                    className={`grid grid-cols-[64px_1fr] items-baseline gap-x-4 gap-y-1 py-4 transition-opacity duration-300 md:grid-cols-[80px_1fr_260px_200px_60px] ${ativaLista && ativaLista !== o.slug ? 'opacity-30' : ''}`}
+                    className={`grid items-baseline gap-x-4 gap-y-1 py-4 transition-opacity duration-300 md:grid-cols-[1fr_260px_200px_60px] ${ativaLista && ativaLista !== o.slug ? 'opacity-30' : ''}`}
                   >
-                    <span className="mono text-grafite">{o.codigo}</span>
                     <span className="titulo text-[clamp(20px,2.4vw,34px)] leading-[1.02]">{o.titulo}</span>
-                    <span className="col-start-2 text-[14px] text-grafite md:col-start-auto">{o.autoria}</span>
+                    <span className="text-[14px] text-grafite">{o.autoria}</span>
                     <span className="hidden text-[14px] text-grafite md:block">{o.disciplina}</span>
                     <span className="mono hidden text-right text-grafite md:block">{o.ano}</span>
                   </a>
