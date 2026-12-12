@@ -151,7 +151,7 @@ export const cursores = {
   mover: { nome: 'Mover', ideia: 'Na prancheta da home: duas setas duplas cruzadas, com o quadrado do meio invertido.', d: mover({ b: 10.5 }), x: 14, y: 14, reserva: 'grab' },
   moverAtivo: { nome: 'Mover (agarrando)', ideia: 'Ao arrastar, os braços recolhem.', d: mover({ b: 8.6, w: 3.2, h: 4 }), x: 14, y: 14, reserva: 'grabbing' },
   lados: { nome: 'Antes e depois', ideia: 'Na régua de antes e depois: a seta dupla horizontal cruzada pela linha da régua.', d: setaDupla({ b: 10.5 }) + retangulo(11, 2, 2, 20), x: 14, y: 14, reserva: 'ew-resize' },
-  texto: { nome: 'Texto', ideia: 'Em campos de texto, o cursor azul que pisca depois do "For" no logo.', d: retangulo(11, 3, 2, 18), x: 14, y: 14, reserva: 'text', cor: '#4c6fff' },
+  texto: { nome: 'Texto', ideia: 'Em campos de texto, o cursor azul que pisca depois do "For" no logo.', d: retangulo(11, 3, 2, 18), x: 14, y: 14, reserva: 'text', cor: '#1f7ae0' },
 };
 
 // O SVG de um cursor, pronto para `url()`. Contorno por fora (paint-order) para não comer a forma.

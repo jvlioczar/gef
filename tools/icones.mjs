@@ -34,9 +34,9 @@ const grade = () => {
 const construcao = (nome) => `
   <svg viewBox="-0.5 -0.5 25 25" class="construcao" fill-rule="evenodd">
     <g>${grade()}</g>
-    <rect x="1" y="1" width="22" height="22" fill="none" stroke="#4c6fff" stroke-dasharray="0.25 0.25" stroke-width="0.06"/>
+    <rect x="1" y="1" width="22" height="22" fill="none" stroke="#1f7ae0" stroke-dasharray="0.25 0.25" stroke-width="0.06"/>
     <path fill="#f0eee8" d="${icones[nome].d}"/>
-    <path fill="none" stroke="#4c6fff" stroke-width="0.08" d="${icones[nome].d}"/>
+    <path fill="none" stroke="#1f7ae0" stroke-width="0.08" d="${icones[nome].d}"/>
   </svg>`;
 
 const colunas = ordemIcones.map((nome) => `
@@ -74,7 +74,7 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
   .estados figure { flex: 1; padding: 18px 0 12px; border-radius: 10px; }
   .papel { background: #f0eee8; color: #121212; }
   .papel figcaption { color: #6d6a63; }
-  .azul { background: #1f1f1e; color: #4c6fff; }
+  .azul { background: #1f1f1e; color: #1f7ae0; }
   .icone { overflow: visible; }
 </style></head><body>
   <p class="mono">Good Eye For / marca</p>

@@ -42,18 +42,18 @@ function pagina(lang) {
   .cinza { filter: grayscale(1) contrast(1.04) brightness(0.7); }
   .destaque { position: absolute; left: 700px; top: 150px; width: 400px; aspect-ratio: 16 / 10; }
   .destaque img { position: static; width: 100%; height: 100%; }
-  .selecao { position: absolute; inset: -9px; border: 2px solid #4c6fff; }
-  .selecao i { position: absolute; width: 12px; height: 12px; background: #121212; border: 2px solid #4c6fff; }
+  .selecao { position: absolute; inset: -9px; border: 2px solid #1f7ae0; }
+  .selecao i { position: absolute; width: 12px; height: 12px; background: #121212; border: 2px solid #1f7ae0; }
   .selecao i:nth-child(1) { left: -7px; top: -7px; } .selecao i:nth-child(2) { right: -7px; top: -7px; }
   .selecao i:nth-child(3) { left: -7px; bottom: -7px; } .selecao i:nth-child(4) { right: -7px; bottom: -7px; }
-  .etiqueta { position: absolute; left: -9px; bottom: calc(100% + 16px); background: #4c6fff; color: #fff;
+  .etiqueta { position: absolute; left: -9px; bottom: calc(100% + 16px); background: #1f7ae0; color: #fff;
     font: 500 15px/1 'Geist Mono', monospace; padding: 7px 9px; white-space: nowrap; }
   .veu { position: absolute; inset: 0; background: linear-gradient(90deg, #121212 0%, rgb(18 18 18 / 0.92) 34%, rgb(18 18 18 / 0) 62%),
     linear-gradient(0deg, rgb(18 18 18 / 0.9) 0%, rgb(18 18 18 / 0) 42%); }
   .texto { position: absolute; left: 72px; bottom: 72px; }
   .marca { width: 76px; height: 76px; display: block; margin-bottom: 30px; }
   h1 { font: 800 92px/0.9 'Zalando Sans Expanded', sans-serif; letter-spacing: -0.015em; text-transform: uppercase; white-space: nowrap; }
-  h1 span { display: inline-block; width: 0.09em; height: 0.73em; margin-left: 0.14em; background: #4c6fff; }
+  h1 span { display: inline-block; width: 0.09em; height: 0.73em; margin-left: 0.14em; background: #1f7ae0; }
   p { margin-top: 22px; font: 500 30px/1.2 'Zalando Sans', sans-serif; color: #f0eee8; }
   .dominio { position: absolute; left: 72px; top: 64px; font: 500 18px/1 'Geist Mono', monospace; color: #8e8b84; }
 </style></head><body>
@@ -62,8 +62,8 @@ function pagina(lang) {
   <div class="destaque"><img src="${print(destaque)}"><span class="selecao"><i></i><i></i><i></i><i></i></span><span class="etiqueta">${etiqueta}</span></div>
   <span class="dominio">goodeyefor.org</span>
   <div class="texto">
-    <svg class="marca" viewBox="4 4 24 24"><rect x="7" y="7" width="18" height="18" fill="none" stroke="#4c6fff" stroke-width="1.6"/>
-      <g fill="#121212" stroke="#4c6fff" stroke-width="1.4"><rect x="5" y="5" width="4" height="4"/><rect x="23" y="5" width="4" height="4"/><rect x="5" y="23" width="4" height="4"/><rect x="23" y="23" width="4" height="4"/></g>
+    <svg class="marca" viewBox="4 4 24 24"><rect x="7" y="7" width="18" height="18" fill="none" stroke="#1f7ae0" stroke-width="1.6"/>
+      <g fill="#121212" stroke="#1f7ae0" stroke-width="1.4"><rect x="5" y="5" width="4" height="4"/><rect x="23" y="5" width="4" height="4"/><rect x="5" y="23" width="4" height="4"/><rect x="23" y="23" width="4" height="4"/></g>
       <path fill="#f0eee8" fill-rule="evenodd" d="${olhoMarca.d}"/></svg>
     <h1>Good Eye For<span></span></h1>
     <p>${textos[lang].inicio.lema}</p>

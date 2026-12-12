@@ -15,7 +15,7 @@
   --color-mesa-ponto: #474744;
   --color-grafite: #8e8b84;
   --color-papel: #f0eee8;
-  --color-selecao: #4c6fff;
+  --color-selecao: #1f7ae0;
   --color-postit: #ffd84d;
   --color-postit-tinta: #1d1a0e;
 
@@ -241,7 +241,7 @@
    1,05 em de lado, fica com 0,72 em de altura) e um respiro antes do G. */
 /* O Tailwind deixa todo svg como bloco, então o alinhamento vai no span: a base dele desce 0,165 em
    e a base do olho cai na linha de base das letras. */
-.hero-marca { vertical-align: -0.165em; margin-right: 0.18em; }
+.hero-marca { vertical-align: -0.165em; margin-right: 0.18em; color: var(--color-selecao); }
 .hero-marca .marca { width: 1.05em; height: 1.05em; }
 .hero-comentario { animation: estalar 0.5s 1.9s var(--ease-mola) both; }
 

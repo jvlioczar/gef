@@ -28,6 +28,8 @@ const relacionadas = projetos
 const ilhaDepois = obra.redesign ? await paraIlha(obra, 1600) : null;
 const ilhaAntes = obra.redesign && obra.printAntes ? { ...ilhaDepois, src: await versao(obra.printAntes, 1600) } : null;
 const dominio = new URL(obra.link).hostname.replace(/^www\./, '');
+// Fontes (o prêmio de um Premiado, por exemplo) aparecem pelo nome do site, sem autor.
+const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 ---
 <Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={obra.porque} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa} imagem={imagemOg} imagemAlt={tt.print.alt(obra.titulo, obra.autoriaTexto)}>
   <article class="margem pt-8">
@@ -64,7 +66,7 @@ const dominio = new URL(obra.link).hostname.replace(/^www\./, '');
         <h2 class="mt-10 text-[14px] text-grafite">{t.porque}</h2>
         <p class="mt-2 max-w-[44ch] text-[21px] leading-[1.4]">{obra.porque}</p>
 
-        <dl class="mt-10 grid grid-cols-[120px_1fr] gap-y-3 text-[15px]">
+        <dl class="mt-10 grid grid-cols-[120px_minmax(0,1fr)] gap-y-3 text-[15px] [overflow-wrap:anywhere]">
           <dt class="text-grafite">{t.cliente}</dt><dd>{obra.cliente}</dd>
           <dt class="text-grafite">{t.ano}</dt><dd>{obra.ano}</dd>
           <dt class="text-grafite">{t.pais}</dt><dd>{obra.pais}</dd>
@@ -75,6 +77,7 @@ const dominio = new URL(obra.link).hostname.replace(/^www\./, '');
             <a href={hrefEstetica(e.slug)} class="sublinhado">{e.nome}</a>
           ))}</dd>
           {obra.selosNomes.length > 0 && (<><dt class="text-grafite">{t.selos}</dt><dd>{obra.selosNomes.join(', ')}</dd></>)}
+          {fontes.length > 0 && (<><dt class="text-grafite">{t.fontes}</dt><dd>{fontes.map((f, i) => (<>{i > 0 && ', '}<a href={f.url} target="_blank" rel="noopener" class="sublinhado hover:text-selecao">{f.site}</a></>))}</dd></>)}
         </dl>
 
         <div class="mt-10 flex flex-wrap items-start gap-3">

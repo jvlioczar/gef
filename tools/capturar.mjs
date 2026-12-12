@@ -2,6 +2,7 @@
 // Uso: node tools/capturar.mjs            (todas as obras com "captura")
 //      node tools/capturar.mjs stripe gov-uk   (só essas)
 //      node tools/capturar.mjs bruno-simon --espera=12000   (espera mais antes do print)
+//      node tools/capturar.mjs unseen-studio --clicar="Enter without audio"   (clica antes do print)
 //      node tools/capturar.mjs headspace --reduzir-movimento   (pede ao site a versão sem animação)
 // Usa o Microsoft Edge instalado no Windows (playwright-core, sem baixar navegador).
 // Banners de cookies são escondidos por CSS: nada é aceito.
@@ -21,13 +22,16 @@ const pastaPrints = path.join(raiz, 'src/prints');
 await mkdir(pastaPrints, { recursive: true });
 
 const espera = Number(process.argv.find((a) => a.startsWith('--espera='))?.split('=')[1] ?? 3500);
+const clicar = process.argv.find((a) => a.startsWith('--clicar='))?.slice('--clicar='.length) ?? '';
 const pedidos = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const alvos = projetos.filter((p) => p.captura && (pedidos.length === 0 || pedidos.includes(p.slug)));
 
+// Nunca em html ou body: há site que marca o <html> com classe de cookie (a Graza, "csm-cookie-embed")
+// e a regra apagava a página inteira.
 const esconder = `
-  #onetrust-consent-sdk, #onetrust-banner-sdk, #CybotCookiebotDialog, .cc-window, .cookie-banner,
+  :is(#onetrust-consent-sdk, #onetrust-banner-sdk, #CybotCookiebotDialog, .cc-window, .cookie-banner, .cky-overlay, #cp-banner,
   [id*="cookie" i], [class*="cookie" i], [id*="consent" i], [class*="consent" i],
-  [aria-label*="cookie" i], [aria-label*="consent" i] { display: none !important; }
+  [aria-label*="cookie" i], [aria-label*="consent" i]):not(html, body) { display: none !important; }
   html, body { overflow: hidden !important; }
 `;
 
@@ -70,10 +74,26 @@ for (const obra of alvos) {
           el.remove();
         }
       }
+      // Avisos de cookie que se protegem com display !important no próprio elemento (o da ConsentPixel, na Drexler).
+      document.getElementById('cp-banner')?.remove();
+      // Pop-ups de newsletter e desconto (como o da Moral), que cobrem a tela toda.
+      for (const el of document.querySelectorAll('[class*="popup" i], [class*="modal" i], [class*="newsletter" i], [class*="klaviyo" i], [id*="popup" i], [id*="modal" i]')) {
+        if (el === document.documentElement || el === document.body) continue;
+        const estilo = getComputedStyle(el);
+        if ((estilo.position === 'fixed' || estilo.position === 'absolute') &&
+            /newsletter|subscribe|sign ?up|\d+ ?% off/i.test(el.textContent || '')) {
+          el.remove();
+        }
+      }
       window.scrollTo(0, 0);
     }).catch(() => {});
+    // --clicar="Enter without audio": clica no botão com esse texto antes do print (sites com porta de entrada).
+    if (clicar) {
+      await pagina.waitForTimeout(3000);
+      await pagina.getByText(clicar, { exact: false }).first().click({ timeout: 10000, force: true }).catch((e) => console.log(`aviso ${obra.slug}: não cliquei em "${clicar}" (${e.message.split('\n')[0]})`));
+    }
     await pagina.waitForTimeout(espera);
-    await pagina.screenshot({ path: destino, type: 'jpeg', quality: 88 });
+    await pagina.screenshot({ path: destino, type: 'jpeg', quality: 88, timeout: 120000 });
     cores[obra.slug] = await corDominante(destino);
     console.log(`ok  ${obra.slug}  ${cores[obra.slug]}`);
   } catch (erro) {

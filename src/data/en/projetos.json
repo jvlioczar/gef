@@ -177,5 +177,423 @@
     "cliente": "Self-initiated",
     "pais": "India",
     "porque": "The studio’s own site opens with a black silhouette creature on electric blue and playful, curvy lettering. Plenty of personality for a studio that calls itself a jungle."
+  },
+  "rooftop-movies": {
+    "titulo": "Rooftop Movies website",
+    "pais": "Australia",
+    "porque": "The cinema on top of a Perth car park opens its site with the city itself drawn in isometric, at night and animated: popcorn rising between the buildings and a dinosaur that roars when you click. It won Best in Show: Design at the 2023 Australian Web Awards."
+  },
+  "britt-taylor": {
+    "titulo": "Britt Taylor website",
+    "cliente": "Self-initiated",
+    "pais": "Canada",
+    "porque": "The Vancouver designer introduces herself with a cut-paper illustration seen from above: her at a laptop on a crowded desk, with a kettle, scissors, a plant and a cat. Below, a cream page, italics with hand-drawn underlines and the projects in a list you take in at a glance."
+  },
+  "child-appetite": {
+    "titulo": "Child Appetite",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "Korean artist Iris Kwon's site opens like a door: colored dashed lines rippling over navy and, as you scroll, a metallic flower-shaped button grows, the background turns red and you're invited in."
+  },
+  "humaan": {
+    "titulo": "Humaan website",
+    "cliente": "Self-initiated",
+    "pais": "Australia",
+    "porque": "The Perth studio opens with a huge three-line headline on off-white, and its showreel grows to fill the screen as you scroll. It was Site of the Day on Awwwards and won a Good Design Award in 2024."
+  },
+  "thrive-digital": {
+    "titulo": "Thrive Digital website",
+    "cliente": "Self-initiated",
+    "pais": "Australia",
+    "porque": "On arrival, illustrated objects with little faces fall and bump into each other with real physics, behind the headline. The Gold Coast studio adds a hand-lettered logo and blue pill buttons. It won an Honorable Mention on Awwwards in 2023."
+  },
+  "raw-materials": {
+    "titulo": "Raw Materials website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The Austin studio builds its site like a binder: numbered, color-coded tabs stay fixed on the left, and each section opens in a round-cornered panel. On arrival, the RM logotype animates in one of ten versions picked at random on each visit. It was Site of the Day on Awwwards in 2023 and won two Webbys in 2024."
+  },
+  "change-the-game": {
+    "titulo": "Change The Game website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The Los Angeles art and design studio opens with its own name in 3D, lime green and melting over violet, turning on its own and spinning when you drag it. The blurred headings use a typeface of its own, CTG Blur."
+  },
+  "charlie": {
+    "titulo": "Charlie identity",
+    "pais": "United States",
+    "porque": "A cannabis brand created for the Nectar store chain in Oregon around one idea: no one should smoke alone. The name becomes a bouncy script signature, hand-lettered by Hank Brentlinger in cream, orange and blue, and the photos show groups of friends matching right down to their beanies."
+  },
+  "casa-momo": {
+    "titulo": "Casa Momo website",
+    "pais": "Austria",
+    "porque": "Nine designer apartments in Graz, presented like a film: the site opens on footage from inside one of them, under a huge cream CASA MOMO wordmark that shrinks into the header logo as you scroll. It was Site of the Day on both Awwwards and CSS Design Awards in 2026."
+  },
+  "emblematica": {
+    "titulo": "emblematica website",
+    "cliente": "Self-initiated",
+    "pais": "Spain",
+    "porque": "The Barcelona agency turned its site into an endless scroll: after the footer, the page loops back to the start. On arrival, odd standalone 3D objects, such as a cow in a pink hoodie, grapes, a pink TV and a shawarma, float over light grey and follow the mouse. It won an Honorable Mention on Awwwards in 2026."
+  },
+  "chande-bootcamp": {
+    "titulo": "Chande Bootcamp website",
+    "pais": "Vietnam",
+    "porque": "The site for a yearly retreat for Vietnamese designers near Hanoi opens with a mosaic of participant portraits between green tiles that look like pixels, then tells the three days through photos of hikes, gardens and crafting tables. It was Site of the Day on Awwwards in 2026 and took the Developer Award."
+  },
+  "the-romans": {
+    "titulo": "The Romans website",
+    "pais": "United Kingdom",
+    "porque": "The London PR agency opens with a huge headline that waves boredom goodbye, “Bye bye boring pr... hello the romans”, with a video set between the words. Everything is white on near-black, with big cards for case studies and offices. It won an Honorable Mention on Awwwards in 2026."
+  },
+  "agrumea-farm": {
+    "titulo": "Agrumea Farm website",
+    "pais": "Italy",
+    "porque": "The Sicilian citrus, pistachio and almond farm shows its pantry as a 3D shop window: jars of jam and pesto, drawn in WebGL with real lighting, slide sideways as you scroll. It was Site of the Day on Awwwards in 2026 and took the Developer Award."
+  },
+  "daddy-yankee": {
+    "titulo": "Daddy Yankee website",
+    "pais": "United States",
+    "porque": "Made for the album La Postal, the site is a postcard sent home: his whole career becomes a timeline you travel by scrolling, with a year counter, portrait cutouts, huge type and one color per chapter, in English and Spanish side by side. It was Site of the Day on Awwwards in 2026."
+  },
+  "ttm": {
+    "titulo": "TTM website",
+    "cliente": "Self-initiated",
+    "pais": "Netherlands",
+    "porque": "TTM, short for Templates That Move, sells animated social media templates and introduces itself in motion: the cards play on loop and orbit in rings around the huge headline as you scroll, over near-black with lilac, green and yellow."
+  },
+  "savvia": {
+    "titulo": "savvia website",
+    "cliente": "Self-initiated",
+    "pais": "Spain",
+    "porque": "To enter the San Sebastián studio's site, you draw a circle, and an oak tree paints itself in the colors of the current season. The season follows the date and changes the header, menu, footer and even the error page: snow in winter, flowers in spring."
+  },
+  "dripos": {
+    "titulo": "Dripos website",
+    "autoria": [
+      "Dripos (in-house team)",
+      "Kinetic Studio"
+    ],
+    "pais": "United States",
+    "porque": "The New York point-of-sale system for independent coffee shops relaunched its brand in 2026 in the colors of the counter itself, such as espresso, oat milk and matcha. The site follows in warm beige, with big serif headlines and rounded cards, each holding a 3D counter object, such as an apron, a clipboard and a tip jar."
+  },
+  "thunderbuns": {
+    "titulo": "Thunderbuns website",
+    "pais": "Netherlands",
+    "porque": "The Dutch burger chain makes lightning the site's signature: zigzag lime shapes, tilted “Order now” buttons and chunky type over the video. Further down, the trophy the chain won spins in 3D next to the headline. It won an Honorable Mention on Awwwards in 2026."
+  },
+  "hot-black": {
+    "titulo": "Hot Black website",
+    "pais": "Australia",
+    "porque": "The Melbourne architecture and interiors studio opens with two photos of the same room, one wide and one close-up, cut by organic blobs that slowly change shape and show one through the other, under the motto “Different as usual” in huge capitals. It won an Honorable Mention on Awwwards in 2020."
+  },
+  "boldly": {
+    "titulo": "Boldly website",
+    "pais": "United States",
+    "porque": "The vegan seafood brand, made from konjac, got its name, identity and site from New York studio WØRKS: bright orange, cream, tall condensed type and photos of food floating over a soft background. It won an Honorable Mention on Awwwards in 2023."
+  },
+  "sidejob": {
+    "titulo": "Sidejob website",
+    "pais": "Norway",
+    "porque": "The Oslo production agency, which builds a tailored crew for each job, shows nothing but campaign photography, with photo cards floating in 3D over a large photo, huge type and film grain over everything. Press “m” and a music player opens beside the page."
+  },
+  "camille-mormal": {
+    "titulo": "Camille Mormal portfolio",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The art director's portfolio shows one project at a time, full screen on near-black, with the title centered and small crosses on either side. Scroll or drag and the image pulls back into a strip of thumbnails. It was Site of the Day on Awwwards in 2022, with a Developer Award for Aristide Benoist's motion work."
+  },
+  "aim": {
+    "titulo": "AIM, AI Modernism of Kharkiv",
+    "cliente": "Self-initiated",
+    "pais": "Ukraine",
+    "porque": "Obys, born in Kharkiv, revisits the city's 1910–1930 modernism with images made in Midjourney from five artists. The logo, three modular letters, assembles as you scroll until it recalls Gosprom, Kharkiv's constructivist landmark. It was Site of the Month on Awwwards in January 2024."
+  },
+  "nanna-de-jong": {
+    "titulo": "Nanna de Jong website",
+    "cliente": "Self-initiated",
+    "pais": "Netherlands",
+    "porque": "The Dutch illustrator and muralist, who works as Nanski Punanski, opens her site with her work scattered over an orange-to-pink gradient, each piece in a different cut-out shape, arch, flower or cloud: murals, a painted van, sandals and editorial illustrations, under a wavy-lettered logo."
+  },
+  "round-and-round": {
+    "titulo": "Round and Round",
+    "cliente": "Self-initiated",
+    "pais": "Australia",
+    "porque": "A free guide for Sydney residents to reuse, repair and rehome their things, made by the Accompany agency as its own project. It opens with the name in a huge serif on blue and a hand-drawn figure in the middle; further down come boxes with thick black outlines in lime yellow and orange, and a cursor that turns into a “GO” badge. It won a Gold Good Design Award in 2024."
+  },
+  "with-cotton": {
+    "titulo": "Cotton website",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "The Manchester studio, where code meets design, spells its name in black squares, and every letter is a toy: a C that bends when you drag it, a clock with a pink second hand, particles pouring through the T and paint drips in the N."
+  },
+  "cotton-launch": {
+    "titulo": "Cotton launch site",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "Talia Cotton's branding and technology agency, founded after Pentagram, launched its brand on a black stage where the name Cotton becomes ten coded toys: balloons with physics, a playable Tetris, waves of color on every click and a tribute to Paul Rand. Every eight seconds, it switches on its own."
+  },
+  "sense": {
+    "titulo": "Sense identity",
+    "pais": "United States",
+    "porque": "A sexual wellness brand of condoms, lube and wipes, designed by the studio BUCK for its North American launch: identity, packaging and photography. The tubes are red, with the name running vertically, and lime green and lilac show up in the details. It won a Bronze Cube for branding at the 2024 ADC Awards."
+  },
+  "graza": {
+    "titulo": "Graza",
+    "pais": "United States",
+    "porque": "Extra virgin olive oil in a squeeze bottle, like a diner sauce bottle, with hand-drawn labels in lime green on cream. The Brooklyn agency Gander made the brand, packaging, illustrations, photography and site, developed by Baggy. The packaging won a Graphite Pencil at D&AD 2023."
+  },
+  "havaianas-adhemas": {
+    "titulo": "Havaianas × Adhemas",
+    "pais": "Brazil",
+    "porque": "Havaianas' first NFT collection: five animations about happiness, auctioned in May 2021, with part of the profit going to Favela Galeria in São Paulo. São Paulo-born, Los Angeles-based Adhemas Batista fills every scene with yellow smiley faces, flowers and hearts around platform flip-flops that don't exist in real life, in black line art mixed with glossy 3D."
+  },
+  "moral": {
+    "titulo": "Moral",
+    "pais": "United Kingdom",
+    "porque": "A one-serum skincare brand, with identity, packaging and shop by the Barcelona and Kyiv agency Orchidea, and development by Think Plus in Athens. It opens with the name huge in a high-contrast serif over a portrait of a model holding the bottle; further down come sage green, cream and tan, with small round photos set inside the sentences. The packaging won silver at the 2024 European Design Awards."
+  },
+  "benjamin-nespoulous": {
+    "titulo": "Benjamin Nespoulous website",
+    "cliente": "Self-initiated",
+    "pais": "France",
+    "porque": "The Lyon art director opens with his name and trade in a huge serif, acid lime on dark olive, between thin rules and two frosted-glass circles that lead to Works and Contact. The projects follow as a numbered list, one row per project. It won an Honorable Mention on Awwwards in 2023."
+  },
+  "pov-budapest": {
+    "titulo": "POV Budapest",
+    "cliente": "Self-initiated",
+    "pais": "Hungary",
+    "porque": "Hungary's first design conference, founded by two Budapest studios, COMET and CM.SUPPLY, who also made its identity and site. It opens with “Point of View” in huge condensed letters of different heights around the eye-shaped logo, red-orange on beige. It won an Honorable Mention on Awwwards in 2024."
+  },
+  "wrights-ferry-mansion": {
+    "titulo": "Wright's Ferry Mansion",
+    "pais": "United States",
+    "porque": "A 1738 stone house museum in Pennsylvania, presented like a coffee table book: the site runs sideways, in full-height panels with photos of the rooms and pale lime uppercase headings on forest green. Made by the Lancaster studio Bom Bom, it was Site of the Day on Awwwards in 2024."
+  },
+  "savoirfaire": {
+    "titulo": "SavoirFaire website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The Brooklyn creative studio opens on black with a counter of huge serif numbers and a neon green star that wipes the screen. After that, every click anywhere drops a project photo or video right there, under the giant name in a condensed serif. It was Site of the Day on Awwwards in 2024."
+  },
+  "angela-milosevic": {
+    "titulo": "Angela Milosevic website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The Brooklyn art director builds her site almost entirely from type: her name huge in a serif, a running list of awards and the projects in giant uppercase. Hovering a title stamps its image along the cursor's path. Developed by Cody Wall, it was Site of the Day on Awwwards in 2020 and won the Webby for personal website in 2023."
+  },
+  "unseen-studio": {
+    "titulo": "Unseen Studio website",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "The Bristol and London studio greets visitors at a pale pink door with a pair of cartoon eyes and the choice to enter with or without sound. Inside is a pink 3D world, with grass in the wind, falling cherry petals and water that ripples under the mouse; to see the projects, the camera dives into the water. It was Site of the Month on Awwwards in February 2023."
+  },
+  "cabalar": {
+    "titulo": "Cabalar Meat Co.",
+    "pais": "United States",
+    "porque": "A family butcher shop and burger restaurant in Lancaster, Pennsylvania, on a site by the local studio Thread, with illustrations by Brandt Imhoff. It opens with a round-cornered video of the kitchen seen from above, under the chunky dark green logo; further down, an open/closed sign on video switches with the real time of day."
+  },
+  "akaru": {
+    "titulo": "Akaru website",
+    "cliente": "Self-initiated",
+    "pais": "France",
+    "porque": "The fourth version of the site of the Lyon agency, founded in 2008, which set itself one rule: no pure black and white. The logo's heavy letters take up half the screen, near-black on beige, and beside them the projects run sideways in panels of greyish blue, pink and green. It was Site of the Month on Awwwards in April 2024."
+  },
+  "kurt-winter": {
+    "titulo": "Kurt Winter website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The Australian product designer, now living in California, opens his portfolio with a grainy wash of color, orange to pink, drifting over light grey, under a sentence in a large light serif. Small mono labels and a live clock sit in the corners."
+  },
+  "human-nyc": {
+    "titulo": "Human website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The New York studio, founded in 2013, writes everything in red on warm grey, under a HUMAN logo with a stretched U that shrinks to the top as you scroll. Each case study opens right there on the page and repaints the whole site in the project's colors."
+  },
+  "peden-munk": {
+    "titulo": "Peden + Munk",
+    "pais": "United States",
+    "porque": "The New York photo and film duo, with a lot of food work, got an identity, a site and a custom typeface from the Oxford studio Lundqvist & Dallyn: the PEDEN MUNK logo, in heavy, tightly joined letters, stays fixed and large on screen. Below it, each photo grows from a corner until it fills the screen, and the background changes color with every project. It was Site of the Day on Awwwards in 2024."
+  },
+  "shirakaba": {
+    "titulo": "Shirakaba website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The two-person Michigan studio scatters cut-out photos of objects it made for clients across a black background, a cap, a house, a race car, a snack bag, which lift and tilt as the mouse passes. A switch turns on Forest Mode: the logo goes green, a dither pattern follows the cursor and forest sounds play to match the time of day."
+  },
+  "romain-granai": {
+    "titulo": "Romain Granai website",
+    "cliente": "Self-initiated",
+    "pais": "Belgium",
+    "porque": "The Belgian developer and designer shows his projects on 14 3D MacBooks floating over a blue background, on top of the huge words of his introduction; on hover, a laptop straightens up and plays the project's video. In light mode they become drawn toy laptops in blue halftone. It won an Honorable Mention on Awwwards in 2024."
+  },
+  "t72t": {
+    "titulo": "T72T",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "The experimental type foundry of the Oxford studio Lundqvist & Dallyn sells display typefaces on a charcoal site. The fonts appear in cards of different widths, between empty squares crossed by thin diagonals, and every visit picks one of five accent colors at random. It won an Honorable Mention on Awwwards in 2023."
+  },
+  "gg-aide": {
+    "titulo": "GG Aide",
+    "pais": "Canada",
+    "porque": "A one-day charity conference for Quebec's video game industry, with all proceeds going to Centraide in Montreal. The agency LG2 made 3D game-controller mascots with wide eyes: one click on the controller swaps the character and repaints the whole page in another color. It won bronze for websites at the 2024 ADCC awards."
+  },
+  "noun": {
+    "titulo": "NOUN",
+    "pais": "United States",
+    "porque": "A New York influencer agency, on a site by the Brooklyn studio View Source. It opens with a grid that repeats N, O, U, N in huge black letters, alternating with squares of campaign photos and video; the fixed bottom menu spans the full width in uppercase, and project names turn on a 3D cylinder."
+  },
+  "flayks": {
+    "titulo": "Félix Péault website",
+    "cliente": "Self-initiated",
+    "pais": "France",
+    "porque": "The French art director, who goes by Flayks, opens with his trade in huge condensed coral letters on dark green, their italic moving. On top sit a puffy aqua 3D logo, tilted stacked photos and lilac outline boxes. It was Site of the Day on Awwwards in 2023."
+  },
+  "koishikawa-xross": {
+    "titulo": "Koishikawa Xross",
+    "pais": "Japan",
+    "porque": "TOPPAN's digital cultural heritage museum in Tokyo opens in the dark with its tagline in widely spaced Japanese, appearing letter by letter in random order, over a WebGL fluid that swirls browns, olives and greens under the mouse. Each zone of the museum is a video that grows as you scroll and tilts in 3D. Site by the studio Actuel Image."
+  },
+  "black-mango": {
+    "titulo": "Black Mango Production",
+    "pais": "India",
+    "porque": "A Mumbai video production company on a black site by the studio Visual Identity: the word BLACK huge in condensed white, with a 3D black mango in front of it. Further down come film photos, a list of services and a footer in yellow over video. It won an Honorable Mention on Awwwards in 2024."
+  },
+  "eylon-malkevich": {
+    "titulo": "Eylon Malkevich website",
+    "cliente": "Self-initiated",
+    "pais": "Israel",
+    "porque": "The Jerusalem-based multidisciplinary designer fits on a single black screen with no scrolling: in the middle, a pile of white cut-out shapes, one per project, which double as each project's logo. Below, the numbered list runs as text, and a four-color asterisk in the corner scatters all the shapes."
+  },
+  "tote": {
+    "titulo": "tote website",
+    "cliente": "Self-initiated",
+    "pais": "Japan",
+    "porque": "The Tokyo studio, which makes sound-driven interactive sites for musicians, opens on a close-up photo of a donkey's face with a chicken on their head and an iridescent cube on their nose, over a blue sky where the clouds spell the name. Inside is a blue 3D world with fog: a maze of paper tote bags and a warp tunnel, with music. It won an Honorable Mention on Awwwards in 2023."
+  },
+  "future-london-academy": {
+    "titulo": "Future London Academy",
+    "pais": "United Kingdom",
+    "porque": "A London school of short courses for creative professionals, on a site by the studio Charmer built on ONY's identity. The opening is yellow, with the geometric logo and giant white outlined letters cropped by the edges of the screen; the uppercase slogans swap with a blur that sweeps from one side to the other. It won an Honorable Mention on Awwwards in 2020."
+  },
+  "trionn": {
+    "titulo": "TRIONN website",
+    "cliente": "Self-initiated",
+    "pais": "India",
+    "porque": "The Rajkot studio built its own dark, sound-filled site: it opens on the 3D brand mark, made of dark blades with an orange glow, which breaks into shards when you hold the click. Further down, a lion cut into strips opens like a curtain when dragged and growls, and in the footer the cursor plucks the lines of the name over smoke. It was Site of the Day on Awwwards and CSS Winner in 2026."
+  },
+  "figure-e-4": {
+    "titulo": "Figuré.e #4",
+    "cliente": "Self-initiated",
+    "pais": "France",
+    "porque": "The site of the fourth edition of Figuré.e, a graphic arts festival that the studio Pépite created and runs in Toulouse. It opens on white with FIGURÉ in huge green letters, heavy and narrow with rounded corners, and \"quatre\" and \"Scrollez!\" written by hand; both are typefaces made for the festival. As you scroll, full-screen panels snap into place one by one, in dark green, pale yellow, amber and pink."
+  },
+  "fbombs": {
+    "titulo": "FBOMBS",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "A shop of small font drops by the Ithaca type designer Ty Finck, who built it himself. It opens in red with yellow bands and glossy, scuffed 3D speech bubbles made in Blender, holding a censored swear word; the one in the middle is sharp and the others float out of focus behind it. Each drop has a tester where you edit the text and change the font size."
+  },
+  "garden-party": {
+    "titulo": "Garden Party",
+    "pais": "United States",
+    "porque": "A cannabis and home goods shop in Asheville, on a site by Midsummer Studio built on a brand by the studio Nature. Even the age check is designed: a cream and ochre checkerboard of suns and swirling flowers, the shop's round blue seal and dotted lettering. Inside are tiny icons between the words and illustrated stickers that spin as you scroll. It won an Honorable Mention on Awwwards in 2024."
+  },
+  "native": {
+    "titulo": "Native",
+    "pais": "United Kingdom",
+    "porque": "A London insurance broker for crypto and technology, with brand and site by Justified Studio and development by MIDNIGHT. The opening is a giant N made of flat cut shapes that changes form and swaps colors with the mouse; below come full-width bands of orange, purple, pink and lime with serif headings. It was Site of the Day on Awwwards in 2025."
+  },
+  "clement-cases": {
+    "titulo": "Clément Cases website",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "The French type designer and art director, who works in London, designed his own site, and Axel Durand developed it. It opens on the CC monogram in black and white and moves into two columns of project images, such as his typefaces and lettering, running in opposite directions, endlessly; all text is monospaced, and thin-line crosses stand in for buttons."
+  },
+  "elena-borisova": {
+    "titulo": "Elena Borisova",
+    "pais": "Georgia",
+    "porque": "The site of a clinical psychologist, white and airy, with brush-and-ink drawings by Ekaterina Chkhartishvili: a bird over a nest, an eye, pencils in a glass. The huge \"let's figure it out\" starts as scattered letters and settles into place as you scroll, and hand-drawn arrows connect the lists. Design and development by Siarhiej Lisoŭski, art direction by Sergey Borisov."
+  },
+  "clara-kirkpatrick": {
+    "titulo": "Clara Kirkpatrick website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The New York illustrator drew her whole site as a city street, in ink line and flat color: her name in cloud letters over the buildings, and the menu is the stuff on the sidewalk, like a hydrant, signs, a pasted flyer and a pigeon saying \"Merch\". There is also a rat, a trash bag and a sneaker stuck in gum, and the cursor is a pencil."
+  },
+  "the-line": {
+    "titulo": "THE LINE website",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "The East London animation studio built its own site, designed by Isaac Powell, developed by Thomas Aufresne, with creative direction by Bjorn-Erik Aschim. The showreel runs full screen under a red layer, like the acetate cels of traditional animation, and below it the name spans the full width, cut through by a line. It was Site of the Day on Awwwards in 2024, with a Developer Award."
+  },
+  "new-contemporaries": {
+    "titulo": "New Contemporaries",
+    "pais": "United Kingdom",
+    "porque": "The London organization that has supported early-career artists since 1949 got a new brand and site from the studio Hato. The name spans the full width, with NEW spread out and geometric letters drawn from the work of the Constructivist artist Marlow Moss; below come huge uppercase headlines separated by rules, black on white, and a fixed bar in blue and green."
+  },
+  "backbipoc": {
+    "titulo": "backBIPOC",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "A directory of small businesses owned by Black, Indigenous and other people of color, now also queer and trans, created by the designer Paulina Laroya of LARO Studio, who redesigned its brand and site in 2024. The opening is a photo of crumpled green satin, with BACK and POCKET in outline, set vertically at the sides, and a round orange badge; the button uses a whimsical typeface with a 1970s feel."
+  },
+  "motion-sickness": {
+    "titulo": "Motion Sickness",
+    "pais": "New Zealand",
+    "porque": "An Auckland creative agency, on a site by Nick de Jardine of the studio Grafik, made to relax and disorient: it opens on a stacking game of real cut-out rocks that fall with physics on a grey ground, with volume controls for pan flute, birdsong and a babbling brook. Close the game and the name appears huge in condensed letters while the mouse leaves a trail of photos. It was Site of the Day on Awwwards in 2023 and won gold at the 2024 Best Awards."
+  },
+  "funkhaus": {
+    "titulo": "funkhaus website",
+    "cliente": "Self-initiated",
+    "pais": "Germany",
+    "porque": "The Rostock branding and digital studio built its own near-black site, which opens with ribbons of pink, violet and white light rendered live in 3D, under a headline that mixes sans-serif letters with a serif italic. Then a huge scrolling text band introduces the projects in full-width images. It was Site of the Day on Awwwards in 2024, with a Developer Award."
+  },
+  "fla-chief-design-officer": {
+    "titulo": "Chief Design Officer Series",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "The page for Future London Academy's series of live interviews with chief design officers from companies such as Zoom, Cisco and citizenM, made by the school itself in Readymag. Everything sits on black: huge white uppercase headlines, text bands that scroll sideways and glowing green, cyan and blue orbs that rise at different speeds as you scroll."
+  },
+  "ben-elwyn": {
+    "titulo": "Ben Elwyn website",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "The London designer and coder, who makes websites, generative identities and motion for record labels and museums, opens his own site with horizontal blue stripes that twist into contour lines to form a huge E, rippling with the mouse and the click. In one corner, an angel drawn in ASCII characters asks whether you are looking for it."
+  },
+  "extraordinary-things": {
+    "titulo": "Extraordinary Things",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "A gallery of surreal, photoreal objects that creative director Yashas Mitta of Brooklyn's ExtraOrdinary Aliens generates with text-to-image models. On black, a switch flips the infinite-scrolling grid into a horizontal strip, and the pill buttons glow with a slowly turning gradient. Development by Romain Granai. It won an Honorable Mention on Awwwards in 2025."
+  },
+  "drexler": {
+    "titulo": "Drexler website",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "The Baltimore studio, which has made websites and stores for direct-to-consumer brands since 2009, opens its own site with its name in white on black, so large that only the first three letters fit; it is cut into 27 strips that slide sideways in a wave as you scroll, and the small logo sits in pink in the corner. Then project photos move toward the viewer in 3D depth. It won an Honorable Mention on Awwwards in 2025."
+  },
+  "munnoz": {
+    "titulo": "Munnoz",
+    "pais": "Spain",
+    "porque": "The site of Spanish motion and 3D designer Carlos Munnoz, made by the Bilbao studio Cuchillo. After a loader that measures his \"awesomeness level\" in percent, the screen fills with a 3D model of his head, with a mustache, septum ring and hoop earrings, glancing sideways under his name in huge lilac letters; projects open in pink buttons, and links scramble their letters on hover. It won an Honorable Mention on Awwwards in 2024."
+  },
+  "noomo-xr": {
+    "titulo": "The Future of XR",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "A scroll-driven story about life once virtual and augmented reality are common, made by Los Angeles's Noomo Agency for itself. It opens with the title in pixel letters, EXTENDED REALITY marked in lilac boxes like an editor's selection, over grainy black with blurred color blobs and a perspective grid; then come flat illustrations in pastel pink, teal and yellow. It won an Honorable Mention on Awwwards and was Website of the Day on CSS Design Awards in 2024."
+  },
+  "noomo-labs": {
+    "titulo": "Noomo Labs",
+    "cliente": "Self-initiated",
+    "pais": "United States",
+    "porque": "Noomo Agency's lab of immersive experiences greets you with a gate: IMMERSE ME IN in huge condensed black letters on a pale blue gradient, with a round START button in the middle and a note that the site uses sound. On the other side, a glass jellyfish inside a sphere, in live 3D; glass shards shatter and follow the mouse with physics, and you can change the glass's color and shine. It was Site of the Day on Awwwards and CSS Design Awards in 2024 and made the D&AD shortlist in 2025."
+  },
+  "geokash": {
+    "titulo": "Geokash",
+    "cliente": "Self-initiated",
+    "pais": "Canada",
+    "porque": "The personal archive of Vancouver developer and maker Kash Lingat, who designed and built the site. Beside a list of projects in typewriter-style type, split into hardware and software, a pale blue ground holds loose cut-out photos of things she made and collected, from a computer built into a carrying case to stones, twigs and flowers, alongside an ASCII cat and a working MP3 player. A button picks a random page, and you can change the background color."
   }
 }

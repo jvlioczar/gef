@@ -1,7 +1,40 @@
 {
+  "Adhemas Batista": {
+    "site": "https://adhemas.com/"
+  },
+  "Angela Milosevic": {
+    "site": "https://www.angelamilosevic.com/"
+  },
+  "Aristide Benoist": {
+    "site": "https://www.awwwards.com/aristidebenoist/"
+  },
+  "Axel Durand": {
+    "site": "https://axeldurand.eu/"
+  },
+  "Ben Elwyn": {
+    "site": "https://www.elwyn.co/"
+  },
+  "Benjamin Nespoulous": {
+    "site": "https://benjamin-nespoulous.com/"
+  },
+  "Britt Taylor": {
+    "site": "https://btay.ca/"
+  },
   "Bruno Simon": {
     "site": "https://bruno-simon.com/",
     "github": "https://github.com/brunosimon"
+  },
+  "Camille Mormal": {
+    "site": "https://camillemormal.com/"
+  },
+  "Clara Kirkpatrick": {
+    "site": "https://clarakirkpatrick.com/"
+  },
+  "Clément Cases": {
+    "site": "https://www.clementcases.com/"
+  },
+  "Cody Wall": {
+    "site": "https://cody.software/"
   },
   "David Carson": {
     "wikipedia": {
@@ -18,6 +51,9 @@
     },
     "site": "https://rams-foundation.org/"
   },
+  "Droowlen": {
+    "site": "https://droowlen.com/"
+  },
   "Earl R. Dean": {
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Earl_R._Dean"
@@ -29,16 +65,10 @@
     },
     "site": "https://eduardoterrazas.com/"
   },
-  "Fernando Campana": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Campana_brothers",
-      "pt": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Campana"
-    },
-    "site": "https://estudiocampana.com.br/",
-    "instagram": "https://www.instagram.com/estudiocampana/",
-    "vimeo": "https://vimeo.com/estudiocampana"
+  "Eylon Malkevich": {
+    "site": "https://www.eylonmalkevich.com/"
   },
-  "Humberto Campana": {
+  "Fernando Campana": {
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Campana_brothers",
       "pt": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Campana"
@@ -55,13 +85,11 @@
     "instagram": "https://www.instagram.com/kuntzeldeygas/",
     "vimeo": "https://vimeo.com/kuntzeldeygas"
   },
-  "Olivier Kuntzel": {
-    "wikipedia": {
-      "outra": "https://fr.wikipedia.org/wiki/Kuntzel%2BDeygas"
-    },
-    "site": "https://www.kuntzeldeygas.com/",
-    "instagram": "https://www.instagram.com/kuntzeldeygas/",
-    "vimeo": "https://vimeo.com/kuntzeldeygas"
+  "Félix Péault": {
+    "site": "https://flayks.com/"
+  },
+  "Hank Brentlinger": {
+    "site": "https://www.hankmakes.com/"
   },
   "Hans Gugelot": {
     "wikipedia": {
@@ -70,16 +98,49 @@
     },
     "site": "https://hansgugelot.com/"
   },
+  "Henri Heymans": {
+    "site": "https://henriheymans.com/"
+  },
+  "Humberto Campana": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Campana_brothers",
+      "pt": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Campana"
+    },
+    "site": "https://estudiocampana.com.br/",
+    "instagram": "https://www.instagram.com/estudiocampana/",
+    "vimeo": "https://vimeo.com/estudiocampana"
+  },
+  "Iris Kwon": {
+    "site": "https://childappetite.com/"
+  },
   "Josef Müller-Brockmann": {
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann"
     }
+  },
+  "Josh Chant": {
+    "site": "https://joshchant.com/"
+  },
+  "Kaixa": {
+    "instagram": "https://www.instagram.com/kaixa.219/"
+  },
+  "Kash Lingat": {
+    "site": "https://geokash.com/"
+  },
+  "Kurt Winter": {
+    "site": "https://www.kurtwinterdesign.com/"
   },
   "Lance Wyman": {
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Lance_Wyman"
     },
     "instagram": "https://www.instagram.com/lancewymannews/"
+  },
+  "Lucas Roßmann": {
+    "site": "https://nexene.at/"
+  },
+  "Mees Verberne": {
+    "site": "https://meesverberne.com/"
   },
   "Michael Bierut": {
     "wikipedia": {
@@ -88,10 +149,27 @@
     "site": "https://www.pentagram.com/about/michael-bierut",
     "instagram": "https://www.instagram.com/mbierut/"
   },
+  "Nanna de Jong": {
+    "site": "https://nannadejong.com/"
+  },
+  "Olivier Kuntzel": {
+    "wikipedia": {
+      "outra": "https://fr.wikipedia.org/wiki/Kuntzel%2BDeygas"
+    },
+    "site": "https://www.kuntzeldeygas.com/",
+    "instagram": "https://www.instagram.com/kuntzeldeygas/",
+    "vimeo": "https://vimeo.com/kuntzeldeygas"
+  },
   "Pedro Ramírez Vázquez": {
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Pedro_Ram%C3%ADrez_V%C3%A1zquez"
     }
+  },
+  "Romain Granai": {
+    "site": "https://romaingranai.xyz/"
+  },
+  "Ronald de Groot": {
+    "site": "https://ronalddegroot.com/"
   },
   "Saul Bass": {
     "wikipedia": {
@@ -105,5 +183,11 @@
       "pt": "https://pt.wikipedia.org/wiki/Sebasti%C3%A3o_Salgado"
     },
     "instagram": "https://www.instagram.com/sebastiaosalgadooficial/"
+  },
+  "Siarhiej Lisoŭski": {
+    "site": "https://lisouski.com/"
+  },
+  "Ty Finck": {
+    "site": "https://tyfromtheinternet.com/"
   }
 }

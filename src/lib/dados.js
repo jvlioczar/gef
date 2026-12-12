@@ -48,6 +48,8 @@ const Projeto = z.object({
   captura: z.string().url().optional(),
   cor: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   foco: z.string().optional(),
+  // Fontes da ficha, como o link do prêmio de um Premiado. Aparecem pelo nome do site.
+  fontes: z.array(z.string().url()).optional(),
   porque: z.string().min(40),
 });
 
