@@ -6,7 +6,8 @@ const caminhos = {
   pessoas: { en: '/people/', pt: '/pt/pessoas/' },
   aprender: { en: '/learn/', pt: '/pt/aprender/' },
   glossario: { en: '/learn/glossary/', pt: '/pt/aprender/glossario/' },
-  livros: { en: '/learn/books/', pt: '/pt/aprender/livros/' },
+  livrosDesign: { en: '/learn/design-books/', pt: '/pt/aprender/livros-de-design/' },
+  livrosArte: { en: '/learn/art-books/', pt: '/pt/aprender/livros-de-arte/' },
   redes: { en: '/learn/networks/', pt: '/pt/aprender/redes/' },
   sobre: { en: '/about/', pt: '/pt/sobre/' },
 };

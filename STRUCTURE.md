@@ -404,14 +404,15 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Ficha de projeto | `/projects/<slug>/` | `/pt/projetos/<slug>/` |
 | Pessoas | `/people/` | `/pt/pessoas/` |
 | Aprender | `/learn/` | `/pt/aprender/` |
-| Livros | `/learn/books/` | `/pt/aprender/livros/` |
+| Livros de design | `/learn/design-books/` | `/pt/aprender/livros-de-design/` |
+| Livros de arte | `/learn/art-books/` | `/pt/aprender/livros-de-arte/` |
 | Redes | `/learn/networks/` | `/pt/aprender/redes/` |
 | Glossário | `/learn/glossary/` | `/pt/aprender/glossario/` |
 | Verbete | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Disciplina (30) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
 
-- Os livros têm uma página só, com as duas estantes (design e arte); cada livro abre o link direto, com o "por quê" no próprio card. As redes sociais também têm uma página só, em três grupos (portfólio e comunidade, fotografia, vídeo). Os outros tipos de Aprender (cursos, sites) seguem sem página no lançamento.
+- Os livros têm uma página por estante (design e arte, desde 2026-12-12); cada livro abre o link direto, com o "por quê" no próprio card. As redes sociais também têm uma página só, em três grupos (portfólio e comunidade, fotografia, vídeo). Os outros tipos de Aprender (cursos, sites) seguem sem página no lançamento.
 - O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
 - Cada idioma tem os seus endereços. Em inglês, o verbete sai do nome em inglês (`/learn/glossary/cave-art/`), e a ficha de projeto usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design` em inglês, `?d=design-grafico` em português). Cada página aponta para a sua versão no outro idioma (botão PT/EN no topo, link no rodapé e `hreflang`).
 - As rotas são arquivos curtos em `src/pages/` (EN) e `src/pages/pt/` (PT). Todos chamam a mesma view, em `src/views/`, com `lang`.
@@ -757,3 +758,4 @@ gef/
 - **2026-12-12:** Lugares vira **Aprender** (EN: **Learn**), com ícone novo: o capelo de formatura, na regra da família (a placa em losango cobre o corpo e a fresta em V inverte; no hover o chapéu sobe e a borla balança). Endereços novos: `/learn/` e `/pt/aprender/`, com livros e glossário dentro (`/learn/books/`, `/learn/glossary/…`). Os endereços antigos (`/places/…`, `/pt/lugares/…`) redirecionam para os novos (`redirects` no astro.config.mjs), porque já estavam publicados. Dentro de Aprender, o grupo que se chamava Aprender virou Estudar (EN: Study).
 - **2026-12-12:** Aprender → Conectar ganha a página Redes (`/learn/networks/`, `/pt/aprender/redes/`), com as 12 redes escolhidas pelo Julio, em três grupos: Portfólio e comunidade (Behance, Dribbble, DeviantArt, ArtStation, Cara, The Dots), Fotografia (Flickr, Glass, VSCO, Instagram) e Vídeo (Vimeo, YouTube). Cada card traz domínio, o porquê nos dois idiomas, ano de lançamento, dono atual (quando não é independente) e preço para quem publica. Dados em `src/data/redes.json`, validados em `src/lib/redes.js`; fatos checados em 2026-12-12 (Wikipedia, TechCrunch, Kotaku, PetaPixel, SEC, páginas das próprias redes). ArtStation fica sem dono no card: a Epic anunciou a venda para a KitBash em agosto de 2026, sem data de fechamento confirmada. The Dots fica sem preço: não deu para confirmar quanto custa para quem publica. Em Aprender, cada grupo tem a própria nota.
 - **2026-12-12:** sem números em Aprender (pedido do Julio): o código L-001 sai das capas dos livros, e sites e redes não ganham número. Na capa, a autoria sobe para o topo e o título fica embaixo.
+- **2026-12-12:** os livros, que eram uma página só com as duas estantes (`/learn/books/`), viram duas páginas: Livros de design (`/learn/design-books/`, `/pt/aprender/livros-de-design/`) e Livros de arte (`/learn/art-books/`, `/pt/aprender/livros-de-arte/`). Quem abria "Livros de design" via também os de arte, e parecia conteúdo repetido. Cada página termina com um link para a outra. Os endereços antigos redirecionam para a de design.
