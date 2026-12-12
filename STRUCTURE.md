@@ -1,0 +1,720 @@
+# Good Eye For: estrutura do projeto
+
+> **Good Eye For**, ex-Repertório (§1). Este documento é a fonte do projeto: o que está aqui vale até ser mudado. Decisões novas entram no registro no fim (§17).
+
+## 0. Em uma frase
+
+**O catálogo visual perfeito.** Só entram obras irretocáveis. Cada uma aparece num print, explicada em duas linhas, com crédito e link para conferir no original.
+
+- Assinatura PT: *Só entra o que é irretocável. O resto volta pra revisão.*
+- Assinatura EN: *Only flawless work gets in. Everything else goes back for revisions.*
+- Crédito: **catálogo feito por Julio Cesar Prava e Tainá Rodrigues, designers gráficos de longa data.**
+- Diferencial: a seleção é rigorosa e o site é divertido. A forma é séria; a voz, não (§11).
+
+---
+
+## 1. Nome
+
+**Good Eye For** (decidido em 2026-12-12; até então o nome provisório era Repertório). O nome é uma frase aberta: o "For" faz parte da marca, e cada categoria a completa.
+
+- "To have a good eye" é o jeito coloquial de dizer, em inglês, que alguém tem olho para a coisa. Das expressões de "olho apurado", é a mais comum: cerca de 375 ocorrências por bilhão de palavras em livros em inglês, contra 0,9 de "refined eye" (Google Ngram, média de 2013 a 2022; a contagem de "good eye" inclui o sentido literal).
+- No beisebol, "good eye!" é o grito para quem não rebate a bola ruim. Saber o que deixar passar é a curadoria do site: só entra o que é irretocável.
+- Em PT, se diz "o Good Eye For" (o site).
+- **O nome completa a frase.** Com uma categoria aberta, o logo do topo vira "Good Eye For …". Exemplos: "Good Eye For Illustration", "Good Eye For Op art" e "Good Eye For Motion". Sem categoria aberta, um cursor azul pisca depois do "For", no lugar onde o complemento é digitado.
+  - No catálogo filtrado, a disciplina tem prioridade sobre a estética, e a estética sobre a família.
+  - Na ficha de cada obra, o logo usa a disciplina principal.
+  - Nos verbetes do glossário, usa a estética.
+  - Cada disciplina, família e estética tem dois campos em `src/data/taxonomia.js`. `en` é o nome na versão em inglês do site (ex.: "Illustration & 2D design"). `para` é a forma curta do logo, quando ela é diferente (ex.: "Illustration"). As frases têm no máximo 29 letras, para caber no celular.
+- "Repertório" é o termo que o ensino de design no Brasil usa para o acervo de referências; o Good Eye For ajuda a montar o seu. A coleção "Meu repertório" saiu do site em 2026-12-12.
+- Também foram considerados:
+  - Repertório: o termo da área em PT, mas longo e sem força em inglês.
+  - Refined Eye: expressão rara em inglês.
+  - Trained Eye.
+  - Discerning Eye.
+  - Olho Clínico.
+  - Mekiki (目利き, "olho de quem julga qualidade", em japonês).
+  - Acervo.
+  - Swipe File.
+  - Cânone.
+- Domínio: **goodeyefor.org**, decidido em 2026-12-12 (`site` no `astro.config.mjs`, `public/CNAME`). Publicação pelo GitHub Pages, com o workflow `.github/workflows/publicar.yml` (build do Astro a cada push na `main`).
+- Falta verificar homônimos (estúdios, apps e marcas chamados Good Eye ou Good Eye For).
+- A pasta é `biblioverse/gef` desde 2026-12-12 (era `repertorio`), e o pacote se chama `goodeyefor`.
+
+---
+
+## 2. Posicionamento
+
+**O que é:** um catálogo com curadoria. Poucas obras por disciplina, todas irretocáveis, cada uma com print, crédito, link e o motivo de estar ali.
+
+**O que não é:**
+- um Pinterest, porque não junta tudo;
+- um portfólio, porque não hospeda as obras, só um print e o link para o original;
+- uma lista de links, porque isso a BiblioVerse já tem.
+
+### Relação com as bibliotecas da BiblioVerse
+
+As bibliotecas do hub já cobrem parte deste território, em formato de lista:
+
+| Biblioteca | Itens | O que interessa aqui |
+|---|---|---|
+| Design | 1.277 | 116 pessoas, 244 estúdios, 255 blogs e sites, 38 termos |
+| Fotografia | 1.065 | 443 fotógrafos (126 brasileiros), 31 livros, 28 redes |
+| Arte | 395 | 103 artistas (23 brasileiros), 50 movimentos, 63 técnicas, 14 livros, 12 redes |
+
+**A divisão:** a biblioteca é o índice completo, em texto. O Good Eye For é a seleção final, com imagem e argumento.
+- Cada página de disciplina termina com "Lista completa na Biblioteca de Design →" (ou Arte, ou Fotografia).
+- As bibliotecas ganham um link de volta.
+- Pessoas, Lugares e o glossário podem ser semeados a partir delas com um script (§13). Só entra o que passar pela curadoria (§6).
+
+---
+
+## 3. Os três eixos e como se ligam
+
+```
+PROJETOS  ──feito por──▶  PESSOAS
+    │                        │
+    └──── disciplina · estética ────┐
+                                    ▼
+                                 LUGARES  (cursos, livros, sites, redes, glossário)
+```
+
+- Projeto → quem fez (pessoa ou estúdio) e as estéticas a que pertence
+- Pessoa → os projetos dela que estão no catálogo (lista gerada sozinha)
+- Lugar → as disciplinas que ensina ou mostra; um livro aponta para o autor, se ele estiver em Pessoas
+- Estética → todas as obras do catálogo marcadas com ela (§4.3)
+
+**Duas portas de entrada para o mesmo conteúdo:**
+1. **Por eixo:** Projetos, Pessoas, Lugares.
+2. **Por disciplina:** uma página por disciplina reúne os projetos, as pessoas e os lugares daquele assunto. A página "Branding" mostra as identidades irretocáveis, quem as fez e onde aprender. É a página que as pessoas vão encontrar no Google ("referências de branding").
+
+---
+
+## 4. Taxonomia
+
+### 4.1 As 29 disciplinas (as mesmas para Projetos e Pessoas)
+
+É uma lista só, compartilhada pelos dois eixos. Para a navegação não virar uma parede de 29 botões, as disciplinas ficam agrupadas em 8 famílias. O número de cada uma é fixo e entra no código de catálogo (§5): disciplina nova ganha o próximo número livre, mesmo que entre numa família antiga (é o caso de Storytelling, 26).
+
+| Nº | Família | Disciplina | Escopo (o que entra) |
+|---|---|---|---|
+| 01 | **Marca & Gráfico** | Branding | sistemas de identidade: símbolo, tipografia, cor, aplicações |
+| 02 | | Redesign | a mudança de uma marca, produto ou interface, sempre com antes e depois |
+| 03 | | Voz de marca | como a marca fala: tom, microcopy, notificações, naming, manifesto, redes. Exemplo-padrão: Duolingo |
+| 04 | | Design gráfico | cartazes, sinalização, tipografia, peças avulsas |
+| 05 | | Design editorial | livros, revistas, jornais, publicações digitais |
+| 06 | **Objeto & Ofício** | Design de produto | objetos, mobiliário, eletrônicos |
+| 07 | | Design de embalagem | embalagens, rótulos, unboxing |
+| 08 | | Artesanato | ofício feito à mão: cerâmica, tecelagem e bordado à mão, marcenaria, encadernação |
+| 27 | | Design têxtil | tecidos e estampas: padronagem, tecelagem e malharia industrial, coleções de tecido |
+| 28 | | Design de superfície | padrões aplicados a qualquer superfície: papel de parede, azulejo, louça, papelaria, revestimentos |
+| 29 | | Design de moda | coleções, roupas, calçados e acessórios |
+| 09 | **Digital & Interação** | UI/UX & Web design | sites, apps e produtos digitais |
+| 10 | | Design digital | ⚠ definir. Proposta: peças para tela que não são interface (campanhas, key visuals, arte generativa) |
+| 11 | | Interatividade | ⚠ definir. Proposta: instalações, experiências interativas, WebGL, realidade aumentada e virtual |
+| 12 | | Design de jogos | direção de arte, interface de jogo, jogos inteiros |
+| 13 | **Imagem** | Ilustração e design 2D | ilustração, lettering, pintura digital, personagens 2D |
+| 14 | | Ilustração e design 3D | modelagem, render, personagens e cenas 3D |
+| 15 | | Fotografia | séries, ensaios e campanhas fotográficas |
+| 16 | **Movimento** | Vídeo | filmes publicitários, videoclipes, curtas: direção e fotografia |
+| 17 | | Motion graphics | marcas em movimento, vinhetas, aberturas, tipografia animada |
+| 18 | | Efeitos especiais | VFX, composição, CGI em cinema e publicidade |
+| 19 | **Conteúdo & Social** | Social media design | sistemas visuais para redes, campanhas, templates |
+| 20 | | Criação de conteúdo | séries, canais e perfis que são referência de formato |
+| 26 | | Storytelling | ⚠ definir. Proposta: a narrativa como obra: campanhas, manifestos, cases e séries cuja força está em como a história é contada |
+| 21 | **Sistemas & Futuro** | Design de serviço | jornadas, atendimento, serviços públicos |
+| 22 | | Design de impacto social | projetos que resolvem problemas sociais, ambientais ou de acessibilidade |
+| 23 | | Design futuro | ⚠ definir. Proposta: design especulativo, conceitos, ficção de design |
+| 24 | **Criação com IA** | Sintografia | ⚠ definir. Proposta: imagens feitas com IA generativa em que direção, edição e curadoria são autorais |
+| 25 | | Vibe coding | ⚠ definir. Proposta: sites, apps e ferramentas feitos descrevendo o que se quer para uma IA, julgados pelo resultado como design |
+
+**Ajustes propostos:**
+- "ux/ux & webdesign" virou **UI/UX & Web design**.
+- **Redesign** fica na lista, mas funciona como coleção transversal. O projeto continua na disciplina principal dele (por exemplo, Branding), ganha a marca "redesign" e um segundo print, o "antes". Na página Redesign, todos aparecem num comparador antes/depois.
+- **Voz de marca** é a única disciplina cuja obra é texto. O print mostra a voz em uso: notificações, posts, telas do app, embalagem com texto. Ela conversa com Social media (19). E é a disciplina que cobra a voz do próprio site (§11).
+- **Sintografia** e **Vibe coding** formam a família Criação com IA. A régua é a mesma de todo o catálogo: só entra o irretocável, com crédito de quem dirigiu. Storytelling entra em Conteúdo & Social.
+- As marcadas com ⚠ se sobrepõem a outras (Design digital × UI/UX × Interatividade; Design futuro × Impacto social; Storytelling × Vídeo × Criação de conteúdo; Sintografia × Ilustração 2D/3D; Vibe coding × UI/UX). Sem um escopo de uma linha para cada, a curadoria fica inconsistente. As propostas acima são só um ponto de partida.
+
+### 4.2 Lugares: 7 tipos em 4 grupos
+
+| Grupo | Tipos |
+|---|---|
+| **Aprender** | Cursos · Livros de design · Livros de arte |
+| **Descobrir** | Sites de design · Sites de arte |
+| **Conectar** | Redes sociais para criativos |
+| **Entender** | Glossário (§4.4) |
+
+Candidatos para depois do lançamento: podcasts, newsletters, museus e acervos, eventos e festivais. Ferramentas e premiações ficam de fora porque a Biblioteca de Design (299 ferramentas) e a Biblioteca de Premiações já cobrem. O Good Eye For só linka para elas.
+
+### 4.3 Estéticas (etiquetas dos projetos)
+
+Cada projeto leva de **1 a 3 estéticas**, a principal primeiro. As pessoas herdam as estéticas recorrentes dos projetos delas (cálculo automático). Cada estética tem um verbete no glossário, e o verbete mostra sozinho todas as obras do catálogo que a usam.
+
+São 152 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
+
+**1. Antes de 1900:** Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts
+
+**2. Vanguardas e modernismo (1890–1945):** Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up
+
+**3. Pós-guerra (1945–1979):** Estilo Internacional Suíço · Mid-century modern · Concretismo · Neoconcretismo · Expressionismo abstrato · Googie / Era atômica · Space age · Pop art · Op art · Arte cinética · Psicodelia · Tropicália · Minimalismo · Hard-edge · Fluxus · Hiper-realismo
+
+**4. Pós-modernos e subculturas (1980–1999):** Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Superflat
+
+**5. Internet e nostalgia digital (2000 →):** Y2K · Frutiger Aero · Web 1.0 · Vaporwave · Synthwave / Outrun · Acid graphics · Cottagecore · Dark academia · Whimsigoth · Kawaii · Lo-fi · Solarpunk
+
+**6. Interfaces:** Skeuomorfismo · Flat design · Material Design · Neumorfismo · Glassmorfismo · Liquid Glass · Claymorfismo · Neobrutalismo · Bento grid · Gradiente aurora / mesh · Terminal retrô
+
+**7. Ilustração e traço:** Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground
+
+**8. Textura e técnica (quando a técnica vira estética):** Risografia · Serigrafia · Letterpress · Retícula / halftone · Xerox · Colagem · Papercraft · Aquarela · Guache · Grão de filme · Glitch · Dithering · Pixel art · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado
+
+**9. Atitude e tom:** Maximalismo · Rústico · Artesanal / handmade · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Brega / kitsch · Vernacular popular brasileiro (letreiros pintados à mão) · Tropical · Neon noturno · Corporativo · Lúdico
+
+**10. Fotografia:** Analógico · Flash direto · Cinematográfico · Alto contraste · Pastel / dreamy · Documental · Boudoir · Portrait · Still life
+
+Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e os 38 termos da Biblioteca de Design.
+
+### 4.4 Glossário (em Lugares → Entender)
+
+O glossário reúne **as estéticas, as 29 disciplinas** e, depois do lançamento, termos técnicos (kerning, grid, retícula…). É rápido e direto: cada verbete cabe numa tela de celular sem rolar.
+
+**Formato do verbete:**
+1. Nome + época, numa linha
+2. Definição: uma frase
+3. Como reconhecer: até 3 sinais
+4. A piada: uma linha (§11)
+5. Obras do catálogo com essa estética (automático)
+6. Veja também
+
+**Três verbetes de amostra, para fixar o tom** (os fatos ainda passam por checagem):
+
+> **Rubber hose** · anos 1920–1930
+> Estilo da animação americana do início do cinema sonoro: braços e pernas como mangueiras de borracha, sem cotovelo nem joelho.
+> *Reconhece por:* membros sem articulação · luvas brancas · olhos "de torta"
+> *Cotovelo? Nunca ouvi falar.*
+> Voltou com força em Cuphead (2017).
+
+> **Skeuomorfismo** · auge de 2007 a 2013
+> Interface que imita o objeto real: a agenda de couro costurado, a estante de madeira dos livros. No iPhone, saiu de cena em 2013, quando o iOS 7 trocou tudo pelo flat.
+> *Reconhece por:* texturas de materiais · sombras e brilhos de objeto · botões que parecem apertáveis
+> *O couro era falso; a saudade é verdadeira.*
+
+> **Op art** · anos 1960
+> Arte óptica: padrões geométricos que fazem a imagem vibrar, ondular ou girar sem sair do lugar. Nomes centrais: Bridget Riley e Victor Vasarely.
+> *Reconhece por:* preto e branco em alto contraste · repetição geométrica · sensação de movimento
+> *Se a tela parece mexer, não é o seu monitor.*
+
+Um verbete sem obra no catálogo mostra: *"Ainda nenhuma obra irretocável nesta estética. Aceitamos indicações (e argumentos)."*
+
+### 4.5 Selos (marcas transversais)
+
+| Selo | Quando |
+|---|---|
+| Clássico | 10 anos ou mais e ainda citado |
+| Atual | últimos 3 anos |
+| Premiado | com link para o prêmio |
+| Brasil | autoria brasileira; vira filtro, um diferencial para o público em português |
+| Autoral | projeto pessoal, sem cliente (entra se for irretocável) |
+| Gratuito | só Lugares |
+| Em português | só Lugares: curso ou livro com versão em PT |
+
+---
+
+## 5. Ficha de cada item
+
+Toda obra recebe um **código de catálogo**, como num museu: número da disciplina + sequência. `01.014` = Branding, obra 14. Pessoas levam `P-042` e Lugares `L-007`. O código é para exibição; o endereço estável é o slug.
+
+**Obrigatórios** (o build falha sem eles): print, texto alternativo, link, crédito, disciplina principal, pelo menos 1 estética, "por quê" nos dois idiomas, aprovação de Julio e de Tainá.
+
+### Projeto
+*Exemplo de formato; os dados reais passam por checagem na curadoria.*
+
+```jsonc
+{
+  "slug": "mastercard-2016",
+  "codigo": "01.014",
+  "titulo": { "pt": "Identidade Mastercard", "en": "Mastercard identity" },
+  "autoria": ["pentagram"],              // slugs de Pessoas; texto livre se quem fez não estiver na base
+  "cliente": "Mastercard",
+  "ano": 2016,
+  "pais": "US",
+  "disciplinas": ["branding", "redesign"], // a primeira é a principal
+  "esteticas": ["minimalismo", "estilo-internacional-suico"], // 1 a 3, a principal primeiro
+  "selos": [],
+  "link": "https://…",                   // de preferência a página de quem fez
+  "print": "mastercard-2016.png",
+  "print_antes": "mastercard-2016-antes.png", // só em redesign
+  "alt": { "pt": "…", "en": "…" },
+  "foco": "50% 40%",                     // ponto focal do recorte nas grades
+  "porque": { "pt": "…", "en": "…" },     // duas frases, preciso; a piada não mora aqui
+  "fontes": ["https://…"],
+  "aprovado_por": ["julio", "taina"],    // publica só com as duas aprovações
+  "verificado_em": "2026-12-12",
+  "status": "rascunho"                   // rascunho | revisar | publicado
+  // gerados no build, não editar: cor dominante, placeholder borrado, tamanhos da imagem
+}
+```
+
+### Pessoa (ou estúdio)
+```jsonc
+{
+  "slug": "pentagram",
+  "codigo": "P-012",
+  "tipo": "estudio",                     // pessoa | estudio | coletivo
+  "nome": "Pentagram",
+  "pais": "GB",
+  "disciplinas": ["branding", "design-grafico"],
+  "porque": { "pt": "…", "en": "…" },
+  "link": "https://…",
+  "redes": { "instagram": "…", "behance": "…" },
+  "print": "pentagram.png",              // print do portfólio ou de uma obra; foto de pessoa só com licença
+  "aprovado_por": ["julio", "taina"]
+  // projetos e estéticas recorrentes: gerados a partir de "autoria" nos projetos
+}
+```
+
+### Lugar
+```jsonc
+{
+  "slug": "grid-systems",
+  "codigo": "L-003",
+  "tipo": "livro-design",   // curso | livro-design | livro-arte | site-design | site-arte | rede
+  "titulo": "Grid Systems in Graphic Design",
+  "autoria": "Josef Müller-Brockmann",
+  "ano": 1981,
+  "disciplinas": ["design-grafico", "design-editorial"],
+  "idiomas": ["en"],
+  "em_portugues": null,     // verificar
+  "preco": "pago",          // gratuito | pago | freemium
+  "nivel": null,            // só cursos: iniciante | intermediario | avancado
+  "formato": "livro",       // online | presencial | livro | ebook | plataforma
+  "link": "https://…",
+  "print": "grid-systems.jpg", // capa do livro ou print do site
+  "porque": { "pt": "…", "en": "…" },
+  "aprovado_por": ["julio", "taina"]
+}
+```
+
+### Verbete do glossário
+```jsonc
+{
+  "slug": "rubber-hose",
+  "tipo": "estetica",       // estetica | disciplina | termo
+  "grupo": "vanguardas-e-modernismo",
+  "nome": { "pt": "Rubber hose", "en": "Rubber hose" },
+  "epoca": { "pt": "anos 1920–1930", "en": "1920s–1930s" },
+  "definicao": { "pt": "…", "en": "…" },   // uma frase
+  "sinais": { "pt": ["…", "…", "…"], "en": ["…", "…", "…"] },
+  "piada": { "pt": "…", "en": "…" },       // escrita em cada idioma, não traduzida
+  "veja_tambem": ["cartoon-classico", "vintage-retro"],
+  "fontes": ["https://…"]
+}
+```
+
+No protótipo (só PT), o verbete fica em `src/data/verbetes.json` e o esquema em `src/lib/dados.js`: `slug`, `epoca`, `definicao` (uma frase), `sinais` (três, visuais), `nota` (fatos checados: nomes centrais, obra-marco, data), `piada`, `veja_tambem` (três estéticas), `fontes` (páginas abertas e lidas) e `verificado_em`. A página mostra as fontes pelo nome do site, sem autor, e o mês da checagem.
+
+**Regras de escrita:**
+- Todo nome, data e obra da época e da nota está numa das fontes; o que não deu para confirmar fica de fora.
+- A piada ri da vida de quem cria (cliente, prazo, briefing, revisão), nunca das obras, dos artistas ou das culturas. Em tradições culturais e populares (cordel, arte islâmica, vernacular, brega), o respeito vem antes da graça.
+- Nenhuma fórmula de piada se repete entre verbetes.
+
+---
+
+## 6. Curadoria: só o irretocável
+
+**Pergunta-teste:** *um designer exigente mudaria alguma coisa aqui?* Se sim, não entra.
+
+**Obrigatório: execução irretocável.**
+
+Vetos automáticos:
+- erro de kerning, de ortografia ou de alinhamento;
+- sistema inconsistente entre as peças;
+- mockup genérico no lugar da peça real;
+- imagem de baixa qualidade;
+- autoria que não dá para confirmar.
+
+**Além disso, pelo menos um destes critérios** (declarado na ficha):
+1. **Reconhecimento:** prêmio de peso na área, verificável e com link
+2. **Influência:** mudou a prática; é citado, ensinado ou imitado
+3. **Momento:** define o que está sendo feito agora
+
+**Dupla curadoria:** cada item entra só com o sim de Julio e de Tainá (`aprovado_por`). O build não publica item com uma aprovação só.
+
+**Sem cota:** uma disciplina com 4 obras perfeitas vale mais que uma com 8 boas.
+
+**Equilíbrio:** em cada disciplina, misturar clássicos e atuais, países (não só Estados Unidos e Europa) e autorias diversas. Obras brasileiras entram sempre que houver uma à altura; o critério continua sendo qualidade, não cota.
+
+**Prêmios de referência**, para checar e linkar: D&AD, Cannes Lions, ADC, TDC (tipografia), Red Dot e iF (produto e embalagem), Pentawards (embalagem), Awwwards e FWA (web), Webby, Annecy (animação), VES Awards (efeitos), BAFTA Games e IGF (jogos), World Press Photo e Sony World Photography Awards (fotografia), Bienal ADG e Prêmio Design do Museu da Casa Brasileira (Brasil). Linkar para a Biblioteca de Premiações quando o prêmio estiver lá.
+
+**Regras da casa:**
+- toda afirmação do "por quê" (prêmio, ano, autoria) é checada na fonte e registrada em `fontes` + `verificado_em`;
+- autoria é de quem fez (pessoa ou estúdio); cliente fica separado;
+- nenhuma menção a IA;
+- em português, sempre "a BiblioVerse";
+- os nomes de Julio e de Tainá aparecem na curadoria (Sobre, rodapé e JSON-LD). É decisão deste projeto (2026-12-12); a regra de não pôr nome vale para as bibliotecas do hub, não para este catálogo.
+
+**Volume no lançamento (meta, não cota):**
+- Projetos: até 8 por disciplina, cerca de 180
+- Pessoas e estúdios: até 4 por disciplina, cerca de 90
+- Lugares: cerca de 10 por tipo, cerca de 60
+- Glossário: as estéticas que tiverem pelo menos uma obra, mais as 29 disciplinas
+
+---
+
+## 7. Prints
+
+### 7.1 Direitos
+
+Um print continua sendo reprodução de uma obra protegida, mesmo pequeno. O que sustenta o uso é a citação para estudo e crítica, com crédito e fonte:
+- no Brasil, art. 46, III, da Lei 9.610/98;
+- na Austrália, *fair dealing for criticism or review*;
+- nos Estados Unidos, onde o GitHub hospeda, *fair use*.
+
+Por isso o "por quê" é obrigatório: é ele que transforma o print em citação comentada, e não numa galeria. Sites como Fonts In Use, Siteinspire e Godly funcionam nesse modelo. *Isto não é parecer jurídico.*
+
+**Regras:**
+- crédito visível em todo print;
+- link para a fonte original;
+- tamanho máximo de 1600 px no lado maior;
+- sem botão de download nem zoom em alta;
+- página "Você é o autor?" para pedir remoção ou correção, atendida rápido;
+- imagens de press kit quando houver;
+- pessoas representadas pela obra, não por foto (direito de imagem), salvo foto oficial licenciada.
+
+### 7.2 Formato e fluxo
+
+- O original fica guardado em alta. O build gera AVIF + WebP em 3 larguras (480, 960, 1600).
+- **Proporção:** a prancheta da home usa a proporção original. As grades usam recorte 4:3 com ponto focal (`foco`), para a listagem ficar calma.
+- **Cor dominante + placeholder borrado** saem no build. O card aparece na cor da obra antes de a imagem carregar, e a mesma cor alimenta a seleção (§10).
+- **Captura automática** para obras na web: `tools/capturar.mjs <slug> <url>` (Playwright, 1600×1000, espera as fontes e esconde banners de cookies quando possível). O resto (Behance, livros, embalagens) é print manual, salvo com o nome do slug.
+- **Verificador de links mensal:** marca os itens com link quebrado.
+
+---
+
+## 8. Mapa do site
+
+| Página | EN (raiz) | PT |
+|---|---|---|
+| Home | `/` | `/pt/` |
+| Projetos | `/projects/` | `/pt/projetos/` |
+| Ficha de projeto | `/projects/<slug>/` | `/pt/projetos/<slug>/` |
+| Pessoas | `/people/` | `/pt/pessoas/` |
+| Ficha de pessoa | `/people/<slug>/` | `/pt/pessoas/<slug>/` |
+| Lugares | `/places/` | `/pt/lugares/` |
+| Glossário | `/places/glossary/` | `/pt/lugares/glossario/` |
+| Verbete | `/places/glossary/<slug>/` | `/pt/lugares/glossario/<slug>/` |
+| Disciplina (29) | `/disciplines/<slug>/` | `/pt/disciplinas/<slug>/` |
+| Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
+
+- Os outros Lugares (cursos, livros, sites, redes) não têm página própria no lançamento: o card abre o link direto, com o "por quê" no próprio card.
+- O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
+- Total: cerca de 450 páginas por idioma.
+- **A home é sinalização** (lição do How To Make Friends): prancheta, três portas, as famílias, a seleção do mês. Sem blocos longos de texto.
+
+---
+
+## 9. Funcionalidades
+
+**No lançamento**
+- Prancheta infinita na home (§10)
+- Listagens com filtros por família, disciplina, estética, selo, década e país. Os filtros ficam no endereço, então qualquer recorte vira link.
+- Ficha de projeto em formato de etiqueta de museu, com obras relacionadas (mesma autoria, mesma estética)
+- Página de pessoa com os projetos dela
+- Pessoas filtráveis pelas mesmas áreas do catálogo: as 8 famílias, as 29 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
+  - Enquanto as fichas de pessoas não chegam, a lista sai da autoria das obras (sem as "equipe interna"). Cada nome herda as disciplinas e as estéticas das obras que assina e ganha um código `P-001` em ordem alfabética.
+  - Passar o mouse num nome mostra o print de uma obra dele, como no modo lista do catálogo.
+- Página Sobre (`/sobre/`): o projeto, o nome, a régua da curadoria, quem faz (Julio Cesar Prava e Tainá Rodrigues, nas caixas de seleção da marca), os prints e o contato. Ligada no rodapé e no crédito do rodapé. Tem JSON-LD `AboutPage` com os dois como autores. O canal de contato ainda não existe: a página diz que ele "entra antes do lançamento".
+- Glossário com busca e filtro por grupo
+- Busca ⌘K sobre projetos, pessoas, lugares e verbetes (índice gerado no build, sem servidor)
+  - Todas as estéticas entram na busca, procuradas pelo nome em português e em inglês. Toda estética leva ao seu verbete; sem termo, a busca sugere as que já têm obras.
+  - Quem chega ao glossário por um #estética (pela busca ou pela ficha) encontra o item no meio da tela, dentro da caixa de seleção azul.
+- Antes/depois em Redesign
+- **Me surpreenda:** abre uma obra aleatória
+- **Modo cliente** (segredo, §11)
+- PT + EN
+
+**Depois**
+- Coleções editoriais ("Identidades que mudaram o jogo", "Embalagens brasileiras")
+- Linha do tempo: a prancheta ordenada por ano
+- Formulário de sugestão
+- Série nas redes: uma obra irretocável por dia, com o print, o "por quê" e a piada da estética
+
+---
+
+## 10. Identidade visual
+
+### Conceito: a mesa de trabalho
+
+O site se comporta como a ferramenta que todo designer abre de manhã:
+- a home é uma **prancheta infinita**: arrasta, dá zoom e tem minimapa;
+- cada obra é um **frame**;
+- passar o mouse **seleciona**: contorno, quatro alças e uma etiqueta com código, disciplina e ano;
+- a busca é uma **paleta de comandos** (⌘K);
+- os filtros funcionam como **camadas**;
+- o humor entra como **comentários do cliente**: alfinetes amarelos espalhados pela prancheta ("dá pra deixar mais moderno?", "aumenta o logo?"), que se ligam e desligam.
+
+A caixa de seleção é a assinatura da marca: aparece no logotipo, no hover, no foco de teclado e no favicon. Quem já usou Figma, Illustrator ou Photoshop reconhece na hora, e ela não copia nenhum deles.
+
+### A interface é neutra; a cor vem das obras
+
+Fundo e texto em neutros. Dois acentos, cada um com uma função só:
+- **azul de seleção**, para ação e foco;
+- **amarelo post-it**, só para humor (comentários do cliente, piadas, segredos).
+
+Quando uma obra é selecionada, o fundo da página tinge de leve com a cor dominante dela: a sala muda de luz conforme a obra que você olha.
+
+A "sala escura" é o padrão (decidido no protótipo, seguindo as referências): as obras brilham sobre fundo escuro, e os prints ficam em cinza até serem selecionados.
+
+| Papel | Cor (no protótipo) | Uso |
+|---|---|---|
+| Breu | `#121212` | fundo |
+| Prancheta | `#1A1A19` | fundo da prancheta, com grade de pontos `#333331` |
+| Superfície | `#1F1F1E` | botões, paleta ⌘K |
+| Linha | `#2C2C2A` | divisórias |
+| Grafite | `#8E8B84` | metadados |
+| Papel | `#F0EEE8` | texto |
+| Seleção | `#4C6FFF` | contorno, alças, links, foco |
+| Post-it | `#FFD84D` | comentários e piadas |
+
+**Referências enviadas:** Kern Studio (template-kern-studio.bolt.host): fundo escuro, tipografia expandida enorme em caixa alta, lista tipográfica de trabalhos com print seguindo o cursor, manifesto que acende com a rolagem. v0 "interactive portfolio gallery": cards que se expandem na horizontal, os outros em cinza, o ativo em cor. As duas viraram a lista de disciplinas, a visualização em lista e as "portas" da home.
+
+### Tipografia
+
+Decidido: **Zalando Sans Expanded em caixa alta** para títulos e nomes de obras (pedido do Julio), **Zalando Sans** para texto e **Geist Mono** para códigos, anos e etiquetas. As três vêm do Google Fonts.
+
+### Logotipo (ponto de partida)
+
+O nome "Good Eye For" selecionado: a caixa de seleção com as quatro alças envolve o nome. Na entrada do site, a caixa é traçada em volta dele com a pen tool: a caneta marca um canto por vez, e em cada um clica e arrasta. As alças de bézier aparecem, o lado curva, e a alça recolhe com mola até o lado ficar reto. No último canto aparece o "o" de fechar caminho, os pontos viram as quatro alças da caixa e entra a etiqueta azul `logo_gef_final.eps`. O relógio do traçado (script em `pages/index.astro`) é a animação CSS do retângulo final. Com movimento reduzido, a caixa já aparece pronta. Depois do "FOR", um cursor de texto azul pisca, à espera da categoria.
+
+Com uma categoria aberta, o logo do topo completa a frase: "Good Eye For **Illustration**", com o complemento digitado em azul de seleção. A partir de 1280 px ele fica na mesma linha. Abaixo disso, desce para uma segunda linha menor, para caber ao lado do menu. O código está em `src/islands/logo.js`, no Base.astro (prop `para`) e no catálogo.
+
+O favicon é a caixa com quatro alças em volta de um olho geométrico: uma lente de dois arcos, a mesma do ícone de Pessoas, com a pupila vazada.
+
+### Ícones das seções
+
+Um ícone para cada seção, na linha das marcas modernistas (referência: logobook.com). A regra da família: duas formas primitivas se sobrepõem e, onde se cruzam, a cor inverte (`fill-rule: evenodd`). Dessa inversão sai a segunda leitura de cada marca. Grade de 24, margem de 1, sólidos e na cor do texto. A geometria fica em `src/data/icones.js`, que alimenta o site (`Icone.astro`) e o `npm run icones`. O comando gera `marca/icones/*.svg` (preto, para Figma) e a folha `marca/icones.png`.
+
+| Seção | Forma | O que inverte | Hover |
+|---|---|---|---|
+| Projetos | quadrado, círculo, quarto de círculo e triângulo numa grade 2 × 2: a vitrine | as peças, quando se cruzam no meio do giro | as peças giram para a próxima casa, no sentido horário |
+| Pessoas | duas figuras (círculo + meio círculo) lado a lado | a lente entre as cabeças e entre os ombros | elas se aproximam |
+| Lugares | alfinete (círculo + quadrado a 45°) com furo, cravado numa sombra elíptica | a ponta, onde entra na sombra | o alfinete sobe e a sombra encolhe |
+| Glossário | livro aberto (dois quadrados inclinados) com uma página no meio da virada | o trecho onde a página cobre a outra | a página termina de virar |
+| Sobre | o olho do favicon: lente de dois arcos com a pupila | a pupila, vazada na lente | o olho aperta a vista, e a pupila encolhe |
+
+O hover é um desenho só, com outros parâmetros. Cada ícone é uma função em `icones.js`, e o repouso e o hover saem dela com parâmetros diferentes. Por isso os dois caminhos têm os mesmos comandos, e o CSS anima a propriedade `d`. A forma se transforma sem perder a inversão no meio do movimento. Onde o navegador não anima `d`, o ícone fica parado.
+
+Onde aparecem:
+- no menu, em azul na seção atual;
+- na barra de quatro colunas do celular;
+- ao lado dos títulos das seções, na altura das maiúsculas;
+- nas portas da home. Quando uma porta abre, as outras encolhem e mostram só o ícone.
+
+Histórico:
+- **Primeira versão:** primitivas soltas. A vitrine 2 × 2, a figura, o alfinete e o livro.
+- **Projetos, ida e volta:** na segunda versão, Projetos virou a caixa de seleção da marca com uma obra redonda. Voltou à vitrine 2 × 2, que ficou melhor. É o único ícone em que a inversão aparece só em movimento.
+- **Problema do Glossário:** começou como um triângulo em forma de A, mas ao lado da palavra se lia "A Glossário"; virou o livro.
+
+### Componentes
+
+- **Card:** print em cima e, embaixo, a etiqueta mono (código · disciplina · ano), o nome da obra e a autoria.
+- **Ficha (etiqueta de museu):** título, autoria, cliente, ano, país, disciplina, estéticas (cada uma linka para o verbete), selos, "por quê", fontes e "Ver projeto ↗" (sai do site).
+- **Ícones Lucide** em traço fino (1,5), sempre com rótulo nas ações principais.
+- **Topo:** o logo fica à esquerda. O menu das seções e a busca ficam à direita. No celular, o menu é a barra de quatro colunas embaixo do logo.
+- **Poucas linhas:**
+  - Nada de divisórias entre seções, linhas de lista, cabeçalho ou rodapé: o espaço separa.
+  - Botões, filtros, cartões e janelas são superfícies um tom acima do fundo (`superficie` ou `prancheta`), sem contorno.
+  - Linhas que ficam:
+    - a caixa de seleção azul (é a marca);
+    - o contorno de foco do teclado;
+    - a linha sob o campo de busca;
+    - a barra do antes/depois;
+    - os quadradinhos da legenda do glossário.
+
+---
+
+## 11. Voz: a forma é séria, a voz não
+
+O rigor está na seleção; a graça está no jeito de falar. A diagramação impecável é o que faz a piada funcionar: um museu sério com um redator de etiquetas engraçado. Como Voz de marca é uma disciplina do catálogo (03), a voz do próprio site tem que estar à altura das obras dessa disciplina.
+
+**Regras do humor**
+- Rir da vida de quem cria: cliente, prazo, arquivo final, kerning, "aumenta o logo". Nunca rir das obras nem de quem as fez.
+- O "por quê" de cada obra é preciso. A piada mora na interface, no glossário e nos estados vazios.
+- No máximo uma piada por tela, e nunca em cima do conteúdo.
+- PT e EN são escritos separadamente. Piada não se traduz; se reescreve.
+
+**Amostras de microcopy (PT)**
+
+| Onde | Texto |
+|---|---|
+| Carregando | Ajustando o kerning… · Exportando final_FINAL_v3… · Convertendo para CMYK… |
+| Busca sem resultado | Nada por aqui. Manda a referência que a gente avalia. |
+| 404 | Esta página foi salva como final_v7_agora_vai.psd e ninguém sabe onde. |
+| Rodapé | Feito com grid, café e zero "deixa o logo maior". |
+
+**Modo cliente (segredo):** um atalho escondido faz o logo crescer 300%, troca tudo para Comic Sans e espalha comentários na tela ("coloca um degradê?", "pode ser mais clean?"). Um botão "Voltar a ser designer" desfaz tudo. É o tipo de coisa que designers compartilham.
+
+---
+
+## 12. Animações
+
+| Momento | O que acontece | Como |
+|---|---|---|
+| Entrada (1× por sessão) | A caixa de seleção é traçada com a pen tool em volta do logo (pontos, alças de bézier, lados que endireitam com mola); as letras sobem por trás de uma máscara; a prancheta aparece em cascata | Motion: stagger + pathLength |
+| Prancheta | Arrastar com inércia; roda ou pinça = zoom; paralaxe leve; prints entram a partir da cor dominante | Motion: drag + valores de movimento; só desenha o que está na tela |
+| Seleção (hover em qualquer card) | Contorno e alças se desenham; a etiqueta desliza; o fundo assume a cor da obra | Motion + variável CSS com transição |
+| Cursor contextual | Vira "Abrir ↗" e "Arrastar" | Só em mouse; some no toque |
+| Comentários do cliente | Alfinetes amarelos estalam na tela com mola; ao passar o mouse, abre o balão | Motion: spring + AnimatePresence |
+| Filtros | Os cards se reorganizam sem pular; o contador anima | Motion: layout + AnimatePresence (popLayout) |
+| Card → ficha | O print voa do card para o lugar dele na ficha | View Transitions entre páginas (Astro); sem animação onde o navegador não suporta |
+| Rolagem | Títulos revelados por máscara; números de catálogo contam | CSS scroll-driven onde houver; Motion useInView como reserva |
+| Lista de disciplinas | Lista tipográfica grande; um print da disciplina segue o cursor com mola e troca com crossfade | Motion: spring |
+| Antes/depois | Divisor arrastável com mola; funciona no teclado | Motion: drag |
+| Livros (Lugares) | Capa em 3D com lombada; gira no hover | CSS 3D |
+| ⌘K | A paleta abre com mola; resultados em cascata | Motion |
+| Modo cliente | O logo infla com mola exagerada; a fonte troca; os comentários caem do topo | Motion |
+
+**Regras**
+- Só transform e opacity; nada de animar largura, altura ou sombra pesada.
+- Com `prefers-reduced-motion`, tudo vira fade curto ou nada, e a prancheta vira grade.
+- A prancheta tem uma versão em lista, navegável por teclado.
+- Duração: 150–250 ms na interface, molas suaves nos movimentos grandes. Nenhuma animação atrasa a leitura.
+- Meta: Lighthouse ≥ 90 em performance no celular, com JavaScript só nas ilhas interativas.
+
+**No protótipo (fase 1):** a prancheta tem arrasto com inércia, roda horizontal e setas, mas ainda sem zoom nem minimapa. Todas as ilhas respeitam `prefers-reduced-motion` via `MotionConfig reducedMotion="user"`; o voo do Salvar é pulado.
+
+---
+
+## 13. Stack técnica
+
+**Decidido: Astro com ilhas React.** O protótipo roda em Astro 7.5, React 19, Tailwind 4.3, motion 15 e lucide-react; `npm run dev` na porta 8864 (entrada "gef" no launch.json da pasta biblioverse).
+
+São cerca de 900 páginas (450 por idioma) que precisam ser HTML de verdade, para o Google e para o llms.txt. O Astro gera tudo estático (GitHub Pages, como os outros projetos) e só carrega React onde há interação. Um app inteiro em React (Vite SPA) deixaria as fichas invisíveis para a busca sem um trabalho extra de pré-renderização.
+
+| Peça | Uso |
+|---|---|
+| Astro | páginas estáticas, rotas PT/EN, imagens otimizadas (sharp), View Transitions entre páginas |
+| React 19 (ilhas) | prancheta, grade filtrável, ⌘K, antes/depois, modo cliente |
+| Tailwind CSS v4 | tokens da identidade no `@theme` (cores, fontes, espaços) |
+| Motion (o antigo Framer Motion, pacote `motion`) | animações de layout, layoutId, AnimatePresence, molas, drag; com LazyMotion para pesar menos |
+| Lucide | `lucide-react` nas ilhas e a versão para Astro nas partes estáticas |
+| Coleções de conteúdo + Zod | esquema das fichas; o build falha se faltar print, link, crédito, estética, "por quê" ou aprovação |
+| MiniSearch | busca ⌘K sobre um índice JSON gerado no build (no protótipo, um filtro simples basta) |
+| Playwright | captura automática de prints (`playwright-core` com o Edge instalado, sem baixar navegador) |
+| Lenis (opcional) | rolagem suave; testar no protótipo e descartar se atrapalhar |
+
+A regra da casa continua valendo: editar dados e componentes, nunca o HTML gerado.
+
+Como está no protótipo:
+
+```
+gef/
+  STRUCTURE.md
+  src/
+    data/               projetos.json, verbetes.json, taxonomia.js, piadas.js, cores.json (gerado)
+    lib/dados.js        valida com zod (astro/zod) e enriquece as fichas; o build falha com dado inválido
+    lib/imagens.js      versões webp dos prints para as ilhas
+    prints/             <slug>.jpg (+ <slug>-antes.jpg para redesign)
+    pages/              só PT por enquanto
+    components/         Cartao.astro, Portas.astro
+    islands/            React + Motion (Prancheta, Catalogo, Busca, AntesDepois, ModoCliente…)
+    styles/global.css   Tailwind + tokens
+  tools/
+    capturar.mjs        print automático (npm run capturar -- <slug> <url>)
+    contato.mjs         folha de contato dos prints, para revisar de uma vez
+```
+
+Como deve ficar na fase 2:
+
+```
+gef/
+  STRUCTURE.md
+  src/
+    content/            fichas: projetos/, pessoas/, lugares/, glossario/ (um JSON por item)
+    prints/             originais, um por slug (+ <slug>-antes para redesign)
+    content.config.ts   esquemas
+    i18n/               textos de interface, pt e en (piadas escritas em cada idioma)
+    pages/              EN na raiz, PT em /pt/
+    components/         partes estáticas (.astro)
+    islands/            React + Motion
+    styles/global.css   Tailwind + tokens
+  tools/
+    capturar.mjs        print automático
+    links.mjs           verificador de links
+    semear.py           candidatos vindos das bibliotecas de Design, Arte e Fotografia
+  public/
+```
+
+---
+
+## 14. Publicação e BiblioVerse
+
+- llms.txt + JSON-LD: CollectionPage/ItemList; CreativeWork com creator; Person; Book; Course; DefinedTerm no glossário; Julio Cesar Prava e Tainá Rodrigues como autores do catálogo, com `sameAs` para o Behance de cada um
+- Cloudflare Web Analytics (a conta 3 tem vaga)
+- Card no hub (talvez num grupo novo, "Criatividade") + entrada no superbar (confirmar)
+- Repositório no GitHub (a criar) e domínio goodeyefor.org, com o DNS apontando para o GitHub Pages
+
+---
+
+## 15. Fases
+
+| Fase | O que sai |
+|---|---|
+| 0. Decisões | as pendências do §16 |
+| 1. Protótipo visual ✅ | home com prancheta, uma listagem, uma ficha e um verbete, com ~20 obras reais. Valida identidade, voz e animações antes do trabalho pesado de curadoria. Feito em 2026-12-12: 22 obras, 3 verbetes, 32 páginas. |
+| 2. Base | esquemas, scripts, semeadura, curadoria família por família, prints, verbetes |
+| 3. Site completo | todas as páginas, PT + EN, busca, modo cliente, SEO |
+| 4. Lançamento | repositório, domínio, analytics, hub, superbar, série nas redes |
+
+---
+
+## 16. Decisões pendentes
+
+1. ~~Nome~~ decidido: **Good Eye For** (§1). Falta verificar homônimos.
+2. ~~Idiomas~~ decidido (2026-12-12): **inglês na raiz, com opção em português** em /pt/. O protótipo ainda está só em PT. Os nomes em inglês de disciplinas, famílias e estéticas já existem (`en` em taxonomia.js). Falta o resto: textos da interface, fichas, verbetes e piadas, que se reescrevem em vez de traduzir (§11). Ordem combinada: primeiro refinar o modelo do site, depois implementar os idiomas.
+3. **Pessoas inclui estúdios?** Recomendado sim, com o campo `tipo`: estúdios como Pentagram, Collins e Koto assinam boa parte das identidades de referência
+4. **Escopo** de Design digital, Interatividade e Design futuro
+5. **Redesign** como coleção transversal com antes/depois (recomendado)
+6. ~~Modo escuro~~ decidido: escuro é o padrão. Falta decidir se haverá versão clara.
+7. **Projetos autorais** (sem cliente): entram com selo, se irretocáveis? (recomendado sim)
+8. **Domínio e superbar**
+9. **Lista de estéticas:** cortar, juntar ou acrescentar antes de escrever os verbetes
+10. **Escopo** de Sintografia, Vibe coding e Storytelling (uma linha cada)
+11. **Fichas do protótipo:** os 22 textos e créditos são rascunho; cada fato precisa de fonte antes de publicar
+
+---
+
+## 17. Registro de decisões
+
+- **2026-12-12:** projeto criado. Três eixos: Projetos, Pessoas, Lugares. Disciplinas compartilhadas por Projetos e Pessoas. Lugares com cursos, livros de design, livros de arte, sites de design, sites de arte e redes sociais para criativos. O site mostra só um print e o link, nunca a obra. Stack pedida: React, Tailwind CSS, Lucide e Framer Motion.
+- **2026-12-12:** descrição: "o catálogo visual perfeito"; só entram projetos irretocáveis.
+- **2026-12-12:** os projetos levam etiquetas de estética (rústico, sketch, op art, rubber hose, flat, skeuomorfismo…, todas as estéticas da arte e do design). As estéticas formam um glossário rápido e direto, dentro de Lugares.
+- **2026-12-12:** o site é divertido e engraçado; esse é o diferencial.
+- **2026-12-12:** crédito: catálogo feito por Julio Cesar Prava e Tainá Rodrigues, designers gráficos de longa data.
+- **2026-12-12:** Voz de marca (tom de voz) entra como disciplina; Duolingo é o exemplo-padrão.
+- **2026-12-12:** Sintografia e Vibe coding entram como disciplinas (24 e 25), na família nova Criação com IA. Storytelling entra como 26, em Conteúdo & Social.
+- **2026-12-12:** referências visuais: Kern Studio e a galeria de cards expansíveis do v0. Fonte: Zalando Sans Expanded em caixa alta.
+- **2026-12-12:** protótipo da fase 1 pronto: Astro 7 + ilhas React, sala escura como padrão, prints em cinza até a seleção, 22 obras, 3 verbetes.
+- **2026-12-12:** ícones geométricos para Projetos, Pessoas, Lugares e Glossário (grade 2 × 2 de primitivas, figura, alfinete, livro aberto), com hover próprio em cada um.
+- **2026-12-12:** ícones redesenhados na linha do Logobook. A regra da família é a sobreposição que inverte a cor (evenodd), e o hover transforma a própria forma (CSS `d`). Os ícones:
+  - Projetos: caixa de seleção com obra. No mesmo dia voltou à vitrine 2 × 2, com a inversão no meio do giro.
+  - Pessoas: duas figuras.
+  - Lugares: alfinete cravado.
+  - Glossário: página virando.
+- **2026-12-12:** o projeto passa a se chamar **Good Eye** (era Repertório, provisório). "Meu repertório" continua como nome da coleção salva. O favicon troca o R por um olho geométrico, e o hero cresce para que "GOOD EYE" ocupe a linha inteira.
+- **2026-12-12:** "Good Eye for …": o logo completa a frase com a categoria aberta, na disciplina ou família filtrada no catálogo e na ficha de cada obra. Disciplinas e famílias ganham o campo `en` só para isso.
+- **2026-12-12:** o site será em inglês na raiz, com opção em português (/pt/).
+- **2026-12-12:** as 149 estéticas ganham nome em inglês, e disciplinas e famílias ganham o nome completo em inglês (`en`). Onde a forma curta do logo é outra, ela vai no campo `para`. Os verbetes e o filtro de estética também completam o "Good Eye for …".
+- **2026-12-12:** o nome fecha em **Good Eye For**. O "For" passa a fazer parte da marca: no logo, no hero e nos títulos das abas. Sem categoria aberta, um cursor azul pisca depois do "For", e com categoria aberta, ela completa a frase.
+- **2026-12-12:** menu do topo alinhado à direita, junto da busca. O site perde as linhas: saem as divisórias, e os contornos de botões, filtros e cartões viram superfícies preenchidas.
+- **2026-12-12:** a busca passa a achar as 149 estéticas, não só as 24 com verbete ou obra (o Vaporwave não aparecia), e aceita o nome em inglês. No glossário, a estética procurada chega marcada.
+- **2026-12-12:** Pessoas ganha os filtros do catálogo (família, disciplina e estética), com os mesmos componentes de Projetos. Nova página Sobre, com o projeto e os autores, e um quinto ícone para ela: o olho do favicon, que aperta a vista no hover.
+- **2026-12-12:** a etiqueta azul da caixa de seleção do hero passa de "01.000  catálogo  2026" para o nome de arquivo "logo_good_eye_for_final.eps" e, no mesmo dia, para "logo_gef_final.eps".
+- **2026-12-12:** a caixa do hero passa a ser traçada com a pen tool, com pontos, alças de bézier e lados que endireitam com mola, no lugar do contorno que se desenhava sozinho. O manifesto da home troca "É o que sobrou depois de dizer não para quase tudo" por "É a pasta de referências que todo designer queria ter".
+- **2026-12-12:** novo verbete no glossário: Corporate Memphis, checado na Wikipedia (artigo de qualidade, com Wired, Fast Company, Eye on Design e Creative Bloq). Os verbetes passam a aceitar `fontes` e `verificado_em` no esquema.
+- **2026-12-12:** Corporate Memphis sai de Interfaces e vai para Ilustração e traço, ao lado da Ilustração flat: é um estilo de ilustração.
+- **2026-12-12:** Whimsigoth entra em Internet e nostalgia digital. Em Fotografia, "P&B de alto contraste" vira "Alto contraste" (sem "HDR": HDR é outro visual, que achata o contraste), e entram Boudoir e Portrait. São 152 estéticas.
+- **2026-12-12:** as 152 estéticas ganham verbete completo, checado em fontes (Wikipedia, Tate, Apple Newsroom, Agência Brasil, Revista Pesquisa Fapesp, design press). Cada verbete mostra as fontes e o mês da checagem. O glossário deixa de ter "verbete a caminho": o quadradinho azul agora marca as estéticas com obras no catálogo.
+- **2026-12-12:** os nomes de Julio Cesar Prava e Tainá Rodrigues levam ao Behance de cada um (rodapé e Sobre), e o JSON-LD do Sobre ganha `sameAs`. Os dados ficam em `src/data/autores.js`.
+- **2026-12-12:** sai o Meu repertório: a página, o contador do topo, o botão Salvar e o link do rodapé.
+- **2026-12-12:** três disciplinas novas na família Objeto & Ofício: Design têxtil (27), Design de superfície (28) e Design de moda (29). O logo completa "Good Eye For Textiles", "… Surface design" e "… Fashion". O escopo do Artesanato passa a dizer "tecelagem e bordado à mão", para não brigar com o Design têxtil.
+- **2026-12-12:** domínio decidido: goodeyefor.org, pelo GitHub Pages. A pasta vira `gef`. O `<head>` ganha endereço canônico e tags Open Graph (ainda sem imagem de compartilhamento).

@@ -1,0 +1,68 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Cartao from '../../../components/Cartao.astro';
+import { verbetes, gruposEsteticas, esteticas, obrasComEstetica, hrefEstetica } from '../../../lib/dados.js';
+
+export function getStaticPaths() {
+  return verbetes.map((v) => ({ params: { slug: v.slug }, props: { verbete: v } }));
+}
+
+const { verbete } = Astro.props;
+const grupo = gruposEsteticas.find((g) => g.slug === verbete.grupo);
+const obras = obrasComEstetica(verbete.slug);
+const vejaTambem = verbete.veja_tambem.map((s) => esteticas.find((e) => e.slug === s));
+// Fonte aparece pelo nome do site, sem autor.
+const fontes = (verbete.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
+const conferido = verbete.verificado_em && new Date(`${verbete.verificado_em}T12:00:00`).toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' });
+---
+<Base titulo={verbete.nome} atual="glossario" descricao={verbete.definicao} para={verbete.para ?? verbete.en}>
+  <article class="margem pt-[clamp(40px,8vh,96px)]">
+    <p class="mono text-grafite">
+      <a href="/lugares/glossario/" class="hover:text-papel">Glossário</a> / {grupo.nome}
+    </p>
+    <h1 class="titulo mt-5 text-[clamp(52px,10vw,190px)] leading-[0.86]">{verbete.nome}</h1>
+    <p class="mono mt-5 text-grafite">{verbete.epoca}</p>
+
+    <div class="mt-14 grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-7">
+        <p class="max-w-[30ch] text-[clamp(24px,2.6vw,38px)] font-semibold leading-[1.18] tracking-[-0.01em]">{verbete.definicao}</p>
+        {verbete.nota && <p class="mt-6 max-w-[50ch] text-[17px] text-grafite">{verbete.nota}</p>}
+      </div>
+      <div class="lg:col-span-4 lg:col-start-9">
+        <h2 class="text-[14px] text-grafite">Como reconhecer</h2>
+        <ul class="mt-4 space-y-3">
+          {verbete.sinais.map((s) => (
+            <li class="flex gap-3 text-[17px] leading-snug">
+              <span class="mt-[7px] size-[9px] shrink-0 border-[1.5px] border-selecao bg-breu" aria-hidden="true"></span>{s}
+            </li>
+          ))}
+        </ul>
+        <p class="balao mt-10 inline-block -rotate-2 text-[17px]">{verbete.piada}</p>
+      </div>
+    </div>
+
+    <section class="mt-24" aria-labelledby="obras-titulo">
+      <h2 id="obras-titulo" class="titulo text-[clamp(28px,3.6vw,52px)]">No catálogo</h2>
+      {obras.length > 0 ? (
+        <div class="mt-10 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+          {obras.map((o) => <Cartao obra={o} />)}
+        </div>
+      ) : (
+        <p class="mt-6 text-[17px] text-grafite">Ainda nenhuma obra irretocável nesta estética. Aceitamos indicações (e argumentos).</p>
+      )}
+    </section>
+
+    <section class="mt-28" aria-labelledby="veja-titulo">
+      <h2 id="veja-titulo" class="text-[14px] text-grafite">Veja também</h2>
+      <ul class="mt-4 flex flex-wrap gap-2">
+        {vejaTambem.map((e) => <li><a href={hrefEstetica(e.slug)} class="chip inline-flex items-center">{e.nome}</a></li>)}
+      </ul>
+    </section>
+
+    {fontes.length > 0 && (
+      <p class="mono mt-16 text-grafite">
+        Fontes: {fontes.map((f, i) => (<>{i > 0 && ', '}<a href={f.url} target="_blank" rel="noopener" class="underline decoration-linha underline-offset-4 hover:text-papel">{f.site}</a></>))}{conferido && `. Conferido em ${conferido}.`}
+      </p>
+    )}
+  </article>
+</Base>

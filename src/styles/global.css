@@ -1,0 +1,226 @@
+@import "tailwindcss";
+@source "../";
+
+/* Good Eye For: a mesa de trabalho.
+   A interface é neutra; a cor vem das obras.
+   Azul = seleção e ação. Amarelo = humor. */
+@theme {
+  --color-breu: #121212;
+  --color-prancheta: #1a1a19;
+  --color-superficie: #1f1f1e;
+  --color-linha: #2c2c2a;
+  --color-ponto: #333331;
+  --color-grafite: #8e8b84;
+  --color-papel: #f0eee8;
+  --color-selecao: #4c6fff;
+  --color-postit: #ffd84d;
+  --color-postit-tinta: #1d1a0e;
+
+  --font-display: "Zalando Sans Expanded", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Zalando Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --ease-mola: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-saida: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-breu);
+    color: var(--color-papel);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scrollbar-color: var(--color-linha) var(--color-breu);
+  }
+  body { min-height: 100dvh; }
+  ::selection { background: var(--color-selecao); color: white; }
+  a { color: inherit; text-decoration: none; }
+  :focus-visible { outline: 1.5px solid var(--color-selecao); outline-offset: 3px; }
+}
+
+@layer components {
+  /* Títulos: Zalando Sans Expanded em caixa alta. */
+  .titulo {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    line-height: 0.9;
+  }
+  .mono {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.01em;
+  }
+  .margem { padding-inline: clamp(16px, 3.2vw, 44px); }
+
+  /* A caixa de seleção: contorno + quatro alças. Assinatura da marca. */
+  .selecao {
+    position: absolute;
+    inset: -7px;
+    border: 1.5px solid var(--color-selecao);
+    pointer-events: none;
+  }
+  .selecao > i {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    background: var(--color-breu);
+    border: 1.5px solid var(--color-selecao);
+  }
+  .selecao > i:nth-child(1) { left: -5px; top: -5px; }
+  .selecao > i:nth-child(2) { right: -5px; top: -5px; }
+  .selecao > i:nth-child(3) { left: -5px; bottom: -5px; }
+  .selecao > i:nth-child(4) { right: -5px; bottom: -5px; }
+  .etiqueta-selecao {
+    position: absolute;
+    left: -7px;
+    bottom: calc(100% + 12px);
+    background: var(--color-selecao);
+    color: white;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1;
+    padding: 5px 7px;
+    white-space: nowrap;
+  }
+
+  /* Print em cinza até ser selecionado. */
+  .print {
+    filter: grayscale(1) contrast(1.04) brightness(0.82);
+    transition: filter 0.6s var(--ease-saida), transform 0.8s var(--ease-saida);
+  }
+  .ativo .print, .card:hover .print, .card:focus-visible .print, .colorido .print { filter: none; }
+  .card .selecao { opacity: 0; transition: opacity 0.18s; }
+  .card:hover .selecao, .card:focus-visible .selecao { opacity: 1; }
+  .card:focus-visible { outline: none; }
+
+  /* Comentário do cliente: o amarelo só aparece no humor. */
+  .alfinete {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 999px 999px 999px 4px;
+    background: var(--color-postit);
+    color: var(--color-postit-tinta);
+    font: 700 11px/1 var(--font-mono);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.35);
+  }
+  .balao {
+    background: var(--color-postit);
+    color: var(--color-postit-tinta);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.3;
+    padding: 9px 12px 10px;
+    border-radius: 12px 12px 12px 3px;
+    box-shadow: 0 10px 28px rgb(0 0 0 / 0.4);
+  }
+
+  /* Fundo de prancheta: grade de pontos das ferramentas de design. */
+  .pontos {
+    background-image: radial-gradient(circle at center, var(--color-ponto) 1px, transparent 1.4px);
+    background-size: 24px 24px;
+  }
+
+  .botao {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 44px;
+    padding-inline: 18px;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 999px;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s var(--ease-mola);
+  }
+  .botao:active { transform: scale(0.97); }
+  .botao-primario { background: var(--color-selecao); color: white; }
+  .botao-primario:hover { background: #6483ff; }
+  /* Sem contornos: controles são superfícies um tom acima do fundo. */
+  .botao-secundario { background: var(--color-superficie); color: var(--color-papel); }
+  .botao-secundario:hover { background: var(--color-linha); }
+
+  .chip {
+    height: 34px;
+    padding-inline: 14px;
+    border-radius: 999px;
+    background: var(--color-superficie);
+    font-size: 14px;
+    color: var(--color-grafite);
+    white-space: nowrap;
+    transition: color 0.2s, background-color 0.2s;
+  }
+  .chip:hover { color: var(--color-papel); background: var(--color-linha); }
+  .chip[aria-pressed="true"] { background: var(--color-papel); color: var(--color-breu); }
+}
+
+/* Glossário: a estética procurada ganha a caixa de seleção da marca. */
+.glossario-item.alvo { outline: 1.5px solid var(--color-selecao); outline-offset: 5px; border-radius: 2px; }
+.glossario-item.alvo > * { color: var(--color-papel); }
+
+/* Entrada da marca: a caixa de seleção é traçada com a pen tool em volta do nome
+   (script em pages/index.astro) e o retângulo final aparece quando o caminho fecha. */
+@keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
+@keyframes surgir { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+@keyframes subir { from { transform: translateY(105%); } to { transform: translateY(0); } }
+@keyframes estalar { 0% { opacity: 0; transform: translateY(8px) scale(0.6); } 100% { opacity: 1; transform: none; } }
+
+.hero-letras > span { display: inline-block; animation: subir 0.9s var(--ease-saida) both; }
+.hero-caixa rect { animation: aparecer 1ms 1.97s both; } /* 1,97 s = FIM do traçado */
+.hero-comentario { animation: estalar 0.5s 1.9s var(--ease-mola) both; }
+
+/* Modo cliente: tudo o que um designer teme. */
+.modo-cliente body, .modo-cliente .titulo, .modo-cliente .mono {
+  font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive !important;
+  letter-spacing: 0 !important;
+}
+.modo-cliente [data-logo] {
+  transform: scale(2.6) rotate(-2deg);
+  transform-origin: left center;
+  color: #ff2bd6;
+  text-shadow: 3px 3px 0 #00e1ff;
+}
+[data-logo] { display: inline-block; transition: transform 0.9s var(--ease-mola), color 0.4s; }
+/* "Good Eye For …": com uma categoria aberta, o logo completa a frase, digitado em azul.
+   Sem categoria, um cursor pisca depois do "For". Abaixo de 1280 px o complemento desce
+   para uma segunda linha menor, para caber ao lado do menu. */
+.logo[data-logo] { display: inline-flex; flex-direction: column; line-height: 1; }
+.logo-para { margin-top: 3px; font-size: 10px; color: var(--color-selecao); white-space: nowrap; }
+.logo-para[hidden] { display: none; }
+.logo-para.digitando { animation: digitar 0.55s steps(var(--letras, 12), end) both; }
+@keyframes digitar { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+/* Cursor de texto: fino, na altura das maiúsculas, em azul de seleção. */
+.cursor { display: inline-block; width: 0.09em; height: 0.73em; margin-left: 0.14em; background: var(--color-selecao); animation: piscar 1.06s steps(1, end) infinite; }
+.cursor[hidden] { display: none; }
+@keyframes piscar { 50% { opacity: 0; } }
+@media (min-width: 1280px) {
+  .logo[data-logo] { flex-direction: row; align-items: baseline; gap: 0.36em; }
+  .logo-para { margin-top: 0; font-size: inherit; }
+}
+/* WordArt: uma letra de cada cor, como o cliente sempre quis */
+.modo-cliente .hero-letras > span { color: #ff2bd6; text-shadow: 0.04em 0.04em 0 #00e1ff; }
+.modo-cliente .hero-letras > span:nth-child(3n+2) { color: #ffe600; text-shadow: 0.04em 0.04em 0 #ff2bd6; }
+.modo-cliente .hero-letras > span:nth-child(3n) { color: #00e1ff; text-shadow: 0.04em 0.04em 0 #ffe600; }
+.so-cliente { display: none; }
+.modo-cliente .so-cliente { display: inline; }
+.modo-cliente .sem-cliente { display: none; }
+
+/* Ícones das seções (src/data/icones.js). No hover, a forma muda para --icone-d-hover;
+   repouso e hover têm os mesmos comandos, então o navegador interpola o desenho. */
+.icone { flex-shrink: 0; overflow: visible; }
+.icone path { transition: d 0.6s var(--ease-mola); }
+.com-icone:hover .icone path,
+.com-icone:focus-visible .icone path,
+.icone.em-hover path { d: var(--icone-d-hover); }
+/* arte de 22/24 = altura das maiúsculas da Zalando Sans Expanded (0,727 em) */
+.titulo-icone { width: 0.79em; height: 0.79em; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition-duration: 0.01ms !important; }
+  /* o cursor fica parado e aceso: piscar em 0,01 ms viraria um tremor */
+  .cursor { animation: none !important; }
+}

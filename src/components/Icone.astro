@@ -1,0 +1,23 @@
+---
+// Ícone de seção (Projetos, Pessoas, Lugares, Glossário, Sobre). Tamanho padrão: 1em.
+// O hover anima quando um ancestral tem a classe .com-icone (ver global.css).
+import { icones, estiloIcone } from '../data/icones.js';
+
+const { nome, class: classe = '', titulo } = Astro.props;
+const icone = icones[nome];
+if (!icone) throw new Error(`Ícone desconhecido: ${nome}`);
+---
+<svg
+  viewBox="0 0 24 24"
+  width="1em"
+  height="1em"
+  fill="currentColor"
+  fill-rule="evenodd"
+  class:list={['icone', `icone-${nome}`, classe]}
+  role={titulo ? 'img' : undefined}
+  aria-label={titulo}
+  aria-hidden={titulo ? undefined : 'true'}
+  focusable="false"
+>
+  <path d={icone.d} style={estiloIcone(icone)} />
+</svg>

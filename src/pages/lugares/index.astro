@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import { esteticas } from '../../lib/dados.js';
+
+const grupos = [
+  { nome: 'Aprender', tipos: ['Cursos', 'Livros de design', 'Livros de arte'] },
+  { nome: 'Descobrir', tipos: ['Sites de design', 'Sites de arte'] },
+  { nome: 'Conectar', tipos: ['Redes sociais para criativos'] },
+];
+---
+<Base titulo="Lugares" atual="lugares" descricao="Onde aprender, descobrir e mostrar o que você faz.">
+  <section class="margem pt-[clamp(40px,8vh,96px)]">
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <h1 class="titulo flex items-center gap-[0.16em] text-[clamp(40px,9vw,168px)]"><Icone nome="lugares" class="titulo-icone" />Lugares</h1>
+      <p class="max-w-[36ch] pb-2 text-[17px] text-grafite">Onde aprender, onde descobrir e onde mostrar o que você faz. Só os que passaram pela mesma régua das obras.</p>
+    </div>
+
+    <a href="/lugares/glossario/" class="card com-icone group relative mt-14 block rounded-[14px] bg-prancheta p-8 transition-colors hover:bg-superficie md:p-12">
+      <p class="mono text-grafite">Entender</p>
+      <p class="titulo mt-4 flex items-center gap-[0.16em] text-[clamp(36px,6vw,96px)]"><Icone nome="glossario" class="titulo-icone" />Glossário</p>
+      <p class="mt-4 max-w-[46ch] text-[17px] text-papel/85">{esteticas.length} estéticas da arte e do design, cada uma com o seu verbete: uma frase, três sinais e uma piada.</p>
+    </a>
+
+    <div class="mt-6 grid gap-6 md:grid-cols-3">
+      {grupos.map((g) => (
+        <div class="rounded-[14px] bg-prancheta p-8">
+          <p class="mono text-grafite">{g.nome}</p>
+          <ul class="mt-6 space-y-3">
+            {g.tipos.map((t) => <li class="titulo text-[20px] text-papel/50">{t}</li>)}
+          </ul>
+          <p class="mt-8 text-[15px] text-grafite">Em curadoria. Cada um precisa do sim dos dois.</p>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>
