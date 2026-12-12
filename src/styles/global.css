@@ -237,6 +237,8 @@
 
 .hero-letras > span { display: inline-block; animation: subir 0.9s var(--ease-saida) both; }
 .hero-caixa rect { animation: aparecer 1ms 1.97s both; } /* 1,97 s = FIM do traçado */
+/* A marca no hero: na altura das maiúsculas, com um respiro antes do G. */
+.hero-marca .marca { width: 0.92em; height: 0.92em; margin-right: 0.16em; vertical-align: -0.1em; }
 .hero-comentario { animation: estalar 0.5s 1.9s var(--ease-mola) both; }
 
 /* Modo cliente: tudo o que um designer teme. */

@@ -10,6 +10,7 @@ import { paraIlha, paraIlhas, versao } from '../lib/imagens.js';
 import { piadas } from '../data/piadas.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import Marca from '../components/Marca.astro';
 
 const { lang } = Astro.props;
 const t = textos[lang];
@@ -40,11 +41,13 @@ const portas = [
 const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
 ---
 <Base lang={lang} alternativa={rota(outroIdioma(lang), 'inicio')}>
-  <section class="margem pb-14 pt-[clamp(48px,9vh,110px)]">
+  <section class="margem @container pb-14 pt-[clamp(48px,9vh,110px)]">
     <div class="relative">
-      <h1 class="titulo hero-letras overflow-hidden whitespace-nowrap pt-[0.14em] text-[clamp(28px,9.2vw,210px)] leading-[0.86]" aria-label="Good Eye For">
+      <!-- A marca do site (o olho na caixa de seleção) vem antes do nome; no hero não há cursor piscando.
+           A fonte sai da largura disponível: marca + nome medem cerca de 10,5 em e cabem numa linha. -->
+      <h1 class="titulo hero-letras com-icone overflow-hidden whitespace-nowrap pt-[0.14em] text-[min(210px,100cqi/10.6)] leading-[0.86]" aria-label="Good Eye For">
+        <span class="hero-marca" aria-hidden="true" style="animation-delay:40ms"><Marca /></span>
         {letras.map((l, i) => <span aria-hidden="true" style={`animation-delay:${80 + i * 45}ms`}>{l}</span>)}
-        <i class="cursor" aria-hidden="true"></i>
       </h1>
       <svg class="hero-caixa pointer-events-none absolute -inset-[12px] size-[calc(100%+24px)] overflow-visible" aria-hidden="true">
         <rect x="0" y="0" width="100%" height="100%" fill="none" stroke="#4c6fff" stroke-width="1.5" pathLength="1" vector-effect="non-scaling-stroke" />
