@@ -161,13 +161,24 @@ function montar(lang) {
   const outra = outroIdioma(lang);
 
   const familiasL = familias.map((f) => ({ ...f, nome: en ? f.en : f.nome, url: en ? slugify(f.en) : f.slug }));
-  const disciplinasL = disciplinas.map((d) => ({ ...d, nome: en ? d.en : d.nome, outroNome: en ? d.nome : d.en, url: en ? slugify(d.en) : d.slug, definicao: definicoes[lang][d.slug] }));
+  const urlDisciplina = (l, d) => (l === 'en' ? slugify(d.en) : d.slug);
+  const disciplinasL = disciplinas.map((d) => ({
+    ...d,
+    nome: en ? d.en : d.nome,
+    outroNome: en ? d.nome : d.en,
+    url: urlDisciplina(lang, d),
+    definicao: definicoes[lang][d.slug],
+    // Página própria no glossário, ao lado dos verbetes das estéticas.
+    href: rota(lang, 'glossario', urlDisciplina(lang, d)),
+    alternativa: rota(outra, 'glossario', urlDisciplina(outra, d)),
+  }));
   const esteticasL = esteticas.map((e) => ({ ...e, nome: en ? e.en : e.nome, outroNome: en ? e.nome : e.en, url: urlEstetica(lang, e.slug) }));
   const gruposL = gruposEsteticas.map((g) => ({ ...g, nome: en ? g.en : g.nome }));
   const selos = Object.entries(selosNomes).map(([slug, nomes]) => ({ slug, nome: nomes[lang], url: en ? slugify(nomes.en) : slug }));
   semRepetir(familiasL, 'famílias');
   semRepetir(disciplinasL, 'disciplinas');
   semRepetir(esteticasL, 'estéticas');
+  semRepetir([...disciplinasL, ...esteticasL], 'glossário (disciplinas e estéticas dividem a mesma pasta)');
 
   const disciplinaPorSlug = Object.fromEntries(disciplinasL.map((d) => [d.slug, d]));
   const familiaPorSlug = Object.fromEntries(familiasL.map((f) => [f.slug, f]));
@@ -193,6 +204,7 @@ function montar(lang) {
       selosNomes: p.selos.map((s) => seloPorSlug[s].nome),
       // Só pessoas entram em Pessoas (ver src/data/autoria.json). Nomes de gente são iguais nos dois idiomas.
       autoriaPessoas: base.autoria.flatMap(pessoasDoCredito),
+      autoriaTexto: p.autoria.join(', '),
       print: prints[p.slug] ?? null,
       printAntes: prints[`${p.slug}-antes`] ?? null,
       corCarregando: coresExtraidas[p.slug] ?? p.cor,
@@ -224,7 +236,6 @@ function montar(lang) {
     esteticas: esteticasL,
     gruposEsteticas: gruposL,
     selos,
-    verbeteDe: (slug) => verbetePorSlug[slug] ?? null,
     obrasComEstetica,
     obrasDaDisciplina,
     hrefEstetica: (slug) => verbetePorSlug[slug]?.href ?? `${rota(lang, 'glossario')}#${esteticaL[slug].url}`,

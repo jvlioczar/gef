@@ -7,6 +7,13 @@ export async function versao(img, largura) {
   return r.src;
 }
 
+// Imagem de compartilhamento de uma obra: o print recortado em 1200 × 630, a partir do topo.
+export async function versaoOg(img) {
+  if (!img) return null;
+  const r = await getImage({ src: img, width: 1200, height: 630, fit: 'cover', position: 'top', format: 'jpg', quality: 82 });
+  return r.src;
+}
+
 // O que uma ilha precisa saber de cada obra (sem objetos pesados).
 export async function paraIlha(obra, largura = 720) {
   return {
@@ -14,16 +21,14 @@ export async function paraIlha(obra, largura = 720) {
     slug: obra.slug,
     codigo: obra.codigo,
     titulo: obra.titulo,
-    autoria: obra.autoria.join(', '),
+    autoria: obra.autoriaTexto,
     ano: obra.ano,
-    pais: obra.pais,
     cor: obra.cor,
     corCarregando: obra.corCarregando,
     foco: obra.foco,
     href: obra.href,
     disciplina: obra.disciplina.nome,
     disciplinas: obra.disciplinas,
-    familia: obra.familia.slug,
     esteticas: obra.esteticas,
     selos: obra.selos,
     src: await versao(obra.print, largura),

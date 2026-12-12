@@ -1,0 +1,77 @@
+---
+// Página de uma disciplina no glossário: a definição, as obras do catálogo, as outras
+// disciplinas da mesma área e as estéticas que aparecem nessas obras.
+import Base from '../layouts/Base.astro';
+import { caber } from '../lib/titulos.js';
+import GradeObras from '../components/GradeObras.astro';
+import { dadosDe } from '../lib/dados.js';
+import { rota } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang, disciplina } = Astro.props;
+const tt = textos[lang];
+const t = tt.paginas.disciplina;
+const { familias, disciplinas, esteticas, obrasDaDisciplina, hrefDisciplina, hrefEstetica } = dadosDe(lang);
+
+const area = familias.find((f) => f.slug === disciplina.familia);
+const obras = obrasDaDisciplina(disciplina.slug);
+const outras = disciplinas.filter((d) => d.familia === disciplina.familia && d.slug !== disciplina.slug);
+
+// Estéticas das obras desta disciplina, da mais frequente para a menos, depois em ordem alfabética.
+const contagem = new Map();
+for (const o of obras) for (const s of o.esteticas) contagem.set(s, (contagem.get(s) ?? 0) + 1);
+const esteticasAqui = [...contagem]
+  .map(([slug, n]) => ({ ...esteticas.find((e) => e.slug === slug), n }))
+  .sort((a, b) => b.n - a.n || a.nome.localeCompare(b.nome, lang));
+---
+<Base lang={lang} titulo={disciplina.nome} atual="glossario" descricao={disciplina.definicao} para={disciplina.para ?? disciplina.en} alternativa={disciplina.alternativa}>
+  <article class="margem @container pt-[clamp(40px,8vh,96px)]">
+    <p class="mono text-grafite">
+      <a href={rota(lang, 'glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / {area.nome}
+    </p>
+    <h1 class="titulo mt-5 leading-[0.86]" style={caber(disciplina.nome, 'clamp(52px,10vw,190px)')}>{disciplina.nome}</h1>
+    <p class="mono mt-5 text-grafite">{tt.obras(obras.length)}</p>
+
+    <div class="mt-14 grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-7">
+        <p class="max-w-[30ch] text-[clamp(24px,2.6vw,38px)] font-semibold leading-[1.18] tracking-[-0.01em]">{disciplina.definicao}</p>
+      </div>
+      {outras.length > 0 && (
+        <div class="lg:col-span-4 lg:col-start-9">
+          <h2 class="text-[14px] text-grafite">{t.outras}</h2>
+          <ul class="mt-4 space-y-3">
+            {outras.map((d) => (
+              <li class="flex gap-3 text-[17px] leading-snug">
+                <span class="mt-[7px] size-[9px] shrink-0 border-[1.5px] border-selecao bg-breu" aria-hidden="true"></span>
+                <a href={d.href} class="hover:text-selecao">{d.nome}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+
+    <section class="mt-24" aria-labelledby="obras-titulo">
+      <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+        <h2 id="obras-titulo" class="titulo text-[clamp(28px,3.6vw,52px)]">{t.noCatalogo}</h2>
+        {obras.length > 0 && <a href={hrefDisciplina(disciplina.slug)} class="text-[15px] text-grafite sublinhado hover:text-papel">{t.verCatalogo}</a>}
+      </div>
+      {obras.length > 0 ? (
+        <GradeObras lang={lang} obras={obras} />
+      ) : (
+        <p class="mt-6 text-[17px] text-grafite">{t.semObras}</p>
+      )}
+    </section>
+
+    {esteticasAqui.length > 0 && (
+      <section class="mt-28" aria-labelledby="esteticas-titulo">
+        <h2 id="esteticas-titulo" class="text-[14px] text-grafite">{t.esteticas}</h2>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {esteticasAqui.map((e) => (
+            <li><a href={hrefEstetica(e.slug)} class="chip inline-flex items-center gap-2">{e.nome}<span class="mono text-grafite">{e.n}<span class="sr-only"> {tt.obra(e.n)}</span></span></a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </article>
+</Base>

@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import Icone from '../components/Icone.astro';
+import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 
@@ -9,11 +9,8 @@ const { lang } = Astro.props;
 const t = textos[lang].paginas.lugares;
 ---
 <Base lang={lang} titulo={t.titulo} atual="lugares" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'lugares')}>
-  <section class="margem pt-[clamp(40px,8vh,96px)]">
-    <div class="flex flex-wrap items-end justify-between gap-6">
-      <h1 class="titulo flex items-center gap-[0.16em] text-[clamp(40px,9vw,168px)]"><Icone nome="lugares" class="titulo-icone" />{t.titulo}</h1>
-      <p class="max-w-[36ch] pb-2 text-[17px] text-grafite">{t.intro}</p>
-    </div>
+  <section class="margem @container pt-[clamp(40px,8vh,96px)]">
+    <CabecalhoSecao titulo={t.titulo} icone="lugares" intro={t.intro} />
 
     <div class="mt-14 grid gap-6 md:grid-cols-3">
       {t.grupos.map((g) => (

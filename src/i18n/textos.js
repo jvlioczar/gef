@@ -75,6 +75,7 @@ export const textos = {
     pessoas: {
       contagem: (n) => `${n} ${n === 1 ? 'pessoa' : 'pessoas'}`,
       link: (rotulo, nome) => `${rotulo} de ${nome}`,
+      destaques: 'Projetos em destaque',
       vazioTitulo: 'Ninguém aqui. Ainda.',
       vazioTexto: 'Essa área ainda não tem quem assine uma obra irretocável no catálogo. Currículo bonito não conta.',
     },
@@ -144,7 +145,7 @@ export const textos = {
       glossario: {
         titulo: 'Glossário',
         descricao: 'As áreas, as disciplinas e as estéticas da arte e do design, uma frase para cada.',
-        intro: (n, nd) => `${n} estéticas da arte e do design e as ${nd} disciplinas do catálogo. Cada estética tem verbete próprio: uma frase, três sinais e uma piada.`,
+        intro: (n, nd) => `${n} estéticas da arte e do design e as ${nd} disciplinas do catálogo, cada uma com página própria. Os verbetes das estéticas trazem uma frase, três sinais e uma piada.`,
         areas: 'Áreas e disciplinas',
         esteticas: 'Estéticas',
         comObras: 'tem obras no catálogo',
@@ -157,6 +158,13 @@ export const textos = {
         vejaTambem: 'Veja também',
         fontes: 'Fontes: ',
         conferido: (mes) => `. Conferido em ${mes}.`,
+      },
+      disciplina: {
+        noCatalogo: 'No catálogo',
+        semObras: 'Ainda nenhuma obra irretocável nesta disciplina. Aceitamos indicações (e argumentos).',
+        verCatalogo: 'Ver no catálogo, com filtros',
+        outras: 'Outras disciplinas da área',
+        esteticas: 'Estéticas que aparecem aqui',
       },
       naoEncontrada: {
         titulo: 'Página não encontrada',
@@ -239,6 +247,7 @@ export const textos = {
     pessoas: {
       contagem: (n) => `${n} ${n === 1 ? 'person' : 'people'}`,
       link: (rotulo, nome) => `${nome} on ${rotulo}`,
+      destaques: 'Featured projects',
       vazioTitulo: 'Nobody here. Yet.',
       vazioTexto: 'No one in this area has signed a flawless work in the catalog yet. A pretty résumé doesn’t count.',
     },
@@ -308,7 +317,7 @@ export const textos = {
       glossario: {
         titulo: 'Glossary',
         descricao: 'The areas, disciplines and aesthetics of art and design, one sentence each.',
-        intro: (n, nd) => `${n} aesthetics from art and design, plus the catalog’s ${nd} disciplines. Each aesthetic has its own entry: one sentence, three signs and a joke.`,
+        intro: (n, nd) => `${n} aesthetics from art and design, plus the catalog’s ${nd} disciplines, each with its own page. Aesthetic entries come with one sentence, three signs and a joke.`,
         areas: 'Areas & disciplines',
         esteticas: 'Aesthetics',
         comObras: 'has work in the catalog',
@@ -321,6 +330,13 @@ export const textos = {
         vejaTambem: 'See also',
         fontes: 'Sources: ',
         conferido: (mes) => `. Checked ${mes}.`,
+      },
+      disciplina: {
+        noCatalogo: 'In the catalog',
+        semObras: 'No flawless work in this discipline yet. Suggestions welcome (arguments too).',
+        verCatalogo: 'See it in the catalog, with filters',
+        outras: 'Other disciplines in this area',
+        esteticas: 'Aesthetics found here',
       },
       naoEncontrada: {
         titulo: 'Page not found',

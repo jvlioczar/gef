@@ -1,0 +1,11 @@
+---
+// Abertura das páginas de seção: o título com o ícone da seção e, ao lado, a frase de apresentação.
+import Icone from './Icone.astro';
+import { caber } from '../lib/titulos.js';
+
+const { titulo, icone, intro, class: classe = '', larguraIntro = 'max-w-[36ch]' } = Astro.props;
+---
+<div class:list={['flex flex-wrap items-end justify-between gap-6', classe]}>
+  <h1 class="titulo flex items-center gap-[0.16em]" style={caber(titulo, 'clamp(40px,9vw,168px)', { icone: true })}><Icone nome={icone} class="titulo-icone" />{titulo}</h1>
+  <p class:list={['pb-2 text-[17px] text-grafite', larguraIntro]}>{intro}</p>
+</div>

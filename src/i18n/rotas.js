@@ -1,6 +1,4 @@
 // Endereços do site nos dois idiomas: inglês na raiz, português em /pt/ (STRUCTURE.md §9).
-export const idiomas = ['en', 'pt'];
-export const idiomaPadrao = 'en';
 
 const caminhos = {
   inicio: { en: '/', pt: '/pt/' },

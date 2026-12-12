@@ -178,7 +178,7 @@ Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e o
 
 ### 4.4 Glossário (em Lugares → Entender)
 
-O glossário reúne **as estéticas, as 29 disciplinas** e, depois do lançamento, termos técnicos (kerning, grid, retícula…). É rápido e direto: cada verbete cabe numa tela de celular sem rolar.
+O glossário reúne **as estéticas, as 30 disciplinas** e, depois do lançamento, termos técnicos (kerning, grid, retícula…). É rápido e direto: cada verbete cabe numa tela de celular sem rolar.
 
 **Formato do verbete:**
 1. Nome + época, numa linha
@@ -207,6 +207,8 @@ O glossário reúne **as estéticas, as 29 disciplinas** e, depois do lançament
 > *Se a tela parece mexer, não é o seu monitor.*
 
 Um verbete sem obra no catálogo mostra: *"Ainda nenhuma obra irretocável nesta estética. Aceitamos indicações (e argumentos)."*
+
+**Página de disciplina** (na mesma pasta dos verbetes): nome, área, número de obras, a definição de uma frase, as outras disciplinas da área, as obras do catálogo (com link para a lista filtrada) e as estéticas que aparecem nessas obras, da mais frequente para a menos. Não há sinais nem piada: só entra o que os dados já sustentam. O build recusa um endereço de disciplina igual ao de uma estética.
 
 ### 4.5 Selos (marcas transversais)
 
@@ -404,7 +406,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Lugares | `/places/` | `/pt/lugares/` |
 | Glossário | `/places/glossary/` | `/pt/lugares/glossario/` |
 | Verbete | `/places/glossary/<slug-en>/` | `/pt/lugares/glossario/<slug>/` |
-| Disciplina (29) | `/disciplines/<slug>/` | `/pt/disciplinas/<slug>/` |
+| Disciplina (30) | `/places/glossary/<slug-en>/` | `/pt/lugares/glossario/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
 
 - Os outros Lugares (cursos, livros, sites, redes) não têm página própria no lançamento: o card abre o link direto, com o "por quê" no próprio card.
@@ -738,3 +740,10 @@ gef/
 - **2026-12-12:** Pessoas sem número: o código P-000 saiu da página (fica só como identificador interno da linha). As obras continuam com o código delas.
 - **2026-12-12:** a prancheta da home ganhou fundo cinza mais claro que a página (`--color-mesa` #2e2e2c, pontos `--color-mesa-ponto` #474744), para as obras se destacarem; os cards de Lugares e Sobre continuam em `--color-prancheta`.
 - **2026-12-12:** cursores do mouse na família dos ícones (`cursores` em `src/data/icones.js`, variáveis `--cursor-*` no `<head>` pelo Base.astro, regras no global.css, só com `pointer: fine`): a pena da ferramenta de bézier (padrão, ponto ativo na ponta), olho do Sobre em links e botões (aperta a vista no clique), setas cruzadas na prancheta (recolhem ao arrastar), seta dupla com a régua no antes e depois, e o cursor azul do logo nos campos de texto. Papel com contorno de breu, 28 px, para aparecer sobre o escuro e sobre prints claros.
+- **2026-12-12:** cada disciplina ganha página no glossário, ao lado dos verbetes (`src/views/Disciplina.astro`; endereço em §8). Glossário, busca e ficha da obra levam a essa página; a home e o caminho Projetos / disciplina continuam levando à lista filtrada.
+- **2026-12-12:** títulos grandes cabem em qualquer tela: o tamanho de sempre vale até a palavra mais longa encostar na largura do container (`caber()` em `src/lib/titulos.js`, com as larguras da fonte em `src/data/medidas-titulo.json`, geradas por `tools/medir-titulos.mjs`). Nada de quebrar palavra no meio. Também no celular: o complemento do logo corta com reticências, os rótulos do menu de baixo diminuem em telas de 320 px e, no glossário, nomes longos quebram com hífen.
+- **2026-12-12:** abaixo de 1024 px as portas da home ficam empilhadas e o glossário põe o nome do grupo acima da lista; os três critérios do Sobre só ficam lado a lado a partir de 1280 px.
+- **2026-12-12:** no celular a prancheta da home fica em escala menor (0,56 abaixo de 640 px, 0,8 até 1024 px), para caberem várias obras na tela.
+- **2026-12-12:** imagens de compartilhamento (Open Graph, 1200 × 630): `public/og/en.jpg` e `public/og/pt.jpg`, geradas por `tools/og.mjs` no desenho da prancheta (prints em cinza, um selecionado em cor com a caixa azul, a marca e o lema). A ficha de cada obra usa o próprio print recortado do topo. Rodar a ferramenta de novo se a marca ou o lema mudarem.
+- **2026-12-12:** em Pessoas, a coluna de obras deixa de mostrar o código de cada obra e ganha o rótulo "Projetos em destaque" (EN: "Featured projects").
+- **2026-12-12:** limpeza do código: saíram exportações, props, classes e atributos sem uso; o cabeçalho das páginas de seção virou `CabecalhoSecao.astro`, a grade de obras virou `GradeObras.astro`, o link sublinhado do texto corrido virou a classe `.sublinhado`, e a autoria em texto (`autoriaTexto`) sai pronta de `dados.js`. O `sharp` passou a constar no package.json, porque as ferramentas o usam.

@@ -4,16 +4,16 @@
 import Icone from './Icone.astro';
 const { portas } = Astro.props;
 ---
-<div class="portas flex flex-col gap-3 md:h-[560px] md:flex-row">
+<div class="portas flex flex-col gap-3 lg:h-[560px] lg:flex-row">
   {portas.map((p) => (
-    <a href={p.href} class="porta card com-icone group relative block min-h-[200px] overflow-hidden rounded-[14px] bg-superficie md:min-h-0">
+    <a href={p.href} class="porta card com-icone relative block min-h-[200px] overflow-hidden rounded-[14px] bg-superficie lg:min-h-0">
       {p.src && <img src={p.src} alt="" loading="lazy" class="print absolute inset-0 size-full object-cover" style={`object-position:${p.foco}`} />}
       <span class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/10"></span>
       <span class="vidro absolute inset-x-3 bottom-3 rounded-[10px] p-5">
         {p.icone && <Icone nome={p.icone} class="block size-8 text-papel" />}
         <span class="dobra rotulo"><span>
           <span class="mono block pt-4 text-papel/70">{p.contagem}</span>
-          <span class="titulo mt-2 block whitespace-nowrap text-[28px] md:text-[clamp(16px,2vw,40px)]">{p.titulo}</span>
+          <span class="titulo mt-2 block whitespace-nowrap text-[28px] lg:text-[clamp(16px,2vw,40px)]">{p.titulo}</span>
         </span></span>
         <span class="dobra descricao"><span>
           <span class="block max-w-[34ch] pt-3 text-[15px] leading-snug text-papel/85">{p.descricao}</span>
@@ -30,7 +30,7 @@ const { portas } = Astro.props;
   }
   .dobra { display: grid; grid-template-rows: 1fr; }
   .dobra > span { overflow: hidden; min-height: 0; }
-  @media (min-width: 768px) {
+  @media (min-width: 1024px) {
     .portas:hover .porta { flex-grow: 0.8; }
     .portas .porta:hover, .portas .porta:focus-visible { flex-grow: 2.6; }
     .dobra { transition: grid-template-rows 0.55s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s; }

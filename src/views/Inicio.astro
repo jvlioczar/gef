@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { caber } from '../lib/titulos.js';
 import Portas from '../components/Portas.astro';
 import Prancheta from '../islands/Prancheta.jsx';
 import Manifesto from '../islands/Manifesto.jsx';
@@ -42,7 +43,7 @@ const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
   <section class="margem pb-14 pt-[clamp(48px,9vh,110px)]">
     <div class="relative">
       <h1 class="titulo hero-letras overflow-hidden whitespace-nowrap pt-[0.14em] text-[clamp(28px,9.2vw,210px)] leading-[0.86]" aria-label="Good Eye For">
-        {letras.map((l, i) => <span aria-hidden="true" style={`animation-delay:${80 + i * 45}ms`} data-logo-hero>{l}</span>)}
+        {letras.map((l, i) => <span aria-hidden="true" style={`animation-delay:${80 + i * 45}ms`}>{l}</span>)}
         <i class="cursor" aria-hidden="true"></i>
       </h1>
       <svg class="hero-caixa pointer-events-none absolute -inset-[12px] size-[calc(100%+24px)] overflow-visible" aria-hidden="true">
@@ -99,9 +100,9 @@ const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
     <Portas portas={portas} />
   </section>
 
-  <section class="margem mt-[clamp(96px,14vh,180px)]" aria-labelledby="disciplinas-titulo">
+  <section class="margem @container mt-[clamp(96px,14vh,180px)]" aria-labelledby="disciplinas-titulo">
     <div class="mb-10 flex flex-wrap items-end justify-between gap-6">
-      <h2 id="disciplinas-titulo" class="titulo text-[clamp(40px,6vw,96px)]">{t.inicio.disciplinas}</h2>
+      <h2 id="disciplinas-titulo" class="titulo" style={caber(t.inicio.disciplinas, 'clamp(40px,6vw,96px)')}>{t.inicio.disciplinas}</h2>
       <p class="max-w-[38ch] text-[17px] text-grafite">{t.inicio.disciplinasTexto}</p>
     </div>
     <ListaDisciplinas client:visible lang={lang} familias={familiasLista} />

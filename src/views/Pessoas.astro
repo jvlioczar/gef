@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import Icone from '../components/Icone.astro';
+import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import Pessoas from '../islands/Pessoas.jsx';
 import { dadosDe, linksDaPessoa } from '../lib/dados.js';
 import { siWikipedia, siBehance, siDribbble, siFlickr, si500px, siDeviantart, siArtstation, siInstagram, siVimeo, siGithub } from 'simple-icons';
@@ -30,7 +30,6 @@ const marcas = { wikipedia: siWikipedia, behance: siBehance, dribbble: siDribbbl
 const links = (nome) => linksDaPessoa(nome, lang).map((l) => ({ ...l, rotulo: marcas[l.servico]?.title ?? t.site, d: marcas[l.servico]?.path ?? null }));
 
 const ordemDisciplina = Object.fromEntries(disciplinas.map((d, i) => [d.slug, i]));
-const nomeDisciplina = Object.fromEntries(disciplinas.map((d) => [d.slug, d.nome]));
 
 const pessoas = await Promise.all(
   [...porNome.entries()]
@@ -43,9 +42,8 @@ const pessoas = await Promise.all(
         nome,
         links: links(nome),
         disciplinas: slugsDisciplina,
-        disciplinasNomes: slugsDisciplina.map((s) => nomeDisciplina[s]),
         esteticas: [...new Set(obras.flatMap((o) => o.esteticas))],
-        obras: obras.map((o) => ({ codigo: o.codigo, titulo: o.titulo, href: o.href, disciplinas: o.disciplinas })),
+        obras: obras.map((o) => ({ titulo: o.titulo, href: o.href, disciplinas: o.disciplinas })),
         previa: comPrint ? await paraIlha(comPrint, 640) : null,
       };
     })
@@ -57,11 +55,8 @@ const esteticasUsadas = esteticas
   .sort((a, b) => a.nome.localeCompare(b.nome, ordem));
 ---
 <Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'pessoas')}>
-  <section class="margem pt-[clamp(40px,8vh,96px)]">
-    <div class="mb-10 flex flex-wrap items-end justify-between gap-6">
-      <h1 class="titulo flex items-center gap-[0.16em] text-[clamp(40px,9vw,168px)]"><Icone nome="pessoas" class="titulo-icone" />{t.titulo}</h1>
-      <p class="max-w-[36ch] pb-2 text-[17px] text-grafite">{t.intro}</p>
-    </div>
+  <section class="margem @container pt-[clamp(40px,8vh,96px)]">
+    <CabecalhoSecao titulo={t.titulo} icone="pessoas" intro={t.intro} class="mb-10" />
     <Pessoas client:load lang={lang} pessoas={pessoas} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} />
   </section>
 </Base>

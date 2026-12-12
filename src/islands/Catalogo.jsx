@@ -18,7 +18,7 @@ function Card({ obra }) {
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.96 }}
       transition={mola}
-      className="group relative"
+      className="relative"
     >
       <a href={obra.href} className="card block">
         <div className="relative aspect-[4/3]">
@@ -107,7 +107,7 @@ function Catalogo({ lang, obras, familias, esteticas, selos }) {
       <p className="mono mt-6 text-grafite" role="status">
         {t.obras(visiveis.length)}
         {temFiltro && (
-          <button type="button" onClick={limpar} className="ml-4 text-papel underline decoration-linha underline-offset-4 hover:decoration-papel">
+          <button type="button" onClick={limpar} className="sublinhado ml-4 text-papel">
             {t.filtros.limpar}
           </button>
         )}

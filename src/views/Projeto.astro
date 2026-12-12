@@ -1,10 +1,11 @@
 ---
 import { ArrowUpRight } from 'lucide-react';
+import { caber } from '../lib/titulos.js';
 import Base from '../layouts/Base.astro';
-import Cartao from '../components/Cartao.astro';
+import GradeObras from '../components/GradeObras.astro';
 import AntesDepois from '../islands/AntesDepois.jsx';
 import { dadosDe } from '../lib/dados.js';
-import { paraIlha, versao } from '../lib/imagens.js';
+import { paraIlha, versao, versaoOg } from '../lib/imagens.js';
 import { tintaSobre } from '../islands/cor.js';
 import { rota } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
@@ -15,6 +16,7 @@ const t = tt.paginas.projeto;
 const { projetos, hrefEstetica, hrefDisciplina } = dadosDe(lang);
 
 const grande = await versao(obra.print, 1600);
+const imagemOg = await versaoOg(obra.print);
 const tinta = tintaSobre(obra.cor);
 const relacionadas = projetos
   .filter((p) => p.slug !== obra.slug)
@@ -27,9 +29,8 @@ const ilhaDepois = obra.redesign ? await paraIlha(obra, 1600) : null;
 const ilhaAntes = obra.redesign && obra.printAntes ? { ...ilhaDepois, src: await versao(obra.printAntes, 1600) } : null;
 const dominio = new URL(obra.link).hostname.replace(/^www\./, '');
 const dimensoes = obra.print ? `${obra.print.width} × ${obra.print.height}` : tt.print.pendente;
-const linkSublinhado = 'underline decoration-linha underline-offset-4 hover:decoration-papel';
 ---
-<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={obra.porque} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa}>
+<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={obra.porque} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa} imagem={imagemOg} imagemAlt={tt.print.alt(obra.titulo, obra.autoriaTexto)}>
   <article class="margem pt-8">
     <nav aria-label={t.caminho} class="mono flex gap-2 text-grafite">
       <a href={rota(lang, 'projetos')} class="hover:text-papel">{tt.nav.projetos}</a><span aria-hidden="true">/</span>
@@ -41,12 +42,12 @@ const linkSublinhado = 'underline decoration-linha underline-offset-4 hover:deco
         <div class="colorido relative mt-8">
           <div class="overflow-hidden rounded-[3px] bg-superficie" transition:name={`print-${obra.slug}`}>
             {grande ? (
-              <img id="print-principal" src={grande} alt={tt.print.alt(obra.titulo, obra.autoria.join(', '))} class="print block w-full" style={`background-color:${obra.corCarregando}`} width={obra.print.width} height={obra.print.height} />
+              <img src={grande} alt={tt.print.alt(obra.titulo, obra.autoriaTexto)} class="print block w-full" style={`background-color:${obra.corCarregando}`} width={obra.print.width} height={obra.print.height} />
             ) : (
-              <div id="print-principal" class="print flex aspect-[4/3] flex-col justify-between p-6" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={tt.print.pendenteRotulo(obra.titulo)}>
+              <div class="print @container flex aspect-[4/3] flex-col justify-between p-6" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={tt.print.pendenteRotulo(obra.titulo)}>
                 <span class="mono opacity-80">{obra.codigo}</span>
                 <span>
-                  <span class="titulo block text-[clamp(28px,3.4vw,52px)] leading-[0.95]">{obra.titulo}</span>
+                  <span class="titulo block leading-[0.95]" style={caber(obra.titulo, 'clamp(28px,3.4vw,52px)')}>{obra.titulo}</span>
                   <span class="mt-4 block max-w-[40ch] text-[15px] opacity-80">{t.pendente[0]}<span class="mono">{obra.slug}.jpg</span>{t.pendente[1]}</span>
                 </span>
               </div>
@@ -58,10 +59,10 @@ const linkSublinhado = 'underline decoration-linha underline-offset-4 hover:deco
         <p class="mono mt-4 text-grafite">{t.printDe(dominio)}</p>
       </div>
 
-      <div class="lg:col-span-5">
+      <div class="@container lg:col-span-5">
         <p class="mono text-grafite">{obra.codigo}</p>
-        <h1 class="titulo mt-3 text-[clamp(30px,3.4vw,60px)] leading-[0.92] [overflow-wrap:anywhere]">{obra.titulo}</h1>
-        <p class="mt-4 text-[19px] text-papel/85">{obra.autoria.join(', ')}</p>
+        <h1 class="titulo mt-3 leading-[0.92] [overflow-wrap:break-word]" style={caber(obra.titulo, 'clamp(30px,3.4vw,60px)')}>{obra.titulo}</h1>
+        <p class="mt-4 text-[19px] text-papel/85">{obra.autoriaTexto}</p>
 
         <h2 class="mt-10 text-[14px] text-grafite">{t.porque}</h2>
         <p class="mt-2 max-w-[44ch] text-[21px] leading-[1.4]">{obra.porque}</p>
@@ -71,10 +72,10 @@ const linkSublinhado = 'underline decoration-linha underline-offset-4 hover:deco
           <dt class="text-grafite">{t.ano}</dt><dd>{obra.ano}</dd>
           <dt class="text-grafite">{t.pais}</dt><dd>{obra.pais}</dd>
           <dt class="text-grafite">{t.disciplinas}</dt>
-          <dd class="flex flex-wrap gap-x-3">{obra.disciplinasObj.map((d) => <a href={hrefDisciplina(d.slug)} class={linkSublinhado}>{d.nome}</a>)}</dd>
+          <dd class="flex flex-wrap gap-x-3">{obra.disciplinasObj.map((d) => <a href={d.href} class="sublinhado">{d.nome}</a>)}</dd>
           <dt class="text-grafite">{t.esteticas}</dt>
           <dd class="flex flex-wrap gap-x-3">{obra.esteticasObj.map((e) => (
-            <a href={hrefEstetica(e.slug)} class={linkSublinhado}>{e.nome}</a>
+            <a href={hrefEstetica(e.slug)} class="sublinhado">{e.nome}</a>
           ))}</dd>
           {obra.selosNomes.length > 0 && (<><dt class="text-grafite">{t.selos}</dt><dd>{obra.selosNomes.join(', ')}</dd></>)}
         </dl>
@@ -99,9 +100,7 @@ const linkSublinhado = 'underline decoration-linha underline-offset-4 hover:deco
     {relacionadas.length > 0 && (
       <section class="mt-28" aria-labelledby="relacionadas-titulo">
         <h2 id="relacionadas-titulo" class="titulo text-[clamp(28px,3.6vw,52px)]">{t.prateleira}</h2>
-        <div class="mt-10 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-          {relacionadas.map((p) => <Cartao lang={lang} obra={p} />)}
-        </div>
+        <GradeObras lang={lang} obras={relacionadas} />
       </section>
     )}
   </article>

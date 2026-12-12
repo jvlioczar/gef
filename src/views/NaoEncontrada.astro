@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { caber } from '../lib/titulos.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 
@@ -9,9 +10,9 @@ const t = textos[lang].paginas.naoEncontrada;
 const outra = outroIdioma(lang);
 ---
 <Base lang={lang} titulo={t.titulo}>
-  <section class="margem pt-[clamp(60px,14vh,160px)]">
+  <section class="margem @container pt-[clamp(60px,14vh,160px)]">
     <p class="mono text-grafite">404</p>
-    <h1 class="titulo mt-4 max-w-[14ch] text-[clamp(40px,7vw,120px)]">{t.salvaComo}</h1>
+    <h1 class="titulo mt-4 max-w-[14ch]" style={caber(t.salvaComo, 'clamp(40px,7vw,120px)')}>{t.salvaComo}</h1>
     <p class="mt-8 inline-flex max-w-full items-center gap-4 rounded-[10px] bg-superficie px-5 py-4">
       <span class="grid h-12 w-10 shrink-0 place-items-end rounded-[3px] bg-papel p-1 text-[9px] font-bold text-breu" aria-hidden="true">PSD</span>
       <span class="mono text-[clamp(16px,2.4vw,30px)] [overflow-wrap:anywhere] text-papel">{t.arquivo}</span>
@@ -19,7 +20,7 @@ const outra = outroIdioma(lang);
     <p class="mt-8 max-w-[44ch] text-[19px] text-grafite">{t.texto}</p>
     <div class="mt-10 flex flex-wrap items-center gap-6">
       <a href={rota(lang, 'inicio')} class="botao botao-primario">{t.voltar}</a>
-      <a href={rota(outra, 'inicio')} hreflang={locais[outra].html} lang={locais[outra].html} data-astro-reload class="text-[15px] text-grafite underline decoration-linha underline-offset-4 hover:text-papel">{textos[outra].paginas.naoEncontrada.voltar}</a>
+      <a href={rota(outra, 'inicio')} hreflang={locais[outra].html} lang={locais[outra].html} data-astro-reload class="text-[15px] text-grafite sublinhado hover:text-papel">{textos[outra].paginas.naoEncontrada.voltar}</a>
     </div>
   </section>
 </Base>

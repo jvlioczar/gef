@@ -8,11 +8,11 @@ const t = textos[lang].print;
 const src = await versao(obra.print, 760);
 const tinta = tintaSobre(obra.cor);
 ---
-<a href={obra.href} class="card group block">
+<a href={obra.href} class="card block">
   <div class="relative aspect-[4/3]">
     <div class="size-full overflow-hidden rounded-[3px] bg-superficie" transition:name={`print-${obra.slug}`}>
       {src ? (
-        <img src={src} alt={t.alt(obra.titulo, obra.autoria.join(', '))} loading="lazy" class="print size-full object-cover" style={`object-position:${obra.foco};background-color:${obra.corCarregando}`} />
+        <img src={src} alt={t.alt(obra.titulo, obra.autoriaTexto)} loading="lazy" class="print size-full object-cover" style={`object-position:${obra.foco};background-color:${obra.corCarregando}`} />
       ) : (
         <div class="print flex size-full flex-col justify-between p-4" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={t.pendenteRotulo(obra.titulo)}>
           <span class="mono opacity-80">{obra.codigo}</span>
@@ -26,5 +26,5 @@ const tinta = tintaSobre(obra.cor);
     <span class="text-papel">{obra.codigo}</span><span>{obra.disciplina.nome}</span><span class="ml-auto">{obra.ano}</span>
   </p>
   <h3 class="titulo mt-2 text-[17px] leading-[1.05]">{obra.titulo}</h3>
-  <p class="mt-1.5 text-[14px] text-grafite">{obra.autoria.join(', ')}</p>
+  <p class="mt-1.5 text-[14px] text-grafite">{obra.autoriaTexto}</p>
 </a>

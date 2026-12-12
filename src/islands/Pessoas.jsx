@@ -60,7 +60,7 @@ function Pessoas({ lang, pessoas, familias, esteticas }) {
       <p className="mono mt-6 text-grafite" role="status">
         {t.pessoas.contagem(visiveis.length)}
         {temFiltro && (
-          <button type="button" onClick={limpar} className="ml-4 text-papel underline decoration-linha underline-offset-4 hover:decoration-papel">
+          <button type="button" onClick={limpar} className="sublinhado ml-4 text-papel">
             {t.filtros.limpar}
           </button>
         )}
@@ -104,10 +104,9 @@ function Pessoas({ lang, pessoas, familias, esteticas }) {
               </div>
               <span className="text-[14px] text-grafite">{p.disciplinasNomes.join(', ')}</span>
               <span className="flex flex-col gap-1">
+                <span className="mono mb-1 text-grafite">{t.pessoas.destaques}</span>
                 {p.obras.map((o) => (
-                  <a key={o.href} href={o.href} className="flex gap-3 text-[14px] text-papel/85 hover:text-papel">
-                    <span className="mono text-grafite">{o.codigo}</span>{o.titulo}
-                  </a>
+                  <a key={o.href} href={o.href} className="text-[14px] text-papel/85 hover:text-papel">{o.titulo}</a>
                 ))}
               </span>
             </li>

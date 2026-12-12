@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import Cartao from '../components/Cartao.astro';
+import { caber } from '../lib/titulos.js';
+import GradeObras from '../components/GradeObras.astro';
 import { dadosDe } from '../lib/dados.js';
 import { rota, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
@@ -18,11 +19,11 @@ const fontes = (verbete.fontes ?? []).map((url) => ({ url, site: new URL(url).ho
 const conferido = verbete.verificado_em && new Date(`${verbete.verificado_em}T12:00:00`).toLocaleDateString(locais[lang].datas, { month: 'long', year: 'numeric' });
 ---
 <Base lang={lang} titulo={verbete.nome} atual="glossario" descricao={verbete.definicao} para={verbete.para ?? verbete.en} alternativa={verbete.alternativa}>
-  <article class="margem pt-[clamp(40px,8vh,96px)]">
+  <article class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite">
       <a href={rota(lang, 'glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / {grupo.nome}
     </p>
-    <h1 class="titulo mt-5 text-[clamp(52px,10vw,190px)] leading-[0.86]">{verbete.nome}</h1>
+    <h1 class="titulo mt-5 leading-[0.86]" style={caber(verbete.nome, 'clamp(52px,10vw,190px)')}>{verbete.nome}</h1>
     <p class="mono mt-5 text-grafite">{verbete.epoca}</p>
 
     <div class="mt-14 grid gap-12 lg:grid-cols-12">
@@ -46,9 +47,7 @@ const conferido = verbete.verificado_em && new Date(`${verbete.verificado_em}T12
     <section class="mt-24" aria-labelledby="obras-titulo">
       <h2 id="obras-titulo" class="titulo text-[clamp(28px,3.6vw,52px)]">{t.noCatalogo}</h2>
       {obras.length > 0 ? (
-        <div class="mt-10 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-          {obras.map((o) => <Cartao lang={lang} obra={o} />)}
-        </div>
+        <GradeObras lang={lang} obras={obras} />
       ) : (
         <p class="mt-6 text-[17px] text-grafite">{t.semObras}</p>
       )}
@@ -63,7 +62,7 @@ const conferido = verbete.verificado_em && new Date(`${verbete.verificado_em}T12
 
     {fontes.length > 0 && (
       <p class="mono mt-16 text-grafite">
-        {t.fontes}{fontes.map((f, i) => (<>{i > 0 && ', '}<a href={f.url} target="_blank" rel="noopener" class="underline decoration-linha underline-offset-4 hover:text-papel">{f.site}</a></>))}{conferido && t.conferido(conferido)}
+        {t.fontes}{fontes.map((f, i) => (<>{i > 0 && ', '}<a href={f.url} target="_blank" rel="noopener" class="sublinhado hover:text-papel">{f.site}</a></>))}{conferido && t.conferido(conferido)}
       </p>
     )}
   </article>

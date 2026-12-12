@@ -1,0 +1,9 @@
+---
+// Grade de cards de obras: verbete, página de disciplina e obras relacionadas da ficha.
+import Cartao from './Cartao.astro';
+
+const { lang, obras } = Astro.props;
+---
+<div class="mt-10 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+  {obras.map((o) => <Cartao lang={lang} obra={o} />)}
+</div>

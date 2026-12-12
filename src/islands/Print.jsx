@@ -3,7 +3,7 @@ import { textos } from '../i18n/textos.js';
 
 // O print de uma obra. Sem print ainda, mostra uma ficha de espera na cor da obra.
 // Cada obra traz o idioma da página (`lang`), para o texto alternativo sair nele.
-export default function Print({ obra, className = '', imgProps = {} }) {
+export default function Print({ obra }) {
   const t = textos[obra.lang ?? 'en'].print;
   if (obra.src) {
     return (
@@ -13,9 +13,8 @@ export default function Print({ obra, className = '', imgProps = {} }) {
         loading="lazy"
         decoding="async"
         draggable={false}
-        className={`print size-full object-cover ${className}`}
+        className="print size-full object-cover"
         style={{ objectPosition: obra.foco, backgroundColor: obra.corCarregando }}
-        {...imgProps}
       />
     );
   }
@@ -24,7 +23,7 @@ export default function Print({ obra, className = '', imgProps = {} }) {
     <div
       role="img"
       aria-label={t.pendenteRotulo(obra.titulo)}
-      className={`print flex size-full flex-col justify-between p-4 ${className}`}
+      className="print flex size-full flex-col justify-between p-4"
       style={{ backgroundColor: obra.cor, color: tinta }}
     >
       <span className="mono opacity-80">{obra.codigo}</span>

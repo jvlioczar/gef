@@ -3,7 +3,7 @@
 // O hover anima quando um ancestral tem a classe .com-icone (ver global.css).
 import { icones, estiloIcone } from '../data/icones.js';
 
-const { nome, class: classe = '', titulo } = Astro.props;
+const { nome, class: classe = '' } = Astro.props;
 const icone = icones[nome];
 if (!icone) throw new Error(`Ícone desconhecido: ${nome}`);
 ---
@@ -14,9 +14,7 @@ if (!icone) throw new Error(`Ícone desconhecido: ${nome}`);
   fill="currentColor"
   fill-rule="evenodd"
   class:list={['icone', `icone-${nome}`, classe]}
-  role={titulo ? 'img' : undefined}
-  aria-label={titulo}
-  aria-hidden={titulo ? undefined : 'true'}
+  aria-hidden="true"
   focusable="false"
 >
   <path d={icone.d} style={estiloIcone(icone)} />

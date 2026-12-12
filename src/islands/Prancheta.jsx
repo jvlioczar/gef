@@ -10,6 +10,8 @@ import { textos } from '../i18n/textos.js';
 
 const MARGEM_X = 460; // maior que a obra mais larga: ela some antes de reaparecer do outro lado
 const MARGEM_Y = 520;
+// No celular a mesa inteira fica menor, para caberem várias obras na tela.
+const escalaDa = (largura) => (largura < 640 ? 0.56 : largura < 1024 ? 0.8 : 1);
 const mod = (n, m) => ((n % m) + m) % m;
 const acaso = (i) => {
   const v = Math.sin(i * 999.7 + 13.1) * 10000;
@@ -17,8 +19,11 @@ const acaso = (i) => {
 };
 
 function montar(obras, larguraTela, alturaTela) {
-  const larguraMesa = Math.max(2800, larguraTela + MARGEM_X + 120);
-  const alturaMesa = Math.max(1700, alturaTela + MARGEM_Y + 120);
+  const e = escalaDa(larguraTela);
+  const margemX = MARGEM_X * e;
+  const margemY = MARGEM_Y * e;
+  const larguraMesa = Math.max(2800 * e, larguraTela + margemX + 120);
+  const alturaMesa = Math.max(1700 * e, alturaTela + margemY + 120);
   const colunas = 6;
   const linhas = Math.ceil(obras.length / colunas);
   const celulaX = larguraMesa / colunas;
@@ -27,24 +32,24 @@ function montar(obras, larguraTela, alturaTela) {
     const c = i % colunas;
     const r = Math.floor(i / colunas);
     const aspecto = obra.src ? obra.largura / obra.altura : i % 3 === 0 ? 0.78 : 1.18;
-    const w = obra.src ? 300 + acaso(i) * 90 : 220 + acaso(i + 7) * 70;
+    const w = (obra.src ? 300 + acaso(i) * 90 : 220 + acaso(i + 7) * 70) * e;
     const h = w / aspecto;
-    const x = c * celulaX + (r % 2) * celulaX * 0.5 + (celulaX - w) / 2 + (acaso(i + 3) - 0.5) * 70;
-    const y = r * celulaY + (celulaY - h) / 2 + (acaso(i + 5) - 0.5) * 80;
+    const x = c * celulaX + (r % 2) * celulaX * 0.5 + (celulaX - w) / 2 + (acaso(i + 3) - 0.5) * 70 * e;
+    const y = r * celulaY + (celulaY - h) / 2 + (acaso(i + 5) - 0.5) * 80 * e;
     return { obra, x: Math.round(x), y: Math.round(y), w: Math.round(w), h: Math.round(h) };
   });
-  return { larguraMesa, alturaMesa, itens };
+  return { larguraMesa, alturaMesa, margemX, margemY, itens };
 }
 
 function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, comentario, comentarios, arrastou, ordem }) {
-  const px = useTransform(x, (v) => mod(item.x + v + MARGEM_X, mesa.larguraMesa) - MARGEM_X);
-  const py = useTransform(y, (v) => mod(item.y + v + MARGEM_Y, mesa.alturaMesa) - MARGEM_Y);
+  const px = useTransform(x, (v) => mod(item.x + v + mesa.margemX, mesa.larguraMesa) - mesa.margemX);
+  const py = useTransform(y, (v) => mod(item.y + v + mesa.margemY, mesa.alturaMesa) - mesa.margemY);
   const { obra } = item;
   return (
     <motion.a
       href={obra.href}
       draggable={false}
-      className={`group absolute left-0 top-0 block ${ativa ? 'ativo z-20' : 'z-10'}`}
+      className={`absolute left-0 top-0 block ${ativa ? 'ativo z-20' : 'z-10'}`}
       style={{ x: px, y: py, width: item.w, height: item.h, viewTransitionName: `print-${obra.slug}` }}
       initial={{ opacity: 0, scale: 0.92 }}
       animate={{ opacity: 1, scale: 1 }}

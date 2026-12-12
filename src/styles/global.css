@@ -36,7 +36,6 @@
     text-rendering: optimizeLegibility;
     scrollbar-color: var(--color-linha) var(--color-breu);
   }
-  body { min-height: 100dvh; }
   ::selection { background: var(--color-selecao); color: white; }
   a { color: inherit; text-decoration: none; }
   :focus-visible { outline: 1.5px solid var(--color-selecao); outline-offset: 3px; }
@@ -68,6 +67,9 @@
     letter-spacing: 0.01em;
   }
   .margem { padding-inline: clamp(16px, 3.2vw, 44px); }
+  /* Link no meio do texto: sublinhado discreto que acende no hover. */
+  .sublinhado { text-decoration: underline; text-decoration-color: var(--color-linha); text-underline-offset: 4px; }
+  .sublinhado:hover { text-decoration-color: var(--color-papel); }
 
   /* A caixa de seleção: contorno + quatro alças. Assinatura da marca. */
   .selecao {
@@ -155,8 +157,6 @@
   .botao-primario { background: var(--color-selecao); color: white; }
   .botao-primario:hover { background: #6483ff; }
   /* Sem contornos: controles são superfícies um tom acima do fundo. */
-  .botao-secundario { background: var(--color-superficie); color: var(--color-papel); }
-  .botao-secundario:hover { background: var(--color-linha); }
 
   .chip {
     height: 34px;
@@ -203,7 +203,7 @@
    Sem categoria, um cursor pisca depois do "For". Abaixo de 1280 px o complemento desce
    para uma segunda linha menor, para caber ao lado do menu. */
 .logo[data-logo] { display: inline-flex; flex-direction: column; line-height: 1; }
-.logo-para { margin-top: 3px; font-size: 10px; color: var(--color-selecao); white-space: nowrap; }
+.logo-para { margin-top: 3px; font-size: 10px; color: var(--color-selecao); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .logo-para[hidden] { display: none; }
 .logo-para.digitando { animation: digitar 0.55s steps(var(--letras, 12), end) both; }
 @keyframes digitar { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
@@ -229,7 +229,6 @@
 .icone path { transition: d 0.6s var(--ease-mola); }
 .com-icone:hover .icone path,
 .com-icone:focus-visible .icone path,
-.icone.em-hover path { d: var(--icone-d-hover); }
 /* arte de 22/24 = altura das maiúsculas da Zalando Sans Expanded (0,727 em) */
 .titulo-icone { width: 0.79em; height: 0.79em; }
 
