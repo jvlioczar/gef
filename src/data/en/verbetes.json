@@ -1,0 +1,1674 @@
+{
+  "arte-rupestre": {
+    "epoca": "since the Paleolithic, more than 40,000 years ago",
+    "definicao": "Paintings and marks on cave walls and rock faces: animals, hands and signs made with ocher, charcoal and other pigments.",
+    "sinais": [
+      "large animals: bison, horses, aurochs and deer",
+      "negative handprints, outlined with sprayed pigment",
+      "red and yellow ocher, charcoal and manganese oxide"
+    ],
+    "piada": "No brief, no client, no revisions. Simpler times.",
+    "nota": "The Lascaux paintings in France are 17,000 to 22,000 years old and were found in 1940. In northeastern Brazil, Serra da Capivara National Park holds many prehistoric paintings and has been a World Heritage Site since 1991."
+  },
+  "arte-egipcia": {
+    "epoca": "c. 3150 BC to 30 BC",
+    "definicao": "The art of pharaonic Egypt: figures in profile with the torso facing front, size set by importance and hieroglyphs alongside the images.",
+    "sinais": [
+      "head in profile, torso seen from the front",
+      "larger figures for gods and pharaohs",
+      "hieroglyphs sharing space with the images"
+    ],
+    "piada": "A standard followed for millennia. Your brand guidelines didn’t make it past the quarter.",
+    "nota": "Figures followed fixed proportions: 18 “fists” from the ground to the hairline. The Bust of Nefertiti (c. 1345 BC), attributed to the sculptor Thutmose, is in the Neues Museum in Berlin."
+  },
+  "arte-grega-classica": {
+    "epoca": "c. 480 BC to 323 BC",
+    "definicao": "The art of Greece in the 5th and 4th centuries BC: idealized bodies in natural poses and temples held up by columns.",
+    "sinais": [
+      "contrapposto: the body’s weight resting on one foot",
+      "Doric, Ionic or Corinthian columns",
+      "idealized bodies of flawless physical beauty"
+    ],
+    "piada": "Ideal proportions, right up until someone says: “make the head bigger.”",
+    "nota": "Phidias oversaw the design and construction of the Parthenon. And the whiteness is misleading: Greek sculptures were painted in many colors, which have been lost over time."
+  },
+  "arte-romana": {
+    "epoca": "c. 509 BC to AD 476",
+    "definicao": "The art of ancient Rome, built largely on Greek models: realistic portraits, mosaics, frescoes and the engineering of arches and domes.",
+    "sinais": [
+      "realistic portraits, wrinkles and warts included",
+      "mosaics on the floor and frescoes on the walls",
+      "arches, vaults and domes made of concrete"
+    ],
+    "piada": "Arch, vault, dome. Then the client asked for a square crop for Instagram.",
+    "nota": "The frescoes of Pompeii were preserved by the eruption of Vesuvius in AD 79. The Pantheon, dedicated around AD 126, still has the world’s largest unreinforced concrete dome."
+  },
+  "arte-bizantina": {
+    "epoca": "from the 4th century to 1453",
+    "definicao": "The art of the Byzantine Empire: mosaics and icons on gold grounds, with holy figures more symbolic than realistic.",
+    "sinais": [
+      "a solid gold background, read as light",
+      "mosaics covering walls and domes",
+      "icons of Christ, the Virgin and the saints"
+    ],
+    "piada": "Gold in the art, gold on the proof, gold in the printer’s quote.",
+    "nota": "Hagia Sophia, in Constantinople, was completed in 537 under Justinian I. In the Basilica of San Vitale in Ravenna, the mosaics show Justinian and the Empress Theodora."
+  },
+  "arte-islamica": {
+    "epoca": "since the 7th century",
+    "definicao": "The art of Islamic cultures: surfaces covered in geometric patterns, calligraphy and arabesques of stylized foliage.",
+    "sinais": [
+      "interlaced, repeating geometric patterns",
+      "calligraphy as part of the decoration",
+      "brightly colored glazed tiles"
+    ],
+    "piada": "Your 12-column grid quietly excuses itself.",
+    "nota": "In religious spaces it usually avoids figures; in secular art, such as miniatures, they appear often. The Dome of the Rock was completed between 691 and 692, and the Alhambra, in Spain, is a benchmark for arabesques and muqarnas."
+  },
+  "gotico": {
+    "epoca": "12th to 16th centuries",
+    "definicao": "The style of Europe’s medieval cathedrals: pointed arches, ribbed vaults, huge stained-glass windows and everything pulling upward.",
+    "sinais": [
+      "ogival arches, pointed at the top",
+      "large stained-glass and rose windows",
+      "flying buttresses propping up the walls from outside"
+    ],
+    "piada": "Flying buttress: the freelancer holding the project up from the outside.",
+    "nota": "The Abbey of Saint-Denis, near Paris, is considered the first Gothic building: its choir was rebuilt between 1140 and 1144 under Abbot Suger. The name began as an insult, during the Renaissance."
+  },
+  "iluminura": {
+    "epoca": "Middle Ages and Renaissance",
+    "definicao": "Manuscripts decorated by hand with gold, ornate initials, borders and small paintings called miniatures.",
+    "sinais": [
+      "a huge, ornate initial letter",
+      "gold leaf shining on the page",
+      "margins with borders and miniatures"
+    ],
+    "piada": "A hand-drawn drop cap, and nobody asked to change the font.",
+    "nota": "The Book of Kells (c. 800), in the library of Trinity College Dublin, is considered the high point of Insular illumination, with its Celtic interlace. The arrival of the printing press led to the technique’s decline."
+  },
+  "renascimento": {
+    "epoca": "15th and 16th centuries",
+    "definicao": "The art that took classical antiquity as its foundation: linear perspective, studied anatomy, and light and shadow that model volume.",
+    "sinais": [
+      "linear perspective with a vanishing point",
+      "sfumato: soft, almost smoky outlines",
+      "themes and forms from classical antiquity"
+    ],
+    "piada": "Vanishing point: where the designer stares during the seventh round of revisions.",
+    "nota": "It emerged in Italy around 1400, with Florence in the lead, and Brunelleschi and Alberti formalized linear perspective. Its peak, from 1495 to 1520, belongs to Leonardo da Vinci, Michelangelo and Raphael."
+  },
+  "barroco": {
+    "epoca": "c. 1600 to 1750",
+    "definicao": "A style built to astonish: dramatic light and shadow, movement, lavish detail, deep color and gilding.",
+    "sinais": [
+      "strong contrast between light and shadow",
+      "figures and compositions in full motion",
+      "lavish ornament and gilding"
+    ],
+    "piada": "What happens when the client asks for “more impact” for the fifth time.",
+    "nota": "It was born in Rome in the early 17th century, and Caravaggio’s dramatic light shaped Baroque painting. In Brazil, Aleijadinho worked in Minas Gerais, in the transition from Baroque to Rococo."
+  },
+  "rococo": {
+    "epoca": "c. 1730 to 1780",
+    "definicao": "The light, intimate take on ornament: asymmetrical curves, shells, pastel tones with gold and scenes of aristocratic leisure.",
+    "sinais": [
+      "asymmetrical curves and shell motifs",
+      "white and pastel tones with gilded details",
+      "scenes of aristocratic leisure and country life"
+    ],
+    "piada": "Asymmetry on purpose. Now go defend that in the meeting.",
+    "nota": "The name comes from “rocaille,” an ornament of shells and pebbles. Key names: Antoine Watteau, François Boucher and Jean-Honoré Fragonard, painter of The Swing (1767)."
+  },
+  "neoclassicismo": {
+    "epoca": "c. 1760 to 1830",
+    "definicao": "The return to ancient Greece and Rome, in reaction to the excesses of Rococo: symmetry, geometric lines, order and little ornament.",
+    "sinais": [
+      "strict symmetry and geometric lines",
+      "direct references to ancient Greece and Rome",
+      "restraint: little ornament and lots of order"
+    ],
+    "piada": "After Rococo, someone finally asked for “something cleaner.”",
+    "nota": "It was born in Rome, with the writings of Johann Joachim Winckelmann, around the time Pompeii and Herculaneum were being rediscovered. A landmark is Jacques-Louis David’s Oath of the Horatii (1784)."
+  },
+  "romantismo": {
+    "epoca": "late 18th to mid-19th century",
+    "definicao": "Art that put emotion first: grand nature, sublime landscapes and scenes of awe, terror or wonder.",
+    "sinais": [
+      "vast landscapes reaching for the sublime",
+      "scenes of awe, terror or wonder",
+      "medieval and literary themes"
+    ],
+    "piada": "Every designer has stared at the horizon like this, waiting for feedback.",
+    "nota": "Caspar David Friedrich’s Wanderer above the Sea of Fog (1818) is one of the movement’s most representative works. In Britain, J. M. W. Turner and John Constable brought a new way of looking at nature."
+  },
+  "realismo": {
+    "epoca": "mid-19th century",
+    "definicao": "Painting life as it is: ordinary people, work and daily life, without idealizing and without escaping into mythology or the past.",
+    "sinais": [
+      "peasants and laborers as the protagonists",
+      "ordinary everyday scenes, without idealization",
+      "present-day subjects, far from history painting"
+    ],
+    "piada": "They asked for realism. At sign-off, they asked to retouch the dark circles.",
+    "nota": "It emerged in France in the 1840s, and Gustave Courbet was its original proponent, with A Burial at Ornans (1849). Jean-François Millet painted The Gleaners in 1857."
+  },
+  "pre-rafaelita": {
+    "epoca": "second half of the 19th century",
+    "definicao": "British painting that looked to the art before Raphael: jewel colors, meticulous detail and medieval and literary subjects.",
+    "sinais": [
+      "intense, luminous colors, almost like jewels",
+      "abundant detail, studied from nature",
+      "medieval, literary and religious scenes"
+    ],
+    "piada": "Every leaf painted by hand. Not one came from a stock library.",
+    "nota": "The brotherhood was founded in London in 1848 by William Holman Hunt, John Everett Millais and Dante Gabriel Rossetti. Ophelia, which Millais painted in 1851 and 1852, is at the Tate."
+  },
+  "ukiyo-e": {
+    "epoca": "17th to 19th centuries",
+    "definicao": "Japanese woodblock prints of the Edo period: firm outlines, flat colors, kabuki actors, beautiful women and landscapes.",
+    "sinais": [
+      "strong outlines around the forms",
+      "bold, flat colors",
+      "kabuki actors, sumo wrestlers and landscapes"
+    ],
+    "piada": "Artist, carver, printer and publisher, and not a single alignment meeting.",
+    "nota": "The name means “pictures of the floating world.” Hokusai’s The Great Wave off Kanagawa (1831) is one of the most famous works of Japanese art, and Japonisme left its mark on Monet, Degas and Manet from the 1870s on."
+  },
+  "impressionismo": {
+    "epoca": "1870s and 1880s",
+    "definicao": "Painting of the moment: loose, visible brushstrokes to catch shifting light, often done outdoors.",
+    "sinais": [
+      "loose, visible brushstrokes",
+      "the light and color of the moment, painted outdoors",
+      "ordinary scenes and unexpected angles"
+    ],
+    "piada": "Delivered an impression. The client asked for the print-ready file.",
+    "nota": "The name came from Claude Monet’s Impression, Sunrise (1872) and was coined in a satirical review by Louis Leroy in 1874. Key names: Monet, Renoir, Pissarro, Sisley, Degas and Berthe Morisot."
+  },
+  "pontilhismo": {
+    "epoca": "from 1886",
+    "definicao": "Painting made of tiny dots of pure color placed side by side, which blend in the viewer’s eye to form the image.",
+    "sinais": [
+      "small, separate dots of pure color",
+      "the colors mix in the eye",
+      "static, almost mathematical figures"
+    ],
+    "piada": "No designer can resist: zoom in until you can count every dot.",
+    "nota": "Georges Seurat and Paul Signac developed the technique in 1886, the basis of Neo-Impressionism. Landmark: A Sunday Afternoon on the Island of La Grande Jatte (1884 to 1886), at the Art Institute of Chicago."
+  },
+  "vitoriano": {
+    "epoca": "1837 to 1901",
+    "definicao": "The design of Queen Victoria’s era: ornament on every surface, revived styles from the past and dense floral patterns.",
+    "sinais": [
+      "ornament everywhere, not one empty corner",
+      "furniture in Gothic or Rococo revival",
+      "ornate, condensed lettering on posters"
+    ],
+    "piada": "Finally, a brief that says: “feel free to fill it up.”",
+    "nota": "An empty room was a sign of bad taste, so every surface was filled with objects. Mass production made wallpaper cheap, often in floral patterns."
+  },
+  "arts-crafts": {
+    "epoca": "c. 1880 to 1920",
+    "definicao": "A movement that championed handcraft over industrial production: simple forms, nature and medieval references.",
+    "sinais": [
+      "plant and flower patterns on fabric and wallpaper",
+      "marks of handwork and exposed materials",
+      "simple forms inspired by medieval art"
+    ],
+    "piada": "Handmade, on a machine-made deadline.",
+    "nota": "The name appeared in 1887, with T. J. Cobden-Sanderson, at a meeting of the Arts and Crafts Exhibition Society. William Morris was the biggest influence, and the style’s simplicity inspired Art Nouveau and, later, the Bauhaus."
+  },
+  "art-nouveau": {
+    "epoca": "c. 1890 to 1910",
+    "definicao": "The decorative style of the turn of the 20th century, all sinuous curves drawn from stems, flowers and leaves.",
+    "sinais": [
+      "whiplash curves, almost always asymmetrical",
+      "plant, flower and leaf motifs",
+      "iron, glass and ceramics worked as ornament"
+    ],
+    "piada": "Not a single straight line. Just like the brief’s road to approval.",
+    "nota": "The name caught on with the Maison de l’Art Nouveau, the gallery Siegfried Bing opened in Paris in 1895. Landmarks: Hector Guimard’s Paris Métro entrances and Alphonse Mucha’s poster for Sarah Bernhardt in Gismonda."
+  },
+  "simbolismo": {
+    "epoca": "late 19th century",
+    "definicao": "Painting of dream and mystery: mythical figures, death and desire take the place of the visible world.",
+    "sinais": [
+      "figures from mythology, the Bible and literature",
+      "a mood of dream, silence and mystery",
+      "themes of death, desire and anguish"
+    ],
+    "piada": "The brief asked for something “mysterious.” Nobody could explain what.",
+    "nota": "The term was coined in 1886 by Jean Moréas, in a manifesto published in Le Figaro. In painting, key names: Gustave Moreau, Odilon Redon and Fernand Khnopff."
+  },
+  "fauvismo": {
+    "epoca": "c. 1905 to 1910",
+    "definicao": "Painting in pure, loud colors with no commitment to reality, loose brushwork and simplified forms.",
+    "sinais": [
+      "strong, unreal colors, sometimes straight from the tube",
+      "loose, highly visible brushstrokes",
+      "simplified forms with little detail"
+    ],
+    "piada": "Color proof? The color came straight out of the tube.",
+    "nota": "The name comes from “les fauves” (the wild beasts), a nickname coined by the critic Louis Vauxcelles on seeing the group at the 1905 Salon d’Automne in Paris. Key names: Henri Matisse and André Derain."
+  },
+  "expressionismo": {
+    "epoca": "peak from 1910 to 1930",
+    "definicao": "Art that distorts the figure and pushes color to show what is felt, not what is seen.",
+    "sinais": [
+      "distorted figures and abrupt compositions",
+      "intense, unnatural colors",
+      "free brushwork, thick and textured paint"
+    ],
+    "piada": "Painted exactly how it felt to read the client’s feedback.",
+    "nota": "The two core groups were German: Die Brücke (Dresden, 1905), led by Ernst Ludwig Kirchner, and Der Blaue Reiter (Munich, 1911). Van Gogh and Edvard Munch are among the influences."
+  },
+  "cubismo": {
+    "epoca": "c. 1907 to 1914",
+    "definicao": "Painting that breaks the object into geometric planes and shows several viewpoints at once.",
+    "sinais": [
+      "the object sliced into angular planes and facets",
+      "front, side and profile in the same image",
+      "newspaper and paper pasted onto the canvas, in the synthetic phase"
+    ],
+    "piada": "The client wanted the product from the front, the side and the top. In one shot.",
+    "nota": "Created by Pablo Picasso and Georges Braque; Picasso’s Les Demoiselles d’Avignon (1907) is often seen as the starting point. The name seems to come from a remark by the critic Louis Vauxcelles about Braque’s 1908 exhibition."
+  },
+  "futurismo": {
+    "epoca": "from 1909",
+    "definicao": "An Italian avant-garde in love with speed and machines, which paints movement by repeating and fragmenting forms.",
+    "sinais": [
+      "repeated forms, like a motion blur",
+      "lines of force pointing the way the movement goes",
+      "machines, industry and technology as subjects"
+    ],
+    "piada": "Everything at full speed, except the layout approval.",
+    "nota": "Launched by the poet Filippo Tommaso Marinetti, with the Futurist Manifesto on the front page of Le Figaro on February 20, 1909. In painting, the standouts are Giacomo Balla, Umberto Boccioni and Gino Severini."
+  },
+  "dadaismo": {
+    "epoca": "from c. 1915 to c. 1924",
+    "definicao": "An artistic reaction to World War I, made of collage, photomontage, chance and everyday objects shown as art.",
+    "sinais": [
+      "collage and photomontage from newspaper and photo clippings",
+      "experimental typography in magazines and posters",
+      "an ordinary object presented as a work of art"
+    ],
+    "piada": "Explaining the concept in the meeting: the most Dada part of the project.",
+    "nota": "It began in 1916 at the Cabaret Voltaire in Zurich, founded by Hugo Ball and Emmy Hennings. In 1917, Marcel Duchamp submitted a urinal signed “R. Mutt” to an exhibition: it was Fountain."
+  },
+  "surrealismo": {
+    "epoca": "1920s to 1950s",
+    "definicao": "Art that paints dreams and the unconscious: illogical scenes, unexpected encounters between objects and, often, realistic technique.",
+    "sinais": [
+      "objects out of place or out of scale",
+      "dreamscapes and melting forms",
+      "a polished painting of an impossible scene"
+    ],
+    "piada": "I dreamed the client approved the first draft.",
+    "nota": "André Breton defined the movement in the Surrealist Manifesto of 1924, in Paris. A landmark work: René Magritte’s The Treachery of Images (1929), the pipe with the words “Ceci n’est pas une pipe.”"
+  },
+  "construtivismo": {
+    "epoca": "from 1915 to the 1930s",
+    "definicao": "A Russian avant-garde that traded the easel painting for construction: geometric forms, industrial materials and photomontage posters.",
+    "sinais": [
+      "austere geometric forms, no decoration",
+      "photomontage and heavy, punchy lettering",
+      "bright colors and industrial materials"
+    ],
+    "piada": "Art in the service of production. Production wanted it yesterday.",
+    "nota": "Founded by Vladimir Tatlin and Alexander Rodchenko in Russia, around 1915. In graphic design, a landmark is El Lissitzky’s red wedge poster (1919)."
+  },
+  "suprematismo": {
+    "epoca": "from 1913 to the late 1910s",
+    "definicao": "Geometric abstraction created by Kazimir Malevich: squares, circles, rectangles and lines, in few colors and representing nothing.",
+    "sinais": [
+      "squares, circles, rectangles and lines, no figures",
+      "a short palette of just a few colors",
+      "a prominent white ground, sometimes white on white"
+    ],
+    "piada": "One square on the canvas, and the client asks if it’s still the wireframe.",
+    "nota": "It debuted in December 1915 at the 0.10 exhibition in Petrograd, with Black Square front and center."
+  },
+  "de-stijl": {
+    "epoca": "1917 to 1931",
+    "definicao": "The Dutch movement of the straight grid: only horizontal and vertical lines, rectangles, primary colors and black, white and gray.",
+    "sinais": [
+      "a grid of black horizontal and vertical lines",
+      "flat red, yellow and blue",
+      "lots of white, rectangles and no curves"
+    ],
+    "piada": "Three flat colors, and the print shop wept with joy.",
+    "nota": "Founded in 1917 by Piet Mondrian and Theo van Doesburg; the name means “the style” in Dutch. Gerrit Rietveld’s Rietveld Schröder House (1924), in Utrecht, is the only building made entirely by the group’s rules."
+  },
+  "bauhaus": {
+    "epoca": "1919 to 1933",
+    "definicao": "The German school that brought together art, craft and industry, with simple geometric forms, free of ornament and designed for use.",
+    "sinais": [
+      "sans-serif type, often all lowercase",
+      "simple geometric forms, no decoration",
+      "curved tubes of chrome-plated steel in furniture"
+    ],
+    "piada": "All lowercase, so nobody’s yelling at the client.",
+    "nota": "Founded by Walter Gropius in Weimar in 1919, it moved to Dessau and then Berlin, and closed in 1933 under Nazi pressure. The faculty included Paul Klee, Wassily Kandinsky, László Moholy-Nagy and Josef Albers."
+  },
+  "art-deco": {
+    "epoca": "1920s and early 1930s",
+    "definicao": "The modern luxury of the interwar years: bold geometry, zigzags, chevrons and costly materials, from the skyscraper to fashion.",
+    "sinais": [
+      "zigzags, chevrons and strong geometric shapes",
+      "costly materials, like ebony, and new ones, like chrome",
+      "flowers stylized into geometry"
+    ],
+    "piada": "Gold foil in the layout, newsprint money in the budget.",
+    "nota": "The name comes from the International Exhibition of Modern Decorative and Industrial Arts, held in Paris in 1925, but it only appeared in print in 1966. New York’s Chrysler Building (1930) is an icon."
+  },
+  "streamline-moderne": {
+    "epoca": "1930s and 1940s",
+    "definicao": "The aerodynamic version of Art Deco: smooth curves, horizontal speed lines and chrome, inspired by trains, ships and airships.",
+    "sinais": [
+      "rounded corners and smooth surfaces",
+      "horizontal bands, like speed lines",
+      "porthole windows and chrome-plated metal"
+    ],
+    "piada": "Rounded corners: fewer rough edges to smooth over in the meeting.",
+    "nota": "The Chicago World’s Fair (1933 and 1934) was the style’s big showcase in the United States. A landmark is the stainless-steel Pioneer Zephyr train (1934)."
+  },
+  "modernismo-brasileiro": {
+    "epoca": "heroic phase from 1922 to 1930",
+    "definicao": "An avant-garde that digested European Cubism, Futurism and Expressionism to create art with a Brazilian face.",
+    "sinais": [
+      "simplified, geometric forms, inherited from Cubism",
+      "national themes that celebrate Indigenous culture",
+      "exaggerated proportions, like huge feet and hands"
+    ],
+    "piada": "Imported references on the moodboard, a Brazilian accent on delivery.",
+    "nota": "The traditional landmark is the Modern Art Week, February 13 to 17, 1922, at the Theatro Municipal in São Paulo, with a poster by Di Cavalcanti. In 1928, Tarsila do Amaral painted Abaporu, a reference point for the anthropophagic movement."
+  },
+  "muralismo": {
+    "epoca": "peak from the 1920s to the 1950s",
+    "definicao": "Painting on the walls of public buildings, born in Mexico after the Revolution, that tells the history and the labor of the people.",
+    "sinais": [
+      "narrative scenes at wall scale",
+      "labor, Indigenous peoples and episodes from history",
+      "fresco and other old techniques revived"
+    ],
+    "piada": "Final art at wall scale: the PDF proof won’t fit in an email.",
+    "nota": "The Mexican government funded the project right after the Revolution, at the proposal of the Secretary of Public Education, José Vasconcelos. Key names, “los tres grandes”: Diego Rivera, José Clemente Orozco and David Alfaro Siqueiros."
+  },
+  "rubber-hose": {
+    "epoca": "1920s and 1930s",
+    "definicao": "A style of American animation from the early days of sound film: arms and legs like rubber hoses, with no elbows or knees.",
+    "sinais": [
+      "jointless limbs that bend in curves",
+      "white gloves",
+      "pie-cut eyes, like a slice of pie"
+    ],
+    "piada": "Elbows? Never heard of them. Your rigger says thanks.",
+    "nota": "It made a big comeback with Cuphead (2017)."
+  },
+  "pin-up": {
+    "epoca": "peak in the 1940s",
+    "definicao": "Drawings, paintings and photos of scantily clad women in seductive poses, spread across magazines, postcards and calendars.",
+    "sinais": [
+      "a studied pose and a direct gaze at the viewer",
+      "red lipstick and cat-eye liner",
+      "the smooth finish of calendar illustration"
+    ],
+    "piada": "Calendar job: twelve pages, twelve deadlines.",
+    "nota": "The term has been recorded in English since 1941. Key names in illustration: Gil Elvgren, Alberto Vargas and George Petty; Esquire’s “Vargas Girls” were painted on the noses of bombers in World War II."
+  },
+  "estilo-internacional-suico": {
+    "epoca": "1950s and 1960s",
+    "definicao": "Graphic design built on a rigorous grid, sans-serif type and photography in place of illustration, in pursuit of clarity and objectivity.",
+    "sinais": [
+      "visible grid and asymmetric layouts",
+      "sans serifs such as Helvetica and Akzidenz-Grotesk",
+      "text set flush left, with a ragged right edge"
+    ],
+    "piada": "“Can we center everything?” asked the client. The grid pretended not to hear.",
+    "nota": "Known as the International Typographic Style or simply the Swiss Style, it counts Josef Müller-Brockmann among its pioneers. Helvetica, drawn in 1956 and 1957 by Max Miedinger under the direction of Eduard Hoffmann, became one of its symbols."
+  },
+  "mid-century-modern": {
+    "epoca": "from about 1945 to 1970",
+    "definicao": "The design of the mid-20th century: clean lines, zero ornament, organic curves and honestly used materials, from the furniture to the house itself.",
+    "sinais": [
+      "straight, clean lines with no ornament",
+      "soft, organic curves in furniture and tableware",
+      "floor-to-ceiling windows and flat roofs"
+    ],
+    "piada": "Every designer swears they’ll buy the lounge chair someday. Their credit card statement disagrees.",
+    "nota": "It was most popular in North America, Brazil and Europe. One icon is the Eames Lounge Chair (1956), by Charles and Ray Eames, in molded plywood and leather."
+  },
+  "concretismo": {
+    "epoca": "1950s",
+    "definicao": "Geometric abstract art made of nothing but color and form, planned like a calculation and depicting nothing from the visible world.",
+    "sinais": [
+      "pure geometric shapes, nothing figurative",
+      "flat color and an exact finish, with no gesture",
+      "simple, controlled structure, almost a diagram"
+    ],
+    "piada": "Exact geometry, and zero room for “can you loosen it up a bit?”",
+    "nota": "The term “concrete art” comes from Theo van Doesburg (1930) and gained momentum in Brazil after Max Bill’s retrospective in São Paulo in 1951. The local milestone is the Grupo Ruptura show, by Waldemar Cordeiro and colleagues, which opened on December 9, 1952, at São Paulo’s Museum of Modern Art (MAM)."
+  },
+  "neoconcretismo": {
+    "epoca": "1959 to 1961",
+    "definicao": "Abstract geometry that stepped out of the frame and took on a body: organic, sensory works made for the public to touch, handle and complete.",
+    "sinais": [
+      "geometry that leaves the wall and takes over the space",
+      "hinged pieces the viewer folds and unfolds",
+      "planes of intense color suspended in midair"
+    ],
+    "piada": "At last, an art form the client is actually invited to tweak. Only this one.",
+    "nota": "The Neo-Concrete Manifesto, written by Ferreira Gullar, appeared in March 1959 in the Jornal do Brasil. In 1960, Lygia Clark began her Bichos (Critters): hinged metal plates that the public folds and unfolds."
+  },
+  "expressionismo-abstrato": {
+    "epoca": "1940s and 1950s",
+    "definicao": "Abstract painting born in New York: either gesture, drips and furious brushwork, or vast fields of a single color made for contemplation.",
+    "sinais": [
+      "paint dripped, poured or splattered",
+      "broad, gestural brushstrokes",
+      "large areas of a single color, with no figure"
+    ],
+    "piada": "A splatter on the canvas is art. A splatter in the final file is another round of revisions.",
+    "nota": "Key names: Jackson Pollock, Willem de Kooning and Mark Rothko, of the so-called New York School. The critic Harold Rosenberg coined the term “action painting” in 1952, in the essay “The American Action Painters.”"
+  },
+  "googie-era-atomica": {
+    "epoca": "from about 1945 to the early 1970s",
+    "definicao": "The future as seen from the postwar years: roofs about to take off, boomerangs, atoms and starbursts on facades and neon signs.",
+    "sinais": [
+      "roofs tilted upward, as if ready for takeoff",
+      "starbursts and stylized atoms",
+      "boomerangs and flying saucers in glass, steel and neon"
+    ],
+    "piada": "The client wanted it to look futuristic. The future, in this case, was 1958.",
+    "nota": "The name comes from Googie’s, a Hollywood coffee shop designed by John Lautner in 1949, and caught on after an article by Douglas Haskell in House and Home magazine in 1952. One example is the Theme Building at Los Angeles International Airport (1961)."
+  },
+  "space-age": {
+    "epoca": "1957 to the early 1970s",
+    "definicao": "The look of the space race: white, silver and plastic, otherworldly shapes and fashion that seemed ready for the Moon.",
+    "sinais": [
+      "pure white and metallic silver",
+      "plastic, vinyl, PVC and metal instead of fabric",
+      "helmet hats, go-go boots and boxy silhouettes"
+    ],
+    "piada": "One small step for the layout, one giant round of revisions.",
+    "nota": "The space age began with the launch of Sputnik 1 on October 4, 1957. In fashion, André Courrèges introduced his “moon girl” look in late 1964, and in 1966 Paco Rabanne made dresses of chain mail, aluminum and plastic."
+  },
+  "pop-art": {
+    "epoca": "mid-1950s to the 1960s",
+    "definicao": "Art that takes mass culture (advertising, comics, packaging, celebrity) and hands it back in bold colors, repeated and blown up.",
+    "sinais": [
+      "enlarged Ben-Day dots and thick outlines",
+      "brands, packaging and famous faces",
+      "serial repetition, as in screen printing"
+    ],
+    "piada": "Finally, someone made the logo as big as the client wanted.",
+    "nota": "It emerged in Britain in the mid-1950s and in the United States in the late 1950s, with names like Andy Warhol and Roy Lichtenstein. Richard Hamilton’s collage Just what is it that makes today’s homes so different, so appealing? (1956) is one of the first works of the genre."
+  },
+  "op-art": {
+    "epoca": "1960s",
+    "definicao": "Optical art: geometric patterns that make the image vibrate, ripple or spin without moving an inch.",
+    "sinais": [
+      "black and white, or colors in high contrast",
+      "rigorous geometric repetition",
+      "a sense of motion in a still image"
+    ],
+    "piada": "If the screen seems to be moving, it’s not your monitor. It might be the fourth coffee.",
+    "nota": "Key names: Bridget Riley and Victor Vasarely."
+  },
+  "arte-cinetica": {
+    "epoca": "peaked in the late 1950s and the 1960s",
+    "definicao": "Art that depends on movement: pieces that spin, sway or change their light, driven by a motor or by air currents.",
+    "sinais": [
+      "parts that really move, by motor or by wind",
+      "hanging mobiles that turn in the air",
+      "light and color that change as you watch"
+    ],
+    "piada": "Even the sculpture moves faster than the budget approval.",
+    "nota": "Pioneers: Naum Gabo, with Standing Wave (1919 to 1920), and Alexander Calder, who began his mobiles around 1930. In Brazil, Abraham Palatnik showed his kinechromatic devices, works of moving light, at the 1st São Paulo Bienal in 1951."
+  },
+  "psicodelia": {
+    "epoca": "peaked from 1966 to 1972",
+    "definicao": "The art of the 1960s counterculture: clashing saturated colors, melting letters and patterns that swirl like a kaleidoscope.",
+    "sinais": [
+      "ornate letters that warp like rubber",
+      "saturated colors in glaring contrast",
+      "kaleidoscopic, fractal or paisley patterns"
+    ],
+    "piada": "Client-approved palette: all of them, at the same time.",
+    "nota": "The landmark is San Francisco’s concert posters, such as those for the Fillmore, by names like Wes Wilson, Victor Moscoso, Bonnie MacLean, Rick Griffin, Stanley Mouse and Alton Kelley. They drew on Art Nouveau, Victorian design, Dada and pop art."
+  },
+  "tropicalia": {
+    "epoca": "late 1960s",
+    "definicao": "A Brazilian movement that blended folk tradition, the avant-garde, pop and psychedelia, devouring foreign culture in anthropophagic fashion.",
+    "sinais": [
+      "bold colors, colorful clothes and long hair",
+      "plants, sand and gravel in a tropical setting",
+      "Brazilian popular culture side by side with rock and the avant-garde"
+    ],
+    "piada": "The one project where “add more color” didn’t sound like a threat.",
+    "nota": "The name comes from Tropicália, an immersive environment by Hélio Oiticica shown in 1967 in the exhibition Nova Objetividade Brasileira, at Rio’s Museum of Modern Art (MAM). The album Tropicália: ou Panis et Circencis (1968), with Caetano Veloso, Gilberto Gil, Gal Costa, Os Mutantes and Tom Zé, served as a manifesto."
+  },
+  "minimalismo": {
+    "epoca": "1960s and 1970s",
+    "definicao": "Art pared down to the essentials: simple, repeated geometric forms, neutral surfaces and industrial materials, with no metaphor.",
+    "sinais": [
+      "cubes, squares and rectangles with no ornament",
+      "identical modules repeated in rows or grids",
+      "industrial materials and fluorescent light"
+    ],
+    "piada": "The client loved the minimalism. Now they’d like to add “just a few little things.”",
+    "nota": "Key names: Donald Judd, Carl Andre, Dan Flavin, Sol LeWitt, Agnes Martin and Robert Morris. Frank Stella said of his own paintings: “What you see is what you see.”"
+  },
+  "hard-edge": {
+    "epoca": "since 1959, peaking in the 1960s",
+    "definicao": "Abstract painting of flat color and crisp edges, where one area of color meets the next with no transition or brushstroke.",
+    "sinais": [
+      "areas of flat color, one color per area",
+      "straight, clean edges, as if cut with a craft knife",
+      "smooth surface, with no gesture or texture"
+    ],
+    "piada": "Masking tape on the canvas: the only safety margin anyone ever respects.",
+    "nota": "The California critic Jules Langsner coined the term in 1959, the year he organized the exhibition Four Abstract Classicists, with Karl Benjamin, Frederick Hammersley, Lorser Feitelson and John McLaughlin. Ellsworth Kelly and Frank Stella are other names linked to the style."
+  },
+  "fluxus": {
+    "epoca": "1960s",
+    "definicao": "A network of artists who traded the masterpiece for events, short instructions and little boxes of cheap printed matter, in an anti-art spirit.",
+    "sinais": [
+      "little boxes of cards, games and instructions",
+      "printed matter, almost always in black and white",
+      "event scores: short instructions for an action"
+    ],
+    "piada": "Event score: 1. Open the brief. 2. Pretend you understood it.",
+    "nota": "George Maciunas, a graphic designer by training, coined the name in 1961 and gathered cards, games and ideas by various artists into little boxes, the Fluxkits. Participants included Yoko Ono, Nam June Paik, Joseph Beuys, Alison Knowles, Dick Higgins and Ben Vautier."
+  },
+  "hiper-realismo": {
+    "epoca": "since the early 1970s",
+    "definicao": "Painting and sculpture so detailed they look sharper than the photo they started from, with every pore, reflection and patch of skin on show.",
+    "sinais": [
+      "sharper than the photo used as a source",
+      "reflections, pores and textures in minute detail",
+      "human figures larger or smaller than life"
+    ],
+    "piada": "It came out so realistic that the client asked us to “retouch it a little.”",
+    "nota": "The French term hyperréalisme was already in use at the 1971 Paris Biennale and gave its name to an exhibition at Isy Brachot’s gallery in Brussels in 1973. In sculpture, Duane Hanson and Ron Mueck are key names; Mueck makes figures much larger or smaller than life size."
+  },
+  "pos-modernismo": {
+    "epoca": "1970s and 1980s",
+    "definicao": "A reaction to modernism that brings back ornament, color and quotes from historical styles, with irony and a mix of highbrow and popular.",
+    "sinais": [
+      "simplified columns and ornaments from historical styles",
+      "saturated colors and glossy or fake surfaces",
+      "humor and irony, with high culture next to pop culture"
+    ],
+    "piada": "The client asked for a Greek column in the website footer. Doric, if possible.",
+    "nota": "Robert Venturi answered Mies van der Rohe’s “less is more” with “less is a bore.” The V&A places the style between 1970 and 1990, as the dominant look of the 1980s."
+  },
+  "memphis": {
+    "epoca": "1980s",
+    "definicao": "A Milan design group that made furniture and objects in loud colors, patterned plastic laminate and asymmetric geometric shapes.",
+    "sinais": [
+      "patterned plastic laminate",
+      "bright colors clashing side by side",
+      "geometric and leopard-print patterns"
+    ],
+    "piada": "“Can I use every color?” For once, the answer is yes.",
+    "nota": "Founded by Ettore Sottsass in Milan in December 1980, the group debuted on September 18, 1981, at the Arc ’74 gallery. The name came from a Bob Dylan song that played on repeat during the meeting."
+  },
+  "new-wave": {
+    "epoca": "1970s and 1980s",
+    "definicao": "Typography that started from the Swiss style and broke its grid: loose spacing, mixed weights and text set at angles and in layers.",
+    "sinais": [
+      "irregular spacing between letters",
+      "different weights within the same word",
+      "text tilted, stepped and stacked in layers of film"
+    ],
+    "piada": "The kerning was negotiated letter by letter, with lawyers present.",
+    "nota": "Wolfgang Weingart, a teacher in Basel, is called the father of the style, also known as Swiss Punk. April Greiman, his student, took the language to California in the late 1970s."
+  },
+  "punk-zine": {
+    "epoca": "since the mid-1970s",
+    "definicao": "The look of punk fanzines and record sleeves: cut, paste and photocopy, with letters clipped from newspapers and a homemade feel.",
+    "sinais": [
+      "letters cut from newspapers, like a ransom note",
+      "collage assembled by hand and photocopied",
+      "cheap finish, with photocopy texture"
+    ],
+    "piada": "Print deadline: whenever the copy shop on the corner closes.",
+    "nota": "Sniffin’ Glue, Mark Perry’s fanzine, came out photocopied in London in 1976. The cover of the Sex Pistols’ “God Save the Queen” (1977) is by Jamie Reid, with cut-out letters."
+  },
+  "grunge": {
+    "epoca": "1990s",
+    "definicao": "Graphic design that looks dirty and worn: torn letters, misaligned layers and the textures of battered paper.",
+    "sinais": [
+      "torn, overlapping letters, misaligned on purpose",
+      "ripped paper, creases and coffee stains",
+      "dark photos and text bordering on illegible"
+    ],
+    "piada": "At last, the coffee ring on the drawing board counts as a style.",
+    "nota": "David Carson was art director of Ray Gun magazine from 1992 to 1995. In one issue, an interview with Bryan Ferry ran entirely in the symbol font Zapf Dingbats."
+  },
+  "desconstrutivismo-tipografico": {
+    "epoca": "late 1980s and early 1990s",
+    "definicao": "Typography in fragments and overlapping layers, where text becomes image and reading no longer follows a single line.",
+    "sinais": [
+      "overlapping layers of text and image",
+      "loose, opposing words scattered across the page",
+      "unconventional spacing between lines and words"
+    ],
+    "piada": "The client’s brief arrived already deconstructed.",
+    "nota": "The term comes from the philosopher Jacques Derrida. The center was Cranbrook Academy of Art, with Katherine McCoy, whose poster The Graduate Program in Design (1989) became an icon of postmodern graphic design."
+  },
+  "rave-acid": {
+    "epoca": "late 1980s and 1990s",
+    "definicao": "The look of acid house and rave parties: neon-colored flyers, the yellow smiley and collages made for those already in the know.",
+    "sinais": [
+      "yellow smiley",
+      "fluorescent colors and psychedelic patterns",
+      "big, loud type over collage"
+    ],
+    "piada": "Final artwork approved at 4 a.m., on the dance floor.",
+    "nota": "In the UK, the smiley became the symbol of acid house during the Second Summer of Love in 1988, after appearing on flyers for Danny Rampling’s club Shoom. That same year, Bomb the Bass put the Watchmen smiley on the cover of the single “Beat Dis.”"
+  },
+  "grafite-e-hip-hop": {
+    "epoca": "since the 1970s",
+    "definicao": "Colorful, interlocking spray-paint letters with volume, which grew up on New York’s trains and walls alongside hip-hop.",
+    "sinais": [
+      "interlocking letters with arrows and a 3D effect (wildstyle)",
+      "spray paint in bright colors",
+      "tags: the writer’s name, stylized and repeated across the city"
+    ],
+    "piada": "The client asked for wildstyle, as long as the URL stays readable.",
+    "nota": "Graffiti is often counted as one of the four elements of hip-hop, born in the Bronx in the 1970s, but some of the people who made that history, such as Lady Pink, disagree. The film Wild Style (1983) brought this art to a wide audience."
+  },
+  "neoexpressionismo": {
+    "epoca": "late 1970s and 1980s",
+    "definicao": "The return of figurative painting in the late 1970s: rough brushwork, intense colors and bodies painted with raw emotion.",
+    "sinais": [
+      "thick, fast, unfinished brushstrokes",
+      "distorted human figures in intense colors",
+      "raw surface, with material worked forcefully"
+    ],
+    "piada": "Loose brushwork, no grid and no permission asked from the brand guidelines.",
+    "nota": "It was a reaction to the conceptual art and minimalism of the 1970s. Key names: Georg Baselitz, Anselm Kiefer, Julian Schnabel and Jean-Michel Basquiat."
+  },
+  "cyberpunk": {
+    "epoca": "since the 1980s",
+    "definicao": "A dystopian future of high technology and precarious lives: a city at night, neon, rain, giant advertising and megacorporations.",
+    "sinais": [
+      "dense city at night, with neon and rain",
+      "giant screens and brand ads on skyscrapers",
+      "high tech next to decaying streets"
+    ],
+    "piada": "In the movie, a megacorporation. In real life, seven levels of sign-off.",
+    "nota": "The name comes from the short story “Cyberpunk,” by Bruce Bethke, published in 1983. Blade Runner (1982) and William Gibson’s Neuromancer (1984) helped cement the genre."
+  },
+  "superflat": {
+    "epoca": "since 2000",
+    "definicao": "Japanese art of flat colors and no depth, joining historical Japanese painting with anime, manga and a critique of consumerism.",
+    "sinais": [
+      "flat colors, with no volume or shadow",
+      "plain backgrounds, as on Japanese folding screens",
+      "anime and manga characters, sometimes distorted"
+    ],
+    "piada": "Zero depth, except in the debate over the background color.",
+    "nota": "A movement created by Takashi Murakami, who launched the book and the exhibition Superflat in 2000. Other names: Yoshitomo Nara, Chiho Aoshima and Aya Takano."
+  },
+  "y2k": {
+    "epoca": "late 1990s and early 2000s",
+    "definicao": "The future as imagined at the turn of the millennium: chrome, colorful translucent plastic and glossy gradients everywhere.",
+    "sinais": [
+      "chrome and metallic or glossy effects",
+      "translucent plastic in bright colors",
+      "chunky, rounded fonts with 3D elements"
+    ],
+    "piada": "The final file was called final_v2000.psd. Then came final_v2001.psd.",
+    "nota": "Apple’s iMac G3 is a classic example. The look came back strongly over the course of the 2020s."
+  },
+  "frutiger-aero": {
+    "epoca": "mid-2000s to the early 2010s",
+    "definicao": "The optimistic tech of the 2000s: interfaces glossy as glass, blue skies, green grass, bubbles and clean water.",
+    "sinais": [
+      "glossy, translucent, reflective surfaces",
+      "blue sky, grass, bubbles, auroras and bokeh",
+      "rounded 3D icons and humanist fonts"
+    ],
+    "piada": "Gloss on the logo, gloss on the buttons and, if anyone allowed it, gloss on the budget.",
+    "nota": "The name combines the Frutiger typeface and Aero, the visual language of Windows Vista (2006). It was only coined in 2018, at the Consumer Aesthetics Research Institute."
+  },
+  "web-1-0": {
+    "epoca": "c. 1989 to 2004",
+    "definicao": "The web of the first personal homepages: static, built with tables, full of GIF buttons and text that blinks or scrolls.",
+    "sinais": [
+      "layouts built with tables and frames",
+      "88×31-pixel GIF buttons",
+      "guestbooks and text that blinks or scrolls"
+    ],
+    "piada": "Under construction since 1998. Still waiting on the client’s copy.",
+    "nota": "Free services like GeoCities, created in 1994, hosted these pages. The US version shut down in 2009."
+  },
+  "vaporwave": {
+    "epoca": "early 2010s",
+    "definicao": "Ironic nostalgia for 1980s and 1990s consumerism: Greek statues, Windows 95, Japanese text and worn-out VHS in the same frame.",
+    "sinais": [
+      "Greco-Roman busts and statues",
+      "Windows 95 windows and VHS noise",
+      "Japanese text and full-width letters"
+    ],
+    "piada": "The client asked for something timeless. The Greek statue volunteered.",
+    "nota": "Floral Shoppe (2011), by Macintosh Plus, is the defining album. Before it came Chuck Person’s Eccojams Vol. 1 (2010), by Daniel Lopatin."
+  },
+  "synthwave-outrun": {
+    "epoca": "since the mid-2000s",
+    "definicao": "The 1980s revisited with nostalgia: pink and blue neon on black, perspective grids, palm trees and sports cars.",
+    "sinais": [
+      "magenta, pink and blue neon on a dark background",
+      "glowing perspective grid, as in Tron",
+      "palm trees, sports cars and VHS noise"
+    ],
+    "piada": "The sun sets. Revision number seven never does.",
+    "nota": "The name “outrun” comes from the 1986 racing game Out Run. The Drive (2011) soundtrack, with Kavinsky and College, brought the sound to a wide audience."
+  },
+  "acid-graphics": {
+    "epoca": "peaked in the late 2010s",
+    "definicao": "A digital revival of rave flyers: type melting like liquid metal, fluorescent colors and organic 3D shapes.",
+    "sinais": [
+      "distorted letters, like liquid metal or chrome",
+      "neon green and colors that vibrate",
+      "op art patterns and rendered organic shapes"
+    ],
+    "piada": "Rendering liquid metal takes minutes. Exporting it takes all night.",
+    "nota": "Associated names: Anja Kaiser, David Rudnick and Jonathan Castro. The roots lie in late-1980s acid house and 1990s rave flyers."
+  },
+  "cottagecore": {
+    "epoca": "since 2018, peaking in 2020",
+    "definicao": "Country life, idealized: floral dresses, homemade bread, a vegetable garden, crochet and antique furniture in a little rural cottage.",
+    "sinais": [
+      "floral prints, puff sleeves and ruffles",
+      "homemade bread and a flower garden mixed with vegetables",
+      "knitting, crochet, wood and handmade objects"
+    ],
+    "piada": "The sourdough rose, baked and got eaten before the logo was approved.",
+    "nota": "The name emerged on Tumblr in 2018 and exploded during the 2020 pandemic. Taylor Swift’s album Folklore, from the same year, helped spread the look."
+  },
+  "dark-academia": {
+    "epoca": "since the mid-2010s",
+    "definicao": "The moody charm of the classic university: an old library, tweed, candlelight and stacks of worn books.",
+    "sinais": [
+      "brown, beige, dark green and black",
+      "tweed, plaid, cardigans and blazers",
+      "Gothic architecture, old books and candles"
+    ],
+    "piada": "Reading the classics by candlelight. Or the brief, which is longer.",
+    "nota": "It was born on Tumblr around 2014. The central references are Donna Tartt’s novel The Secret History (1992) and the film Dead Poets Society (1989)."
+  },
+  "whimsigoth": {
+    "epoca": "late 1980s to the mid-1990s, back in the 2020s",
+    "definicao": "Goth with a touch of fantasy: velvet, dark jewel tones, moons, stars and golden suns, crystals and a hint of witchcraft.",
+    "sinais": [
+      "velvet, lace and long skirts",
+      "moons, stars and suns, often in gold",
+      "purple, blue, burgundy and dark green"
+    ],
+    "piada": "A dark palette, much like the team’s mood the night before the deadline.",
+    "nota": "The name comes from Evan Collins, of the Consumer Aesthetics Research Institute, and blends “whimsical” and “gothic.” Stevie Nicks and films such as Practical Magic and The Craft are common references."
+  },
+  "kawaii": {
+    "epoca": "since the 1970s",
+    "definicao": "The Japanese aesthetic of cuteness: rounded shapes, pastel colors and characters with big eyes and small mouths.",
+    "sinais": [
+      "rounded shapes and soft lines",
+      "pink, light blue and white in pastel tones",
+      "big eyes, small mouths and tiny hearts"
+    ],
+    "piada": "Client: “Can you make it cuter?” Good news: you always can.",
+    "nota": "In the 1970s, Japanese teenage girls created a rounded handwriting style decorated with hearts and stars. In 1974, Sanrio launched Hello Kitty."
+  },
+  "lo-fi": {
+    "epoca": "since the mid-2010s",
+    "definicao": "The look of music to study to: a looping anime scene, a cozy room, headphones and the city seen from the window.",
+    "sinais": [
+      "anime character studying with headphones on",
+      "window with a city view and a cat on the sill",
+      "short looping animation, almost still"
+    ],
+    "piada": "Beats to relax and study to. Not tested during crunch week.",
+    "nota": "The defining image is Lofi Girl, animated by Juan Pablo Machado for the ChilledCow channel, which adopted the character in 2018 and became Lofi Girl in 2021."
+  },
+  "solarpunk": {
+    "epoca": "since 2008",
+    "definicao": "An optimistic, sustainable future: cities covered in plants, solar power and Art Nouveau curves under clear light.",
+    "sinais": [
+      "buildings covered in trees and gardens",
+      "solar panels and plenty of natural light",
+      "vivid greens and blues with Art Nouveau curves"
+    ],
+    "piada": "Clean energy, clean air and, just maybe, a realistic deadline.",
+    "nota": "The term appeared in 2008, in an anonymous post called “From Steampunk to Solarpunk.” In 2014, concept art on Tumblr gave the movement its look."
+  },
+  "skeuomorfismo": {
+    "epoca": "peak from 2007 to 2013",
+    "definicao": "An interface that imitates the real object: the calendar in stitched leather, the wooden shelf for books, the button that looks pressable.",
+    "sinais": [
+      "material textures (leather, wood, paper)",
+      "the shadows and highlights of physical objects",
+      "literal real-world metaphors"
+    ],
+    "piada": "The leather was fake. The nostalgia is real.",
+    "nota": "On the iPhone, it bowed out in 2013, when iOS 7 traded it all for flat design."
+  },
+  "flat-design": {
+    "epoca": "2010s",
+    "definicao": "An interface of flat colors, simple shapes and clean type, instead of imitations of real objects.",
+    "sinais": [
+      "bright, flat colors",
+      "simple icons in silhouette",
+      "sans-serif type front and center"
+    ],
+    "piada": "Out went the shadows, the gloss and the leather. “Make the logo bigger” stayed.",
+    "nota": "Metro, from Windows Phone 7 (2010), spread the style. In 2013, iOS 7 brought Apple over to flat design."
+  },
+  "material-design": {
+    "epoca": "since 2014",
+    "definicao": "Google’s design system: surfaces like sheets of paper, shadows that reveal the layers and motion that explains the action.",
+    "sinais": [
+      "cards and layers with elevation shadows",
+      "a strict grid and generous spacing",
+      "bold colors and transition animations"
+    ],
+    "piada": "Every layer has its own elevation. The “urgent” request sits on top of all of them.",
+    "nota": "Announced on June 25, 2014, at Google I/O, built on the metaphor of paper. It became Material You in 2021 and got Material 3 Expressive in 2025."
+  },
+  "neumorfismo": {
+    "epoca": "peak in 2019 and 2020",
+    "definicao": "An interface that seems molded from the background itself: softly raised buttons, the same color as the screen, drawn only with light and shadow.",
+    "sinais": [
+      "elements the same color as the background",
+      "a light shadow on one side and a dark one on the other",
+      "pastel tones and low contrast"
+    ],
+    "piada": "Soft shadows, hard deadlines.",
+    "nota": "The name, from 2019, blends “neo” and skeuomorphism and is credited to Jason Kelly. A milestone is the banking app mockup Alexander Plyuto posted on Dribbble."
+  },
+  "glassmorfismo": {
+    "epoca": "since 2020",
+    "definicao": "Frosted glass panels over colorful backgrounds: transparency, a blur of whatever sits behind and a thin edge of light.",
+    "sinais": [
+      "translucent panels with the background blurred",
+      "a vivid gradient background, or one full of shapes",
+      "a thin, light border that suggests the thickness of the glass"
+    ],
+    "piada": "Blur the background, blur the problem: a classic meeting move.",
+    "nota": "Michał Malewicz named the style in 2020, the year of macOS Big Sur. The glass of Windows Aero, in Vista and 7, was a precursor."
+  },
+  "liquid-glass": {
+    "epoca": "since 2025",
+    "definicao": "Apple’s visual language since 2025: a fluid, translucent glass material that reflects and refracts the content behind it.",
+    "sinais": [
+      "controls and bars like floating glass bubbles",
+      "reflections and highlights that react to motion",
+      "icons in translucent layers"
+    ],
+    "piada": "The client’s “can you make it pop?” now has official documentation.",
+    "nota": "Apple introduced it on June 9, 2025, at WWDC, for iOS 26, iPadOS 26, macOS Tahoe 26, watchOS 26 and tvOS 26. After complaints about legibility in the betas, it got more opacity and transparency adjustments."
+  },
+  "claymorfismo": {
+    "epoca": "early 2020s",
+    "definicao": "An interface of soft, inflated shapes, like modeling clay: very round corners, cheerful colors and inner shadows that give volume.",
+    "sinais": [
+      "very rounded corners and puffy shapes",
+      "two inner shadows, one light and one dark",
+      "an outer shadow that makes the element float"
+    ],
+    "piada": "The interface is soft. The feedback from upstairs, not so much.",
+    "nota": "The name is Michał Malewicz’s and comes from the wave of “cute” 3D illustrations. Unlike neumorphism, it works on any background color."
+  },
+  "neobrutalismo": {
+    "epoca": "2020s",
+    "definicao": "Brutalism with color: thick black borders, hard shadows with no blur, saturated colors and blocks that don’t hide the structure.",
+    "sinais": [
+      "thick black borders on everything",
+      "a solid offset shadow, with no blur",
+      "flat, saturated colors and heavy type"
+    ],
+    "piada": "A 4-pixel border and zero patience for “can we make it more delicate?”",
+    "nota": "Figma and Gumroad are the most cited examples. The spelling varies: neobrutalism, neubrutalism or neo-brutalism."
+  },
+  "bento-grid": {
+    "epoca": "peak in the 2020s",
+    "definicao": "A layout of boxes in different sizes, fitted into a grid like the compartments of a Japanese lunch box.",
+    "sinais": [
+      "rounded-corner blocks on a grid",
+      "varied sizes to mark what matters most",
+      "one topic per block: a number, an image or a short line"
+    ],
+    "piada": "Everything neatly boxed. Except the change requests.",
+    "nota": "The name comes from bento, the Japanese boxed meal with compartments. Apple popularized the format in its product marketing, and some trace its origin to the tiles of Microsoft’s Metro."
+  },
+  "gradiente-aurora-mesh": {
+    "epoca": "since the early 2020s",
+    "definicao": "Backgrounds where several colors blend in every direction, like blurred patches of light that recall an aurora.",
+    "sinais": [
+      "large, heavily blurred patches of color",
+      "smooth transitions between neighboring colors",
+      "a background that moves slowly, sometimes animated"
+    ],
+    "piada": "The client couldn’t choose between blue and purple. The mesh chose both.",
+    "nota": "The Gradient Mesh tool arrived in Illustrator 8, in 1998. The name “Aurora UI” comes from Michał Malewicz, and the animated header of Stripe’s website is a classic example."
+  },
+  "terminal-retro": {
+    "epoca": "rooted in the 1970s and 1980s",
+    "definicao": "The old computer screen as a style: green, amber or white monospaced text on black, with the glow of a tube screen.",
+    "sinais": [
+      "green, amber or white text on a black background",
+      "a monospaced font on an 80-column grid",
+      "a command line and the glow of phosphor on the screen"
+    ],
+    "piada": "A blinking cursor, waiting for the brief since 1978.",
+    "nota": "DEC’s VT100, launched in 1978, marks the height of video terminals; amber phosphor was said to be easier on the eyes. Today, emulators like cool-retro-term recreate the look."
+  },
+  "sketch-esboco": {
+    "epoca": "an age-old technique",
+    "definicao": "A quick, loose drawing made for thinking, not for delivering: repeated lines, unfinished parts and the idea still under construction.",
+    "sinais": [
+      "loose, repeated lines feeling for the form",
+      "unfinished parts and blank areas",
+      "graphite, charcoal or pen, with quick shading"
+    ],
+    "piada": "The client approved the sketch. As the final artwork.",
+    "nota": "Leonardo da Vinci’s sketchbooks became works of art in their own right."
+  },
+  "doodle": {
+    "epoca": "an age-old technique, already in Pompeii in the 1st century",
+    "definicao": "A scribble made while your mind is elsewhere: spirals, little faces and patterns that fill the notebook margin during the meeting.",
+    "sinais": [
+      "spirals, stars, little faces and arrows",
+      "repeated patterns that fill the margin",
+      "ordinary pen lines, with no sketch first"
+    ],
+    "piada": "The meeting notes: empty. The margins: full.",
+    "nota": "The word doodle appeared in the early 17th century and meant “fool.” Mathematician Stanislaw Ulam came up with the Ulam spiral, of prime numbers, by doodling during a boring lecture."
+  },
+  "line-art": {
+    "epoca": "the standard for printed illustration before photography",
+    "definicao": "An image made only of lines on a plain background, with no gradation of tone or color, where the outline does all the work.",
+    "sinais": [
+      "only lines on a plain background, no gradients",
+      "almost always a single color, usually black",
+      "shading built from hatching or stippling"
+    ],
+    "piada": "No gradients were harmed in the making of this piece.",
+    "nota": "Classic examples: works by Albrecht Dürer, such as Melencolia I, and the illustrations of Gustave Doré."
+  },
+  "monoline": {
+    "epoca": "peak in 2010s logos",
+    "definicao": "A drawing or letterform with one line weight from start to finish, never thickening or thinning, common in icons and logos.",
+    "sinais": [
+      "the same line weight from start to finish",
+      "rounded ends and corners, no tapering",
+      "open shapes in thin strokes, with no fill"
+    ],
+    "piada": "Constant stroke weight. Unlike your patience by the tenth round of revisions.",
+    "nota": "In typography, a monoline is a typeface with no variation in stroke weight, like Helvetica. In 2015, the LogoLounge trend report noted that monoline logos had been gaining ground for about five years."
+  },
+  "ligne-claire": {
+    "epoca": "peak in the 1950s, named in 1977",
+    "definicao": "A Franco-Belgian comics style with clean, crisp outlines, flat colors and almost no shading, as in Tintin.",
+    "sinais": [
+      "clean black outlines, no hatching",
+      "strong flat colors, with little shading",
+      "cartoonish characters in realistic settings"
+    ],
+    "piada": "The line is clear. The brief, not so much.",
+    "nota": "Created by Hergé in The Adventures of Tintin. The name “clear line” came from Dutch cartoonist Joost Swarte, in 1977."
+  },
+  "cartoon-classico": {
+    "epoca": "from 1928 to the 1960s",
+    "definicao": "The golden-age American cartoon: talking animals, slapstick gags and round bodies that squash and stretch.",
+    "sinais": [
+      "characters who squash and stretch as they move",
+      "animals who talk, walk upright and wear gloves",
+      "painted backgrounds behind characters in flat color"
+    ],
+    "piada": "An anvil to the head: feedback that lands Friday at 6 p.m.",
+    "nota": "This is the golden age of American animation, opened by Steamboat Willie, from 1928, and closed when TV took the place of theatrical shorts. Bugs Bunny officially debuted in A Wild Hare, from 1940."
+  },
+  "manga-anime": {
+    "epoca": "roots in the late 19th century, current form in the postwar years",
+    "definicao": "Comics and animation from Japan, with big, expressive eyes, striking hair and a graphic symbol for every emotion.",
+    "sinais": [
+      "huge, sparkling eyes",
+      "colorful hair in striking shapes",
+      "a sweat drop, a popping vein and blushing cheeks"
+    ],
+    "piada": "The sweat drop: a designer hearing “can we have it today?”",
+    "nota": "The big eyes come from Osamu Tezuka, influenced by early Disney characters and Betty Boop. He directed the Astro Boy TV series, from 1963, based on his own manga."
+  },
+  "chibi": {
+    "epoca": "since the 1980s",
+    "definicao": "A tiny, cute version of a character: huge head, small body, short limbs and almost no detail.",
+    "sinais": [
+      "a head one third to one half of the body’s height",
+      "short, chubby arms and legs",
+      "big eyes, a tiny nose and little detail"
+    ],
+    "piada": "Huge head, tiny body. Just like the scope and the budget.",
+    "nota": "Chibi is Japanese slang for “small.” The name “super deformed” spread in 1985, with the SD Gundam World toy line."
+  },
+  "ilustracao-flat": {
+    "epoca": "2010s",
+    "definicao": "Illustration of simple shapes and flat colors, with no gradients, realistic shading or texture, made to fit any screen.",
+    "sinais": [
+      "flat colors, no gradients or texture",
+      "simple geometric shapes",
+      "a short palette and few details"
+    ],
+    "piada": "No shadows here. Except the one the deadline casts.",
+    "nota": "It came along with flat design in interfaces, which took hold with Windows Phone 7, in 2010, and iOS 7, in 2013. The New Yorker has run flat illustrations by Malika Favre and Olimpia Zagnoli."
+  },
+  "corporate-memphis": {
+    "epoca": "late 2010s and early 2020s",
+    "definicao": "The illustration style of tech companies: flat people with long arms and small heads, always happy.",
+    "sinais": [
+      "long, rubbery arms and small heads",
+      "flat, textureless colors, with purple or blue skin",
+      "smiling characters doing generic tasks: watering a plant, high-fiving"
+    ],
+    "piada": "Arms that long are for reaching the quarterly targets.",
+    "nota": "The name nods to the Memphis Group of the 1980s. The milestone is Alegria, the illustration system the studio Buck created for Facebook in 2017. By 2023, it had been repeated so often it was turning into parody."
+  },
+  "isometrico": {
+    "epoca": "technical drawing in the 19th century, in games since 1981",
+    "definicao": "Perspective drawing with no vanishing point and axes at equal angles, showing scenes in 3D like a scale model seen from above.",
+    "sinais": [
+      "parallel lines that never meet",
+      "a grid of diamonds, with axes at about 30 degrees",
+      "a miniature scene, like a model seen from above"
+    ],
+    "piada": "Thirty degrees of tilt, zero degrees of deadline flexibility.",
+    "nota": "Sega’s Zaxxon, from 1981, was the first isometric game released outside Japan. Most games use a 2:1 pixel ratio, which, strictly speaking, is dimetric."
+  },
+  "naif": {
+    "epoca": "since the late 19th century",
+    "definicao": "Art by people who never went through the academy, or who choose to ignore it: bright colors, free perspective and detail across the whole canvas.",
+    "sinais": [
+      "bright, flat colors",
+      "perspective and proportion outside academic rules",
+      "a background as detailed as the foreground"
+    ],
+    "piada": "Years of art school, and the client asks for “something more spontaneous.”",
+    "nota": "Key name: Henri Rousseau, “Le Douanier,” who showed at the Salon des Indépendants from 1886 and painted jungles without ever leaving France. The first exhibition of naïve art was in Paris, in 1928."
+  },
+  "ilustracao-botanica-e-cientifica": {
+    "epoca": "since the 6th century, flourishing in the 18th and 19th centuries",
+    "definicao": "Precise drawings of plants and other living things for identifying the species: every leaf, flower, fruit and seed in the right place.",
+    "sinais": [
+      "flower, fruit, seed and root in detail alongside",
+      "leaves shown from the front and the back",
+      "precise watercolor, with colors true to nature"
+    ],
+    "piada": "The only plant in the studio that survived deadline week.",
+    "nota": "Ernst Haeckel published Art Forms in Nature (Kunstformen der Natur) between 1899 and 1904, with 100 plates that inspired Art Nouveau artists. In Brazil, British artist Margaret Mee painted Amazon plants in gouache, some of them new to science."
+  },
+  "cordel-xilogravura-popular": {
+    "epoca": "throughout the 20th century and still today",
+    "definicao": "Woodcuts for the covers and booklets of cordel from Brazil’s Northeast, with bold figures in flat ink and the cuts of the wood on show.",
+    "sinais": [
+      "figures in solid blocks of ink, with the cuts in white",
+      "scenes of cangaço, faith, miracles and everyday life",
+      "a small booklet cover with a prominent title"
+    ],
+    "piada": "Wood has no Ctrl+Z, and no room for “just one more tiny change.”",
+    "nota": "On September 19, 2018, Iphan recognized cordel literature as Brazilian Intangible Cultural Heritage. J. Borges, from Bezerros, Pernambuco, began carving wood to illustrate his own booklets and became one of the great names in woodcut."
+  },
+  "tatuagem-tradicional": {
+    "epoca": "from the first half of the 20th century to today",
+    "definicao": "The classic sailor tattoo style: thick black outlines, a few strong colors and symbols of luck, love and the sea.",
+    "sinais": [
+      "thick black outlines",
+      "deeply saturated red, green and yellow",
+      "swallow, anchor, rose, dagger and panther"
+    ],
+    "piada": "The only brief a client keeps for life.",
+    "nota": "Many motifs come from the tattoos of World War II servicemen, and the colors were chosen to stay crisp on skin for a lifetime. One of the best-known names is Norman Keith Collins, known as Sailor Jerry."
+  },
+  "concept-art": {
+    "epoca": "since the 1930s",
+    "definicao": "The art that imagines the worlds, characters and machines of films and games before any of it exists, in quick, atmospheric versions.",
+    "sinais": [
+      "quick, visible brushstrokes",
+      "several versions of the same character or setting",
+      "dramatic light, epic scale, sci-fi and fantasy"
+    ],
+    "piada": "Fifty versions of the dragon, so the director can pick the first one.",
+    "nota": "Disney was already using the term in the 1930s. Hired by George Lucas in 1975, Ralph McQuarrie designed Darth Vader, Chewbacca, R2-D2 and C-3PO, and his paintings helped get Star Wars approved at 20th Century Fox."
+  },
+  "pintura-digital": {
+    "epoca": "since the 1980s",
+    "definicao": "Painting done on a computer or tablet, with a stylus and digital brushes that imitate oil, watercolor and airbrush.",
+    "sinais": [
+      "brushwork that imitates oil, watercolor or airbrush",
+      "a smooth finish, with no raised paint",
+      "light and color tuned with on-screen precision"
+    ],
+    "piada": "Layer final, layer final 2, layer final FINAL this time.",
+    "nota": "The Quantel Paintbox, shown in 1981, was the first digital painting system with a pressure-sensitive pen. David Hockney made his first digital work on it, in 1985."
+  },
+  "quadrinho-underground": {
+    "epoca": "peak from 1968 to 1975",
+    "definicao": "Independent, uncensored comics from the 1960s and 1970s counterculture, with dense hatching, sex, drugs and satire.",
+    "sinais": [
+      "dense crosshatching in pen and ink",
+      "a line inspired by early 20th-century cartoons",
+      "uncensored sex, drugs and political satire"
+    ],
+    "piada": "No seal of approval on the cover. No alignment meeting either.",
+    "nota": "Milestone: Robert Crumb’s Zap Comix, released in February 1968 in San Francisco. The “x” in comix set these books apart from the commercial ones and warned of adult content."
+  },
+  "risografia": {
+    "epoca": "since 1980, popular with artists in the 2010s",
+    "definicao": "Stencil printing on a Japanese duplicator, with translucent inks, overlapping colors and slightly off registration.",
+    "sinais": [
+      "bright, fluorescent colors printed over each other",
+      "slightly misaligned registration between colors",
+      "uneven texture and slightly blurry edges"
+    ],
+    "piada": "Off-register? Call it texture and charge extra.",
+    "nota": "Riso Kagaku launched the first RISOGRAPH-brand machines in 1980, in Japan. The name comes from risō, Japanese for “ideal.”"
+  },
+  "serigrafia": {
+    "epoca": "an art form since the 1930s, popular in the 1960s",
+    "definicao": "Ink pushed through a stenciled screen, one color at a time, building flat layers and intense colors.",
+    "sinais": [
+      "areas of flat color, with no smooth gradients",
+      "color layers with small misalignments",
+      "a high-contrast photo or a coarse halftone"
+    ],
+    "piada": "One screen per color. One approval per screen.",
+    "nota": "The term “serigraphy” emerged in the 1930s to set artistic use apart from industrial use. Andy Warhol popularized the technique in the 1960s, with works like Marilyn Diptych (1962)."
+  },
+  "letterpress": {
+    "epoca": "since c. 1440, craft revival since the 1980s",
+    "definicao": "Printing with raised type and plates that, today, bite into thick paper and leave letters you can feel.",
+    "sinais": [
+      "letters pressed into the paper, with shadows in the impression",
+      "thick, soft, matte paper",
+      "small flaws and variations in the ink"
+    ],
+    "piada": "The invitations cost more than the catering, but you can read them with your fingertips.",
+    "nota": "Gutenberg developed movable-type printing in the West around 1440. The deep impression, so coveted today, used to be a sign of bad printing: the traditional printer aimed for just a “kiss” on the paper."
+  },
+  "reticula-halftone": {
+    "epoca": "since the late 19th century",
+    "definicao": "An image made of dots of different sizes that, from a distance, turn into continuous tones, as in newspaper and magazine photos.",
+    "sinais": [
+      "visible dots that grow in the shadows",
+      "rosettes of cyan, magenta, yellow and black",
+      "a moiré effect where two screens cross"
+    ],
+    "piada": "Up close, dots. From a distance, client-approved.",
+    "nota": "In 1880, New York’s Daily Graphic printed the first photo with a full range of tones in a newspaper, using a still-crude halftone screen. Roy Lichtenstein’s dots are another technique, Ben-Day dots, which have a fixed size."
+  },
+  "xerox": {
+    "epoca": "since the 1960s, in the punk fanzines of the 1970s",
+    "definicao": "An image run through the photocopier until it picks up high contrast, toner grime and the distortions of a moved original.",
+    "sinais": [
+      "harsh black and white, with blown-out grays",
+      "toner specks and smudges",
+      "a stretched or ghosted image, from an original that moved"
+    ],
+    "piada": "A copy of a copy of a copy: just like the brief.",
+    "nota": "Charles Arnold Jr. made the first photocopies with artistic intent in 1961. In punk, the fanzine Sniffin’ Glue (1976) ran to 12 photocopied issues."
+  },
+  "colagem": {
+    "epoca": "an old technique, in the avant-garde since 1912",
+    "definicao": "A composition of cut-outs glued down, from paper, photos, fabric or printed matter, with the edges and joins on show.",
+    "sinais": [
+      "cut or torn edges in plain sight",
+      "a mix of scales, photos and textures",
+      "paper shadows and overlaps"
+    ],
+    "piada": "Cutting is easy. Finding the studio scissors is the hard part.",
+    "nota": "Picasso glued oilcloth printed with chair caning onto Still Life with Chair Caning (1912), considered the first Cubist collage. The name comes from the French coller, “to glue.”"
+  },
+  "papercraft": {
+    "epoca": "an age-old technique; Japanese origami dates back to the 6th century",
+    "definicao": "A world built from folded, cut and stacked paper, with thin edges and soft shadows between the layers.",
+    "sinais": [
+      "layers of paper with shadows between them",
+      "visible folds, creases and glue tabs",
+      "cardstock colors and finely cut edges"
+    ],
+    "piada": "Three days of folding paper for a story that lasts 24 hours.",
+    "nota": "The game Tearaway (2013), by Media Molecule, is set in a papercraft world called ValleyFold."
+  },
+  "aquarela": {
+    "epoca": "an ancient technique, at its height in 18th- and 19th-century England",
+    "definicao": "Painting with pigment diluted in water, in transparent layers that let the white of the paper shine through.",
+    "sinais": [
+      "transparent washes that blend at the edges",
+      "the white of the paper serving as light",
+      "pigment that spreads across wet paper"
+    ],
+    "piada": "No undo. Just a jar of water getting murkier by the minute.",
+    "nota": "Albrecht Dürer was already painting in watercolor in the early 16th century, as in his Young Hare of 1502. In England, J. M. W. Turner took the technique to its height."
+  },
+  "guache": {
+    "epoca": "an old technique, with an 18th-century French name",
+    "definicao": "Water-based paint, opaque and matte, that covers the paper in flat, velvety color with no transparency.",
+    "sinais": [
+      "opaque, matte color with no paper showing through",
+      "flat areas with light brushstrokes",
+      "light colors painted over dark ones"
+    ],
+    "piada": "Looks one shade wet and another dry. Same as feedback once it hits email.",
+    "nota": "Henri Matisse cut out paper painted with gouache, the gouaches découpées, as in the Blue Nudes series (1952)."
+  },
+  "grao-de-filme": {
+    "epoca": "from the film era, now also recreated digitally",
+    "definicao": "A random texture of tiny specks that photographic film leaves on the image, and that digital imitates to look analog.",
+    "sinais": [
+      "random specks across the whole image",
+      "coarser grain in low-light photos",
+      "texture that flickers from frame to frame in video"
+    ],
+    "piada": "Shot on an 8K camera. Client note: “can it look more like film?”",
+    "nota": "More sensitive film has larger crystals and, as a result, more grain. Since 2025, Netflix has used AV1 film grain synthesis at scale, which strips the grain out during compression and recreates it on screen."
+  },
+  "glitch": {
+    "epoca": "precursors in the 1960s, a scene of its own since the 2000s",
+    "definicao": "A digital or analog error used on purpose: the image breaks into blocks, shifted bands and colors out of place.",
+    "sinais": [
+      "compression blocks and stretched pixels",
+      "shifted horizontal bands",
+      "split color channels, red and cyan"
+    ],
+    "piada": "No, the file isn’t corrupted. That’s the approved version.",
+    "nota": "In 1965, Nam June Paik was already distorting the TV image with a magnet. The label came from experimental electronic music in the mid-1990s, and the first GLI.TC/H gathering took place in Chicago in 2010."
+  },
+  "dithering": {
+    "epoca": "1970s computing, back in indie games",
+    "definicao": "A trick for faking missing tones and colors by alternating dots of a few colors in regular patterns or fine noise.",
+    "sinais": [
+      "grays made only of black and white dots",
+      "a regular crosshatch of pixels",
+      "a grainy, speckled look"
+    ],
+    "piada": "Strictly black and white, by design. Client: “can we add a splash of color?”",
+    "nota": "Floyd and Steinberg’s algorithm, published in 1976, spreads each pixel’s error to its neighbors. Return of the Obra Dinn (2018), by Lucas Pope, uses a dithered 1-bit look inspired by the games of the first Macintosh computers."
+  },
+  "pixel-art": {
+    "epoca": "1970s to 1990s, back in indie games since the 2010s",
+    "definicao": "An image drawn pixel by pixel, at low resolution and with a short palette, with every little square placed by hand.",
+    "sinais": [
+      "visible squares and stair-stepped edges",
+      "a short color palette",
+      "small characters, the sprites"
+    ],
+    "piada": "Every pixel exactly where it belongs. Then the client asks to “smooth out the edges.”",
+    "nota": "The term appeared in print in 1982, in a letter by Adele Goldberg and Robert Flegal of Xerox PARC. The indie comeback includes Fez (2012), Undertale (2015) and Stardew Valley (2016)."
+  },
+  "low-poly": {
+    "epoca": "1990s out of technical limits, a deliberate style since c. 2013",
+    "definicao": "3D built with few polygons: simple, faceted shapes with every flat face on show.",
+    "sinais": [
+      "clearly visible triangular facets",
+      "each face in a single flat tone",
+      "angular silhouettes with no smooth curves"
+    ],
+    "piada": "Low on polygons, high on “can we round it off a bit?”",
+    "nota": "Super Mario 64 (1996) dazzled at launch and today counts as low poly. As a deliberate aesthetic choice, the style took hold around 2013."
+  },
+  "voxel": {
+    "epoca": "in games since 1992",
+    "definicao": "3D art built from little cubes on a regular grid, like pixel art with volume.",
+    "sinais": [
+      "everything made of cubes of the same size",
+      "stair-stepped edges, no curves",
+      "flat color on each cube"
+    ],
+    "piada": "The scope grew the same way: one little cube at a time.",
+    "nota": "Comanche: Maximum Overkill (1992), by NovaLogic, opened the series and is regarded as the first commercial flight simulator built on voxel technology. Minecraft (2011) stores its terrain as voxels but draws each one as a block of polygons."
+  },
+  "cel-shading": {
+    "epoca": "since 2000",
+    "definicao": "3D rendered to look like hand-drawn animation, with shadows in a few flat tones and a dark outline.",
+    "sinais": [
+      "shadows in blocks, with no gradient",
+      "dark outline around the shapes",
+      "flat, cartoon colors"
+    ],
+    "piada": "It looks hand-drawn, so the client assumes it was quick.",
+    "nota": "Sega’s Jet Set Radio (2000) holds the Guinness record as the first cel-shaded game. The name comes from “cels,” the painted acetate sheets of traditional animation."
+  },
+  "holografico-iridescente": {
+    "epoca": "turn of the 2000s, a new wave since the mid-2010s",
+    "definicao": "A surface that changes color with the viewing angle, with a rainbow sheen like a soap bubble, a CD or holographic film.",
+    "sinais": [
+      "a rainbow that shifts with the angle",
+      "pearly or metallic sheen",
+      "gradients of pink, lilac, blue and aqua"
+    ],
+    "piada": "Changes color depending on where you stand. So does the client’s opinion.",
+    "nota": "According to Evan Collins of the Y2K Aesthetic Institute, these textures were rare in the original Y2K era because of their cost. In the mid-2010s, iridescence took over high-end design and art."
+  },
+  "cromado": {
+    "epoca": "late 1990s and early 2000s, back in the 2020s",
+    "definicao": "Mirrored silver on letters, objects and shapes, with strong reflections, a liquid shine and the look of yesterday’s future.",
+    "sinais": [
+      "mirrored surface with strong reflections",
+      "silver lettering with shine and bevel",
+      "liquid metal in rounded shapes"
+    ],
+    "piada": "So shiny you can see the deadline coming.",
+    "nota": "On cars, decorative chrome replaced nickel starting in the 1920s. In Y2K, chrome showed up alongside white and bright colors such as lime green, orange and hot pink."
+  },
+  "massinha-claymation": {
+    "epoca": "since 1908",
+    "definicao": "Frame-by-frame animation with modeling clay figures, shaped and nudged for every shot, with a handmade look.",
+    "sinais": [
+      "soft figures with sculpting marks",
+      "slightly jittery movement",
+      "miniature sets"
+    ],
+    "piada": "Clay never fully sets. Neither does the revision list.",
+    "nota": "Will Vinton, who trademarked “Claymation,” won the Oscar in 1975 for Closed Mondays. Aardman’s Chicken Run (2000) became the highest-grossing stop motion film in history."
+  },
+  "stop-motion": {
+    "epoca": "since the early 20th century",
+    "definicao": "Animation made by moving real objects a tiny bit between one photo and the next, with the texture of things you could touch.",
+    "sinais": [
+      "real objects and puppets with physical texture",
+      "slightly jittery movement between frames",
+      "miniature sets under studio light"
+    ],
+    "piada": "A thousand frames later, the client wants to “just move the little arm.”",
+    "nota": "Willis O’Brien animated the gorilla in King Kong (1933), and Ray Harryhausen learned from him. Henry Selick directed The Nightmare Before Christmas (1993) and Coraline (2009)."
+  },
+  "gradiente-granulado": {
+    "epoca": "2020s",
+    "definicao": "A smooth gradient covered in fine noise, which takes away the slick on-screen look and adds a paper or film texture.",
+    "sinais": [
+      "gradient in bright or pastel colors",
+      "fine noise spread over the whole area",
+      "blurry, organic patches of color"
+    ],
+    "piada": "Full of noise, but still quieter than the client’s Slack channel.",
+    "nota": "In 2021, Jimmy Chion showed on CSS-Tricks how to make the effect with CSS and an SVG noise filter. The grain also helps hide the banding in long gradients."
+  },
+  "maximalismo": {
+    "epoca": "a timeless attitude, in vogue in the early 2020s",
+    "definicao": "More is more: layers of color, pattern, type and image fighting over every inch, with zero fear of excess.",
+    "sinais": [
+      "overlapping layers of image, pattern and text",
+      "lots of strong colors at once",
+      "no empty space in the composition"
+    ],
+    "piada": "Brief: “less is more.” Approval round: “can we fit one more thing?”",
+    "nota": "It was born as a reaction to Minimalism. As a label, it was used by art historian Robert Pincus-Witten for late-1970s Neo-expressionism artists such as Julian Schnabel and David Salle."
+  },
+  "rustico": {
+    "epoca": "peak in the 2010s",
+    "definicao": "The country-house look: raw wood, burlap, chalkboards and earth tones, as if everything came straight out of the barn.",
+    "sinais": [
+      "raw or reclaimed wood and earthy tones",
+      "chalkboard with chalk lettering",
+      "burlap, glass jars and filament bulbs"
+    ],
+    "piada": "Brief: “rustic, but make it really clean.”",
+    "nota": "Burlap, glass jars, chalkboard walls and exposed-filament bulbs defined 2010s decor; today they already feel dated."
+  },
+  "artesanal-handmade": {
+    "epoca": "a timeless attitude, in vogue in the 2020s",
+    "definicao": "Design that shows the hand of whoever made it: varying strokes, drawn lettering, cut edges and paper texture in plain view.",
+    "sinais": [
+      "strokes of uneven weight and shapes that don’t quite close",
+      "drawn or handwritten letters",
+      "textures of paper, brush and real materials"
+    ],
+    "piada": "Scanned, cleaned up, roughed up again. Approved.",
+    "nota": "Its roots lie in the Arts & Crafts movement, from about 1880 to 1920, which valued handwork over industrial production and had William Morris as its central figure."
+  },
+  "vintage-retro": {
+    "epoca": "since the 1970s",
+    "definicao": "A look that deliberately imitates the design of past decades, with faded colors, period type and the texture of worn print.",
+    "sinais": [
+      "faded palette, like paper yellowed with age",
+      "type and illustration typical of one decade",
+      "badges, frames and worn print texture"
+    ],
+    "piada": "The client wants a brand-new file that smells like a used bookstore.",
+    "nota": "Vintage is a piece from another era; retro is a new style that imitates a past era. The term retro has been in use since 1972 and gained ground with the French “mode rétro.”"
+  },
+  "brutalismo": {
+    "epoca": "since the mid-2010s",
+    "definicao": "Deliberately raw design: default fonts, exposed structure, hard blocks and no wish whatsoever to seem friendly.",
+    "sinais": [
+      "default system or monospaced font",
+      "underlined blue links and a plain-HTML look",
+      "hard blocks, with no shadows, gradients or rounded corners"
+    ],
+    "piada": "Took three weeks to look like it took three minutes.",
+    "nota": "Pascal Deville, creative director at the Swiss agency Freundliche Grüsse, created the site brutalistwebsites.com in 2014. The name comes from the Brutalist architecture of the 1950s."
+  },
+  "anti-design-new-ugly": {
+    "epoca": "the 1990s, and again since the late 2000s",
+    "definicao": "Ugly on purpose: clashing colors, crooked type and a messy hierarchy, to break the rules of good taste.",
+    "sinais": [
+      "colors that clash, with no harmony",
+      "type that is distorted, overlapped or misaligned",
+      "confusing hierarchy, with layers fighting for attention"
+    ],
+    "piada": "Client: “it’s ugly.” Designer: “thank you.”",
+    "nota": "Steven Heller called the wave the “cult of the ugly” in Eye magazine in 1993, citing Cranbrook. In 2012, Gestalten’s book Pretty Ugly gathered the next generation."
+  },
+  "blanding": {
+    "epoca": "peak in the late 2010s",
+    "definicao": "Branding that blends in instead of standing out: different brands simplified until they arrive at the same clean sans-serif logo.",
+    "sinais": [
+      "wordmark in a geometric sans-serif, with no symbol",
+      "black and white, or a restrained neutral palette",
+      "brands from different sectors that look the same"
+    ],
+    "piada": "Six months of rebranding to lose the serifs.",
+    "nota": "In 2018, Burberry switched to a geometric sans-serif logo by Peter Saville; Balenciaga, Balmain and Berluti went the same way."
+  },
+  "luxo-editorial": {
+    "epoca": "since the 1930s",
+    "definicao": "The look of fashion magazines and high-end brands: high-contrast serifs, big photos and lots of white space.",
+    "sinais": [
+      "high-contrast serif with hairline strokes, like Didot",
+      "large full-bleed photo with an unexpected crop",
+      "lots of white space and little color"
+    ],
+    "piada": "The client pays for the white space, then asks what’s going in it.",
+    "nota": "Alexey Brodovitch, art director of Harper’s Bazaar from 1934 to 1958, bet on full-bleed photography and “sacred white space.” Didot became permanent on Vogue covers in 1955."
+  },
+  "organico": {
+    "epoca": "since the 1930s and 1940s",
+    "definicao": "Shapes taken from nature: soft curves, pebble and leaf outlines and materials that seem grown rather than manufactured.",
+    "sinais": [
+      "soft curves and shapes that recall living things",
+      "natural materials such as wood and fibers",
+      "colors of earth, leaf and stone"
+    ],
+    "piada": "“Make it more organic”: the feedback nobody knows how to execute.",
+    "nota": "Geoffrey Grigson coined the term biomorphism in 1935. In 1940, Charles Eames and Eero Saarinen designed a chair for MoMA’s Organic Design in Home Furnishings competition."
+  },
+  "futurista": {
+    "epoca": "since the early 20th century",
+    "definicao": "Each era’s way of picturing tomorrow: smooth surfaces, metal, speed lines and sci-fi lettering.",
+    "sinais": [
+      "square, extended type like Eurostile",
+      "chrome, glass and smooth, glossy surfaces",
+      "speed lines and aerodynamic shapes"
+    ],
+    "piada": "The future of 1962 is still sitting in your fonts folder.",
+    "nota": "Eurostile, designed by Aldo Novarese in 1962, became the typeface of the future in the movies, from 2001: A Space Odyssey to Back to the Future."
+  },
+  "brega-kitsch": {
+    "epoca": "since the 1860s, rehabilitated in the 1980s",
+    "definicao": "Sentimental excess, owned without apology: gold, glitter, hearts, flowers and little angels, all together and without asking official good taste for permission.",
+    "sinais": [
+      "gold, glitter and saturated colors",
+      "hearts, flowers, little angels and other symbols of affection",
+      "replicas and miniatures of famous works"
+    ],
+    "piada": "The designer winced at the poster. The dance sold out anyway.",
+    "nota": "The word kitsch emerged in the Munich art market in the 1860s and 1870s. Brega, which is also a music genre, was recognized as cultural heritage in Pará and Recife in 2021."
+  },
+  "vernacular-popular-brasileiro": {
+    "epoca": "a living tradition, with roots in the 19th century",
+    "definicao": "Graphics made in the streets by folk letterers: signs, boards and boat names painted by hand, with color and ornament.",
+    "sinais": [
+      "capital letters with a drop shadow or 3D effect",
+      "two-color letters with gradients and flourishes",
+      "signs, storefronts and boat hulls painted with a brush"
+    ],
+    "piada": "Vectorizing it takes an afternoon. Steadying the brush takes a lifetime.",
+    "nota": "Fátima Finizola has been mapping the abridores de letras, the folk letterers of Pernambuco, since 2007. In Pará, boat lettering and the abridores’ craft became intangible heritage of the state in 2026."
+  },
+  "tropical": {
+    "epoca": "peak in the late 2010s",
+    "definicao": "Heat turned into image: huge foliage, flowers, fruit and saturated colors, like a garden at the height of summer.",
+    "sinais": [
+      "big palm, banana and monstera leaves",
+      "intense greens with flowers and fruit in bright colors",
+      "a repeating print that covers the whole surface"
+    ],
+    "piada": "Brief: “make it feel like summer.” Launch date: January. Add another monstera.",
+    "nota": "In Brazil, the great reference is Roberto Burle Marx, who made native tropical vegetation a structural element of landscape design."
+  },
+  "neon-noturno": {
+    "epoca": "the 1980s, back in the 2010s",
+    "definicao": "A film noir mood bathed in neon: the city at night, deep shadows and colored sign light cutting through the dark.",
+    "sinais": [
+      "colored neon light against deep shadows",
+      "the city at night, almost never by day",
+      "neon signs and text over the image"
+    ],
+    "piada": "On screen it glowed neon. Off the press it came out bubblegum pink.",
+    "nota": "The style was popularized by Thief (1981), by Michael Mann. In the 2010s, Nicolas Winding Refn pushed the look into heavy neon tones in Only God Forgives (2013)."
+  },
+  "corporativo": {
+    "epoca": "since the 1950s",
+    "definicao": "The sober tone of big companies: an orderly grid, neutral sans-serif, corporate color and everything by the brand guidelines.",
+    "sinais": [
+      "restrained corporate palette, heavy on blue and gray",
+      "rigid grid and neutral sans-serif",
+      "logo always applied the same way, per the guidelines"
+    ],
+    "piada": "One meeting to approve the blue. Another for the other blue.",
+    "nota": "Landmark: Paul Rand, who designed the logos of IBM (1956), UPS (1961) and ABC (1962) and was one of the first Americans to adopt the Swiss style in commercial design."
+  },
+  "ludico": {
+    "epoca": "a timeless attitude, in vogue in the 2020s",
+    "definicao": "Design that invites play: bright colors, round shapes, characters and a touch of humor in every detail.",
+    "sinais": [
+      "bright primary colors, many at once",
+      "round, chubby, friendly shapes",
+      "characters, stickers and hand-drawn doodles"
+    ],
+    "piada": "That little yellow circle went through three rounds of approval.",
+    "nota": "The word ludic comes from the Latin ludus, game. A landmark of the tone in design is the Hang-It-All coat rack (1953), by Charles and Ray Eames, with 14 colored balls."
+  },
+  "analogico": {
+    "epoca": "the standard until the 2000s, back since the 2010s",
+    "definicao": "Photos shot on film, or made to look like film: visible grain, each film stock’s own color and the small accidents of the camera.",
+    "sinais": [
+      "visible grain, coarser in fast films",
+      "light leaks and imperfect focus from simple cameras",
+      "color and contrast specific to each film stock"
+    ],
+    "piada": "Thirty-six exposures and zero rounds of revisions.",
+    "nota": "Film sales fell to about 5 million rolls in 2009 and had doubled by 2019. Lomography, founded in Vienna in 1992, turned the accidents of simple cameras into a style."
+  },
+  "flash-direto": {
+    "epoca": "since the 1930s",
+    "definicao": "Flash fired head-on, mounted right on the camera: a subject blasted with light, a face without relief and a background that falls into darkness.",
+    "sinais": [
+      "hard frontal light that flattens volume",
+      "bright foreground and dark background",
+      "red eyes in head-on shots"
+    ],
+    "piada": "Lighting setup: one click. Approval: three weeks.",
+    "nota": "Weegee photographed crime at night in New York in the 1930s and 1940s, with flashbulbs and a Speed Graphic. From the 1980s on, Martin Parr made flash with saturated color his trademark."
+  },
+  "cinematografico": {
+    "epoca": "since the late 1970s",
+    "definicao": "A photo that looks like a film still: wide framing, set lighting, graded color and a story paused midway.",
+    "sinais": [
+      "wide framing, like a movie screen",
+      "graded color, such as teal and orange",
+      "light rigged like a set, with the feel of an interrupted scene"
+    ],
+    "piada": "Framed for the big screen. The client needs it as a vertical Story.",
+    "nota": "Cindy Sherman staged the 70 Untitled Film Stills (1977 to 1980), inspired by 1950s and 1960s cinema. Gregory Crewdson builds each photo with lighting and art crews, as in Twilight (1998 to 2002)."
+  },
+  "alto-contraste": {
+    "epoca": "an age-old technique, a black-and-white classic since the 1920s",
+    "definicao": "Photos of deep blacks and strong highlights, with hard light and sharp shadows, whose classic form is black and white.",
+    "sinais": [
+      "deep blacks, strong whites and few midtones",
+      "hard light from a single source that carves out volume",
+      "large shadows that hide part of the scene"
+    ],
+    "piada": "The midtones got cut in the budget meeting.",
+    "nota": "In film, a classic example is the chiaroscuro of The Cabinet of Dr. Caligari (1920), later taken up by film noir. In photography, a landmark is Daido Moriyama, known for grainy, blurred, high-contrast black and white, who joined Provoke magazine in 1969."
+  },
+  "pastel-dreamy": {
+    "epoca": "an age-old technique, soft focus since Pictorialism",
+    "definicao": "Light, soft photos with washed-out pastel colors, little shadow and a dreamlike air.",
+    "sinais": [
+      "lots of light and low contrast, almost no shadows",
+      "light, washed-out colors leaning pastel",
+      "soft focus and a diffuse glow in the highlights"
+    ],
+    "piada": "Softer than any feedback you’ve ever received.",
+    "nota": "Soft focus was already a hallmark of Pictorialism (c. 1885 to 1915), which saw photography as painting. Today, Rinko Kawauchi is a reference for radiant light and a dreamlike air, as in Utatane (2001)."
+  },
+  "documental": {
+    "epoca": "since the 1850s, with a landmark in the 1930s",
+    "definicao": "Photography that records real life and social issues in long series, without the rush of the daily news.",
+    "sinais": [
+      "real people and places in everyday situations",
+      "long series that tell a story",
+      "a focus on work, housing and inequality"
+    ],
+    "piada": "The only staged scene was the client presentation.",
+    "nota": "Landmarks: Migrant Mother (1936), by Dorothea Lange, made for the Farm Security Administration, and Migrations (2000), by Sebastião Salgado."
+  },
+  "still-life": {
+    "epoca": "since the invention of photography",
+    "definicao": "Photos of arranged, motionless objects such as fruit, tableware and products, with light and composition under total control.",
+    "sinais": [
+      "inanimate objects in small groups",
+      "controlled light that models volume and texture",
+      "a frontal shot, neither too close nor too far"
+    ],
+    "piada": "Six hours lighting one teacup, and the client called it “simple.”",
+    "nota": "It was there in the first experiments of Daguerre and Fox Talbot, whose long exposures ruled out live models. A landmark is Pepper No. 30 (1930), by Edward Weston."
+  },
+  "boudoir": {
+    "epoca": "since the mid-1980s",
+    "definicao": "An intimate, sensual portrait, more suggestive than explicit, made in a bedroom or private space with soft light.",
+    "sinais": [
+      "bedroom, bed or dressing room as the setting",
+      "soft, bright light, or dark, grainy black and white",
+      "shallow focus and close framing"
+    ],
+    "piada": "Soft light, ironclad model release.",
+    "nota": "The name comes from the French bouder, “to sulk,” and meant a woman’s private room for dressing and sitting. The photos are usually for the person posing and their partner, not for the public."
+  },
+  "portrait": {
+    "epoca": "since the mid-19th century",
+    "definicao": "Portraiture as a style: light shaped for the face, tight framing and the sitter’s expression at the center of everything.",
+    "sinais": [
+      "classic lighting setups: three-point, butterfly, window",
+      "framing of the face, or of head and shoulders",
+      "a plain background that doesn’t compete with the gaze"
+    ],
+    "piada": "Three-point lighting and four people with opinions on the crop.",
+    "nota": "Butterfly lighting, or Paramount lighting, puts the key light above the camera and draws a butterfly-shaped shadow under the nose. In 1932, Don English photographed Marlene Dietrich this way in Shanghai Express."
+  }
+}

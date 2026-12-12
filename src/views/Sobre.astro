@@ -1,0 +1,244 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import { dadosDe } from '../lib/dados.js';
+import { autores } from '../data/autores.js';
+import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang } = Astro.props;
+const { projetos, disciplinas, esteticas } = dadosDe(lang);
+const nd = disciplinas.length;
+const ne = esteticas.length;
+const no = projetos.length;
+
+// O Sobre é texto corrido: cada idioma tem o seu, escrito nele.
+const conteudo = {
+  pt: {
+    titulo: 'Sobre',
+    descricao: 'O que é o Good Eye For, como uma obra entra no catálogo e quem faz a curadoria.',
+    intro: 'O que é, como uma obra entra e quem decide.',
+    projeto: {
+      titulo: 'O projeto',
+      lead: 'Um catálogo de design e arte feito com curadoria e uma regra só: entra o que é irretocável.',
+      paragrafos: [
+        'Cada obra aparece num print, explicada em duas linhas, com crédito e link para conferir no original. Não é um Pinterest, porque não junta tudo. Não é um portfólio, porque não guarda as obras, só aponta para elas.',
+        `São três caminhos. Em Projetos, as obras, divididas em ${nd} disciplinas. Em Pessoas, quem as fez. Em Lugares, onde aprender, descobrir e mostrar o que você faz. O glossário reúne as ${ne} estéticas que aparecem pelo caminho.`,
+      ],
+    },
+    nome: {
+      titulo: 'O nome',
+      paragrafos: [
+        '“To have a good eye” é como se diz, em inglês, que alguém tem olho para a coisa. No beisebol, “good eye!” é o grito para quem deixa passar a bola ruim. Curadoria é isso: saber o que deixar passar.',
+        'O nome é uma frase aberta. Abra uma categoria e o logo completa:',
+      ],
+    },
+    regua: {
+      titulo: 'A régua',
+      refinamento: ['Não existe bom design sem ', 'refinamento visual', ': o kerning acertado, o alinhamento que fecha, o sistema que se mantém de uma peça para a outra. É a primeira coisa que a curadoria olha.'],
+      pergunta: ['A pergunta-teste: ', 'um designer exigente mudaria alguma coisa aqui?', ' Se sim, não entra. Ficam de fora, sem discussão:'],
+      vetos: [
+        'erro de kerning, de ortografia ou de alinhamento',
+        'sistema inconsistente entre as peças',
+        'mockup genérico no lugar da peça real',
+        'imagem de baixa qualidade',
+        'autoria que não dá para confirmar',
+      ],
+      alem: 'Além de impecável, a obra precisa de pelo menos uma destas três coisas:',
+      criterios: [
+        ['Reconhecimento', 'Um prêmio de peso na área, que dá para conferir.'],
+        ['Influência', 'Mudou a prática: é citada, ensinada ou imitada.'],
+        ['Momento', 'Define o que está sendo feito agora.'],
+      ],
+      cota: 'Não há cota. Uma disciplina com quatro obras perfeitas vale mais que uma com oito boas. A mistura é de propósito: clássicos e atuais, de vários países, e obras brasileiras sempre que houver uma à altura.',
+    },
+    quem: {
+      titulo: 'Quem faz',
+      texto: [' e ', ', designers gráficos de longa data. A curadoria é a quatro mãos: cada obra precisa do sim dos dois. Um sim só não vale.'],
+      behance: ' no Behance',
+      etiqueta: 'curadoria',
+      balao: 'Dá pra pôr uma foto de vocês?',
+    },
+    prints: {
+      titulo: 'Os prints',
+      paragrafos: ['Cada print é uma citação, para estudo e crítica. Vem com crédito, link para o original e o motivo de estar aqui. A obra pertence a quem fez, por isso não há download nem zoom em alta.'],
+      contagem: `Hoje são ${no} obras no catálogo, e cada uma passou pela régua acima.`,
+    },
+    contato: {
+      titulo: 'Fale com a gente',
+      paragrafos: [
+        'Você fez uma obra que está aqui e quer corrigir o crédito ou tirar o print? A gente atende rápido.',
+        'Viu algo irretocável que falta? Manda a referência que a gente avalia.',
+      ],
+      canal: 'O canal de contato entra antes do lançamento.',
+    },
+    ld: { nome: 'Sobre o Good Eye For', descricao: 'O catálogo visual perfeito. Só entra o que é irretocável.' },
+  },
+  en: {
+    titulo: 'About',
+    descricao: 'What Good Eye For is, how a work gets into the catalog and who does the curating.',
+    intro: 'What it is, how a work gets in and who decides.',
+    projeto: {
+      titulo: 'The project',
+      lead: 'A curated design and art catalog with a single rule: only flawless work gets in.',
+      paragrafos: [
+        'Each work appears as a screenshot, explained in two lines, with a credit and a link to see the original. It isn’t Pinterest, because it doesn’t collect everything. It isn’t a portfolio, because it doesn’t host the work, it only points to it.',
+        `There are three paths. Projects holds the work, split into ${nd} disciplines. People holds the ones who made it. Places holds where to learn, discover and show what you make. The glossary gathers the ${ne} aesthetics you’ll meet along the way.`,
+      ],
+    },
+    nome: {
+      titulo: 'The name',
+      paragrafos: [
+        'Having a good eye means being able to spot quality. In baseball, “good eye!” is what you shout at a batter who lets a bad pitch go by. That’s curation: knowing what to let go by.',
+        'The name is an open sentence. Open a category and the logo finishes it:',
+      ],
+    },
+    regua: {
+      titulo: 'The bar',
+      refinamento: ['There’s no good design without ', 'visual refinement', ': kerning that’s right, alignment that lines up, a system that holds from one piece to the next. It’s the first thing the curation looks for.'],
+      pergunta: ['The test question: ', 'would a demanding designer change anything here?', ' If so, it doesn’t get in. Left out, no discussion:'],
+      vetos: [
+        'kerning, spelling or alignment errors',
+        'a system that’s inconsistent across pieces',
+        'a generic mockup instead of the real piece',
+        'low-quality images',
+        'authorship that can’t be confirmed',
+      ],
+      alem: 'Besides being impeccable, the work needs at least one of these three things:',
+      criterios: [
+        ['Recognition', 'A major award in the field that can be checked.'],
+        ['Influence', 'It changed the practice: it’s cited, taught or imitated.'],
+        ['Moment', 'It defines what’s being made right now.'],
+      ],
+      cota: 'There’s no quota. A discipline with four perfect works beats one with eight good ones. The mix is deliberate: classics and current work, from many countries, and Brazilian work whenever there’s a piece that measures up.',
+    },
+    quem: {
+      titulo: 'Who makes it',
+      texto: [' and ', ', longtime graphic designers. The curation takes four hands: every work needs a yes from both. One yes isn’t enough.'],
+      behance: ' on Behance',
+      etiqueta: 'curator',
+      balao: 'Could we get a photo of you two?',
+    },
+    prints: {
+      titulo: 'The screenshots',
+      paragrafos: ['Each screenshot is a quotation, for study and critique. It comes with a credit, a link to the original and the reason it’s here. The work belongs to whoever made it, so there’s no download and no high-res zoom.'],
+      contagem: `Right now there are ${no} works in the catalog, and each one cleared the bar above.`,
+    },
+    contato: {
+      titulo: 'Get in touch',
+      paragrafos: [
+        'Made a work that’s here and want to fix the credit or take the screenshot down? We’ll get back to you fast.',
+        'Seen something flawless that’s missing? Send us the reference and we’ll take a look.',
+      ],
+      canal: 'The contact channel arrives before launch.',
+    },
+    ld: { nome: 'About Good Eye For', descricao: 'The perfect visual catalog. Only flawless work gets in.' },
+  },
+};
+const c = conteudo[lang];
+
+const linkNome = 'underline decoration-linha underline-offset-4 hover:decoration-papel';
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: c.ld.nome,
+  inLanguage: locais[lang].html,
+  url: new URL(rota(lang, 'sobre'), Astro.site).href,
+  about: {
+    '@type': 'CollectionPage',
+    name: 'Good Eye For',
+    description: c.ld.descricao,
+    author: autores.map(({ nome, behance }) => ({ '@type': 'Person', name: nome, sameAs: [behance] })),
+  },
+};
+---
+<Base lang={lang} titulo={c.titulo} descricao={c.descricao} alternativa={rota(outroIdioma(lang), 'sobre')}>
+  <script is:inline type="application/ld+json" slot="head" set:html={JSON.stringify(ld)} />
+
+  <section class="margem pt-[clamp(40px,8vh,96px)]">
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <h1 class="titulo flex items-center gap-[0.16em] text-[clamp(40px,9vw,168px)]"><Icone nome="sobre" class="titulo-icone" />{c.titulo}</h1>
+      <p class="max-w-[36ch] pb-2 text-[17px] text-grafite">{c.intro}</p>
+    </div>
+
+    <div class="mt-[clamp(56px,10vh,120px)] space-y-24">
+      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-projeto">
+        <h2 id="sobre-projeto" class="titulo text-[18px] md:col-span-3">{c.projeto.titulo}</h2>
+        <div class="space-y-5 text-[17px] leading-relaxed text-papel/90 md:col-span-7 lg:col-span-6">
+          <p class="text-[clamp(22px,2.2vw,32px)] font-semibold leading-[1.15] tracking-[-0.01em] text-papel">{c.projeto.lead}</p>
+          {c.projeto.paragrafos.map((p) => <p>{p}</p>)}
+        </div>
+      </section>
+
+      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-nome">
+        <h2 id="sobre-nome" class="titulo text-[18px] md:col-span-3">{c.nome.titulo}</h2>
+        <div class="space-y-5 text-[17px] leading-relaxed text-papel/90 md:col-span-7 lg:col-span-6">
+          {c.nome.paragrafos.map((p) => <p>{p}</p>)}
+          <ul class="titulo space-y-1 text-[clamp(20px,2.4vw,34px)] leading-[1.05]">
+            <li>Good Eye For <span class="text-selecao">Branding</span></li>
+            <li>Good Eye For <span class="text-selecao">Op art</span></li>
+            <li>Good Eye For <span class="text-selecao">Motion</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-regua">
+        <h2 id="sobre-regua" class="titulo text-[18px] md:col-span-3">{c.regua.titulo}</h2>
+        <div class="space-y-8 text-[17px] leading-relaxed text-papel/90 md:col-span-9">
+          <p class="max-w-[60ch]">{c.regua.refinamento[0]}<strong class="font-semibold text-papel">{c.regua.refinamento[1]}</strong>{c.regua.refinamento[2]}</p>
+          <p class="max-w-[60ch]">{c.regua.pergunta[0]}<strong class="font-semibold text-papel">{c.regua.pergunta[1]}</strong>{c.regua.pergunta[2]}</p>
+          <ul class="max-w-[60ch] space-y-1.5">
+            {c.regua.vetos.map((v) => <li class="flex gap-3"><span class="mono text-selecao" aria-hidden="true">×</span>{v}</li>)}
+          </ul>
+          <p class="max-w-[60ch]">{c.regua.alem}</p>
+          <ul class="grid gap-3 sm:grid-cols-3">
+            {c.regua.criterios.map(([nome, texto]) => (
+              <li class="rounded-[14px] bg-prancheta p-6">
+                <p class="titulo text-[18px]">{nome}</p>
+                <p class="mt-3 text-[15px] text-grafite">{texto}</p>
+              </li>
+            ))}
+          </ul>
+          <p class="max-w-[60ch]">{c.regua.cota}</p>
+        </div>
+      </section>
+
+      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-quem">
+        <h2 id="sobre-quem" class="titulo text-[18px] md:col-span-3">{c.quem.titulo}</h2>
+        <div class="md:col-span-9">
+          <p class="max-w-[60ch] text-[17px] leading-relaxed text-papel/90"><a href={autores[0].behance} target="_blank" rel="noopener" class={linkNome}>{autores[0].nome}</a>{c.quem.texto[0]}<a href={autores[1].behance} target="_blank" rel="noopener" class={linkNome}>{autores[1].nome}</a>{c.quem.texto[1]}</p>
+          <ul class="relative mt-16 flex flex-col gap-y-20 sm:flex-row sm:flex-wrap sm:gap-x-20">
+            {autores.map(({ nome, behance }) => (
+              <li class="relative w-fit">
+                <a href={behance} target="_blank" rel="noopener" class="titulo block text-[clamp(30px,4.4vw,64px)] leading-[0.95] transition-colors hover:text-selecao">{nome}<span class="sr-only">{c.quem.behance}</span></a>
+                <span class="selecao" aria-hidden="true"><i /><i /><i /><i /></span>
+                <span class="etiqueta-selecao" aria-hidden="true">{c.quem.etiqueta}</span>
+              </li>
+            ))}
+            <li class="flex items-start gap-2 self-start sm:self-center" aria-hidden="true">
+              <span class="alfinete">C</span>
+              <span class="balao">{c.quem.balao}</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-prints">
+        <h2 id="sobre-prints" class="titulo text-[18px] md:col-span-3">{c.prints.titulo}</h2>
+        <div class="space-y-5 text-[17px] leading-relaxed text-papel/90 md:col-span-7 lg:col-span-6">
+          {c.prints.paragrafos.map((p) => <p>{p}</p>)}
+          <p class="text-grafite">{c.prints.contagem}</p>
+        </div>
+      </section>
+
+      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-contato">
+        <h2 id="sobre-contato" class="titulo text-[18px] md:col-span-3">{c.contato.titulo}</h2>
+        <div class="space-y-5 text-[17px] leading-relaxed text-papel/90 md:col-span-7 lg:col-span-6">
+          {c.contato.paragrafos.map((p) => <p>{p}</p>)}
+          <p class="mono text-grafite">{c.contato.canal}</p>
+        </div>
+      </section>
+    </div>
+  </section>
+</Base>

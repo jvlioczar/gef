@@ -1,0 +1,244 @@
+---
+import Base from '../layouts/Base.astro';
+import Portas from '../components/Portas.astro';
+import Prancheta from '../islands/Prancheta.jsx';
+import Manifesto from '../islands/Manifesto.jsx';
+import ListaDisciplinas from '../islands/ListaDisciplinas.jsx';
+import { dadosDe } from '../lib/dados.js';
+import { paraIlha, paraIlhas, versao } from '../lib/imagens.js';
+import { piadas } from '../data/piadas.js';
+import { rota, outroIdioma } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang } = Astro.props;
+const t = textos[lang];
+const { projetos, familias, disciplinas, esteticas, obrasDaDisciplina, hrefDisciplina } = dadosDe(lang);
+
+const obras = await paraIlhas(projetos, 760);
+
+const familiasLista = await Promise.all(familias.map(async (f) => ({
+  slug: f.slug,
+  nome: f.nome,
+  disciplinas: await Promise.all(disciplinas.filter((d) => d.familia === f.slug).map(async (d) => {
+    const lista = obrasDaDisciplina(d.slug);
+    const comPrint = lista.find((o) => o.print) ?? lista[0];
+    return { slug: d.slug, nome: d.nome, href: hrefDisciplina(d.slug), total: lista.length, previa: comPrint ? await paraIlha(comPrint, 640) : null };
+  })),
+})));
+
+const porSlug = Object.fromEntries(projetos.map((p) => [p.slug, p]));
+const imagemPorta = async (slug) => ({ src: await versao(porSlug[slug].print, 1200), foco: porSlug[slug].foco });
+const portas = [
+  { href: rota(lang, 'projetos'), icone: 'projetos', titulo: t.nav.projetos, contagem: t.obras(projetos.length), descricao: t.inicio.portas.projetos, ...(await imagemPorta('cuphead')) },
+  { href: rota(lang, 'pessoas'), icone: 'pessoas', titulo: t.nav.pessoas, contagem: t.pessoas.contagem(new Set(projetos.flatMap((p) => p.autoriaPessoas)).size), descricao: t.inicio.portas.pessoas, ...(await imagemPorta('anatomia-de-um-crime')) },
+  { href: rota(lang, 'lugares'), icone: 'lugares', titulo: t.nav.lugares, contagem: t.inicio.portas.lugaresContagem, descricao: t.inicio.portas.lugares, ...(await imagemPorta('kurzgesagt')) },
+  { href: rota(lang, 'glossario'), icone: 'glossario', titulo: t.nav.glossario, contagem: t.inicio.esteticas(esteticas.length), descricao: t.inicio.portas.glossario, ...(await imagemPorta('prenda-me-se-for-capaz')) },
+];
+
+// O espaço vira espaço fixo: num span inline-block, um espaço comum some.
+const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
+---
+<Base lang={lang} alternativa={rota(outroIdioma(lang), 'inicio')}>
+  <section class="margem pb-14 pt-[clamp(48px,9vh,110px)]">
+    <div class="relative">
+      <h1 class="titulo hero-letras overflow-hidden whitespace-nowrap pt-[0.14em] text-[clamp(28px,9.2vw,210px)] leading-[0.86]" aria-label="Good Eye For">
+        {letras.map((l, i) => <span aria-hidden="true" style={`animation-delay:${80 + i * 45}ms`} data-logo-hero>{l}</span>)}
+        <i class="cursor" aria-hidden="true"></i>
+      </h1>
+      <svg class="hero-caixa pointer-events-none absolute -inset-[12px] size-[calc(100%+24px)] overflow-visible" aria-hidden="true">
+        <rect x="0" y="0" width="100%" height="100%" fill="none" stroke="#4c6fff" stroke-width="1.5" pathLength="1" vector-effect="non-scaling-stroke" />
+      </svg>
+      <svg class="hero-pena pointer-events-none absolute -inset-[12px] size-[calc(100%+24px)] overflow-visible" aria-hidden="true" hidden>
+        <path class="pena-traco" d="M0 0" />
+        <line class="pena-alca-linha" />
+        <circle class="pena-alca-ponta" r="2.75" />
+        <circle class="pena-alca-ponta" r="2.75" />
+        {[0, 1, 2, 3].map(() => <rect class="pena-ancora" width="8" height="8" style="display:none" />)}
+        <g class="pena-cursor">
+          <path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" />
+          <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" />
+          <path d="m3 3 6.586 6.586" />
+          <circle cx="11" cy="11" r="2" />
+          <circle class="pena-fechar" cx="25" cy="9" r="2.6" style="display:none" />
+        </g>
+      </svg>
+      <span class="pointer-events-none absolute -inset-[12px]" aria-hidden="true">
+        {[['-5px', '-5px', 'left', 'top'], ['-5px', '-5px', 'right', 'top'], ['-5px', '-5px', 'left', 'bottom'], ['-5px', '-5px', 'right', 'bottom']].map(([a, b, h, v], i) => (
+          <i class="hero-alca absolute size-[10px] border-[1.5px] border-selecao bg-breu" style={`${h}:${a};${v}:${b};animation-delay:${1.97 + i * 0.06}s`}></i>
+        ))}
+      </span>
+      <span class="etiqueta-selecao hero-comentario bottom-[calc(100%+24px)]!" style="animation-delay:2.12s" aria-hidden="true">logo_gef_final.eps</span>
+      <span class="hero-comentario absolute -top-[26px] right-[4%] z-10 flex items-start gap-2" style="animation-delay:2.32s" aria-hidden="true">
+        <span class="alfinete">C</span>
+        <span class="balao hidden sm:block">{t.inicio.comentarioHero}</span>
+      </span>
+    </div>
+
+    <div class="mt-14 grid gap-8 md:grid-cols-12">
+      <p class="text-[clamp(22px,2.2vw,32px)] font-semibold leading-[1.15] tracking-[-0.01em] md:col-span-6">
+        {t.inicio.lema}{' '}
+        <span class="text-grafite">{t.inicio.lemaResto}</span>
+      </p>
+      <dl class="grid grid-cols-2 gap-x-8 gap-y-5 self-end sm:grid-cols-4 md:col-span-5 md:col-start-8 md:grid-cols-2 lg:flex lg:justify-end">
+        <div><dt class="mono text-grafite">{t.inicio.numeros.obras}</dt><dd class="titulo mt-1 text-[28px]">{projetos.length}</dd></div>
+        <div><dt class="mono text-grafite">{t.inicio.numeros.disciplinas}</dt><dd class="titulo mt-1 text-[28px]">{disciplinas.length}</dd></div>
+        <div><dt class="mono text-grafite">{t.inicio.numeros.esteticas}</dt><dd class="titulo mt-1 text-[28px]">{esteticas.length}</dd></div>
+        <div><dt class="mono text-grafite">{t.inicio.numeros.logos}</dt><dd class="titulo mt-1 text-[28px] text-postit"><span class="sem-cliente">0</span><span class="so-cliente">1</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <Prancheta client:only="react" lang={lang} obras={obras} comentarios={piadas[lang].prancheta} hrefLista={rota(lang, 'projetos')} />
+
+  <section class="margem py-[clamp(96px,16vh,200px)]">
+    <Manifesto client:visible texto={t.inicio.manifesto} />
+  </section>
+
+  <section class="margem" aria-labelledby="portas-titulo">
+    <h2 id="portas-titulo" class="sr-only">{t.inicio.porOndeComecar}</h2>
+    <Portas portas={portas} />
+  </section>
+
+  <section class="margem mt-[clamp(96px,14vh,180px)]" aria-labelledby="disciplinas-titulo">
+    <div class="mb-10 flex flex-wrap items-end justify-between gap-6">
+      <h2 id="disciplinas-titulo" class="titulo text-[clamp(40px,6vw,96px)]">{t.inicio.disciplinas}</h2>
+      <p class="max-w-[38ch] text-[17px] text-grafite">{t.inicio.disciplinasTexto}</p>
+    </div>
+    <ListaDisciplinas client:visible lang={lang} familias={familiasLista} />
+  </section>
+</Base>
+
+<style>
+  .hero-alca { animation: surgir 0.35s var(--ease-mola) both; }
+
+  /* A pen tool que traça a caixa do hero (ver o script abaixo). */
+  .pena-traco { fill: none; stroke: var(--color-selecao); stroke-width: 1.5; }
+  .pena-alca-linha { stroke: var(--color-selecao); stroke-width: 1; }
+  .pena-alca-ponta { fill: var(--color-selecao); }
+  .pena-ancora { fill: var(--color-breu); stroke: var(--color-selecao); stroke-width: 1.5; }
+  .pena-ancora.ativa { fill: var(--color-selecao); }
+  .pena-cursor { fill: var(--color-breu); stroke: var(--color-papel); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .pena-fechar { fill: none; }
+</style>
+
+<script>
+  // Entrada da marca: a caixa de seleção do hero é traçada com a pen tool, canto a canto.
+  // Em cada canto a caneta clica e arrasta: as alças de bézier aparecem, o lado curva,
+  // e a alça recolhe com mola até o lado ficar reto. No último canto aparece o "o" de
+  // fechar caminho. O relógio é a animação CSS do retângulo final, que aparece em FIM
+  // (global.css): traçado e CSS andam juntos. Sem JS ou com movimento reduzido, a caixa
+  // só aparece pronta.
+  const INICIO = 350;
+  const LADO = 360;
+  const FIM = INICIO + 4.5 * LADO; // 1970 ms
+
+  const suave = (x) => (x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2);
+  const saida = (x) => 1 - (1 - x) ** 3;
+  const mola = (x) => Math.exp(-3 * x) * Math.cos(1.5 * Math.PI * x);
+  const limitar = (x) => Math.min(Math.max(x, 0), 1);
+  const ponto = ([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`;
+  const entre = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+
+  function tracarCaixa() {
+    const pena = document.querySelector('.hero-pena');
+    const retangulo = document.querySelector('.hero-caixa rect');
+    if (!pena || !retangulo || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const relogio = retangulo.getAnimations()[0];
+    if (!relogio || (relogio.currentTime ?? 0) > FIM - LADO) return;
+
+    const traco = pena.querySelector('.pena-traco');
+    const linhaAlca = pena.querySelector('.pena-alca-linha');
+    const pontas = pena.querySelectorAll('.pena-alca-ponta');
+    const ancoras = pena.querySelectorAll('.pena-ancora');
+    const cursor = pena.querySelector('.pena-cursor');
+    const fechar = pena.querySelector('.pena-fechar');
+
+    function desenhar(t) {
+      const { width: W, height: H } = pena.getBoundingClientRect();
+      const C = [[0, 0], [W, 0], [W, H], [0, H]];
+      const rumo = [[1, 0], [0, 1], [-1, 0], [0, -1]]; // para onde segue o lado que sai de cada canto
+      const maximo = Math.min(64, H * 0.42);
+      const s = Math.max(t - INICIO, 0) / LADO; // de 0 a 4,5
+
+      let caminho = 'M0 0';
+      let caneta;
+      let colocadas = 0;
+      let ativa = -1;
+      let alca = null;
+      let opacidade = 1;
+      let mostrarFechar = false;
+
+      if (s < 0.5) {
+        // A caneta chega ao primeiro canto e clica.
+        const u = s / 0.5;
+        caneta = entre([-40, H + 36], C[0], suave(limitar(u / 0.85)));
+        opacidade = limitar(u / 0.3);
+        if (u >= 0.85) { colocadas = 1; ativa = 0; }
+      } else {
+        const lado = Math.min(Math.floor(s - 0.5) + 1, 4); // 1 a 4
+        const u = limitar(s - 0.5 - (lado - 1));
+        const de = C[lado - 1];
+        const para = C[lado % 4];
+        caminho = `M${ponto(C[0])}`;
+        for (let j = 1; j < lado; j++) caminho += `L${ponto(C[j])}`;
+        colocadas = lado;
+        if (u < 0.45) {
+          // Movendo: o elástico vai do último ponto até a caneta.
+          caneta = entre(de, para, suave(u / 0.45));
+          caminho += `L${ponto(caneta)}`;
+          ativa = lado - 1;
+          mostrarFechar = lado === 4 && u > 0.2;
+        } else {
+          // Clicou e arrasta: a alça sai na direção do próximo lado e depois recolhe.
+          const d = u < 0.7 ? maximo * saida((u - 0.45) / 0.25) : maximo * mola((u - 0.7) / 0.3);
+          const v = rumo[lado % 4];
+          const entrada = [para[0] - v[0] * d, para[1] - v[1] * d];
+          const saidaAlca = [para[0] + v[0] * d, para[1] + v[1] * d];
+          caneta = saidaAlca;
+          ativa = lado % 4;
+          if (lado < 4) {
+            colocadas = lado + 1;
+            caminho += `C${ponto(de)} ${ponto(entrada)} ${ponto(para)}`;
+          } else {
+            // Fechou: o primeiro ponto vira ponto suave e o lado de cima curva junto.
+            caminho = `M${ponto(C[0])}C${ponto(saidaAlca)} ${ponto(C[1])} ${ponto(C[1])}L${ponto(C[2])}L${ponto(C[3])}C${ponto(C[3])} ${ponto(entrada)} ${ponto(C[0])}Z`;
+            opacidade = u < 0.7 ? 1 : 1 - (u - 0.7) / 0.3;
+          }
+          if (Math.abs(d) > 0.4) alca = [entrada, saidaAlca];
+        }
+      }
+
+      traco.setAttribute('d', caminho);
+      ancoras.forEach((a, i) => {
+        a.style.display = i < colocadas ? '' : 'none';
+        a.setAttribute('x', C[i][0] - 4);
+        a.setAttribute('y', C[i][1] - 4);
+        a.classList.toggle('ativa', i === ativa);
+      });
+      const comAlca = alca ? '' : 'none';
+      linhaAlca.style.display = comAlca;
+      pontas.forEach((p) => (p.style.display = comAlca));
+      if (alca) {
+        linhaAlca.setAttribute('x1', alca[0][0]); linhaAlca.setAttribute('y1', alca[0][1]);
+        linhaAlca.setAttribute('x2', alca[1][0]); linhaAlca.setAttribute('y2', alca[1][1]);
+        alca.forEach(([x, y], i) => { pontas[i].setAttribute('cx', x); pontas[i].setAttribute('cy', y); });
+      }
+      cursor.setAttribute('transform', `translate(${caneta[0] - 2.5} ${caneta[1] - 2.5})`);
+      cursor.style.opacity = String(opacidade);
+      fechar.style.display = mostrarFechar ? '' : 'none';
+    }
+
+    function quadro() {
+      if (!pena.isConnected) return;
+      const t = relogio.currentTime ?? 0;
+      if (t >= FIM) { pena.setAttribute('hidden', ''); return; }
+      desenhar(t);
+      requestAnimationFrame(quadro);
+    }
+
+    pena.removeAttribute('hidden');
+    requestAnimationFrame(quadro);
+  }
+
+  document.addEventListener('astro:page-load', tracarCaixa);
+</script>

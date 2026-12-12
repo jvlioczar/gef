@@ -2,13 +2,24 @@
   {
     "slug": "mastercard",
     "titulo": "Identidade Mastercard",
-    "autoria": ["Pentagram", "Michael Bierut"],
+    "autoria": [
+      "Pentagram",
+      "Michael Bierut"
+    ],
     "cliente": "Mastercard",
     "ano": 2016,
     "pais": "Estados Unidos",
-    "disciplinas": ["branding", "redesign"],
-    "esteticas": ["minimalismo", "flat-design"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "branding",
+      "redesign"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "flat-design"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://www.pentagram.com/work/mastercard",
     "captura": "https://www.pentagram.com/work/mastercard",
     "cor": "#EB5B1F",
@@ -17,13 +28,23 @@
   {
     "slug": "mexico-68",
     "titulo": "Identidade dos Jogos Olímpicos México 68",
-    "autoria": ["Lance Wyman", "Eduardo Terrazas", "Pedro Ramírez Vázquez"],
+    "autoria": [
+      "Lance Wyman",
+      "Eduardo Terrazas",
+      "Pedro Ramírez Vázquez"
+    ],
     "cliente": "Comitê Organizador dos Jogos da XIX Olimpíada",
     "ano": 1968,
     "pais": "México",
-    "disciplinas": ["branding"],
-    "esteticas": ["op-art"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "op-art"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://www.lancewyman.com/",
     "cor": "#D6246E",
     "porque": "Linhas concêntricas que vibram como op art e ecoam a arte huichol. A identidade foi do logotipo aos pictogramas e à sinalização da cidade."
@@ -31,13 +52,22 @@
   {
     "slug": "rio-2016",
     "titulo": "Marca dos Jogos Olímpicos Rio 2016",
-    "autoria": ["Tátil Design"],
+    "autoria": [
+      "Tátil Design"
+    ],
     "cliente": "Comitê Organizador Rio 2016",
     "ano": 2010,
     "pais": "Brasil",
-    "disciplinas": ["branding"],
-    "esteticas": ["tropical", "organico"],
-    "selos": ["brasil"],
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "tropical",
+      "organico"
+    ],
+    "selos": [
+      "brasil"
+    ],
     "link": "https://tatil.com.br/",
     "cor": "#1E9E5A",
     "porque": "Três figuras de mãos dadas desenham o Pão de Açúcar. Apresentada como a primeira marca olímpica em três dimensões, funciona como escultura e como símbolo."
@@ -45,12 +75,19 @@
   {
     "slug": "duolingo",
     "titulo": "A voz da coruja Duo",
-    "autoria": ["Duolingo (equipe interna)"],
+    "autoria": [
+      "Duolingo (equipe interna)"
+    ],
     "cliente": "Duolingo",
     "ano": 2019,
     "pais": "Estados Unidos",
-    "disciplinas": ["voz-de-marca"],
-    "esteticas": ["ludico", "flat-design"],
+    "disciplinas": [
+      "voz-de-marca"
+    ],
+    "esteticas": [
+      "ludico",
+      "flat-design"
+    ],
     "selos": [],
     "link": "https://www.duolingo.com/",
     "captura": "https://www.duolingo.com/",
@@ -60,13 +97,22 @@
   {
     "slug": "beethoven",
     "titulo": "Cartaz Beethoven",
-    "autoria": ["Josef Müller-Brockmann"],
+    "autoria": [
+      "Josef Müller-Brockmann"
+    ],
     "cliente": "Tonhalle-Gesellschaft Zürich",
     "ano": 1955,
     "pais": "Suíça",
-    "disciplinas": ["design-grafico"],
-    "esteticas": ["estilo-internacional-suico", "minimalismo"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "design-grafico"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "minimalismo"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann",
     "cor": "#D8D3C8",
     "porque": "Arcos que se abrem em ritmo, como a música, sobre uma grade matemática. É uma das peças que definiram o Estilo Internacional Suíço."
@@ -74,13 +120,22 @@
   {
     "slug": "ray-gun",
     "titulo": "Revista Ray Gun",
-    "autoria": ["David Carson"],
+    "autoria": [
+      "David Carson"
+    ],
     "cliente": "Ray Gun",
     "ano": 1992,
     "pais": "Estados Unidos",
-    "disciplinas": ["design-editorial"],
-    "esteticas": ["desconstrutivismo-tipografico", "grunge"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "desconstrutivismo-tipografico",
+      "grunge"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://www.davidcarsondesign.com/",
     "cor": "#B8432A",
     "porque": "Carson quebrou a grade de propósito: texto sobreposto, cortado, às vezes ilegível. Uma geração de designers aprendeu ali que tipografia também é expressão."
@@ -88,13 +143,23 @@
   {
     "slug": "braun-sk4",
     "titulo": "Rádio-vitrola Braun SK 4",
-    "autoria": ["Dieter Rams", "Hans Gugelot"],
+    "autoria": [
+      "Dieter Rams",
+      "Hans Gugelot"
+    ],
     "cliente": "Braun",
     "ano": 1956,
     "pais": "Alemanha",
-    "disciplinas": ["design-de-produto"],
-    "esteticas": ["minimalismo", "mid-century-modern"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "design-de-produto"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "mid-century-modern"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://en.wikipedia.org/wiki/Dieter_Rams",
     "cor": "#CFC8B8",
     "porque": "Tampa de acrílico transparente num rádio-vitrola, quando o aparelho ainda se escondia em móvel de madeira. Ganhou o apelido de caixão da Branca de Neve."
@@ -102,13 +167,25 @@
   {
     "slug": "vermelha",
     "titulo": "Cadeira Vermelha",
-    "autoria": ["Fernando Campana", "Humberto Campana"],
+    "autoria": [
+      "Fernando Campana",
+      "Humberto Campana"
+    ],
     "cliente": "Edra",
     "ano": 1998,
     "pais": "Brasil",
-    "disciplinas": ["design-de-produto", "artesanato"],
-    "esteticas": ["artesanal-handmade", "organico"],
-    "selos": ["classico", "brasil"],
+    "disciplinas": [
+      "design-de-produto",
+      "artesanato"
+    ],
+    "esteticas": [
+      "artesanal-handmade",
+      "organico"
+    ],
+    "selos": [
+      "classico",
+      "brasil"
+    ],
     "link": "https://en.wikipedia.org/wiki/Fernando_and_Humberto_Campana",
     "cor": "#C7281F",
     "porque": "Cerca de 500 metros de corda trançados à mão sobre uma estrutura de aço. O gesto do artesanato brasileiro entrou na indústria italiana pela porta da frente."
@@ -116,13 +193,22 @@
   {
     "slug": "garrafa-contour",
     "titulo": "Garrafa contour da Coca-Cola",
-    "autoria": ["Earl R. Dean", "Root Glass Company"],
+    "autoria": [
+      "Earl R. Dean",
+      "Root Glass Company"
+    ],
     "cliente": "Coca-Cola",
     "ano": 1915,
     "pais": "Estados Unidos",
-    "disciplinas": ["design-de-embalagem"],
-    "esteticas": ["organico"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "organico"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://en.wikipedia.org/wiki/Contour_bottle",
     "cor": "#7FA394",
     "porque": "O briefing pedia uma garrafa reconhecível no escuro, só pelo tato, ou quebrada no chão. Mais de cem anos depois, a silhueta ainda é a marca."
@@ -130,12 +216,19 @@
   {
     "slug": "stripe",
     "titulo": "Site da Stripe",
-    "autoria": ["Stripe (equipe interna)"],
+    "autoria": [
+      "Stripe (equipe interna)"
+    ],
     "cliente": "Stripe",
     "ano": 2020,
     "pais": "Estados Unidos",
-    "disciplinas": ["ui-ux-web"],
-    "esteticas": ["gradiente-aurora-mesh", "minimalismo"],
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "gradiente-aurora-mesh",
+      "minimalismo"
+    ],
     "selos": [],
     "link": "https://stripe.com/",
     "captura": "https://stripe.com/",
@@ -145,13 +238,22 @@
   {
     "slug": "liquid-glass",
     "titulo": "Liquid Glass",
-    "autoria": ["Apple"],
+    "autoria": [
+      "Apple"
+    ],
     "cliente": "Apple",
     "ano": 2025,
     "pais": "Estados Unidos",
-    "disciplinas": ["ui-ux-web"],
-    "esteticas": ["liquid-glass", "glassmorfismo"],
-    "selos": ["atual"],
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "liquid-glass",
+      "glassmorfismo"
+    ],
+    "selos": [
+      "atual"
+    ],
     "link": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/",
     "captura": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/",
     "cor": "#8DB6E0",
@@ -160,13 +262,21 @@
   {
     "slug": "ibooks",
     "titulo": "Estante do iBooks",
-    "autoria": ["Apple"],
+    "autoria": [
+      "Apple"
+    ],
     "cliente": "Apple",
     "ano": 2010,
     "pais": "Estados Unidos",
-    "disciplinas": ["ui-ux-web"],
-    "esteticas": ["skeuomorfismo"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "skeuomorfismo"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://en.wikipedia.org/wiki/Apple_Books",
     "cor": "#8A5A2E",
     "porque": "Livros numa estante de madeira e páginas que viram sob o dedo. O retrato mais completo da era skeuomórfica do iPad."
@@ -174,13 +284,22 @@
   {
     "slug": "bruno-simon",
     "titulo": "Portfólio de Bruno Simon",
-    "autoria": ["Bruno Simon"],
+    "autoria": [
+      "Bruno Simon"
+    ],
     "cliente": "Projeto autoral",
     "ano": 2019,
     "pais": "França",
-    "disciplinas": ["interatividade"],
-    "esteticas": ["low-poly", "ludico"],
-    "selos": ["autoral"],
+    "disciplinas": [
+      "interatividade"
+    ],
+    "esteticas": [
+      "low-poly",
+      "ludico"
+    ],
+    "selos": [
+      "autoral"
+    ],
     "link": "https://bruno-simon.com/",
     "captura": "https://bruno-simon.com/",
     "cor": "#E8954A",
@@ -189,13 +308,23 @@
   {
     "slug": "monument-valley",
     "titulo": "Monument Valley",
-    "autoria": ["ustwo games"],
+    "autoria": [
+      "ustwo games"
+    ],
     "cliente": "Projeto autoral",
     "ano": 2014,
     "pais": "Reino Unido",
-    "disciplinas": ["design-de-jogos"],
-    "esteticas": ["isometrico", "minimalismo"],
-    "selos": ["premiado", "classico"],
+    "disciplinas": [
+      "design-de-jogos"
+    ],
+    "esteticas": [
+      "isometrico",
+      "minimalismo"
+    ],
+    "selos": [
+      "premiado",
+      "classico"
+    ],
     "link": "https://www.monumentvalleygame.com/",
     "captura": "https://www.monumentvalleygame.com/",
     "cor": "#E89A8E",
@@ -204,12 +333,20 @@
   {
     "slug": "cuphead",
     "titulo": "Cuphead",
-    "autoria": ["Studio MDHR"],
+    "autoria": [
+      "Studio MDHR"
+    ],
     "cliente": "Projeto autoral",
     "ano": 2017,
     "pais": "Canadá",
-    "disciplinas": ["design-de-jogos", "ilustracao-2d"],
-    "esteticas": ["rubber-hose", "cartoon-classico"],
+    "disciplinas": [
+      "design-de-jogos",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "rubber-hose",
+      "cartoon-classico"
+    ],
     "selos": [],
     "link": "https://cupheadgame.com/",
     "captura": "https://cupheadgame.com/",
@@ -219,13 +356,23 @@
   {
     "slug": "genesis",
     "titulo": "Gênesis",
-    "autoria": ["Sebastião Salgado"],
+    "autoria": [
+      "Sebastião Salgado"
+    ],
     "cliente": "Projeto autoral",
     "ano": 2013,
     "pais": "Brasil",
-    "disciplinas": ["fotografia"],
-    "esteticas": ["alto-contraste", "documental"],
-    "selos": ["classico", "brasil"],
+    "disciplinas": [
+      "fotografia"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "documental"
+    ],
+    "selos": [
+      "classico",
+      "brasil"
+    ],
     "link": "https://en.wikipedia.org/wiki/Sebasti%C3%A3o_Salgado",
     "cor": "#5E5D58",
     "porque": "Oito anos fotografando lugares do planeta ainda pouco tocados, em preto e branco de alto contraste. Uma série do tamanho do assunto."
@@ -233,13 +380,22 @@
   {
     "slug": "anatomia-de-um-crime",
     "titulo": "Abertura de Anatomia de um Crime",
-    "autoria": ["Saul Bass"],
+    "autoria": [
+      "Saul Bass"
+    ],
     "cliente": "Anatomy of a Murder (filme de Otto Preminger)",
     "ano": 1959,
     "pais": "Estados Unidos",
-    "disciplinas": ["motion-graphics"],
-    "esteticas": ["mid-century-modern", "papercraft"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "motion-graphics"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "papercraft"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://www.artofthetitle.com/title/anatomy-of-a-murder/",
     "captura": "https://www.artofthetitle.com/title/anatomy-of-a-murder/",
     "cor": "#B7AFA0",
@@ -248,13 +404,21 @@
   {
     "slug": "prenda-me-se-for-capaz",
     "titulo": "Abertura de Prenda-me Se For Capaz",
-    "autoria": ["Kuntzel + Deygas"],
+    "autoria": [
+      "Kuntzel + Deygas"
+    ],
     "cliente": "Catch Me If You Can (filme de Steven Spielberg)",
     "ano": 2002,
     "pais": "França",
-    "disciplinas": ["motion-graphics"],
-    "esteticas": ["mid-century-modern"],
-    "selos": ["classico"],
+    "disciplinas": [
+      "motion-graphics"
+    ],
+    "esteticas": [
+      "mid-century-modern"
+    ],
+    "selos": [
+      "classico"
+    ],
     "link": "https://www.artofthetitle.com/title/catch-me-if-you-can/",
     "captura": "https://www.artofthetitle.com/title/catch-me-if-you-can/",
     "cor": "#2F6E8E",
@@ -263,12 +427,18 @@
   {
     "slug": "spotify-wrapped",
     "titulo": "Spotify Wrapped",
-    "autoria": ["Spotify (equipe interna)"],
+    "autoria": [
+      "Spotify (equipe interna)"
+    ],
     "cliente": "Spotify",
     "ano": 2016,
     "pais": "Suécia",
-    "disciplinas": ["social-media"],
-    "esteticas": ["maximalismo"],
+    "disciplinas": [
+      "social-media"
+    ],
+    "esteticas": [
+      "maximalismo"
+    ],
     "selos": [],
     "link": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
     "cor": "#1ED760",
@@ -277,13 +447,23 @@
   {
     "slug": "kurzgesagt",
     "titulo": "Kurzgesagt",
-    "autoria": ["Kurzgesagt"],
+    "autoria": [
+      "Kurzgesagt"
+    ],
     "cliente": "Projeto autoral",
     "ano": 2013,
     "pais": "Alemanha",
-    "disciplinas": ["criacao-de-conteudo", "motion-graphics"],
-    "esteticas": ["flat-design", "ilustracao-flat"],
-    "selos": ["autoral"],
+    "disciplinas": [
+      "criacao-de-conteudo",
+      "motion-graphics"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ilustracao-flat"
+    ],
+    "selos": [
+      "autoral"
+    ],
     "link": "https://kurzgesagt.org/",
     "captura": "https://kurzgesagt.org/",
     "cor": "#3B3FA8",
@@ -292,13 +472,23 @@
   {
     "slug": "gov-uk",
     "titulo": "GOV.UK",
-    "autoria": ["Government Digital Service"],
+    "autoria": [
+      "Government Digital Service"
+    ],
     "cliente": "Governo do Reino Unido",
     "ano": 2012,
     "pais": "Reino Unido",
-    "disciplinas": ["design-de-servico", "ui-ux-web"],
-    "esteticas": ["minimalismo"],
-    "selos": ["premiado", "classico"],
+    "disciplinas": [
+      "design-de-servico",
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [
+      "premiado",
+      "classico"
+    ],
     "link": "https://www.gov.uk/",
     "captura": "https://www.gov.uk/",
     "cor": "#1D70B8",
@@ -307,16 +497,232 @@
   {
     "slug": "xbox-adaptive-controller",
     "titulo": "Xbox Adaptive Controller",
-    "autoria": ["Microsoft"],
+    "autoria": [
+      "Microsoft"
+    ],
     "cliente": "Xbox",
     "ano": 2018,
     "pais": "Estados Unidos",
-    "disciplinas": ["impacto-social", "design-de-produto"],
-    "esteticas": ["minimalismo"],
+    "disciplinas": [
+      "impacto-social",
+      "design-inclusivo",
+      "design-de-produto"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
     "selos": [],
     "link": "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller",
     "captura": "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller",
     "cor": "#107C10",
     "porque": "Um controle desenhado com jogadores com deficiência motora: dois botões grandes e dezenove entradas para acessórios que se adaptam a cada corpo. Até a embalagem abre com uma mão."
+  },
+  {
+    "slug": "brisbane-vegan-guide",
+    "titulo": "Brisbane Vegan Guide",
+    "autoria": [
+      "Julio Cesar Prava"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Austrália",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral",
+      "brasil"
+    ],
+    "link": "https://brisbaneveganguide.com/",
+    "captura": "https://brisbaneveganguide.com/",
+    "cor": "#C9E65C",
+    "porque": "Cafés, restaurantes, santuários e gente da comunidade vegana de Brisbane, organizados em blocos de cor chapada com ícones grossos e tipografia pesada. Cada seção tem a sua cor e se acha de relance."
+  },
+  {
+    "slug": "visit-south-bank",
+    "titulo": "Site de South Bank",
+    "autoria": [
+      "VML"
+    ],
+    "cliente": "South Bank Corporation",
+    "ano": 2025,
+    "pais": "Austrália",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.visitsouthbank.com.au/",
+    "captura": "https://www.visitsouthbank.com.au/",
+    "cor": "#560A42",
+    "porque": "O site da área de lazer à beira do rio em Brisbane veste a marca nova criada pela VML: o monograma SB vira janela para vídeos do lugar, sobre um roxo profundo com magenta."
+  },
+  {
+    "slug": "goldcoaster",
+    "titulo": "GoldCoaster",
+    "autoria": [
+      "Brand Gold Coast"
+    ],
+    "cliente": "Brand Gold Coast",
+    "ano": 2026,
+    "pais": "Austrália",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "portrait",
+      "documental"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://goldcoaster.com.au/",
+    "captura": "https://goldcoaster.com.au/",
+    "cor": "#F2EC3B",
+    "porque": "Uma parede de retratos de moradores da Gold Coast, cada um levando a uma história contada por quem vive lá. A cidade se apresenta pelas pessoas, não por cartão-postal."
+  },
+  {
+    "slug": "starface",
+    "titulo": "Site da Starface",
+    "autoria": [
+      "Starface"
+    ],
+    "cliente": "Starface",
+    "ano": 2019,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ludico"
+    ],
+    "selos": [],
+    "link": "https://starface.world/",
+    "captura": "https://starface.world/",
+    "cor": "#FFF200",
+    "porque": "A marca de adesivos para espinha que trata a acne como algo divertido leva isso para a loja: amarelo e verde saturados, estrelas sorridentes e o nome na vertical numa barra lateral."
+  },
+  {
+    "slug": "headspace",
+    "titulo": "Site do Headspace",
+    "autoria": [
+      "Headspace"
+    ],
+    "cliente": "Headspace",
+    "ano": 2023,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ilustracao-flat"
+    ],
+    "selos": [],
+    "link": "https://www.headspace.com/",
+    "captura": "https://www.headspace.com/",
+    "cor": "#F47D31",
+    "porque": "Laranja, amarelo e personagens redondos de ilustração chapada dão cara acolhedora a um app de saúde mental. A marca foi redesenhada em 2023 pela equipe da Headspace com apoio do Italic Studio, com fonte própria da Colophon."
+  },
+  {
+    "slug": "best-of-brisbane",
+    "titulo": "Best of Brisbane",
+    "autoria": [
+      "Liquidity Marketing"
+    ],
+    "cliente": "Best of Brisbane",
+    "ano": 2023,
+    "pais": "Austrália",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design"
+    ],
+    "selos": [],
+    "link": "https://bestofbrisbane.com.au/",
+    "captura": "https://bestofbrisbane.com.au/",
+    "cor": "#EE404E",
+    "porque": "Guia de comer, beber e sair em Brisbane com cara de revista: vermelho, amarelo e verde chapados, títulos em caixa-alta espaçada e fotos grandes."
+  },
+  {
+    "slug": "c40",
+    "titulo": "Site da C40 Cities",
+    "autoria": [
+      "Wholegrain Digital"
+    ],
+    "cliente": "C40 Cities",
+    "ano": 2021,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ilustracao-flat"
+    ],
+    "selos": [],
+    "link": "https://www.c40.org/",
+    "captura": "https://www.c40.org/",
+    "cor": "#1DB0EE",
+    "porque": "A rede de prefeitos contra a crise climática ganhou um site de cores vivas e ilustrações chapadas de cidade. Segundo a Wholegrain, cada página pesa mais de 90% menos em carbono que no site anterior."
+  },
+  {
+    "slug": "plan-c",
+    "titulo": "Site do Plan C",
+    "autoria": [
+      "Eyes Open Design"
+    ],
+    "cliente": "Plan C",
+    "ano": 2021,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ilustracao-flat",
+      "neobrutalismo"
+    ],
+    "selos": [],
+    "link": "https://www.plancpills.org/",
+    "captura": "https://www.plancpills.org/",
+    "cor": "#D6D9F5",
+    "porque": "Informação sobre pílulas abortivas nos Estados Unidos em blocos de cor pastel, ilustração chapada com textura e botões de contorno grosso. Um assunto delicado, apresentado com clareza e sem alarde."
+  },
+  {
+    "slug": "jungle-jungle",
+    "titulo": "Site da Jungle Jungle",
+    "autoria": [
+      "Jungle Jungle"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Índia",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://junglejungle.design/",
+    "captura": "https://junglejungle.design/",
+    "cor": "#0088FF",
+    "porque": "O site do próprio estúdio abre com uma criatura em silhueta preta sobre azul elétrico e um letreiro de curvas brincalhonas. Personalidade de sobra para quem se apresenta como uma selva."
   }
 ]

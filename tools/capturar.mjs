@@ -2,6 +2,7 @@
 // Uso: node tools/capturar.mjs            (todas as obras com "captura")
 //      node tools/capturar.mjs stripe gov-uk   (só essas)
 //      node tools/capturar.mjs bruno-simon --espera=12000   (espera mais antes do print)
+//      node tools/capturar.mjs headspace --reduzir-movimento   (pede ao site a versão sem animação)
 // Usa o Microsoft Edge instalado no Windows (playwright-core, sem baixar navegador).
 // Banners de cookies são escondidos por CSS: nada é aceito.
 
@@ -40,6 +41,7 @@ const contexto = await navegador.newContext({
   deviceScaleFactor: 1,
   locale: 'en-US',
   colorScheme: 'light',
+  reducedMotion: process.argv.includes('--reduzir-movimento') ? 'reduce' : 'no-preference',
   bypassCSP: true,
 });
 

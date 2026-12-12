@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import Pessoas from '../islands/Pessoas.jsx';
+import { dadosDe, linksDaPessoa } from '../lib/dados.js';
+import { siWikipedia, siBehance, siDribbble, siFlickr, si500px, siDeviantart, siArtstation, siInstagram, siVimeo, siGithub } from 'simple-icons';
+import { paraIlha } from '../lib/imagens.js';
+import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang } = Astro.props;
+const t = textos[lang].paginas.pessoas;
+const { projetos, disciplinas, esteticas, familiasComDisciplinas } = dadosDe(lang);
+const ordem = locais[lang].ordem;
+
+// Enquanto as fichas de pessoas não chegam, a lista sai da autoria das obras, só com gente:
+// marcas, estúdios e equipes internas ficam fora (src/data/autoria.json).
+// Cada nome junta as obras que assina, e com elas as disciplinas e as estéticas.
+// O código P-001 segue a ordem alfabética em português, para ser o mesmo nos dois idiomas.
+const porNome = new Map();
+for (const obra of projetos) {
+  for (const nome of obra.autoriaPessoas) {
+    if (!porNome.has(nome)) porNome.set(nome, []);
+    porNome.get(nome).push(obra);
+  }
+}
+
+// Ícones das marcas (Simple Icons, CC0). O site pessoal usa o globo desenhado na ilha.
+const marcas = { wikipedia: siWikipedia, behance: siBehance, dribbble: siDribbble, flickr: siFlickr, '500px': si500px, deviantart: siDeviantart, artstation: siArtstation, instagram: siInstagram, vimeo: siVimeo, github: siGithub };
+const links = (nome) => linksDaPessoa(nome, lang).map((l) => ({ ...l, rotulo: marcas[l.servico]?.title ?? t.site, d: marcas[l.servico]?.path ?? null }));
+
+const ordemDisciplina = Object.fromEntries(disciplinas.map((d, i) => [d.slug, i]));
+const nomeDisciplina = Object.fromEntries(disciplinas.map((d) => [d.slug, d.nome]));
+
+const pessoas = await Promise.all(
+  [...porNome.entries()]
+    .sort(([a], [b]) => a.localeCompare(b, 'pt'))
+    .map(async ([nome, obras], i) => {
+      const slugsDisciplina = [...new Set(obras.flatMap((o) => o.disciplinas))].sort((a, b) => ordemDisciplina[a] - ordemDisciplina[b]);
+      const comPrint = obras.find((o) => o.print);
+      return {
+        codigo: `P-${String(i + 1).padStart(3, '0')}`, // só identifica a linha (hover e chave); não aparece na página
+        nome,
+        links: links(nome),
+        disciplinas: slugsDisciplina,
+        disciplinasNomes: slugsDisciplina.map((s) => nomeDisciplina[s]),
+        esteticas: [...new Set(obras.flatMap((o) => o.esteticas))],
+        obras: obras.map((o) => ({ codigo: o.codigo, titulo: o.titulo, href: o.href, disciplinas: o.disciplinas })),
+        previa: comPrint ? await paraIlha(comPrint, 640) : null,
+      };
+    })
+);
+
+const esteticasUsadas = esteticas
+  .map((e) => ({ slug: e.slug, nome: e.nome, en: e.en, para: e.para, url: e.url, total: pessoas.filter((p) => p.esteticas.includes(e.slug)).length }))
+  .filter((e) => e.total > 0)
+  .sort((a, b) => a.nome.localeCompare(b.nome, ordem));
+---
+<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'pessoas')}>
+  <section class="margem pt-[clamp(40px,8vh,96px)]">
+    <div class="mb-10 flex flex-wrap items-end justify-between gap-6">
+      <h1 class="titulo flex items-center gap-[0.16em] text-[clamp(40px,9vw,168px)]"><Icone nome="pessoas" class="titulo-icone" />{t.titulo}</h1>
+      <p class="max-w-[36ch] pb-2 text-[17px] text-grafite">{t.intro}</p>
+    </div>
+    <Pessoas client:load lang={lang} pessoas={pessoas} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} />
+  </section>
+</Base>

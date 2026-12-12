@@ -3,6 +3,7 @@ import { animate, AnimatePresence, motion, useMotionValue, useReducedMotion, use
 import { LayoutGrid, Shuffle } from 'lucide-react';
 import Print from './Print.jsx';
 import { tingir } from './cor.js';
+import { textos } from '../i18n/textos.js';
 
 // A prancheta infinita: todas as obras numa mesa sem bordas.
 // Arrastar move a mesa (com inércia); passar o mouse seleciona; o fundo pega a cor da obra.
@@ -114,7 +115,8 @@ function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, comentario, comentari
   );
 }
 
-export default function Prancheta({ obras, comentarios: textos }) {
+export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista }) {
+  const t = textos[lang].prancheta;
   const reduzir = useReducedMotion();
   const secao = useRef(null);
   const [tela, setTela] = useState(() => ({ w: window.innerWidth, h: Math.min(window.innerHeight * 0.86, 880) }));
@@ -240,18 +242,19 @@ export default function Prancheta({ obras, comentarios: textos }) {
   }
 
   const corAtiva = ativa ? obras.find((o) => o.slug === ativa)?.cor : null;
-  const rotuloCursor = arrastando ? 'arrastando' : ativa ? 'abrir' : 'arraste';
+  const rotuloCursor = arrastando ? t.cursor.arrastando : ativa ? t.cursor.abrir : t.cursor.arraste;
 
   return (
     <motion.section
       ref={secao}
       tabIndex={0}
-      aria-label="Prancheta com todas as obras. Arraste ou use as setas para explorar."
+      aria-label={t.rotulo}
       className="pontos relative h-[min(86vh,880px)] min-h-[560px] select-none overflow-hidden outline-none transition-[background-color] duration-700 focus-visible:shadow-[inset_0_0_0_1.5px_var(--color-selecao)]"
       style={{
-        backgroundColor: corAtiva ? tingir(corAtiva, 18) : 'var(--color-prancheta)',
+        backgroundColor: corAtiva ? tingir(corAtiva, 18, 'var(--color-mesa)') : 'var(--color-mesa)',
+        '--color-ponto': 'var(--color-mesa-ponto)',
         backgroundPosition: fundo,
-        cursor: arrastando ? 'grabbing' : 'grab',
+        cursor: arrastando ? 'var(--cursor-mover-ativo)' : 'var(--cursor-mover)',
         touchAction: 'pan-y',
       }}
       onPointerDown={aoApertar}
@@ -273,7 +276,7 @@ export default function Prancheta({ obras, comentarios: textos }) {
           ativa={ativa === item.obra.slug}
           aoAtivar={(slug) => !gesto.current.ligado && setAtiva(slug)}
           aoSair={() => setAtiva(null)}
-          comentario={textos[item.obra.slug]}
+          comentario={piadas[item.obra.slug]}
           comentarios={comentarios}
           arrastou={arrastou}
         />
@@ -283,7 +286,7 @@ export default function Prancheta({ obras, comentarios: textos }) {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-breu/80 to-transparent" />
 
       <div data-barra className="margem absolute inset-x-0 bottom-5 z-30 flex flex-wrap items-center gap-2">
-        <span className="mono mr-2 text-grafite">{obras.length} obras na mesa. Arraste em qualquer direção.</span>
+        <span className="mono mr-2 text-grafite">{t.naMesa(obras.length)}</span>
         <button
           type="button"
           onClick={() => setComentarios((c) => !c)}
@@ -291,7 +294,7 @@ export default function Prancheta({ obras, comentarios: textos }) {
           className="flex h-9 items-center gap-2 rounded-full bg-superficie/85 px-3 text-[13px] text-papel backdrop-blur transition-colors hover:bg-linha"
         >
           <span className={`size-2.5 rounded-full transition-colors ${comentarios ? 'bg-postit' : 'bg-linha'}`} />
-          Comentários do cliente
+          {t.comentarios}
         </button>
         <button
           type="button"
@@ -299,14 +302,14 @@ export default function Prancheta({ obras, comentarios: textos }) {
           className="flex h-9 items-center gap-2 rounded-full bg-superficie/85 px-3 text-[13px] text-papel backdrop-blur transition-colors hover:bg-linha"
         >
           <Shuffle size={14} strokeWidth={1.75} aria-hidden="true" />
-          Me surpreenda
+          {t.surpreenda}
         </button>
         <a
-          href="/projetos/"
+          href={hrefLista}
           className="flex h-9 items-center gap-2 rounded-full bg-superficie/85 px-3 text-[13px] text-papel backdrop-blur transition-colors hover:bg-linha"
         >
           <LayoutGrid size={14} strokeWidth={1.75} aria-hidden="true" />
-          Ver em lista
+          {t.verLista}
         </a>
       </div>
 

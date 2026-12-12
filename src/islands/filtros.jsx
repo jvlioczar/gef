@@ -1,10 +1,15 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { completarLogo } from './logo.js';
+import { textos } from '../i18n/textos.js';
+
+const SEM_SELOS = [];
 
 // Filtros por área (família → disciplina) e por estética, compartilhados por Projetos e Pessoas.
-// Ficam na URL (?f=&d=&e=), para o link filtrado poder ser enviado a alguém.
-export function useFiltros(familias, esteticas, extras = {}) {
+// Ficam na URL (?f=&d=&e=&s=), para o link filtrado poder ser enviado a alguém. Na URL vai o
+// endereço de cada item no idioma da página (`url`: "graphic-design" em inglês, "design-grafico"
+// em português); por dentro, os filtros usam sempre o slug. O slug também é aceito na URL.
+export function useFiltros(familias, esteticas, extras = {}, selos = SEM_SELOS) {
   const [padrao] = useState(() => ({ f: null, d: null, e: null, ...extras }));
   const [filtros, setFiltros] = useState(padrao);
   const [lido, setLido] = useState(false);
@@ -14,21 +19,33 @@ export function useFiltros(familias, esteticas, extras = {}) {
     [familias]
   );
 
+  const chaves = useMemo(() => ({
+    f: Object.fromEntries(familias.map((f) => [f.slug, f.url ?? f.slug])),
+    d: Object.fromEntries(familias.flatMap((f) => f.disciplinas.map((d) => [d.slug, d.url ?? d.slug]))),
+    e: Object.fromEntries(esteticas.map((e) => [e.slug, e.url ?? e.slug])),
+    s: Object.fromEntries(selos.map((s) => [s.slug, s.url ?? s.slug])),
+  }), [familias, esteticas, selos]);
+
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
-    const lidos = Object.fromEntries(Object.keys(padrao).map((k) => [k, p.get(k) ?? padrao[k]]));
+    const daUrl = (k, bruto) => {
+      if (!bruto || !chaves[k]) return bruto;
+      if (bruto in chaves[k]) return bruto;
+      return Object.keys(chaves[k]).find((slug) => chaves[k][slug] === bruto) ?? null;
+    };
+    const lidos = Object.fromEntries(Object.keys(padrao).map((k) => [k, daUrl(k, p.get(k)) ?? padrao[k]]));
     if (lidos.d && !lidos.f) lidos.f = familiaDaDisciplina[lidos.d] ?? null;
     setFiltros(lidos);
     setLido(true);
-  }, [padrao, familiaDaDisciplina]);
+  }, [padrao, familiaDaDisciplina, chaves]);
 
   useEffect(() => {
     if (!lido) return;
     const p = new URLSearchParams();
-    for (const [k, v] of Object.entries(filtros)) if (v && v !== padrao[k]) p.set(k, v);
+    for (const [k, v] of Object.entries(filtros)) if (v && v !== padrao[k]) p.set(k, chaves[k]?.[v] ?? v);
     const q = p.toString();
     history.replaceState(history.state, '', q ? `?${q}` : window.location.pathname);
-  }, [filtros, lido, padrao]);
+  }, [filtros, lido, padrao, chaves]);
 
   // O logo completa a frase com a categoria aberta: a disciplina, senão a estética, senão a família.
   // Sem limpeza ao desmontar: a página seguinte já traz o próprio logo.
@@ -55,13 +72,14 @@ export function useFiltros(familias, esteticas, extras = {}) {
 }
 
 // As 8 famílias sempre à vista; a família aberta mostra as suas disciplinas.
-export function FiltroArea({ familias, filtros, setFiltros, mudar, contarFamilia, contarDisciplina }) {
+export function FiltroArea({ lang, familias, filtros, setFiltros, mudar, contarFamilia, contarDisciplina }) {
+  const t = textos[lang];
   const familiaAtual = familias.find((f) => f.slug === filtros.f);
   return (
     <>
-      <div className="flex flex-wrap gap-2" role="group" aria-label="Família">
+      <div className="flex flex-wrap gap-2" role="group" aria-label={t.filtros.familia}>
         <button type="button" className="chip" aria-pressed={!filtros.f} onClick={() => setFiltros((a) => ({ ...a, f: null, d: null }))}>
-          Todas
+          {t.filtros.todas}
         </button>
         {familias.map((f) => {
           const total = contarFamilia(f.slug);
@@ -83,13 +101,13 @@ export function FiltroArea({ familias, filtros, setFiltros, mudar, contarFamilia
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
             className="overflow-hidden"
           >
-            <div className="flex flex-wrap gap-2" role="group" aria-label="Disciplina">
+            <div className="flex flex-wrap gap-2" role="group" aria-label={t.filtros.disciplina}>
               {familiaAtual.disciplinas.map((d) => {
                 const total = contarDisciplina(d.slug);
                 return (
                   <button key={d.slug} type="button" className="chip" aria-pressed={filtros.d === d.slug} onClick={() => mudar('d', d.slug)}>
-                    <span className="mono mr-1.5 opacity-60">{d.n}</span>{d.nome}
-                    <span className="mono ml-1.5 opacity-60">{total || 'em curadoria'}</span>
+                    {d.nome}
+                    <span className="mono ml-1.5 opacity-60">{total || t.emCuradoria}</span>
                   </button>
                 );
               })}
@@ -101,12 +119,13 @@ export function FiltroArea({ familias, filtros, setFiltros, mudar, contarFamilia
   );
 }
 
-export function FiltroEstetica({ esteticas, valor, onChange }) {
+export function FiltroEstetica({ lang, esteticas, valor, onChange }) {
+  const t = textos[lang].filtros;
   return (
     <label className="relative">
-      <span className="sr-only">Estética</span>
+      <span className="sr-only">{t.estetica}</span>
       <select value={valor ?? ''} onChange={(ev) => onChange(ev.target.value || null)} className="chip appearance-none bg-superficie pr-8 text-papel">
-        <option value="">Qualquer estética</option>
+        <option value="">{t.qualquerEstetica}</option>
         {esteticas.map((e) => (
           <option key={e.slug} value={e.slug}>{e.nome} ({e.total})</option>
         ))}

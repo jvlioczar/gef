@@ -3,11 +3,13 @@ import { AnimatePresence, motion } from 'motion/react';
 import { CornerDownLeft, Search } from 'lucide-react';
 import { navigate } from 'astro:transitions/client';
 import { comMovimentoReduzido } from './movimento.jsx';
+import { textos } from '../i18n/textos.js';
 
 const normalizar = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 // Paleta de comandos (⌘K): busca obras, estéticas e disciplinas.
-function Busca({ indice }) {
+function Busca({ lang, indice }) {
+  const t = textos[lang].busca;
   const [aberta, setAberta] = useState(false);
   const [termo, setTermo] = useState('');
   const [indiceAtivo, setIndiceAtivo] = useState(0);
@@ -45,14 +47,14 @@ function Busca({ indice }) {
     const q = normalizar(termo.trim());
     const bate = (...campos) => !q || q.split(/\s+/).every((p) => campos.some((c) => normalizar(String(c)).includes(p)));
     const obras = indice.obras.filter((o) => bate(o.titulo, o.autoria, o.codigo, o.disciplina)).slice(0, q ? 8 : 5)
-      .map((o) => ({ tipo: 'Obras', rotulo: o.titulo, detalhe: `${o.codigo}  ${o.autoria}`, href: o.href }));
-    // Sem termo, sugere estéticas que já têm obras; com termo, procura em todas (nome em português e em inglês).
-    const esteticas = indice.esteticas.filter((e) => (q ? bate(e.nome, e.en) : e.obras > 0)).slice(0, q ? 6 : 3)
-      .map((e) => ({ tipo: 'Estéticas', rotulo: e.nome, detalhe: e.obras > 0 ? `verbete e ${e.obras} ${e.obras === 1 ? 'obra' : 'obras'}` : 'verbete no glossário', href: e.href }));
-    const disciplinas = indice.disciplinas.filter((d) => bate(d.nome)).slice(0, q ? 6 : 3)
-      .map((d) => ({ tipo: 'Disciplinas', rotulo: d.nome, detalhe: d.n, href: d.href }));
+      .map((o) => ({ tipo: t.obras, rotulo: o.titulo, detalhe: `${o.codigo}  ${o.autoria}`, href: o.href }));
+    // Sem termo, sugere estéticas que já têm obras; com termo, procura em todas (nome nos dois idiomas).
+    const esteticas = indice.esteticas.filter((e) => (q ? bate(e.nome, e.outroNome) : e.obras > 0)).slice(0, q ? 6 : 3)
+      .map((e) => ({ tipo: t.esteticas, rotulo: e.nome, detalhe: e.obras > 0 ? t.comObras(e.obras) : t.soVerbete, href: e.href }));
+    const disciplinas = indice.disciplinas.filter((d) => bate(d.nome, d.outroNome)).slice(0, q ? 6 : 3)
+      .map((d) => ({ tipo: t.disciplinas, rotulo: d.nome, detalhe: d.familia, href: d.href }));
     return [...obras, ...esteticas, ...disciplinas];
-  }, [termo, indice]);
+  }, [termo, indice, t]);
 
   async function ir(item) {
     if (!item) return;
@@ -83,7 +85,7 @@ function Busca({ indice }) {
           <motion.div
             role="dialog"
             aria-modal="true"
-            aria-label="Buscar no catálogo"
+            aria-label={t.rotulo}
             className="w-full max-w-[620px] overflow-hidden rounded-2xl bg-superficie shadow-[0_30px_80px_rgb(0_0_0/0.55)]"
             initial={{ y: -14, scale: 0.97 }}
             animate={{ y: 0, scale: 1 }}
@@ -97,9 +99,9 @@ function Busca({ indice }) {
                 value={termo}
                 onChange={(e) => { setTermo(e.target.value); setIndiceAtivo(0); }}
                 onKeyDown={teclas}
-                placeholder="Obra, estética, disciplina…"
+                placeholder={t.placeholder}
                 className="h-14 flex-1 bg-transparent text-[17px] text-papel outline-none placeholder:text-grafite"
-                aria-label="Buscar"
+                aria-label={t.campo}
                 role="combobox"
                 aria-expanded="true"
                 aria-controls="resultados-busca"
@@ -109,7 +111,7 @@ function Busca({ indice }) {
             <ul id="resultados-busca" role="listbox" className="max-h-[52vh] overflow-y-auto p-2">
               {resultados.length === 0 && (
                 <li className="px-3 py-8 text-center text-[15px] text-grafite">
-                  Nada por aqui. Manda a referência que a gente avalia.
+                  {t.vazio}
                 </li>
               )}
               {resultados.map((r, i) => {

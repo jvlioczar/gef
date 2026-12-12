@@ -6,6 +6,7 @@ import Print from './Print.jsx';
 import PreviaCursor, { usePosicaoCursor } from './PreviaCursor.jsx';
 import { comMovimentoReduzido } from './movimento.jsx';
 import { FiltroArea, FiltroEstetica, useFiltros } from './filtros.jsx';
+import { textos } from '../i18n/textos.js';
 
 const mola = { type: 'spring', stiffness: 380, damping: 36 };
 
@@ -38,8 +39,10 @@ function Card({ obra }) {
   );
 }
 
-function Catalogo({ obras, familias, esteticas, selos }) {
-  const { filtros, setFiltros, mudar, limpar, familiaDaDisciplina } = useFiltros(familias, esteticas, { s: null, v: 'grade' });
+function Catalogo({ lang, obras, familias, esteticas, selos }) {
+  const t = textos[lang];
+  const [extras] = useState({ s: null, v: 'grade' });
+  const { filtros, setFiltros, mudar, limpar, familiaDaDisciplina } = useFiltros(familias, esteticas, extras, selos);
   const [ativaLista, setAtivaLista] = useState(null);
   const posicao = usePosicaoCursor();
 
@@ -59,6 +62,7 @@ function Catalogo({ obras, familias, esteticas, selos }) {
     <div>
       <div className="flex flex-col gap-4 py-5">
         <FiltroArea
+          lang={lang}
           familias={familias}
           filtros={filtros}
           setFiltros={setFiltros}
@@ -68,8 +72,8 @@ function Catalogo({ obras, familias, esteticas, selos }) {
         />
 
         <div className="flex flex-wrap items-center gap-2">
-          <FiltroEstetica esteticas={esteticas} valor={filtros.e} onChange={(e) => setFiltros((a) => ({ ...a, e }))} />
-          {Object.entries(selos).map(([slug, nome]) => (
+          <FiltroEstetica lang={lang} esteticas={esteticas} valor={filtros.e} onChange={(e) => setFiltros((a) => ({ ...a, e }))} />
+          {selos.map(({ slug, nome }) => (
             <button key={slug} type="button" className="chip" aria-pressed={filtros.s === slug} onClick={() => mudar('s', slug)}>
               {nome}
             </button>
@@ -80,10 +84,10 @@ function Catalogo({ obras, familias, esteticas, selos }) {
               className="chip flex items-center gap-2"
               onClick={() => visiveis.length && navigate(visiveis[Math.floor(Math.random() * visiveis.length)].href)}
             >
-              <Shuffle size={14} strokeWidth={1.75} aria-hidden="true" /> Me surpreenda
+              <Shuffle size={14} strokeWidth={1.75} aria-hidden="true" /> {t.catalogo.surpreenda}
             </button>
-            <div className="flex rounded-full bg-superficie p-0.5" role="group" aria-label="Visualização">
-              {[['grade', LayoutGrid, 'Grade'], ['lista', List, 'Lista']].map(([v, Icone, rotulo]) => (
+            <div className="flex rounded-full bg-superficie p-0.5" role="group" aria-label={t.catalogo.visualizacao}>
+              {[['grade', LayoutGrid, t.catalogo.grade], ['lista', List, t.catalogo.lista]].map(([v, Icone, rotulo]) => (
                 <button
                   key={v}
                   type="button"
@@ -101,18 +105,18 @@ function Catalogo({ obras, familias, esteticas, selos }) {
       </div>
 
       <p className="mono mt-6 text-grafite" role="status">
-        {visiveis.length} {visiveis.length === 1 ? 'obra' : 'obras'}
+        {t.obras(visiveis.length)}
         {temFiltro && (
           <button type="button" onClick={limpar} className="ml-4 text-papel underline decoration-linha underline-offset-4 hover:decoration-papel">
-            limpar filtros
+            {t.filtros.limpar}
           </button>
         )}
       </p>
 
       {visiveis.length === 0 && (
         <div className="py-24">
-          <p className="titulo text-[clamp(28px,4vw,56px)]">Nada irretocável aqui. Ainda.</p>
-          <p className="mt-4 max-w-[46ch] text-[17px] text-grafite">Essa combinação ainda não tem obra à altura. A gente prefere vazio a mais ou menos.</p>
+          <p className="titulo text-[clamp(28px,4vw,56px)]">{t.catalogo.vazioTitulo}</p>
+          <p className="mt-4 max-w-[46ch] text-[17px] text-grafite">{t.catalogo.vazioTexto}</p>
         </div>
       )}
 

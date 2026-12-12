@@ -1,0 +1,11 @@
+---
+import Verbete from '../../../../views/Verbete.astro';
+import { dadosDe } from '../../../../lib/dados.js';
+
+export function getStaticPaths() {
+  return dadosDe('pt').verbetes.map((item) => ({ params: { slug: item.url }, props: { item } }));
+}
+
+const { item } = Astro.props;
+---
+<Verbete lang="pt" verbete={item} />

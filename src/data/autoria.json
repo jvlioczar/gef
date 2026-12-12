@@ -1,0 +1,28 @@
+{
+  "_sobre": "Quem aparece na página Pessoas. A autoria das obras fica como foi creditada; aqui se diz o que é organização (marca, estúdio, empresa ou órgão, fora de Pessoas) e quais créditos de dupla viram duas pessoas. Equipes internas já ficam de fora pelo texto (equipe interna).",
+  "organizacoes": [
+    "Apple",
+    "Brand Gold Coast",
+    "Eyes Open Design",
+    "Government Digital Service",
+    "Headspace",
+    "Jungle Jungle",
+    "Kurzgesagt",
+    "Liquidity Marketing",
+    "Microsoft",
+    "Pentagram",
+    "Root Glass Company",
+    "Starface",
+    "Studio MDHR",
+    "Tátil Design",
+    "ustwo games",
+    "VML",
+    "Wholegrain Digital"
+  ],
+  "duplas": {
+    "Kuntzel + Deygas": [
+      "Olivier Kuntzel",
+      "Florence Deygas"
+    ]
+  }
+}

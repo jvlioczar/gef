@@ -86,7 +86,78 @@ export const icones = Object.fromEntries(ordemIcones.map((chave) => [chave, {
   dQuadro: desenhos[chave](parametros[chave].quadro ?? parametros[chave].hover),
 }]));
 
+// O olho da marca (favicon e topo do site), na grade de 32 do favicon (public/favicon.svg):
+// lente de dois arcos entre (9, 16) e (23, 16), com a pupila vazada. Em repouso, é o desenho
+// do favicon (arcos de raio 7,5, pupila 3); no hover, aperta a vista, como o ícone do Sobre.
+const lenteMarca = (h) => {
+  const r = n((49 + h * h) / (2 * h));
+  return `M9 16A${r} ${r} 0 0 1 23 16A${r} ${r} 0 0 1 9 16Z`;
+};
+export const olhoMarca = {
+  d: lenteMarca(4.8075) + circulo(16, 16, 3),
+  dHover: lenteMarca(2.6) + circulo(16, 16, 2.05),
+};
+
 // Estilo inline do caminho: o CSS global troca `d` pelo valor desta variável no hover.
 export function estiloIcone(icone) {
   return `--icone-d-hover:path("${icone.dHover}")`;
+}
+
+// Cursores do mouse, na mesma família dos ícones: formas primitivas sólidas que se sobrepõem,
+// com a cor invertida onde se cruzam (evenodd). Grade de 24 com 2 de folga para o contorno:
+// o arquivo tem 28 × 28 px e o ponto ativo (x, y) já vem nessa medida.
+// Papel com contorno de breu, para o cursor aparecer sobre o fundo escuro e sobre prints claros.
+// Cada par repouso/ativo sai da mesma função, como o repouso e o hover dos ícones.
+// A pena da ferramenta de bézier, deitada na diagonal com a ponta em (3, 3).
+// Medidas num eixo próprio: `s` vai da ponta para o cabo, `t` atravessa a pena.
+// O bico é um losango alongado; a fenda e o furo caem dentro dele e invertem;
+// o cabo encosta nas costas do bico e a faixa onde os dois se cruzam inverte também.
+const penaBezier = () => {
+  const k = Math.SQRT1_2;
+  const ponto = (a, t) => [3 + (a - t) * k, 3 + (a + t) * k];
+  const forma = (...at) => poligono(...at.flatMap((v, i) => (i % 2 ? [] : ponto(v, at[i + 1]))));
+  const [fx, fy] = ponto(9, 0);
+  return [
+    forma(0, 0, 11, 6, 15.5, 4.2, 15.5, -4.2, 11, -6), // bico
+    forma(2.6, -0.6, 9, -0.6, 9, 0.6, 2.6, 0.6), // fenda
+    circulo(fx, fy, 1.9), // furo
+    forma(14.5, -4.6, 19.5, -4.6, 19.5, 4.6, 14.5, 4.6), // cabo
+  ].join('');
+};
+const olhoCursor = ({ abertura, pupila }) => {
+  // O olho do Sobre, menor que a grade para caber no cursor: lente entre (2, 12) e (22, 12).
+  const r = n((100 + abertura * abertura) / (2 * abertura));
+  return `M2 12A${r} ${r} 0 0 1 22 12A${r} ${r} 0 0 1 2 12Z` + circulo(12, 12, pupila);
+};
+// Seta dupla horizontal (ou vertical) centrada em (12, 12). `b` é o alcance de cada braço,
+// `w` a meia largura da ponta, `s` a meia largura da haste, `h` o comprimento da ponta.
+const setaDupla = ({ b, w = 3.6, s = 1.4, h = 4.6 }, vertical = false) => {
+  const p = [12 - b, 12, 12 - b + h, 12 - w, 12 - b + h, 12 - s, 12 + b - h, 12 - s, 12 + b - h, 12 - w,
+    12 + b, 12, 12 + b - h, 12 + w, 12 + b - h, 12 + s, 12 - b + h, 12 + s, 12 - b + h, 12 + w];
+  return poligono(...(vertical ? p.map((_, i) => p[i % 2 ? i - 1 : i + 1]) : p));
+};
+// Duas setas duplas cruzadas; o quadrado do cruzamento inverte. Ao agarrar, os braços recolhem.
+const mover = (p) => setaDupla(p) + setaDupla(p, true);
+
+export const cursores = {
+  pena: { nome: 'Pena', ideia: 'O cursor padrão é a pena da ferramenta de bézier: bico com fenda e furo vazados e o cabo encostado. O ponto ativo é a ponta.', d: penaBezier(), x: 5, y: 5, reserva: 'default' },
+  olho: { nome: 'Olho', ideia: 'Em links e botões, a seta vira o olho do Sobre: a lente com a pupila vazada. O ponto ativo é a pupila.', d: olhoCursor({ abertura: 6.8, pupila: 3.2 }), x: 14, y: 14, reserva: 'pointer' },
+  olhoAtivo: { nome: 'Olho (clique)', ideia: 'No clique, o olho aperta a vista, como o ícone do Sobre no hover.', d: olhoCursor({ abertura: 3.6, pupila: 2.2 }), x: 14, y: 14, reserva: 'pointer' },
+  mover: { nome: 'Mover', ideia: 'Na prancheta da home: duas setas duplas cruzadas, com o quadrado do meio invertido.', d: mover({ b: 10.5 }), x: 14, y: 14, reserva: 'grab' },
+  moverAtivo: { nome: 'Mover (agarrando)', ideia: 'Ao arrastar, os braços recolhem.', d: mover({ b: 8.6, w: 3.2, h: 4 }), x: 14, y: 14, reserva: 'grabbing' },
+  lados: { nome: 'Antes e depois', ideia: 'Na régua de antes e depois: a seta dupla horizontal cruzada pela linha da régua.', d: setaDupla({ b: 10.5 }) + retangulo(11, 2, 2, 20), x: 14, y: 14, reserva: 'ew-resize' },
+  texto: { nome: 'Texto', ideia: 'Em campos de texto, o cursor azul que pisca depois do "For" no logo.', d: retangulo(11, 3, 2, 18), x: 14, y: 14, reserva: 'text', cor: '#4c6fff' },
+};
+
+// O SVG de um cursor, pronto para `url()`. Contorno por fora (paint-order) para não comer a forma.
+export function svgCursor(c) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" width="28" height="28"><path d="${c.d}" fill="${c.cor ?? '#f0eee8'}" fill-rule="evenodd" stroke="#121212" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/></svg>`;
+}
+
+// As variáveis CSS (--cursor-pena etc.) que o global.css usa. Ficam no <head> de cada página.
+export function cssCursores() {
+  const kebab = (s) => s.replace(/[A-Z]/g, (m) => '-' + m.toLowerCase());
+  const linhas = Object.entries(cursores).map(([chave, c]) =>
+    `--cursor-${kebab(chave)}:url("data:image/svg+xml,${encodeURIComponent(svgCursor(c))}") ${c.x} ${c.y},${c.reserva};`);
+  return `:root{${linhas.join('')}}`;
 }

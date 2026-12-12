@@ -5,86 +5,114 @@ import '../styles/global.css';
 import Busca from '../islands/Busca.jsx';
 import ModoCliente from '../islands/ModoCliente.jsx';
 import Icone from '../components/Icone.astro';
+import Marca from '../components/Marca.astro';
+import { cssCursores } from '../data/icones.js';
 import { autores } from '../data/autores.js';
-import { projetos, verbetes, disciplinas, esteticas, obrasComEstetica } from '../lib/dados.js';
+import { dadosDe } from '../lib/dados.js';
+import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
 
 // `para`: o que completa o logo ("Good Eye For …") quando a página é de uma categoria.
-const { titulo, descricao = 'O catálogo visual perfeito. Só entra o que é irretocável; o resto volta pra revisão.', atual = '', para = '' } = Astro.props;
+// `alternativa`: o endereço desta mesma página no outro idioma.
+const { lang, titulo, descricao, atual = '', para = '', alternativa } = Astro.props;
+const t = textos[lang];
+const outra = outroIdioma(lang);
+const { projetos, verbetes, familias, disciplinas, esteticas, obrasComEstetica, hrefDisciplina } = dadosDe(lang);
+
+const descricaoPagina = descricao ?? t.base.descricao;
 // Endereço canônico no domínio do site (astro.config.mjs), sem parâmetros de filtro.
 const canonico = new URL(Astro.url.pathname, Astro.site).href;
-const tituloPagina = titulo ? `${titulo} · Good Eye For` : 'Good Eye For · O catálogo visual perfeito';
+const enderecoOutro = alternativa ?? rota(outra, 'inicio');
+const versoes = alternativa ? { [lang]: canonico, [outra]: new URL(alternativa, Astro.site).href } : null;
+const tituloPagina = titulo ? `${titulo} · Good Eye For` : t.base.tituloInicio;
 
 const indiceBusca = {
   obras: projetos.map((p) => ({ titulo: p.titulo, autoria: p.autoria.join(', '), codigo: p.codigo, disciplina: p.disciplina.nome, href: p.href })),
-  // Todas as estéticas entram: a que não tem verbete nem obra leva ao seu lugar no glossário.
+  // Todas as estéticas entram, procuradas pelo nome nos dois idiomas; cada uma leva ao seu verbete.
   esteticas: esteticas.map((e) => {
     const verbete = verbetes.find((v) => v.slug === e.slug);
-    const obras = obrasComEstetica(e.slug).length;
-    return { nome: e.nome, en: e.en, obras, verbete: Boolean(verbete), href: verbete?.href ?? (obras > 0 ? `/projetos/?e=${e.slug}` : `/lugares/glossario/#${e.slug}`) };
+    return { nome: e.nome, outroNome: e.outroNome, obras: obrasComEstetica(e.slug).length, href: verbete?.href ?? `${rota(lang, 'glossario')}#${e.url}` };
   }),
-  disciplinas: disciplinas.map((d) => ({ nome: d.nome, n: d.n, href: `/projetos/?d=${d.slug}` })),
+  disciplinas: disciplinas.map((d) => ({ nome: d.nome, outroNome: d.outroNome, familia: familias.find((f) => f.slug === d.familia)?.nome, href: hrefDisciplina(d.slug) })),
 };
 
-const nav = [
-  { href: '/projetos/', rotulo: 'Projetos', chave: 'projetos' },
-  { href: '/pessoas/', rotulo: 'Pessoas', chave: 'pessoas' },
-  { href: '/lugares/', rotulo: 'Lugares', chave: 'lugares' },
-  { href: '/lugares/glossario/', rotulo: 'Glossário', chave: 'glossario' },
-];
+const nav = ['projetos', 'pessoas', 'lugares', 'glossario'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
+const linkNome = 'underline decoration-linha underline-offset-4 hover:decoration-papel';
 ---
 <!doctype html>
-<html lang="pt-BR">
+<html lang={locais[lang].html}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloPagina}</title>
-    <meta name="description" content={descricao} />
+    <meta name="description" content={descricaoPagina} />
     <link rel="canonical" href={canonico} />
+    {versoes && (
+      <>
+        <link rel="alternate" hreflang="en" href={versoes.en} />
+        <link rel="alternate" hreflang="pt-BR" href={versoes.pt} />
+        <link rel="alternate" hreflang="x-default" href={versoes.en} />
+      </>
+    )}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Good Eye For" />
-    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale" content={locais[lang].og} />
+    <meta property="og:locale:alternate" content={locais[outra].og} />
     <meta property="og:title" content={tituloPagina} />
-    <meta property="og:description" content={descricao} />
+    <meta property="og:description" content={descricaoPagina} />
     <meta property="og:url" content={canonico} />
     <slot name="head" />
     <meta name="theme-color" content="#121212" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style is:inline set:html={cssCursores()}></style>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@600..900&family=Zalando+Sans:wght@400..700&family=Geist+Mono:wght@400;500&display=swap" />
     <ClientRouter />
   </head>
   <body class="flex min-h-dvh flex-col">
-    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-selecao focus:px-3 focus:py-2">Pular para o conteúdo</a>
+    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-selecao focus:px-3 focus:py-2">{t.base.pular}</a>
 
     <header class="sticky top-0 z-40 bg-breu/80 backdrop-blur-md">
       <div class="margem flex h-14 items-center gap-6">
-      <a href="/" class="logo titulo shrink-0 text-[15px] tracking-tight" data-logo aria-label="Good Eye For, página inicial">
-        <span>Good Eye For<i class="cursor" data-logo-cursor hidden={!!para} aria-hidden="true"></i></span>
-        <span class:list={['logo-para', para && 'digitando']} data-logo-para hidden={!para} style={para ? `--letras:${para.length}` : undefined}><span data-logo-complemento>{para}</span></span>
+      <a href={rota(lang, 'inicio')} class="com-icone flex shrink-0 items-center gap-2.5" aria-label={t.base.inicio}>
+        <Marca class="size-[26px]" />
+        <span class="logo titulo text-[15px] tracking-tight" data-logo>
+          <span>Good Eye For<i class="cursor" data-logo-cursor hidden={!!para} aria-hidden="true"></i></span>
+          <span class:list={['logo-para', para && 'digitando']} data-logo-para hidden={!para} style={para ? `--letras:${para.length}` : undefined}><span data-logo-complemento>{para}</span></span>
+        </span>
       </a>
-      <nav aria-label="Principal" class="ml-auto hidden items-center gap-1 md:flex">
+      <nav aria-label={t.base.menu} class="ml-auto hidden items-center gap-1 lg:flex">
         {nav.map((item) => (
           <a
             href={item.href}
-            class:list={['com-icone flex items-center gap-2 rounded-full px-3 py-1.5 text-[14px] transition-colors', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite hover:text-papel']}
+            class:list={['titulo com-icone flex items-center gap-2 rounded-full px-3 py-2 text-[12px] tracking-normal transition-colors', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite hover:text-papel']}
             aria-current={atual === item.chave ? 'page' : undefined}
-          ><Icone nome={item.chave} class:list={['size-[15px]', atual === item.chave && 'text-selecao']} />{item.rotulo}</a>
+          ><Icone nome={item.chave} class:list={['size-[14px]', atual === item.chave && 'text-selecao']} />{item.rotulo}</a>
         ))}
       </nav>
-      <div class="ml-auto flex items-center gap-2 md:ml-0">
+      <div class="ml-auto flex items-center gap-2 lg:ml-0">
         <button type="button" data-abrir-busca class="flex h-9 items-center gap-2 rounded-full bg-superficie pl-3 pr-2 text-[14px] text-grafite transition-colors hover:bg-linha hover:text-papel">
           <Search size={15} strokeWidth={1.75} aria-hidden="true" />
-          <span class="hidden sm:inline">Buscar</span>
+          <span class="hidden sm:inline">{t.base.buscar}</span>
           <kbd class="mono hidden rounded-md bg-breu/60 px-1.5 py-0.5 text-[11px] sm:inline">⌘K</kbd>
         </button>
+        <a
+          href={enderecoOutro}
+          hreflang={locais[outra].html}
+          lang={locais[outra].html}
+          aria-label={t.base.idioma.rotulo}
+          title={t.base.idioma.rotulo}
+          data-astro-reload
+          class="mono grid h-9 min-w-9 place-items-center rounded-full bg-superficie px-2.5 text-[12px] text-grafite transition-colors hover:bg-linha hover:text-papel"
+        >{t.base.idioma.sigla}</a>
       </div>
       </div>
-      <nav aria-label="Principal" class="margem -mt-1 grid grid-cols-4 gap-1 pb-2 md:hidden">
+      <nav aria-label={t.base.menu} class="margem -mt-1 grid grid-cols-4 gap-1 pb-2 lg:hidden">
         {nav.map((item) => (
           <a
             href={item.href}
-            class:list={['com-icone flex flex-col items-center gap-1 rounded-[10px] py-2 text-[12px]', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite']}
+            class:list={['titulo com-icone flex flex-col items-center gap-1.5 rounded-[10px] py-2 text-[10px] tracking-normal', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite']}
             aria-current={atual === item.chave ? 'page' : undefined}
           ><Icone nome={item.chave} class:list={['size-[18px]', atual === item.chave && 'text-selecao']} />{item.rotulo}</a>
         ))}
@@ -100,23 +128,24 @@ const nav = [
         <div class="md:col-span-6">
           <p class="titulo text-[clamp(28px,4vw,52px)]">Good Eye For</p>
           <p class="mt-5 max-w-[46ch] text-[17px] leading-relaxed text-papel/90">
-            Catálogo feito por <a href={autores[0].behance} target="_blank" rel="noopener" class="underline decoration-linha underline-offset-4 hover:decoration-papel">{autores[0].nome}</a> e <a href={autores[1].behance} target="_blank" rel="noopener" class="underline decoration-linha underline-offset-4 hover:decoration-papel">{autores[1].nome}</a>, designers gráficos de longa data.
+            {t.base.feitoPor[0]}<a href={autores[0].behance} target="_blank" rel="noopener" class={linkNome}>{autores[0].nome}</a>{t.base.feitoPor[1]}<a href={autores[1].behance} target="_blank" rel="noopener" class={linkNome}>{autores[1].nome}</a>{t.base.feitoPor[2]}
           </p>
-          <p class="mt-2 max-w-[46ch] text-[15px] text-grafite">Feito com grid, café e zero “deixa o logo maior”.</p>
+          <p class="mt-2 max-w-[46ch] text-[15px] text-grafite">{t.base.rodapePiada}</p>
         </div>
-        <nav aria-label="Rodapé" class="grid grid-flow-col grid-cols-2 grid-rows-3 gap-x-8 gap-y-2 text-[15px] md:col-span-4 md:col-start-8">
-          <a href="/projetos/" class="text-grafite hover:text-papel">Projetos</a>
-          <a href="/pessoas/" class="text-grafite hover:text-papel">Pessoas</a>
-          <a href="/lugares/" class="text-grafite hover:text-papel">Lugares</a>
-          <a href="/lugares/glossario/" class="text-grafite hover:text-papel">Glossário</a>
-          <a href="/sobre/" class="text-grafite hover:text-papel">Sobre</a>
-          <button type="button" data-modo-cliente class="text-left text-grafite hover:text-postit">Não clique aqui</button>
+        <nav aria-label={t.base.rodape} class="grid grid-flow-col grid-cols-2 grid-rows-4 gap-x-8 gap-y-2.5 text-[15px] md:col-span-4 md:col-start-8">
+          {nav.map((item) => <a href={item.href} class="titulo self-center text-[14px] tracking-normal text-grafite hover:text-papel">{item.rotulo}</a>)}
+          <a href={rota(lang, 'sobre')} class="text-grafite hover:text-papel">{t.nav.sobre}</a>
+          <a href={enderecoOutro} hreflang={locais[outra].html} lang={locais[outra].html} data-astro-reload class="text-grafite hover:text-papel">{t.base.idioma.nome}</a>
+          <button type="button" data-modo-cliente class="text-left text-grafite hover:text-postit">{t.base.naoClique}</button>
         </nav>
       </div>
-      <p class="mono mt-14 text-grafite">Protótipo, dezembro de 2026. Os prints pertencem a quem fez cada obra.</p>
+      <div class="mono mt-14 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-grafite">
+        <p>{t.base.prints}</p>
+        <p class="flex items-center gap-2"><Marca class="size-[18px] text-papel" /><span><span class="text-papel">Good Eye For.</span> {t.base.direitos}</span></p>
+      </div>
     </footer>
 
-    <Busca client:idle indice={indiceBusca} transition:persist="busca" />
-    <ModoCliente client:idle transition:persist="modo-cliente" />
+    <Busca client:idle lang={lang} indice={indiceBusca} transition:persist={`busca-${lang}`} />
+    <ModoCliente client:idle lang={lang} transition:persist={`modo-cliente-${lang}`} />
   </body>
 </html>

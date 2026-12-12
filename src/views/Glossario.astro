@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import { dadosDe } from '../lib/dados.js';
+import { rota, outroIdioma } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang } = Astro.props;
+const tt = textos[lang];
+const t = tt.paginas.glossario;
+const { gruposEsteticas, esteticas, verbeteDe, obrasComEstetica, familias, disciplinas, obrasDaDisciplina, hrefDisciplina } = dadosDe(lang);
+
+// Primeiro grupo: as áreas do site com as suas disciplinas, na ordem do site. Cada uma leva à lista de obras filtrada.
+const areas = familias.map((f) => ({
+  ...f,
+  itens: disciplinas.filter((d) => d.familia === f.slug).map((d) => ({ ...d, href: hrefDisciplina(d.slug), obras: obrasDaDisciplina(d.slug).length })),
+}));
+
+const grupos = gruposEsteticas.map((g) => ({
+  ...g,
+  itens: esteticas.filter((e) => e.grupo === g.slug).map((e) => ({
+    ...e,
+    verbete: verbeteDe(e.slug),
+    obras: obrasComEstetica(e.slug).length,
+  })),
+}));
+---
+<Base lang={lang} titulo={t.titulo} atual="glossario" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'glossario')}>
+  <section class="margem pt-[clamp(40px,8vh,96px)]">
+    <p class="mono text-grafite"><a href={rota(lang, 'lugares')} class="hover:text-papel">{tt.nav.lugares}</a> / {tt.paginas.lugares.entender}</p>
+    <div class="mt-4 flex flex-wrap items-end justify-between gap-6">
+      <h1 class="titulo flex items-center gap-[0.16em] text-[clamp(40px,9vw,168px)]"><Icone nome="glossario" class="titulo-icone" />{t.titulo}</h1>
+      <p class="max-w-[38ch] pb-2 text-[17px] text-grafite">{t.intro(esteticas.length, disciplinas.length)}</p>
+    </div>
+
+    <p class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-grafite">
+      <span class="flex items-center gap-2"><span class="size-2.5 bg-selecao"></span>{t.comObras}</span>
+      <span class="flex items-center gap-2"><span class="size-2.5 bg-linha"></span>{t.semObras}</span>
+    </p>
+
+    <h2 class="mono mt-12 text-grafite">{t.esteticas}</h2>
+    <div>
+      {grupos.map((g) => (
+        <section class="grid gap-y-4 py-8 md:grid-cols-12" aria-labelledby={`grupo-${g.slug}`}>
+          <h3 id={`grupo-${g.slug}`} class="titulo text-[18px] md:col-span-3">{g.nome}</h3>
+          <ul class="grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3 md:col-span-9 lg:grid-cols-4">
+            {g.itens.map((e) => (
+              <li id={e.url} class="glossario-item scroll-mt-24">
+                <a href={e.verbete?.href ?? rota(lang, 'glossario', e.url)} class="flex items-center gap-2 text-[16px] text-papel hover:text-selecao">
+                  <span class:list={['size-2.5 shrink-0', e.obras > 0 ? 'bg-selecao' : 'bg-linha']}></span>{e.nome}
+                  {e.obras > 0 && <span class="mono text-grafite">{e.obras}<span class="sr-only"> {tt.obra(e.obras)}</span></span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <h2 id="grupo-areas" class="mono mt-8 border-t border-linha pt-10 text-grafite">{t.areas}</h2>
+    <div>
+      {areas.map((a) => (
+        <section class="grid gap-y-4 py-8 md:grid-cols-12" aria-labelledby={`area-grupo-${a.slug}`}>
+          <h3 id={`area-grupo-${a.slug}`} class="titulo text-[18px] md:col-span-3">{a.nome}</h3>
+          <ul class="grid gap-x-8 gap-y-5 sm:grid-cols-2 md:col-span-9 xl:grid-cols-3">
+            {a.itens.map((d) => (
+              <li id={`area-${d.url}`} class="glossario-item scroll-mt-24">
+                <a href={d.href} class="group block">
+                  <span class="flex items-center gap-2 text-[16px] text-papel group-hover:text-selecao">
+                    <span class:list={['size-2.5 shrink-0', d.obras > 0 ? 'bg-selecao' : 'bg-linha']}></span>{d.nome}
+                    {d.obras > 0 && <span class="mono text-grafite">{d.obras}<span class="sr-only"> {tt.obra(d.obras)}</span></span>}
+                  </span>
+                  <span class="mt-1 block pl-[18px] text-[14px] leading-snug text-grafite">{d.definicao}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  // Quem chega por um link com #estética (busca, ficha de obra) encontra o item marcado e no meio da tela.
+  function marcarAlvo() {
+    document.querySelectorAll('.glossario-item.alvo').forEach((el) => el.classList.remove('alvo'));
+    const id = decodeURIComponent(location.hash.slice(1));
+    const alvo = id && document.getElementById(id);
+    if (!alvo || !alvo.classList.contains('glossario-item')) return;
+    alvo.classList.add('alvo');
+    alvo.scrollIntoView({ block: 'center' });
+  }
+  document.addEventListener('astro:page-load', marcarAlvo);
+  window.addEventListener('marcar-alvo', marcarAlvo);
+  window.addEventListener('hashchange', marcarAlvo);
+</script>

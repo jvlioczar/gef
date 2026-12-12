@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import Catalogo from '../islands/Catalogo.jsx';
+import { dadosDe } from '../lib/dados.js';
+import { paraIlhas } from '../lib/imagens.js';
+import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang } = Astro.props;
+const t = textos[lang].paginas.projetos;
+const { projetos, esteticas, selos, obrasComEstetica, familiasComDisciplinas } = dadosDe(lang);
+
+const obras = await paraIlhas(projetos, 760);
+const esteticasUsadas = esteticas
+  .map((e) => ({ slug: e.slug, nome: e.nome, en: e.en, para: e.para, url: e.url, total: obrasComEstetica(e.slug).length }))
+  .filter((e) => e.total > 0)
+  .sort((a, b) => a.nome.localeCompare(b.nome, locais[lang].ordem));
+---
+<Base lang={lang} titulo={t.titulo} atual="projetos" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'projetos')}>
+  <section class="margem pt-[clamp(40px,8vh,96px)]">
+    <div class="mb-10 flex flex-wrap items-end justify-between gap-6">
+      <h1 class="titulo flex items-center gap-[0.16em] text-[clamp(40px,9vw,168px)]"><Icone nome="projetos" class="titulo-icone" />{t.titulo}</h1>
+      <p class="max-w-[36ch] pb-2 text-[17px] text-grafite">{t.intro}</p>
+    </div>
+    <Catalogo client:load lang={lang} obras={obras} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} selos={selos} />
+  </section>
+</Base>

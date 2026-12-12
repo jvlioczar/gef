@@ -2,7 +2,9 @@
 // Card estático de obra (sem JavaScript): usado em fichas e verbetes.
 import { versao } from '../lib/imagens.js';
 import { tintaSobre } from '../islands/cor.js';
-const { obra } = Astro.props;
+import { textos } from '../i18n/textos.js';
+const { obra, lang } = Astro.props;
+const t = textos[lang].print;
 const src = await versao(obra.print, 760);
 const tinta = tintaSobre(obra.cor);
 ---
@@ -10,11 +12,11 @@ const tinta = tintaSobre(obra.cor);
   <div class="relative aspect-[4/3]">
     <div class="size-full overflow-hidden rounded-[3px] bg-superficie" transition:name={`print-${obra.slug}`}>
       {src ? (
-        <img src={src} alt={`Print de ${obra.titulo}, de ${obra.autoria.join(', ')}`} loading="lazy" class="print size-full object-cover" style={`object-position:${obra.foco};background-color:${obra.corCarregando}`} />
+        <img src={src} alt={t.alt(obra.titulo, obra.autoria.join(', '))} loading="lazy" class="print size-full object-cover" style={`object-position:${obra.foco};background-color:${obra.corCarregando}`} />
       ) : (
-        <div class="print flex size-full flex-col justify-between p-4" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={`${obra.titulo}: print pendente`}>
+        <div class="print flex size-full flex-col justify-between p-4" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={t.pendenteRotulo(obra.titulo)}>
           <span class="mono opacity-80">{obra.codigo}</span>
-          <span><span class="titulo block text-[17px] leading-[0.95]">{obra.titulo}</span><span class="mono mt-2 block opacity-70">print pendente</span></span>
+          <span><span class="titulo block text-[17px] leading-[0.95]">{obra.titulo}</span><span class="mono mt-2 block opacity-70">{t.pendente}</span></span>
         </div>
       )}
     </div>

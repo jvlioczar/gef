@@ -1,0 +1,181 @@
+{
+  "mastercard": {
+    "titulo": "Mastercard identity",
+    "pais": "United States",
+    "porque": "It boiled the brand down to its essence: two overlapping circles. The system grew so strong that, from 2019, the symbol started appearing without the name."
+  },
+  "mexico-68": {
+    "titulo": "Mexico 68 Olympic Games identity",
+    "cliente": "Organizing Committee of the Games of the XIX Olympiad",
+    "pais": "Mexico",
+    "porque": "Concentric lines that vibrate like op art and echo Huichol art. The identity ran from the logotype to the pictograms and the city’s signage."
+  },
+  "rio-2016": {
+    "titulo": "Rio 2016 Olympic Games emblem",
+    "cliente": "Rio 2016 Organizing Committee",
+    "pais": "Brazil",
+    "porque": "Three figures holding hands trace the shape of Sugarloaf Mountain. Presented as the first three-dimensional Olympic emblem, it works as a sculpture and as a symbol."
+  },
+  "duolingo": {
+    "titulo": "The voice of Duo the owl",
+    "autoria": [
+      "Duolingo (in-house team)"
+    ],
+    "pais": "United States",
+    "porque": "The owl nags, insists and gets dramatic in the notifications. The tone became a character, and the character became a talking point online."
+  },
+  "beethoven": {
+    "titulo": "Beethoven poster",
+    "pais": "Switzerland",
+    "porque": "Arcs that open out in rhythm, like the music, over a mathematical grid. One of the pieces that defined the International Typographic Style."
+  },
+  "ray-gun": {
+    "titulo": "Ray Gun magazine",
+    "pais": "United States",
+    "porque": "Carson broke the grid on purpose: type overlapped, cropped, sometimes unreadable. A generation of designers learned there that typography is also expression."
+  },
+  "braun-sk4": {
+    "titulo": "Braun SK 4 radio-phonograph",
+    "pais": "Germany",
+    "porque": "A clear acrylic lid on a radio-phonograph, at a time when the device still hid inside a wooden cabinet. It earned the nickname Snow White’s Coffin."
+  },
+  "vermelha": {
+    "titulo": "Vermelha chair",
+    "pais": "Brazil",
+    "porque": "About 500 meters of rope woven by hand over a steel frame. The gesture of Brazilian craft walked into Italian industry through the front door."
+  },
+  "garrafa-contour": {
+    "slug": "coca-cola-contour-bottle",
+    "titulo": "Coca-Cola contour bottle",
+    "pais": "United States",
+    "porque": "The brief asked for a bottle you could recognize in the dark, by touch alone, or broken on the floor. More than a hundred years later, the silhouette is still the brand."
+  },
+  "stripe": {
+    "titulo": "Stripe website",
+    "autoria": [
+      "Stripe (in-house team)"
+    ],
+    "pais": "United States",
+    "porque": "Animated gradient, precise typography and technical illustration. The site and its docs became the benchmark for digital products, and half the world copied the gradient."
+  },
+  "liquid-glass": {
+    "titulo": "Liquid Glass",
+    "pais": "United States",
+    "porque": "A translucent material that reflects and refracts whatever sits behind it, rolled out across every Apple platform at once. The company’s biggest visual change since iOS 7."
+  },
+  "ibooks": {
+    "titulo": "iBooks bookshelf",
+    "pais": "United States",
+    "porque": "Books on a wooden shelf and pages that turn under your finger. The most complete portrait of the iPad’s skeuomorphic era."
+  },
+  "bruno-simon": {
+    "titulo": "Bruno Simon’s portfolio",
+    "cliente": "Self-initiated",
+    "pais": "France",
+    "porque": "A portfolio you drive: a little car in a tiny 3D world built in WebGL, with physics and secrets. It changed the idea of what a personal site can be."
+  },
+  "monument-valley": {
+    "titulo": "Monument Valley",
+    "cliente": "Self-initiated",
+    "pais": "United Kingdom",
+    "porque": "Impossible architecture, in the manner of Escher, in a mobile game. Every level looks like a poster, and the geometry is the puzzle itself."
+  },
+  "cuphead": {
+    "titulo": "Cuphead",
+    "cliente": "Self-initiated",
+    "pais": "Canada",
+    "porque": "Hand-drawn animation, frame by frame, like 1930s American cartoons, with watercolor backgrounds. A whole game in the rhythm of another era."
+  },
+  "genesis": {
+    "titulo": "Genesis",
+    "cliente": "Self-initiated",
+    "pais": "Brazil",
+    "porque": "Eight years photographing places on the planet still barely touched, in high-contrast black and white. A series as big as its subject."
+  },
+  "anatomia-de-um-crime": {
+    "slug": "anatomy-of-a-murder",
+    "titulo": "Anatomy of a Murder title sequence",
+    "cliente": "Anatomy of a Murder (Otto Preminger film)",
+    "pais": "United States",
+    "porque": "A body in pieces of cut paper, in time with Duke Ellington’s jazz. Bass summed up the whole film in silhouettes before the first scene."
+  },
+  "prenda-me-se-for-capaz": {
+    "slug": "catch-me-if-you-can",
+    "titulo": "Catch Me If You Can title sequence",
+    "cliente": "Catch Me If You Can (Steven Spielberg film)",
+    "pais": "France",
+    "porque": "Cat and mouse in silhouettes and rubber stamps, set to John Williams. An open homage to Saul Bass’s title sequences, made four decades later."
+  },
+  "spotify-wrapped": {
+    "titulo": "Spotify Wrapped",
+    "autoria": [
+      "Spotify (in-house team)"
+    ],
+    "pais": "Sweden",
+    "porque": "It turns a year of listening into cards made for sharing. Every December, the users post the campaign themselves."
+  },
+  "kurzgesagt": {
+    "titulo": "Kurzgesagt",
+    "cliente": "Self-initiated",
+    "pais": "Germany",
+    "porque": "Hard science in flawless flat animation, with a palette you can spot in a single frame. The channel became a studio and a school of style."
+  },
+  "gov-uk": {
+    "titulo": "GOV.UK",
+    "cliente": "UK Government",
+    "pais": "United Kingdom",
+    "porque": "It merged the websites of British ministries and agencies into a single address, written in plain language. It became a model for digital public services worldwide."
+  },
+  "xbox-adaptive-controller": {
+    "titulo": "Xbox Adaptive Controller",
+    "pais": "United States",
+    "porque": "A controller designed with gamers with limited mobility: two large buttons and nineteen ports for accessories that adapt to each body. Even the packaging opens with one hand."
+  },
+  "brisbane-vegan-guide": {
+    "titulo": "Brisbane Vegan Guide",
+    "cliente": "Self-initiated",
+    "pais": "Australia",
+    "porque": "Brisbane’s vegan cafés, restaurants, sanctuaries and community, sorted into flat color blocks with chunky icons and heavy type. Each section has its own color and is easy to spot at a glance."
+  },
+  "visit-south-bank": {
+    "titulo": "South Bank website",
+    "pais": "Australia",
+    "porque": "The site for Brisbane’s riverside parklands wears the new brand by VML: the SB monogram becomes a window onto footage of the place, set on deep purple with magenta."
+  },
+  "goldcoaster": {
+    "titulo": "GoldCoaster",
+    "pais": "Australia",
+    "porque": "A wall of portraits of Gold Coast locals, each leading to a story told by someone who lives there. The city introduces itself through its people, not through postcards."
+  },
+  "starface": {
+    "titulo": "Starface website",
+    "pais": "United States",
+    "porque": "The pimple-patch brand that treats acne as something fun carries that into its store: saturated yellow and green, smiling stars and the name set vertically in a sidebar."
+  },
+  "headspace": {
+    "titulo": "Headspace website",
+    "pais": "United States",
+    "porque": "Orange, yellow and round characters in flat illustration give a mental health app a welcoming face. The brand was redrawn in 2023 by Headspace’s own team with support from Italic Studio, with a custom typeface by Colophon."
+  },
+  "best-of-brisbane": {
+    "titulo": "Best of Brisbane",
+    "pais": "Australia",
+    "porque": "A guide to eating, drinking and going out in Brisbane that looks like a magazine: flat red, yellow and green, widely spaced capitals and big photos."
+  },
+  "c40": {
+    "titulo": "C40 Cities website",
+    "pais": "United Kingdom",
+    "porque": "The network of mayors tackling the climate crisis got a site of bright colors and flat city illustrations. According to Wholegrain, each page weighs over 90% less in carbon than on the old site."
+  },
+  "plan-c": {
+    "titulo": "Plan C website",
+    "pais": "United States",
+    "porque": "Information on abortion pills in the US in pastel color blocks, textured flat illustration and thick-outlined buttons. A sensitive subject, presented clearly and without alarm."
+  },
+  "jungle-jungle": {
+    "titulo": "Jungle Jungle website",
+    "cliente": "Self-initiated",
+    "pais": "India",
+    "porque": "The studio’s own site opens with a black silhouette creature on electric blue and playful, curvy lettering. Plenty of personality for a studio that calls itself a jungle."
+  }
+}

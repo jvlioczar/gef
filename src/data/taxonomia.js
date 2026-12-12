@@ -1,49 +1,51 @@
 // Taxonomia do catálogo: famílias, disciplinas e estéticas.
-// O número de cada disciplina é fixo e entra no código de catálogo (ex.: 01.014).
+// A ordem das listas é a ordem do site (do plano ao tempo, ao objeto, à tela, ao público, aos sistemas e à IA).
+// O número `n` de cada disciplina não aparece nas listas: é fixo e só entra no código das obras (ex.: 01.014).
 // `en` é o nome na versão em inglês do site. `para` é a forma curta que completa o logo
 // com a categoria aberta ("Good Eye for Illustration"); quando falta, o logo usa `en`.
 
 export const familias = [
   { slug: 'marca-grafico', nome: 'Marca & Gráfico', en: 'Brand & graphics' },
-  { slug: 'objeto-oficio', nome: 'Objeto & Ofício', en: 'Objects & craft' },
-  { slug: 'digital-interacao', nome: 'Digital & Interação', en: 'Digital & interaction' },
   { slug: 'imagem', nome: 'Imagem', en: 'Image', para: 'Images' },
   { slug: 'movimento', nome: 'Movimento', en: 'Motion' },
+  { slug: 'objeto-oficio', nome: 'Objeto & Ofício', en: 'Objects & craft' },
+  { slug: 'digital-interacao', nome: 'Digital & Interação', en: 'Digital & interaction' },
   { slug: 'conteudo-social', nome: 'Conteúdo & Social', en: 'Content & social' },
   { slug: 'sistemas-futuro', nome: 'Sistemas & Futuro', en: 'Systems & futures' },
   { slug: 'criacao-com-ia', nome: 'Criação com IA', en: 'AI creation', para: 'AI' },
 ];
 
 export const disciplinas = [
+  { n: '04', slug: 'design-grafico', nome: 'Design gráfico', familia: 'marca-grafico', en: 'Graphic design' },
+  { n: '05', slug: 'design-editorial', nome: 'Design editorial', familia: 'marca-grafico', en: 'Editorial design' },
   { n: '01', slug: 'branding', nome: 'Branding', familia: 'marca-grafico', en: 'Branding' },
   { n: '02', slug: 'redesign', nome: 'Redesign', familia: 'marca-grafico', en: 'Redesign' },
   { n: '03', slug: 'voz-de-marca', nome: 'Voz de marca', familia: 'marca-grafico', en: 'Brand voice' },
-  { n: '04', slug: 'design-grafico', nome: 'Design gráfico', familia: 'marca-grafico', en: 'Graphic design' },
-  { n: '05', slug: 'design-editorial', nome: 'Design editorial', familia: 'marca-grafico', en: 'Editorial design' },
-  { n: '06', slug: 'design-de-produto', nome: 'Design de produto', familia: 'objeto-oficio', en: 'Product design' },
-  { n: '07', slug: 'design-de-embalagem', nome: 'Design de embalagem', familia: 'objeto-oficio', en: 'Packaging design', para: 'Packaging' },
-  { n: '08', slug: 'artesanato', nome: 'Artesanato', familia: 'objeto-oficio', en: 'Craft' },
-  { n: '27', slug: 'design-textil', nome: 'Design têxtil', familia: 'objeto-oficio', en: 'Textile design', para: 'Textiles' },
-  { n: '28', slug: 'design-de-superficie', nome: 'Design de superfície', familia: 'objeto-oficio', en: 'Surface design' },
-  { n: '29', slug: 'design-de-moda', nome: 'Design de moda', familia: 'objeto-oficio', en: 'Fashion design', para: 'Fashion' },
-  { n: '09', slug: 'ui-ux-web', nome: 'UI/UX & Web design', familia: 'digital-interacao', en: 'UI/UX & web design', para: 'UI/UX & web' },
-  { n: '10', slug: 'design-digital', nome: 'Design digital', familia: 'digital-interacao', en: 'Digital design' },
-  { n: '11', slug: 'interatividade', nome: 'Interatividade', familia: 'digital-interacao', en: 'Interactivity' },
-  { n: '12', slug: 'design-de-jogos', nome: 'Design de jogos', familia: 'digital-interacao', en: 'Game design' },
+  { n: '15', slug: 'fotografia', nome: 'Fotografia', familia: 'imagem', en: 'Photography' },
   { n: '13', slug: 'ilustracao-2d', nome: 'Ilustração e design 2D', familia: 'imagem', en: 'Illustration & 2D design', para: 'Illustration' },
   { n: '14', slug: 'ilustracao-3d', nome: 'Ilustração e design 3D', familia: 'imagem', en: 'Illustration & 3D design', para: '3D' },
-  { n: '15', slug: 'fotografia', nome: 'Fotografia', familia: 'imagem', en: 'Photography' },
   { n: '16', slug: 'video', nome: 'Vídeo', familia: 'movimento', en: 'Video' },
   { n: '17', slug: 'motion-graphics', nome: 'Motion graphics', familia: 'movimento', en: 'Motion graphics' },
   { n: '18', slug: 'efeitos-especiais', nome: 'Efeitos especiais', familia: 'movimento', en: 'Visual effects', para: 'VFX' },
-  { n: '19', slug: 'social-media', nome: 'Social media design', familia: 'conteudo-social', en: 'Social media design', para: 'Social media' },
+  { n: '08', slug: 'artesanato', nome: 'Artesanato', familia: 'objeto-oficio', en: 'Craft' },
+  { n: '06', slug: 'design-de-produto', nome: 'Design de produto', familia: 'objeto-oficio', en: 'Product design' },
+  { n: '07', slug: 'design-de-embalagem', nome: 'Design de embalagem', familia: 'objeto-oficio', en: 'Packaging design', para: 'Packaging' },
+  { n: '27', slug: 'design-textil', nome: 'Design têxtil', familia: 'objeto-oficio', en: 'Textile design', para: 'Textiles' },
+  { n: '28', slug: 'design-de-superficie', nome: 'Design de superfície', familia: 'objeto-oficio', en: 'Surface design' },
+  { n: '29', slug: 'design-de-moda', nome: 'Design de moda', familia: 'objeto-oficio', en: 'Fashion design', para: 'Fashion' },
+  { n: '10', slug: 'design-digital', nome: 'Design digital', familia: 'digital-interacao', en: 'Digital design' },
+  { n: '09', slug: 'ui-ux-web', nome: 'UI/UX & Web design', familia: 'digital-interacao', en: 'UI/UX & web design', para: 'UI/UX & web' },
+  { n: '11', slug: 'interatividade', nome: 'Interatividade', familia: 'digital-interacao', en: 'Interactivity' },
+  { n: '12', slug: 'design-de-jogos', nome: 'Design de jogos', familia: 'digital-interacao', en: 'Game design' },
+  { n: '26', slug: 'storytelling', nome: 'Storytelling', familia: 'conteudo-social', en: 'Storytelling' },
   { n: '20', slug: 'criacao-de-conteudo', nome: 'Criação de conteúdo', familia: 'conteudo-social', en: 'Content creation', para: 'Content' },
+  { n: '19', slug: 'social-media', nome: 'Social media design', familia: 'conteudo-social', en: 'Social media design', para: 'Social media' },
   { n: '21', slug: 'design-de-servico', nome: 'Design de serviço', familia: 'sistemas-futuro', en: 'Service design' },
+  { n: '30', slug: 'design-inclusivo', nome: 'Design inclusivo', familia: 'sistemas-futuro', en: 'Inclusive design' },
   { n: '22', slug: 'impacto-social', nome: 'Design de impacto social', familia: 'sistemas-futuro', en: 'Social impact design', para: 'Social impact' },
   { n: '23', slug: 'design-futuro', nome: 'Design futuro', familia: 'sistemas-futuro', en: 'Future design' },
   { n: '24', slug: 'sintografia', nome: 'Sintografia', familia: 'criacao-com-ia', en: 'Synthography' },
   { n: '25', slug: 'vibe-coding', nome: 'Vibe coding', familia: 'criacao-com-ia', en: 'Vibe coding' },
-  { n: '26', slug: 'storytelling', nome: 'Storytelling', familia: 'conteudo-social', en: 'Storytelling' },
 ];
 
 // Estéticas em 10 grupos. O slug sai do nome (sem acento, minúsculo, hífens).
@@ -226,7 +228,24 @@ const esteticasEn = {
   'still-life': ['Still life'],
 };
 
-export const gruposEsteticas = gruposBrutos.map(([slug, nome]) => ({ slug, nome }));
+// Nome dos grupos do glossário na versão em inglês.
+const gruposEn = {
+  'antes-de-1900': 'Before 1900',
+  vanguardas: 'Avant-garde & modernism',
+  'pos-guerra': 'Postwar',
+  'pos-modernos': 'Postmodernism & subcultures',
+  internet: 'Internet & digital nostalgia',
+  interfaces: 'Interfaces',
+  ilustracao: 'Illustration & line',
+  textura: 'Texture & technique',
+  atitude: 'Attitude & tone',
+  fotografia: 'Photography',
+};
+
+export const gruposEsteticas = gruposBrutos.map(([slug, nome]) => {
+  if (!gruposEn[slug]) throw new Error(`Grupo sem nome em inglês: ${slug}`);
+  return { slug, nome, en: gruposEn[slug] };
+});
 
 export const esteticas = gruposBrutos.flatMap(([grupo, , lista]) =>
   lista.split(' · ').map((nome) => {

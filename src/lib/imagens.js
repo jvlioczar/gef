@@ -10,6 +10,7 @@ export async function versao(img, largura) {
 // O que uma ilha precisa saber de cada obra (sem objetos pesados).
 export async function paraIlha(obra, largura = 720) {
   return {
+    lang: obra.lang,
     slug: obra.slug,
     codigo: obra.codigo,
     titulo: obra.titulo,

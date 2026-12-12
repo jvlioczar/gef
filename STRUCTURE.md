@@ -91,9 +91,11 @@ PROJETOS  ──feito por──▶  PESSOAS
 
 ## 4. Taxonomia
 
-### 4.1 As 29 disciplinas (as mesmas para Projetos e Pessoas)
+### 4.1 As 30 disciplinas (as mesmas para Projetos e Pessoas)
 
 É uma lista só, compartilhada pelos dois eixos. Para a navegação não virar uma parede de 29 botões, as disciplinas ficam agrupadas em 8 famílias. O número de cada uma é fixo e entra no código de catálogo (§5): disciplina nova ganha o próximo número livre, mesmo que entre numa família antiga (é o caso de Storytelling, 26).
+
+**Ordem e números (2026-12-12):** no site, as famílias e as disciplinas seguem uma ordem de leitura, não a numeração: do plano ao tempo, ao objeto, à tela, ao público, aos sistemas e à IA (Marca & Gráfico → Imagem → Movimento → Objeto & Ofício → Digital & Interação → Conteúdo & Social → Sistemas & Futuro → Criação com IA; dentro de cada família, do fundamento ao derivado, por exemplo Design gráfico → Design editorial → Branding → Redesign → Voz de marca). A ordem vive em `src/data/taxonomia.js`. Os números não aparecem nas listas, só no código das obras. A definição de uma frase de cada disciplina, que aparece no glossário, fica em `src/data/disciplinas.json` e `src/data/en/disciplinas.json`.
 
 | Nº | Família | Disciplina | Escopo (o que entra) |
 |---|---|---|---|
@@ -122,7 +124,8 @@ PROJETOS  ──feito por──▶  PESSOAS
 | 20 | | Criação de conteúdo | séries, canais e perfis que são referência de formato |
 | 26 | | Storytelling | ⚠ definir. Proposta: a narrativa como obra: campanhas, manifestos, cases e séries cuja força está em como a história é contada |
 | 21 | **Sistemas & Futuro** | Design de serviço | jornadas, atendimento, serviços públicos |
-| 22 | | Design de impacto social | projetos que resolvem problemas sociais, ambientais ou de acessibilidade |
+| 30 | | Design inclusivo | produtos, serviços e telas que pessoas com deficiência usam como todo mundo: acessibilidade como projeto, não como remendo |
+| 22 | | Design de impacto social | projetos que resolvem problemas sociais ou ambientais |
 | 23 | | Design futuro | ⚠ definir. Proposta: design especulativo, conceitos, ficção de design |
 | 24 | **Criação com IA** | Sintografia | ⚠ definir. Proposta: imagens feitas com IA generativa em que direção, edição e curadoria são autorais |
 | 25 | | Vibe coding | ⚠ definir. Proposta: sites, apps e ferramentas feitos descrevendo o que se quer para uma IA, julgados pelo resultado como design |
@@ -221,7 +224,7 @@ Um verbete sem obra no catálogo mostra: *"Ainda nenhuma obra irretocável nesta
 
 ## 5. Ficha de cada item
 
-Toda obra recebe um **código de catálogo**, como num museu: número da disciplina + sequência. `01.014` = Branding, obra 14. Pessoas levam `P-042` e Lugares `L-007`. O código é para exibição; o endereço estável é o slug.
+Toda obra recebe um **código de catálogo**, como num museu: número da disciplina + sequência. `01.014` = Branding, obra 14. Lugares levam `L-007`. Pessoas não mostram número (desde 2026-12-12). O código é para exibição; o endereço estável é o slug.
 
 **Obrigatórios** (o build falha sem eles): print, texto alternativo, link, crédito, disciplina principal, pelo menos 1 estética, "por quê" nos dois idiomas, aprovação de Julio e de Tainá.
 
@@ -398,15 +401,16 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Projetos | `/projects/` | `/pt/projetos/` |
 | Ficha de projeto | `/projects/<slug>/` | `/pt/projetos/<slug>/` |
 | Pessoas | `/people/` | `/pt/pessoas/` |
-| Ficha de pessoa | `/people/<slug>/` | `/pt/pessoas/<slug>/` |
 | Lugares | `/places/` | `/pt/lugares/` |
 | Glossário | `/places/glossary/` | `/pt/lugares/glossario/` |
-| Verbete | `/places/glossary/<slug>/` | `/pt/lugares/glossario/<slug>/` |
+| Verbete | `/places/glossary/<slug-en>/` | `/pt/lugares/glossario/<slug>/` |
 | Disciplina (29) | `/disciplines/<slug>/` | `/pt/disciplinas/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
 
 - Os outros Lugares (cursos, livros, sites, redes) não têm página própria no lançamento: o card abre o link direto, com o "por quê" no próprio card.
 - O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
+- Cada idioma tem os seus endereços. Em inglês, o verbete sai do nome em inglês (`/places/glossary/cave-art/`), e a ficha de projeto usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design` em inglês, `?d=design-grafico` em português). Cada página aponta para a sua versão no outro idioma (botão PT/EN no topo, link no rodapé e `hreflang`).
+- As rotas são arquivos curtos em `src/pages/` (EN) e `src/pages/pt/` (PT). Todos chamam a mesma view, em `src/views/`, com `lang`.
 - Total: cerca de 450 páginas por idioma.
 - **A home é sinalização** (lição do How To Make Friends): prancheta, três portas, as famílias, a seleção do mês. Sem blocos longos de texto.
 
@@ -418,9 +422,10 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 - Prancheta infinita na home (§10)
 - Listagens com filtros por família, disciplina, estética, selo, década e país. Os filtros ficam no endereço, então qualquer recorte vira link.
 - Ficha de projeto em formato de etiqueta de museu, com obras relacionadas (mesma autoria, mesma estética)
-- Página de pessoa com os projetos dela
 - Pessoas filtráveis pelas mesmas áreas do catálogo: as 8 famílias, as 29 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
-  - Enquanto as fichas de pessoas não chegam, a lista sai da autoria das obras (sem as "equipe interna"). Cada nome herda as disciplinas e as estéticas das obras que assina e ganha um código `P-001` em ordem alfabética.
+  - Não há página por pessoa (decisão de 2026-12-12). A lista sai da autoria das obras e só tem gente: marcas, estúdios, empresas, órgãos e equipes internas ficam fora (`src/data/autoria.json`, que também desfaz duplas como Kuntzel + Deygas em duas pessoas). Cada nome herda as disciplinas e as estéticas das obras que assina e ganha um código interno `P-001`, em ordem alfabética, que não aparece na página.
+  - A página é separada por área, na ordem do site. Quem tem obra em mais de uma área aparece em cada uma, com as obras daquela área.
+  - Cada pessoa tem uma fileira de ícones com os links que existem: Wikipedia (no idioma da página quando houver), site, Behance, Dribbble, Flickr, 500px, DeviantArt, ArtStation, Instagram, Vimeo, GitHub. Os links ficam em `src/data/pessoas.json`; os ícones das marcas vêm do Simple Icons (CC0) e o do site é um globo. Só entra link conferido.
   - Passar o mouse num nome mostra o print de uma obra dele, como no modo lista do catálogo.
 - Página Sobre (`/sobre/`): o projeto, o nome, a régua da curadoria, quem faz (Julio Cesar Prava e Tainá Rodrigues, nas caixas de seleção da marca), os prints e o contato. Ligada no rodapé e no crédito do rodapé. Tem JSON-LD `AboutPage` com os dois como autores. O canal de contato ainda não existe: a página diz que ele "entra antes do lançamento".
 - Glossário com busca e filtro por grupo
@@ -483,11 +488,11 @@ Decidido: **Zalando Sans Expanded em caixa alta** para títulos e nomes de obras
 
 ### Logotipo (ponto de partida)
 
-O nome "Good Eye For" selecionado: a caixa de seleção com as quatro alças envolve o nome. Na entrada do site, a caixa é traçada em volta dele com a pen tool: a caneta marca um canto por vez, e em cada um clica e arrasta. As alças de bézier aparecem, o lado curva, e a alça recolhe com mola até o lado ficar reto. No último canto aparece o "o" de fechar caminho, os pontos viram as quatro alças da caixa e entra a etiqueta azul `logo_gef_final.eps`. O relógio do traçado (script em `pages/index.astro`) é a animação CSS do retângulo final. Com movimento reduzido, a caixa já aparece pronta. Depois do "FOR", um cursor de texto azul pisca, à espera da categoria.
+O nome "Good Eye For" selecionado: a caixa de seleção com as quatro alças envolve o nome. Na entrada do site, a caixa é traçada em volta dele com a pen tool: a caneta marca um canto por vez, e em cada um clica e arrasta. As alças de bézier aparecem, o lado curva, e a alça recolhe com mola até o lado ficar reto. No último canto aparece o "o" de fechar caminho, os pontos viram as quatro alças da caixa e entra a etiqueta azul `logo_gef_final.eps`. O relógio do traçado (script em `views/Inicio.astro`) é a animação CSS do retângulo final. Com movimento reduzido, a caixa já aparece pronta. Depois do "FOR", um cursor de texto azul pisca, à espera da categoria.
 
 Com uma categoria aberta, o logo do topo completa a frase: "Good Eye For **Illustration**", com o complemento digitado em azul de seleção. A partir de 1280 px ele fica na mesma linha. Abaixo disso, desce para uma segunda linha menor, para caber ao lado do menu. O código está em `src/islands/logo.js`, no Base.astro (prop `para`) e no catálogo.
 
-O favicon é a caixa com quatro alças em volta de um olho geométrico: uma lente de dois arcos, a mesma do ícone de Pessoas, com a pupila vazada.
+O favicon é a caixa com quatro alças em volta de um olho geométrico: uma lente de dois arcos, a mesma do ícone de Pessoas, com a pupila vazada. A mesma marca abre o topo do site, antes do "GOOD EYE FOR" (`src/components/Marca.astro`, 26 px), e no hover o olho aperta a vista, como o ícone do Sobre. O desenho do olho está em `olhoMarca`, em `src/data/icones.js`.
 
 ### Ícones das seções
 
@@ -549,7 +554,7 @@ O rigor está na seleção; a graça está no jeito de falar. A diagramação im
 | Carregando | Ajustando o kerning… · Exportando final_FINAL_v3… · Convertendo para CMYK… |
 | Busca sem resultado | Nada por aqui. Manda a referência que a gente avalia. |
 | 404 | Esta página foi salva como final_v7_agora_vai.psd e ninguém sabe onde. |
-| Rodapé | Feito com grid, café e zero "deixa o logo maior". |
+| Rodapé | Feito com grid, hierarquia visual e muito café. |
 
 **Modo cliente (segredo):** um atalho escondido faz o logo crescer 300%, troca tudo para Comic Sans e espalha comentários na tela ("coloca um degradê?", "pode ser mais clean?"). Um botão "Voltar a ser designer" desfaz tudo. É o tipo de coisa que designers compartilham.
 
@@ -670,7 +675,7 @@ gef/
 ## 16. Decisões pendentes
 
 1. ~~Nome~~ decidido: **Good Eye For** (§1). Falta verificar homônimos.
-2. ~~Idiomas~~ decidido (2026-12-12): **inglês na raiz, com opção em português** em /pt/. O protótipo ainda está só em PT. Os nomes em inglês de disciplinas, famílias e estéticas já existem (`en` em taxonomia.js). Falta o resto: textos da interface, fichas, verbetes e piadas, que se reescrevem em vez de traduzir (§11). Ordem combinada: primeiro refinar o modelo do site, depois implementar os idiomas.
+2. ~~Idiomas~~ feito (2026-12-12): **inglês na raiz, português em /pt/**. Textos da interface em `src/i18n/textos.js`, piadas por idioma em `src/data/piadas.js`, fichas e verbetes em inglês em `src/data/en/`. O build falha se uma ficha ou um verbete não tiver a versão em inglês.
 3. **Pessoas inclui estúdios?** Recomendado sim, com o campo `tipo`: estúdios como Pentagram, Collins e Koto assinam boa parte das identidades de referência
 4. **Escopo** de Design digital, Interatividade e Design futuro
 5. **Redesign** como coleção transversal com antes/depois (recomendado)
@@ -718,3 +723,18 @@ gef/
 - **2026-12-12:** sai o Meu repertório: a página, o contador do topo, o botão Salvar e o link do rodapé.
 - **2026-12-12:** três disciplinas novas na família Objeto & Ofício: Design têxtil (27), Design de superfície (28) e Design de moda (29). O logo completa "Good Eye For Textiles", "… Surface design" e "… Fashion". O escopo do Artesanato passa a dizer "tecelagem e bordado à mão", para não brigar com o Design têxtil.
 - **2026-12-12:** domínio decidido: goodeyefor.org, pelo GitHub Pages. A pasta vira `gef`. O `<head>` ganha endereço canônico e tags Open Graph (ainda sem imagem de compartilhamento).
+- **2026-12-12:** o site passa a ser em inglês na raiz, com o português em /pt/ (§8). As 22 fichas e os 152 verbetes ganham texto em inglês, com as piadas reescritas (`src/data/en/`). A interface sai de `src/i18n/textos.js`, e as páginas viram views compartilhadas (`src/views/`) chamadas pelas rotas dos dois idiomas. O topo ganha o botão PT/EN e o 404 aponta para o outro idioma.
+- **2026-12-12:** a marca do favicon (o olho na caixa de seleção com as alças da bézier) entra no topo, antes do "GOOD EYE FOR".
+- **2026-12-12:** a página Lugares perde o card do glossário. O glossário segue no menu e no endereço /places/glossary/ (/pt/lugares/glossario/).
+- **2026-12-12:** Projetos, Pessoas, Lugares e Glossário usam a tipografia de título (Zalando Sans Expanded em caixa alta) no menu do topo e no rodapé. Com a letra mais larga, o menu do topo só aparece a partir de 1024 px; abaixo disso fica a barra de ícones, como no celular.
+- **2026-12-12:** a linha de baixo do rodapé deixa de dizer "protótipo". À esquerda: "Os prints são apenas ilustrativos, os projetos pertencem a quem fez cada obra." À direita, a marca e "Good Eye For. Todos os direitos reservados. 2026."
+- **2026-12-12:** frase do rodapé trocada para "Feito com grid, hierarquia visual e muito café." (EN: "Made with grids, visual hierarchy and lots of coffee.").
+- **2026-12-12:** o Sobre passa a usar "curadoria" logo na abertura ("Um catálogo de design e arte feito com curadoria…") e abre A régua com o refinamento visual: "Não existe bom design sem refinamento visual…" (EN: curated, visual refinement).
+- **2026-12-12:** o glossário ganha um primeiro grupo, Áreas e disciplinas: as 8 famílias com as 29 disciplinas, cada uma com uma frase de definição e link para as obras filtradas. As estéticas vêm depois, sob o título Estéticas. As famílias e as disciplinas passam a seguir uma ordem de leitura em todo o site (glossário, home, filtros), sem números nas listas; o número continua no código das obras. As definições seguem os escopos propostos no §4.1.
+- **2026-12-12:** Pessoas passa a ter só gente (sem Apple, Microsoft, Pentagram e outras organizações), separada por área, e sem página por pessoa: cada uma tem ícones com os links que existem (Wikipedia, site, Behance etc.). O card de Pessoas na home mostra quantas pessoas há.
+- **2026-12-12:** nova disciplina, Design inclusivo (Inclusive design, nº 30), em Sistemas & Futuro, entre Design de serviço e Impacto social. A acessibilidade sai do escopo de Impacto social. O Xbox Adaptive Controller entra nela.
+- **2026-12-12:** no glossário, Áreas e disciplinas passa a vir depois das estéticas, no mesmo desenho dos grupos de estéticas (nome da área à esquerda, disciplinas com a definição à direita).
+- **2026-12-12:** nove sites entram em UI/UX & Web design: Brisbane Vegan Guide (autoral), South Bank (VML, 2025), GoldCoaster (Brand Gold Coast), Starface, Headspace, Best of Brisbane (Liquidity Marketing), C40 Cities (Wholegrain Digital, 2021), Plan C (Eyes Open Design, 2021) e Jungle Jungle (autoral). Empresas e estúdios vão para autoria.json; só Julio Cesar Prava entra em Pessoas. O print da C40 saiu do navegador do app (a captura automática caiu numa verificação da Cloudflare) e tem metade da resolução dos outros. `tools/capturar.mjs` ganhou `--reduzir-movimento` para sites com título animado (Headspace).
+- **2026-12-12:** Pessoas sem número: o código P-000 saiu da página (fica só como identificador interno da linha). As obras continuam com o código delas.
+- **2026-12-12:** a prancheta da home ganhou fundo cinza mais claro que a página (`--color-mesa` #2e2e2c, pontos `--color-mesa-ponto` #474744), para as obras se destacarem; os cards de Lugares e Sobre continuam em `--color-prancheta`.
+- **2026-12-12:** cursores do mouse na família dos ícones (`cursores` em `src/data/icones.js`, variáveis `--cursor-*` no `<head>` pelo Base.astro, regras no global.css, só com `pointer: fine`): a pena da ferramenta de bézier (padrão, ponto ativo na ponta), olho do Sobre em links e botões (aperta a vista no clique), setas cruzadas na prancheta (recolhem ao arrastar), seta dupla com a régua no antes e depois, e o cursor azul do logo nos campos de texto. Papel com contorno de breu, 28 px, para aparecer sobre o escuro e sobre prints claros.

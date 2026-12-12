@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { comentariosModoCliente } from '../data/piadas.js';
+import { piadas } from '../data/piadas.js';
+import { textos } from '../i18n/textos.js';
 import { comMovimentoReduzido } from './movimento.jsx';
 
-// Modo cliente: segredo. Liga com o botão "Não clique aqui" ou digitando "cliente".
-function ModoCliente() {
+// Modo cliente: segredo. Liga com o botão "Não clique aqui" ou digitando "cliente" ("client" em inglês).
+function ModoCliente({ lang }) {
+  const t = textos[lang].modoCliente;
   const [ligado, setLigado] = useState(false);
 
   useEffect(() => {
@@ -12,8 +14,8 @@ function ModoCliente() {
     let digitado = '';
     const teclado = (e) => {
       if (/input|textarea/i.test(e.target?.tagName ?? '')) return;
-      digitado = (digitado + e.key.toLowerCase()).slice(-7);
-      if (digitado === 'cliente') setLigado(true);
+      digitado = (digitado + e.key.toLowerCase()).slice(-t.palavra.length);
+      if (digitado === t.palavra) setLigado(true);
     };
     const clique = (e) => {
       if (e.target.closest?.('[data-modo-cliente]')) setLigado(true);
@@ -24,7 +26,7 @@ function ModoCliente() {
       window.removeEventListener('keydown', teclado);
       document.removeEventListener('click', clique);
     };
-  }, []);
+  }, [t.palavra]);
 
   useEffect(() => {
     const aplicar = () => document.documentElement.classList.toggle('modo-cliente', ligado);
@@ -35,14 +37,14 @@ function ModoCliente() {
   }, [ligado]);
 
   const baloes = useMemo(
-    () => comentariosModoCliente.map((texto, i) => ({
+    () => piadas[lang].modoCliente.map((texto, i) => ({
       texto,
       x: 6 + ((i * 37) % 78),
       y: 12 + ((i * 53) % 64),
       giro: ((i * 29) % 14) - 7,
       atraso: 0.25 + i * 0.12,
     })),
-    []
+    [lang]
   );
 
   return (
@@ -69,13 +71,13 @@ function ModoCliente() {
             transition={{ type: 'spring', stiffness: 300, damping: 22, delay: 0.2 }}
             role="status"
           >
-            <span className="text-[15px] font-semibold">Modo cliente ativado.</span>
+            <span className="text-[15px] font-semibold">{t.ativado}</span>
             <button
               type="button"
               onClick={() => setLigado(false)}
               className="rounded-full bg-postit-tinta px-4 py-2 text-[14px] font-semibold text-postit transition-transform active:scale-95"
             >
-              Voltar a ser designer
+              {t.voltar}
             </button>
           </motion.div>
         </motion.div>

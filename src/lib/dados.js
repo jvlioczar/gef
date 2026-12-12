@@ -1,11 +1,18 @@
-// Carrega, valida e enriquece os dados do catálogo.
+// Carrega, valida e enriquece os dados do catálogo, em cada idioma.
 // O build falha se uma ficha vier incompleta: é a regra "só entra o irretocável" aplicada ao código.
+// O português (src/data/*.json) é a fonte; o inglês (src/data/en/) traz os textos de cada ficha
+// e de cada verbete, e o build também falha se faltar algum.
 import { z } from 'astro/zod';
 import projetosBrutos from '../data/projetos.json';
 import verbetesBrutos from '../data/verbetes.json';
-import { familias, disciplinas, esteticas, gruposEsteticas } from '../data/taxonomia.js';
-
-export { familias, disciplinas, esteticas, gruposEsteticas };
+import projetosEnBrutos from '../data/en/projetos.json';
+import verbetesEnBrutos from '../data/en/verbetes.json';
+import definicoesBrutas from '../data/disciplinas.json';
+import definicoesEnBrutas from '../data/en/disciplinas.json';
+import autoriaBruta from '../data/autoria.json';
+import pessoasBrutas from '../data/pessoas.json';
+import { familias, disciplinas, esteticas, gruposEsteticas, slugify } from '../data/taxonomia.js';
+import { rota, outroIdioma } from '../i18n/rotas.js';
 
 const coresArquivo = import.meta.glob('../data/cores.json', { eager: true, import: 'default' });
 const coresExtraidas = Object.values(coresArquivo)[0] ?? {};
@@ -15,19 +22,20 @@ const prints = Object.fromEntries(
   Object.entries(arquivosPrint).map(([caminho, img]) => [caminho.split('/').pop().replace(/\.[a-z]+$/, ''), img])
 );
 
-export const selos = {
-  classico: 'Clássico',
-  atual: 'Atual',
-  premiado: 'Premiado',
-  brasil: 'Brasil',
-  autoral: 'Autoral',
+const selosNomes = {
+  classico: { pt: 'Clássico', en: 'Classic' },
+  atual: { pt: 'Atual', en: 'Current' },
+  premiado: { pt: 'Premiado', en: 'Award-winning' },
+  brasil: { pt: 'Brasil', en: 'Brazil' },
+  autoral: { pt: 'Autoral', en: 'Self-initiated' },
 };
 
 const slugsDisciplina = disciplinas.map((d) => d.slug);
 const slugsEstetica = esteticas.map((e) => e.slug);
+const slugUrl = z.string().regex(/^[a-z0-9-]+$/);
 
 const Projeto = z.object({
-  slug: z.string().regex(/^[a-z0-9-]+$/),
+  slug: slugUrl,
   titulo: z.string().min(1),
   autoria: z.array(z.string().min(1)).min(1),
   cliente: z.string().min(1),
@@ -35,11 +43,21 @@ const Projeto = z.object({
   pais: z.string().min(1),
   disciplinas: z.array(z.enum(slugsDisciplina)).min(1),
   esteticas: z.array(z.enum(slugsEstetica)).min(1).max(3),
-  selos: z.array(z.enum(Object.keys(selos))),
+  selos: z.array(z.enum(Object.keys(selosNomes))),
   link: z.string().url(),
   captura: z.string().url().optional(),
   cor: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   foco: z.string().optional(),
+  porque: z.string().min(40),
+});
+
+// Na versão em inglês, só o que é texto. `slug` só quando o endereço em inglês é outro.
+const ProjetoEn = z.object({
+  slug: slugUrl.optional(),
+  titulo: z.string().min(1),
+  autoria: z.array(z.string().min(1)).min(1).optional(),
+  cliente: z.string().min(1).optional(),
+  pais: z.string().min(1),
   porque: z.string().min(40),
 });
 
@@ -55,50 +73,172 @@ const Verbete = z.object({
   verificado_em: z.string().optional(),
 });
 
-const disciplinaPorSlug = Object.fromEntries(disciplinas.map((d) => [d.slug, d]));
-const familiaPorSlug = Object.fromEntries(familias.map((f) => [f.slug, f]));
-const esteticaPorSlug = Object.fromEntries(esteticas.map((e) => [e.slug, e]));
-
-const contagemPorDisciplina = {};
-export const projetos = z.array(Projeto).parse(projetosBrutos).map((p) => {
-  const principal = disciplinaPorSlug[p.disciplinas[0]];
-  contagemPorDisciplina[principal.slug] = (contagemPorDisciplina[principal.slug] ?? 0) + 1;
-  return {
-    ...p,
-    codigo: `${principal.n}.${String(contagemPorDisciplina[principal.slug]).padStart(3, '0')}`,
-    disciplina: principal,
-    disciplinasObj: p.disciplinas.map((s) => disciplinaPorSlug[s]),
-    familia: familiaPorSlug[principal.familia],
-    esteticasObj: p.esteticas.map((s) => esteticaPorSlug[s]),
-    selosNomes: p.selos.map((s) => selos[s]),
-    print: prints[p.slug] ?? null,
-    printAntes: prints[`${p.slug}-antes`] ?? null,
-    corCarregando: coresExtraidas[p.slug] ?? p.cor,
-    foco: p.foco ?? '50% 20%',
-    href: `/projetos/${p.slug}/`,
-    redesign: p.disciplinas.includes('redesign'),
-  };
+const VerbeteEn = z.object({
+  epoca: z.string().min(1),
+  definicao: z.string().min(20),
+  sinais: z.array(z.string().min(1)).min(1).max(3),
+  piada: z.string().min(1),
+  nota: z.string().optional(),
 });
 
-export const verbetes = z.array(Verbete).parse(verbetesBrutos).map((v) => ({
-  ...v,
-  ...esteticaPorSlug[v.slug],
-  href: `/lugares/glossario/${v.slug}/`,
-}));
-const verbetePorSlug = Object.fromEntries(verbetes.map((v) => [v.slug, v]));
+const projetosBase = z.array(Projeto).parse(projetosBrutos);
+const verbetesBase = z.array(Verbete).parse(verbetesBrutos);
+const projetosEn = z.record(z.string(), ProjetoEn).parse(projetosEnBrutos);
+const verbetesEn = z.record(z.string(), VerbeteEn).parse(verbetesEnBrutos);
 
-export function verbeteDe(slug) {
-  return verbetePorSlug[slug] ?? null;
+for (const p of projetosBase) {
+  if (!projetosEn[p.slug]) throw new Error(`Ficha sem versão em inglês (src/data/en/projetos.json): ${p.slug}`);
+}
+for (const v of verbetesBase) {
+  const en = verbetesEn[v.slug];
+  if (!en) throw new Error(`Verbete sem versão em inglês (src/data/en/verbetes.json): ${v.slug}`);
+  if (en.sinais.length !== v.sinais.length) throw new Error(`Verbete ${v.slug}: o inglês tem ${en.sinais.length} sinais e o português, ${v.sinais.length}`);
+  if (Boolean(en.nota) !== Boolean(v.nota)) throw new Error(`Verbete ${v.slug}: a nota existe num idioma e falta no outro`);
+}
+// Cada disciplina tem uma definição de uma frase em cada idioma (o grupo Áreas e disciplinas do glossário).
+const Definicoes = z.record(z.enum(slugsDisciplina), z.string().min(20));
+const definicoes = { pt: Definicoes.parse(definicoesBrutas), en: Definicoes.parse(definicoesEnBrutas) };
+for (const d of disciplinas) {
+  for (const l of ['pt', 'en']) if (!definicoes[l][d.slug]) throw new Error(`Disciplina sem definição (src/data/${l === 'en' ? 'en/' : ''}disciplinas.json): ${d.slug}`);
 }
 
-export function obrasComEstetica(slug) {
-  return projetos.filter((p) => p.esteticas.includes(slug));
+// Pessoas: só gente. Organizações (marcas, estúdios, empresas, órgãos) e equipes internas ficam fora;
+// o crédito de uma dupla vira as duas pessoas. A autoria exibida nas obras não muda.
+const Autoria = z.object({ _sobre: z.string().optional(), organizacoes: z.array(z.string()), duplas: z.record(z.string(), z.array(z.string()).min(2)) });
+const autoria = Autoria.parse(autoriaBruta);
+{
+  const creditados = new Set(projetosBase.flatMap((p) => p.autoria));
+  const parados = [...autoria.organizacoes, ...Object.keys(autoria.duplas)].filter((n) => !creditados.has(n));
+  if (parados.length) throw new Error(`src/data/autoria.json cita nomes que nenhuma obra credita: ${parados.join(', ')}`);
+}
+const pessoasDoCredito = (nome) => {
+  if (/equipe interna/.test(nome) || autoria.organizacoes.includes(nome)) return [];
+  return autoria.duplas[nome] ?? [nome];
+};
+
+// Links de cada pessoa (não há página por pessoa). Só aparecem os ícones dos links que existem.
+export const servicosPessoa = ['wikipedia', 'site', 'behance', 'dribbble', 'flickr', '500px', 'deviantart', 'artstation', 'instagram', 'vimeo', 'github'];
+const Url = z.string().url();
+const LinksPessoa = z.object({
+  wikipedia: z.object({ en: Url.optional(), pt: Url.optional(), outra: Url.optional() }).optional(),
+  ...Object.fromEntries(servicosPessoa.slice(1).map((s) => [s, Url.optional()])),
+}).strict();
+const linksPessoas = z.record(z.string(), LinksPessoa).parse(pessoasBrutas);
+{
+  const gente = new Set(projetosBase.flatMap((p) => p.autoria.flatMap(pessoasDoCredito)));
+  const parados = Object.keys(linksPessoas).filter((n) => !gente.has(n));
+  if (parados.length) throw new Error(`src/data/pessoas.json tem links de quem não está em Pessoas: ${parados.join(', ')}`);
+}
+// Os links de uma pessoa, na ordem dos serviços. A Wikipedia sai no idioma da página quando existe.
+export function linksDaPessoa(nome, lang) {
+  const l = linksPessoas[nome] ?? {};
+  return servicosPessoa.flatMap((s) => {
+    if (s !== 'wikipedia') return l[s] ? [{ servico: s, href: l[s] }] : [];
+    const w = l.wikipedia ?? {};
+    const href = [lang, 'en', 'pt', 'outra'].map((k) => w[k]).find(Boolean);
+    return href ? [{ servico: s, href }] : [];
+  });
 }
 
-export function obrasDaDisciplina(slug) {
-  return projetos.filter((p) => p.disciplinas.includes(slug));
+const sobras = [...Object.keys(projetosEn).filter((s) => !projetosBase.some((p) => p.slug === s)), ...Object.keys(verbetesEn).filter((s) => !verbetesBase.some((v) => v.slug === s))];
+if (sobras.length) throw new Error(`Textos em inglês sem ficha ou verbete em português: ${sobras.join(', ')}`);
+
+// O endereço de cada coisa em cada idioma: em português, o slug; em inglês, o nome em inglês.
+const urlProjeto = (lang, slug) => (lang === 'en' ? projetosEn[slug].slug ?? slug : slug);
+const esteticaPorSlug = Object.fromEntries(esteticas.map((e) => [e.slug, e]));
+const urlEstetica = (lang, slug) => (lang === 'en' ? slugify(esteticaPorSlug[slug].en) : slug);
+
+function semRepetir(lista, onde) {
+  const vistos = new Set();
+  for (const item of lista) {
+    if (vistos.has(item.url)) throw new Error(`Endereço repetido em ${onde}: ${item.url}`);
+    vistos.add(item.url);
+  }
 }
 
-export function hrefEstetica(slug) {
-  return verbetePorSlug[slug] ? verbetePorSlug[slug].href : `/lugares/glossario/#${slug}`;
+function montar(lang) {
+  const en = lang === 'en';
+  const outra = outroIdioma(lang);
+
+  const familiasL = familias.map((f) => ({ ...f, nome: en ? f.en : f.nome, url: en ? slugify(f.en) : f.slug }));
+  const disciplinasL = disciplinas.map((d) => ({ ...d, nome: en ? d.en : d.nome, outroNome: en ? d.nome : d.en, url: en ? slugify(d.en) : d.slug, definicao: definicoes[lang][d.slug] }));
+  const esteticasL = esteticas.map((e) => ({ ...e, nome: en ? e.en : e.nome, outroNome: en ? e.nome : e.en, url: urlEstetica(lang, e.slug) }));
+  const gruposL = gruposEsteticas.map((g) => ({ ...g, nome: en ? g.en : g.nome }));
+  const selos = Object.entries(selosNomes).map(([slug, nomes]) => ({ slug, nome: nomes[lang], url: en ? slugify(nomes.en) : slug }));
+  semRepetir(familiasL, 'famílias');
+  semRepetir(disciplinasL, 'disciplinas');
+  semRepetir(esteticasL, 'estéticas');
+
+  const disciplinaPorSlug = Object.fromEntries(disciplinasL.map((d) => [d.slug, d]));
+  const familiaPorSlug = Object.fromEntries(familiasL.map((f) => [f.slug, f]));
+  const esteticaL = Object.fromEntries(esteticasL.map((e) => [e.slug, e]));
+  const seloPorSlug = Object.fromEntries(selos.map((s) => [s.slug, s]));
+  const projetosRota = rota(lang, 'projetos');
+
+  const contagemPorDisciplina = {};
+  const projetos = projetosBase.map((base) => {
+    const p = en ? { ...base, ...projetosEn[base.slug], slug: base.slug } : base;
+    const principal = disciplinaPorSlug[p.disciplinas[0]];
+    contagemPorDisciplina[principal.slug] = (contagemPorDisciplina[principal.slug] ?? 0) + 1;
+    const url = urlProjeto(lang, p.slug);
+    return {
+      ...p,
+      lang,
+      url,
+      codigo: `${principal.n}.${String(contagemPorDisciplina[principal.slug]).padStart(3, '0')}`,
+      disciplina: principal,
+      disciplinasObj: p.disciplinas.map((s) => disciplinaPorSlug[s]),
+      familia: familiaPorSlug[principal.familia],
+      esteticasObj: p.esteticas.map((s) => esteticaL[s]),
+      selosNomes: p.selos.map((s) => seloPorSlug[s].nome),
+      // Só pessoas entram em Pessoas (ver src/data/autoria.json). Nomes de gente são iguais nos dois idiomas.
+      autoriaPessoas: base.autoria.flatMap(pessoasDoCredito),
+      print: prints[p.slug] ?? null,
+      printAntes: prints[`${p.slug}-antes`] ?? null,
+      corCarregando: coresExtraidas[p.slug] ?? p.cor,
+      foco: p.foco ?? '50% 20%',
+      href: rota(lang, 'projetos', url),
+      alternativa: rota(outra, 'projetos', urlProjeto(outra, p.slug)),
+      redesign: p.disciplinas.includes('redesign'),
+    };
+  });
+
+  const verbetes = verbetesBase.map((base) => ({
+    ...base,
+    ...(en ? verbetesEn[base.slug] : {}),
+    ...esteticaL[base.slug],
+    href: rota(lang, 'glossario', urlEstetica(lang, base.slug)),
+    alternativa: rota(outra, 'glossario', urlEstetica(outra, base.slug)),
+  }));
+  const verbetePorSlug = Object.fromEntries(verbetes.map((v) => [v.slug, v]));
+
+  const obrasComEstetica = (slug) => projetos.filter((p) => p.esteticas.includes(slug));
+  const obrasDaDisciplina = (slug) => projetos.filter((p) => p.disciplinas.includes(slug));
+
+  return {
+    lang,
+    projetos,
+    verbetes,
+    familias: familiasL,
+    disciplinas: disciplinasL,
+    esteticas: esteticasL,
+    gruposEsteticas: gruposL,
+    selos,
+    verbeteDe: (slug) => verbetePorSlug[slug] ?? null,
+    obrasComEstetica,
+    obrasDaDisciplina,
+    hrefEstetica: (slug) => verbetePorSlug[slug]?.href ?? `${rota(lang, 'glossario')}#${esteticaL[slug].url}`,
+    hrefDisciplina: (slug) => `${projetosRota}?d=${disciplinaPorSlug[slug].url}`,
+    // Famílias com as suas disciplinas, no formato que as ilhas de filtro esperam.
+    familiasComDisciplinas: () => familiasL.map(({ slug, nome, en: nomeEn, para, url }) => ({
+      slug, nome, en: nomeEn, para, url,
+      disciplinas: disciplinasL.filter((d) => d.familia === slug).map(({ n, slug: s, nome: nd, en: e, para: pd, url: u }) => ({ n, slug: s, nome: nd, en: e, para: pd, url: u })),
+    })),
+  };
+}
+
+const cache = {};
+export function dadosDe(lang) {
+  if (!['en', 'pt'].includes(lang)) throw new Error(`Idioma desconhecido: ${lang}`);
+  return (cache[lang] ??= montar(lang));
 }

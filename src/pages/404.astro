@@ -1,15 +1,4 @@
 ---
-import Base from '../layouts/Base.astro';
+import NaoEncontrada from '../views/NaoEncontrada.astro';
 ---
-<Base titulo="Página não encontrada">
-  <section class="margem pt-[clamp(60px,14vh,160px)]">
-    <p class="mono text-grafite">404</p>
-    <h1 class="titulo mt-4 max-w-[14ch] text-[clamp(40px,7vw,120px)]">Esta página foi salva como</h1>
-    <p class="mt-8 inline-flex max-w-full items-center gap-4 rounded-[10px] bg-superficie px-5 py-4">
-      <span class="grid h-12 w-10 shrink-0 place-items-end rounded-[3px] bg-papel p-1 text-[9px] font-bold text-breu" aria-hidden="true">PSD</span>
-      <span class="mono text-[clamp(16px,2.4vw,30px)] [overflow-wrap:anywhere] text-papel">final_v7_agora_vai.psd</span>
-    </p>
-    <p class="mt-8 max-w-[44ch] text-[19px] text-grafite">E ninguém sabe em qual pasta. O catálogo continua inteiro: comece pela prancheta.</p>
-    <a href="/" class="botao botao-primario mt-10">Voltar à prancheta</a>
-  </section>
-</Base>
+<NaoEncontrada lang="en" />
