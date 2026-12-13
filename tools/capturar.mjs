@@ -4,6 +4,7 @@
 //      node tools/capturar.mjs bruno-simon --espera=12000   (espera mais antes do print)
 //      node tools/capturar.mjs unseen-studio --clicar="Enter without audio"   (clica antes do print)
 //      node tools/capturar.mjs headspace --reduzir-movimento   (pede ao site a versão sem animação)
+//      node tools/capturar.mjs meta-human-after-all --rolar=700   (desce a página antes do print)
 // Usa o Microsoft Edge instalado no Windows (playwright-core, sem baixar navegador).
 // Banners de cookies são escondidos por CSS: nada é aceito.
 
@@ -23,6 +24,7 @@ await mkdir(pastaPrints, { recursive: true });
 
 const espera = Number(process.argv.find((a) => a.startsWith('--espera='))?.split('=')[1] ?? 3500);
 const clicar = process.argv.find((a) => a.startsWith('--clicar='))?.slice('--clicar='.length) ?? '';
+const rolar = Number(process.argv.find((a) => a.startsWith('--rolar='))?.split('=')[1] ?? 0);
 const pedidos = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const alvos = projetos.filter((p) => p.captura && (pedidos.length === 0 || pedidos.includes(p.slug)));
 
@@ -63,8 +65,9 @@ for (const obra of alvos) {
     await pagina.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
     await pagina.addStyleTag({ content: esconder }).catch(() => {});
     // Remove avisos de consentimento (inclusive os que vivem em shadow DOM) e barras de país.
-    await pagina.evaluate(() => {
-      document.querySelectorAll('#usercentrics-root, #usercentrics-cmp-ui, [id^="sp_message"], #ac-localeswitcher, .govuk-cookie-banner, iframe[src*="consent"]')
+    // Roda de novo logo antes do print, porque há aviso que só aparece depois (o tarteaucitron da Anima).
+    const limpar = () => pagina.evaluate(() => {
+      document.querySelectorAll('#usercentrics-root, #usercentrics-cmp-ui, [id^="sp_message"], #ac-localeswitcher, .govuk-cookie-banner, iframe[src*="consent"], #tarteaucitronRoot')
         .forEach((el) => el.remove());
       for (const el of document.querySelectorAll('body *')) {
         const estilo = getComputedStyle(el);
@@ -85,14 +88,21 @@ for (const obra of alvos) {
           el.remove();
         }
       }
-      window.scrollTo(0, 0);
     }).catch(() => {});
+    await limpar();
+    await pagina.evaluate(() => window.scrollTo(0, 0)).catch(() => {});
     // --clicar="Enter without audio": clica no botão com esse texto antes do print (sites com porta de entrada).
     if (clicar) {
       await pagina.waitForTimeout(3000);
       await pagina.getByText(clicar, { exact: false }).first().click({ timeout: 10000, force: true }).catch((e) => console.log(`aviso ${obra.slug}: não cliquei em "${clicar}" (${e.message.split('\n')[0]})`));
     }
     await pagina.waitForTimeout(espera);
+    // --rolar=700: desce a página antes do print (quando o topo é só texto, como na página da Meta).
+    if (rolar) {
+      await pagina.evaluate((y) => window.scrollTo(0, y), rolar).catch(() => {});
+      await pagina.waitForTimeout(2500);
+    }
+    await limpar();
     await pagina.screenshot({ path: destino, type: 'jpeg', quality: 88, timeout: 120000 });
     cores[obra.slug] = await corDominante(destino);
     console.log(`ok  ${obra.slug}  ${cores[obra.slug]}`);

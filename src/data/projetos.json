@@ -2802,5 +2802,1648 @@
     "captura": "https://geokash.com/",
     "cor": "#BEDBFF",
     "porque": "O arquivo pessoal da desenvolvedora e inventora Kash Lingat, de Vancouver, que desenhou e programou o site. Ao lado de uma lista de projetos em letra de máquina de escrever, separada em hardware e software, um fundo azul-claro com fotos recortadas e soltas das coisas que ela fez e juntou, de um computador montado numa maleta a pedras, gravetos e flores, entre um gato em ASCII e um tocador de MP3 que funciona. Um botão sorteia uma página, e dá para trocar a cor do fundo."
+  },
+  {
+    "slug": "pattern-breaking",
+    "titulo": "Pattern Breaking",
+    "autoria": [
+      "Driftime"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web",
+      "impacto-social"
+    ],
+    "esteticas": [
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://patternbreak.ing/",
+    "cor": "#C3A1F9",
+    "fontes": [
+      "https://www.awwwards.com/sites/pattern-breaking",
+      "https://driftime.com/work/pattern-breaking"
+    ],
+    "porque": "Intervenção digital da agência de impacto britânica Driftime, feita num hackathon interno de duas semanas a partir da tese de mestrado de alguém da equipe. Recria a interface de uma loja de moda ultrarrápida e etiqueta, como espécimes, cada truque de design manipulador: cronômetros de urgência falsos, avisos de estoque baixo, taxas escondidas, cookies já marcados. Um contador soma os caminhões de roupa descartada desde que a página abriu. Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "joo-eon-park",
+    "titulo": "Joo Eon Park",
+    "autoria": [
+      "Joo Eon Park"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "glitch"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://jooeonpark.com/",
+    "captura": "https://jooeonpark.com/",
+    "cor": "#2DB5B4",
+    "fontes": [
+      "https://github.com/jooeon/jooeonpark"
+    ],
+    "porque": "Portfólio de Joo Eon Park, que trabalha com design, programação e arte em Nova York e desenhou e programou o site. Abre em preto com MULTI DISCIPLINARY em letras brancas cortadas em faixas, que se refazem como numa falha de tela, sobre \"Creative Technologist\"; junta sites, cartazes de festas de techno no Brooklyn e experimentos visuais em 3D com efeito ASCII, e tem modo claro e escuro, cursor próprio e uma seção com os discos mais ouvidos de Joo, ao vivo."
+  },
+  {
+    "slug": "bonded",
+    "titulo": "Bonded",
+    "autoria": [
+      "Bonded"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "maximalismo",
+      "cromado"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://studiobonded.com/",
+    "captura": "https://studiobonded.com/",
+    "cor": "#331313",
+    "fontes": [
+      "https://www.awwwards.com/sites/studio-bonded"
+    ],
+    "porque": "O estúdio de marca de Madison, no Wisconsin, que já trabalhou para Target, AARP e ACLU, fez o próprio site no Framer: o nome em letras creme enormes e grossas na frente de esferas vermelhas e de uma fita cromada que se enrola em 3D, vídeos dos projetos, uma faixa ALL ARE WELCOME e um relógio da próxima \"Bond Session\". Ganhou menção honrosa no Awwwards em 2025."
+  },
+  {
+    "slug": "hogwild",
+    "titulo": "Hogwild",
+    "autoria": [
+      "Rory James Allen"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web",
+      "ilustracao-2d",
+      "interatividade"
+    ],
+    "esteticas": [
+      "pixel-art",
+      "isometrico",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://hogwild.uk/",
+    "captura": "https://hogwild.uk/",
+    "cor": "#C4C19B",
+    "fontes": [
+      "https://hogwild.uk/what/"
+    ],
+    "porque": "Rory James Allen, de Londres, desenhou em pixel e em perspectiva isométrica o mapa de Tinsel Town, a cidade do faroeste inventado dos Wild Hogs, e programou tudo à mão; cada prédio leva a um site feito por Rory ou a um site de amigos. Fumaça sai das chaminés, um carrinho anda nos trilhos, uma torre de rádio transmite mensagens letra por letra, e há um campo minado e um mural onde quem visita pode desenhar."
+  },
+  {
+    "slug": "the-people-i-know",
+    "titulo": "The People I Know",
+    "autoria": [
+      "Vianna Kwok"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "ludico",
+      "pastel-dreamy"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://thepeopleiknow.site/",
+    "captura": "https://thepeopleiknow.site/",
+    "cor": "#F6CD7B",
+    "fontes": [
+      "https://www.siteofsites.co/websites/the-people-i-know"
+    ],
+    "porque": "Arquivo de conversas com pessoas de arquitetura, arte e tecnologia que Vianna Kwok admira; Vianna desenhou e programou o site. Abre com uma sala aconchegante desenhada à mão, com uma baleia azul tomando chá, e cada entrevista é uma porta; os cliques fazem som, há confete e um cursor próprio."
+  },
+  {
+    "slug": "chus-margallo",
+    "titulo": "Chus Margallo Space",
+    "autoria": [
+      "Chus Margallo"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Espanha",
+    "disciplinas": [
+      "ui-ux-web",
+      "vibe-coding"
+    ],
+    "esteticas": [
+      "pixel-art",
+      "terminal-retro"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://chusmargallo.space/",
+    "captura": "https://chusmargallo.space/",
+    "cor": "#0F1729",
+    "fontes": [
+      "https://www.awwwards.com/sites/chus-margallo-space",
+      "https://orpetron.com/sites/chus-margallo-space/"
+    ],
+    "porque": "Portfólio de Chus Margallo, que faz direção de arte e design de interface em Barcelona, em forma de sistema operacional antigo: carrega como um terminal âmbar com linhas de varredura e depois abre uma área de trabalho em pixel, com praia, palmeiras e uma onda, onde ficam Paint, tocador de música, livro de visitas, um jogo de skate e a lixeira. O site foi construído com o Lovable, ferramenta que gera apps com IA. Ganhou menção honrosa no Awwwards e foi Site do Mês no Orpetron."
+  },
+  {
+    "slug": "anima",
+    "titulo": "Anima",
+    "autoria": [
+      "Beaucoup"
+    ],
+    "cliente": "Anima",
+    "ano": 2025,
+    "pais": "França",
+    "disciplinas": [
+      "ui-ux-web",
+      "ilustracao-3d"
+    ],
+    "esteticas": [
+      "organico"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://www.anima.ai/",
+    "captura": "https://www.anima.ai/",
+    "cor": "#DAE4AF",
+    "fontes": [
+      "https://www.awwwards.com/sites/anima-1",
+      "https://beaucoup.studio/en/projects/anima"
+    ],
+    "porque": "Site do estúdio de investimento parisiense Anima, que financia empresas de tecnologia inspiradas na natureza, feito pelo estúdio Beaucoup, de Lyon. Depois de um contador de 0 a 100, o título aparece sobre cinza esverdeado com molduras finas, atravessado por um galho seco em 3D com musgo, que gira conforme a rolagem. Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "tanaya-khadke",
+    "titulo": "Tanaya Khadke",
+    "autoria": [
+      "Tanaya Khadke",
+      "Anjali Darbha"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "colagem",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://tanayakhadke.com/",
+    "captura": "https://tanayakhadke.com/",
+    "cor": "#F96BFB",
+    "fontes": [
+      "https://www.siteofsites.co/websites/tanaya-khadke"
+    ],
+    "porque": "Portfólio de Tanaya Khadke, que faz ilustração e design de animação no Brooklyn e tem origem indiana; Tanaya desenhou o site como um diário visual e o construiu no Framer com Anjali Darbha, também designer. Sobre papel quadriculado, o nome em pincel preto enorme e uma colagem de trabalhos que dá para arrastar: jornal, cartão pintado, lata de chá, um tigre, um selo, entre formas rosa e verdes."
+  },
+  {
+    "slug": "digital-meadow",
+    "titulo": "Digital Meadow",
+    "autoria": [
+      "Digital Meadow"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Austrália",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "terminal-retro"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://digitalmeadow.studio/",
+    "captura": "https://digitalmeadow.studio/",
+    "cor": "#CBE3B3",
+    "fontes": [
+      "https://digitalmeadow.studio/info/about"
+    ],
+    "porque": "O estúdio de um homem só de Laird Kruger, em Eumundi, na Sunshine Coast australiana, que faz sites, gráficos, jogos e \"tecnologia obscura\", tem um site que imita um editor de código: árvore de arquivos à esquerda, números de linha, uma chuva de caracteres, letras que se embaralham e uma lista de conquistas, como visitar o prado e fazer carinho nos cachorros."
+  },
+  {
+    "slug": "camila-rosa",
+    "titulo": "Site de Camila Rosa",
+    "autoria": [
+      "Edgard Kozlowski"
+    ],
+    "cliente": "Camila Rosa",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://www.camilarosa.net/",
+    "captura": "https://www.camilarosa.net/",
+    "cor": "#000000",
+    "fontes": [
+      "https://www.awwwards.com/sites/camila-rosas-portfolio"
+    ],
+    "porque": "Site de Camila Rosa, artista brasileira de ilustração que vive no Brooklyn e desenhou para The New Yorker, Nike e Apple, feito por Edgard Kozlowski, designer do Brasil. Sobre branco, um menu mínimo e um rostinho desenhado no centro; abaixo, numa faixa rosa-choque, um vídeo com trabalhos de Camila, como uma pista de skate pintada no Rio, e depois uma lista de clientes em letras grandes, cada um com uma ilustração pequena ao lado. Ganhou menção honrosa no Awwwards em 2025."
+  },
+  {
+    "slug": "justin-lerner",
+    "titulo": "Justin Lerner",
+    "autoria": [
+      "Justin Lerner"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://jlern.com/",
+    "captura": "https://jlern.com/",
+    "cor": "#FFFF00",
+    "fontes": [
+      "https://www.awwwards.com/sites/justin-lerner"
+    ],
+    "porque": "Portfólio de Justin Lerner, que faz desenvolvimento e animação em Portland e criou o site para despertar curiosidade e vontade de brincar. Linhas finas desenham uma grade de quadrados brancos, e nela as letras J-L-E-R-N, em serifa grossa, se alternam com ícones dos projetos: um balão de fala em pixel amarelo, uma tigela de granola, um guarda-chuva. Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "maxime-sibue",
+    "titulo": "Site de Maxime Sibué",
+    "autoria": [
+      "Bureau Nicolas Leuliet"
+    ],
+    "cliente": "Maxime Sibué",
+    "ano": 2026,
+    "pais": "França",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.maximesibue.com/",
+    "captura": "https://www.maximesibue.com/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.maximesibue.com/informations"
+    ],
+    "porque": "Site de Maxime Sibué, que dirige vídeos em Grenoble, feito pelo Bureau Nicolas Leuliet, de Lyon. Treze fotos em preto e branco piscam atrás de um SIBUE branco gigante e somem para cima; depois, o filme do projeto escolhido ocupa a tela toda, com os títulos em fila no meio, uma barra que se enche enquanto o vídeo roda e um contador de tempo como o de uma ilha de edição."
+  },
+  {
+    "slug": "omi-bahuguna",
+    "titulo": "Omi Bahuguna",
+    "autoria": [
+      "Omi Bahuguna"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "vibe-coding"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.omibahuguna.com/",
+    "captura": "https://www.omibahuguna.com/",
+    "cor": "#FF9FFA",
+    "fontes": [
+      "https://www.siteofsites.co/websites/omi-bahuguna"
+    ],
+    "porque": "Portfólio de Omi Bahuguna, com mestrado no ITP da NYU e hoje no Google, que desenhou o site e o programou com ajuda do Claude Code. Sobre quase preto com pontos, os projetos ficam espalhados numa mesa que se arrasta com o mouse; um cartão diz HI, I'M OMI., e um botão troca a bagunça por uma grade."
+  },
+  {
+    "slug": "san-rita",
+    "titulo": "San Rita",
+    "autoria": [
+      "San Rita",
+      "Julien Sister",
+      "Alexis Malin",
+      "Sébastien Lempens"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Canadá",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade",
+      "ilustracao-3d"
+    ],
+    "esteticas": [
+      "organico",
+      "line-art"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://sanrita.ca/",
+    "captura": "https://sanrita.ca/",
+    "cor": "#DCFFC7",
+    "fontes": [
+      "https://www.awwwards.com/sites/san-rita",
+      "https://tympanus.net/codrops/2026/03/24/digital-craft-wild-soul-building-san-ritas-topographic-web-experience/"
+    ],
+    "porque": "O estúdio criativo San Rita, de Montreal, transformou o próprio site num mapa em 3D: depois do aviso TERRAFORMING ACTIVATED, montanhas avermelhadas, rios e florestas feitos de dados reais de altitude, com textura de foto de satélite, trilhas verde-claras e pontos que levam aos projetos, e a frase \"A creative studio where brands and stories move off-trails\" em letras condensadas. Foi Site do Dia no Awwwards em 2026 e levou o prêmio de desenvolvimento."
+  },
+  {
+    "slug": "conversation-design",
+    "titulo": "Conversation Design",
+    "autoria": [
+      "Chi Quach"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "storytelling",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://convodesign101.xyz/",
+    "captura": "https://convodesign101.xyz/",
+    "cor": "#2CBDDA",
+    "fontes": [
+      "https://www.framer.com/community/gallery/convodesign101-xyz/"
+    ],
+    "porque": "Site que Chi Quach, designer de produto que nasceu em Saigon, fez em dois meses para explicar o design de conversas, a criação de diálogos entre pessoas e máquinas. Abre num céu azul-turquesa com nuvens fofas de desenho e a palavra \"conversation\" subindo do pé da tela; a rolagem desce por uma linha do tempo, da tradição oral, há 50 mil anos, até os agentes de IA de 2026, com objetos ilustrados de cada época."
+  },
+  {
+    "slug": "caspers-caviar",
+    "titulo": "Casper's Caviar",
+    "autoria": [
+      "A Unified Whole"
+    ],
+    "cliente": "Casper's Caviar",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "luxo-editorial",
+      "cinematografico"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://casperscaviar.com/",
+    "captura": "https://casperscaviar.com/",
+    "cor": "#30241D",
+    "fontes": [
+      "https://www.awwwards.com/sites/caspers-caviar"
+    ],
+    "porque": "Loja de caviar de esturjão de Nova York, desenhada pelo estúdio A Unified Whole, também de Nova York. Um vídeo escuro em tela cheia mostra um mar de ovas em close, com o logo em serifa e assinatura cursiva no centro; o logo sai dali e se encaixa no menu com a rolagem, e depois vêm as três latas lado a lado. Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "divided-by-13",
+    "titulo": "Divided by 13",
+    "autoria": [
+      "Chad Lamson"
+    ],
+    "cliente": "Divided by 13 Amplification",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "vintage-retro"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://dividedby13.com/",
+    "captura": "https://dividedby13.com/",
+    "cor": "#BF862B",
+    "fontes": [
+      "https://chadlamson.dev/"
+    ],
+    "porque": "Site da Divided by 13, fabricante californiana de amplificadores valvulados feitos à mão, um por um, desenhado e programado por Chad Lamson. Abre com uma foto em tela cheia cortada por um painel creme na diagonal, o título \"Turn it up. Break the rules.\" e o amplificador recortado por cima; abaixo, uma faixa corre com a frase \"Hand built amplifiers from California, USA\"."
+  },
+  {
+    "slug": "stash",
+    "titulo": "Stash",
+    "autoria": [
+      "Steve Salgado"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Austrália",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://stash.cool/",
+    "captura": "https://stash.cool/",
+    "cor": "#0000FF",
+    "fontes": [
+      "https://www.awwwards.com/sites/stash"
+    ],
+    "porque": "Diretório de recursos para designers mantido por Steve Salgado, na Austrália, que começou como uma pasta de favoritos que saiu do controle. O site, programado à mão, abre com o nome em letras enormes, \"Open 24 Hours\" no topo e uma tabela numerada de ferramentas, estúdios e fundições; os sites que saíram do ar se esfarelam na tela. Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "asim-hameed",
+    "titulo": "ASIM.O",
+    "autoria": [
+      "Asim Hameed"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Noruega",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "gradiente-granulado"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.asimorb.com/",
+    "captura": "https://www.asimorb.com/",
+    "cor": "#FD7174",
+    "fontes": [
+      "https://www.asimorb.com/connect/about-me"
+    ],
+    "porque": "Portfólio de Asim Hameed, que trabalha com arquitetura e pesquisa na Noruega, em que as letras árabes do nome são o menu: quatro letras em caligrafia nastaliq, que dá para mover, girar, aumentar e espelhar, sobre creme, ao lado de uma bola de luz desfocada que muda de cor devagar, com grão por cima."
+  },
+  {
+    "slug": "topograph",
+    "titulo": "Topograph",
+    "autoria": [
+      "Adi Dizdarevic"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Bósnia e Herzegovina",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "line-art",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://topograph.app/",
+    "captura": "https://topograph.app/",
+    "cor": "#137A94",
+    "fontes": [
+      "https://topograph.app/humans.txt"
+    ],
+    "porque": "Aplicativo de navegador que transforma dados de altitude, reais ou inventados, em mapas topográficos para imprimir, desenhado e programado pelo bósnio Adi Dizdarevic. A página abre com um relevo de curvas de nível em 3D e o título \"From data to art.\" em serifa; ao rolar, o terreno passa por seis recursos numerados."
+  },
+  {
+    "slug": "the-find",
+    "titulo": "The Find",
+    "autoria": [
+      "Naughty Naughty",
+      "Rushil Bhatnagar",
+      "Tia Choubey",
+      "Purvish Prajapati"
+    ],
+    "cliente": "The Find Atelier",
+    "ano": 2026,
+    "pais": "Índia",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "artesanal-handmade",
+      "doodle"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://thefind.world/",
+    "captura": "https://thefind.world/",
+    "cor": "#BA4B27",
+    "fontes": [
+      "https://www.naughtynaughty.world/thefind/",
+      "https://winners.kyoorius.com/winners/2026/kda/16884-website-design-the-find-atelier-25-seater-supper-club-in-bandra-mumbai"
+    ],
+    "porque": "Clube de jantar de 25 lugares num casarão de 140 anos em Bandra, Mumbai, com identidade e site do estúdio Naughty Naughty, também de Mumbai. Uma porta de fotos de viagem em preto e branco, que mudam com o mouse, leva a uma página bege cheia de desenhos a giz de cera, como uma barraca de flores, uma mesa comprida posta, uma cloche e uma bicicleta, em volta da frase \"The More You Look, The More You Find.\" Entrou na First List do Kyoorius Design Awards de 2026."
+  },
+  {
+    "slug": "luke-drummond-dupuis",
+    "titulo": "Luke Drummond-Dupuis",
+    "autoria": [
+      "Luke Drummond-Dupuis"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2024,
+    "pais": "Canadá",
+    "disciplinas": [
+      "ui-ux-web",
+      "video"
+    ],
+    "esteticas": [
+      "colagem",
+      "surrealismo"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.lukedd.com/home",
+    "captura": "https://www.lukedd.com/home",
+    "cor": "#ED1C24",
+    "fontes": [
+      "https://www.designrush.com/best-designs/websites/luke-drummond-dupuis-website-design"
+    ],
+    "porque": "Portfólio de Luke Drummond-Dupuis, que trabalha com arte e design em Montreal e montou o site no Wix. Um tronco recortado com uma televisão antiga no lugar da cabeça, passando vídeo na tela, e por cima as seções em letras vermelhas desenhadas à mão: videografia, design gráfico, animação, 3D e fotografia."
+  },
+  {
+    "slug": "jasmine-gunarto",
+    "titulo": "Site de Jasmine Gunarto",
+    "autoria": [
+      "Diar Adelita Sury",
+      "Raihan Rachman"
+    ],
+    "cliente": "Jasmine Gunarto",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://jasminegunarto.com/",
+    "captura": "https://jasminegunarto.com/",
+    "cor": "#B05B3B",
+    "fontes": [
+      "https://www.awwwards.com/sites/jasmine-gunarto",
+      "https://www.siteofsites.co/websites/jasmine-gunarto"
+    ],
+    "porque": "Portfólio de Jasmine Gunarto, designer de animação da Indonésia que vive em Nova York, desenhado por Diar Adelita Sury e programado por Raihan Rachman, os dois na Indonésia. Um contador de 000 a 100 em numerais condensados dá lugar a JASMINE GUNARTO em preto enorme no topo de uma página quase branca, com um vídeo entre as palavras A MOTION e DESIGNER. Foi Site do Dia no Awwwards em 2026."
+  },
+  {
+    "slug": "karin-kiho",
+    "titulo": "Karin Kiho",
+    "autoria": [
+      "Karin Kiho"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "doodle"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://karinkiho.com/",
+    "captura": "https://karinkiho.com/",
+    "cor": "#0B2CE4",
+    "fontes": [
+      "https://www.siteofsites.co/websites/karin-kiho"
+    ],
+    "porque": "Portfólio de Karin Kiho, designer de interação do Japão que vive em Londres e desenhou e programou o site, em inglês e japonês. Abre desenhando o nome em contorno gigante sobre branco; depois, ao lado da apresentação, bolinhas azuis com olhos pulam numa grade que dá para mexer, e o menu marca a página atual com um círculo feito à mão."
+  },
+  {
+    "slug": "rabenrifaie",
+    "titulo": "RabenRifaie",
+    "autoria": [
+      "RabenRifaie",
+      "Ahmad Rifaie",
+      "Oliwia Mikołajczak"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Polônia",
+    "disciplinas": [
+      "ui-ux-web",
+      "ilustracao-3d"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "surrealismo"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://rabenrifaie.com/",
+    "captura": "https://rabenrifaie.com/",
+    "cor": "#AE9159",
+    "fontes": [
+      "https://www.awwwards.com/sites/rabenrifaie-studio-1",
+      "https://www.cssdesignawards.com/sites/rabenrifaie/49221/"
+    ],
+    "porque": "O estúdio polonês e singapurense de marca, web e 3D fez o próprio site no Framer. Depois de uma porta preta com contador e botão Welcome, um vídeo em 3D de colinas de grama com esferas que brilham como luas ocupa a tela, com som e rolagem na horizontal. Ganhou menção honrosa no Awwwards e foi Site do Dia no CSS Design Awards em 2026."
+  },
+  {
+    "slug": "emily-durham",
+    "titulo": "Site de Emily Durham",
+    "autoria": [
+      "Tiny Coast Digital",
+      "Britt Taylor"
+    ],
+    "cliente": "Emily Durham",
+    "ano": 2026,
+    "pais": "Canadá",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "pastel-dreamy"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://emilydurham.org/",
+    "captura": "https://emilydurham.org/",
+    "cor": "#561A4C",
+    "fontes": [
+      "https://www.tinycoastdigital.com/squarespace-projects/retro-web-design"
+    ],
+    "porque": "Site de Emily Durham, que faz recrutamento e cria conteúdo sobre carreira em Toronto, com identidade e design de Britt Taylor, do Tiny Coast Digital, de Vancouver. Retrô e Y2K: céu roxo com nuvens rosa, o nome em serifa creme enorme e uma foto de Emily em moldura de polaroide, de terno verde e telefone antigo na mão, num cenário rosa."
+  },
+  {
+    "slug": "the-red",
+    "titulo": "The Red",
+    "autoria": [
+      "Made Thought",
+      "Aristide Benoist"
+    ],
+    "cliente": "SHVO",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "cinematografico"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://www.333southwabash.com/",
+    "captura": "https://www.333southwabash.com/",
+    "cor": "#C32D30",
+    "fontes": [
+      "https://www.awwwards.com/sites/the-red",
+      "https://madethought.com/work/place/"
+    ],
+    "porque": "Site de locação do arranha-céu vermelho de 44 andares no centro de Chicago, rebatizado The Red pela SHVO em 2025, feito pelo estúdio Made Thought com o desenvolvedor Aristide Benoist. Abre com a torre vermelha entre os prédios do centro, ao entardecer, e uma faixa vermelha no rodapé; com a rolagem, um túnel em 3D com as paredes forradas de letras grossas cor de vinho: BUILT TO BE BOLD. Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "searching-for-utopian-living",
+    "titulo": "Searching for Utopian Living",
+    "autoria": [
+      "&Something",
+      "Tony Clarkson"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web",
+      "design-editorial",
+      "storytelling"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "documental"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://searchingforutopian.living/",
+    "captura": "https://searchingforutopian.living/",
+    "cor": "#000000",
+    "fontes": [
+      "https://andsomething.studio/project/market-hall-a-day-in-the-life"
+    ],
+    "porque": "Leitura longa sobre o mercado municipal de Shrewsbury, na Inglaterra, um prédio brutalista de 1965, feita pelo &Something, o estúdio de Tony Clarkson na mesma cidade, para os 60 anos do prédio. Letras condensadas enormes, SMH, enchem a tela e escurecem com a rolagem; depois vêm fotos em preto e branco, a lista de comerciantes e uma entrevista em áudio."
+  },
+  {
+    "slug": "born-social",
+    "titulo": "Born Social",
+    "autoria": [
+      "Human After All",
+      "James Woods",
+      "Laura Smith"
+    ],
+    "cliente": "Born Social",
+    "ano": 2021,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://bornsocial.com/",
+    "cor": "#1E49FF",
+    "fontes": [
+      "https://www.itsnicethat.com/news/human-after-all-born-social-graphic-design-230821"
+    ],
+    "porque": "Site da agência de redes sociais Born Social, de Londres e Nova York, feito pela Human After All junto com a nova marca, em 2021. Sobre branco, o nome em azul elétrico e um botão de contato em pílula azul; abaixo, um vídeo em tela cheia com o trabalho para os clientes."
+  },
+  {
+    "slug": "hot-dang-press",
+    "titulo": "Hot Dang Press",
+    "autoria": [
+      "Tropico",
+      "Forrest Aguar",
+      "Michelle Norris"
+    ],
+    "cliente": "Hot Dang Press",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "fotografia"
+    ],
+    "esteticas": [
+      "flash-direto",
+      "still-life",
+      "ludico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.tropicophoto.com/hot-dang-press/",
+    "captura": "https://www.tropicophoto.com/hot-dang-press/",
+    "cor": "#FCCA34",
+    "fontes": [
+      "https://www.tropicophoto.com/about/"
+    ],
+    "porque": "Ensaio do estúdio de fotografia Tropico, de Forrest Aguar e Michelle Norris, de Atlanta, para a Hot Dang Press, marca familiar de estampas para passar a ferro na roupa. Luz de estúdio dura e uniforme, fundos de cor chapada em amarelo-mostarda, azul, vermelho e verde, modelos de camisa e jaqueta estampadas, adesivos colados no rosto e uma natureza-morta com banana, pato, tomate e flores recortados."
+  },
+  {
+    "slug": "meta-human-after-all",
+    "titulo": "Design e sistemas de marca da Meta",
+    "autoria": [
+      "Human After All",
+      "Andrea Dell'Anna"
+    ],
+    "cliente": "Meta",
+    "ano": 2020,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "branding",
+      "design-grafico",
+      "design-editorial",
+      "motion-graphics"
+    ],
+    "esteticas": [
+      "holografico-iridescente",
+      "gradiente-aurora-mesh"
+    ],
+    "selos": [],
+    "link": "https://andreadellanna.com/meta",
+    "cor": "#0164D9",
+    "fontes": [
+      "https://andreadellanna.com/meta"
+    ],
+    "porque": "Mais de cinco anos de trabalho da Human After All, de Londres, para a Meta e seus apps, de 2020 em diante, com direção de design de Andrea Dell'Anna: um sistema para a marca Meta aparecer junto do Facebook, do Instagram e do WhatsApp em anúncios e comunicação, direção de arte com formas de vidro iridescente em 3D, o livro Build Brilliant Brands, de capa holográfica, e a vinheta do Reels para empresas."
+  },
+  {
+    "slug": "yann-calinski",
+    "titulo": "Fotografias de Yann Calinski",
+    "autoria": [
+      "Yann Calinski"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2022,
+    "pais": "Países Baixos",
+    "disciplinas": [
+      "fotografia"
+    ],
+    "esteticas": [
+      "analogico",
+      "documental",
+      "alto-contraste"
+    ],
+    "selos": [
+      "autoral"
+    ],
+    "link": "https://yanncalinski.com/",
+    "captura": "https://yanncalinski.com/",
+    "cor": "#D8D8DA",
+    "fontes": [
+      "https://yanncalinski.com/infos"
+    ],
+    "porque": "Yann Calinski, da França, nasceu em 1988, vive em Amsterdã e fotografa só em filme preto e branco, ampliando as fotos à mão num laboratório próprio, em papel de gelatina e prata. As séries percorrem Amsterdã, Marselha, Escócia, Marrocos, Mianmar e Laos: retratos de rua de perto, em grande angular, com luz natural, grão aparente e pretos fundos, na linhagem da fotografia humanista francesa."
+  },
+  {
+    "slug": "chasing-echo",
+    "titulo": "Chasing Echo",
+    "autoria": [
+      "Mathieu Maury",
+      "Cortège"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "França",
+    "disciplinas": [
+      "fotografia",
+      "video"
+    ],
+    "esteticas": [
+      "documental",
+      "portrait"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.cortege.services/projects/chasing-echo",
+    "captura": "https://www.cortege.services/projects/chasing-echo",
+    "cor": "#A59081",
+    "fontes": [
+      "https://www.cortege.services/"
+    ],
+    "porque": "Editorial de Mathieu Maury, que fotografa e dirige em Paris, produzido pela Cortège, de Paris, numa pista de corrida de galgos: cães de focinheira e coletes numerados, jovens modelos que os seguram, arquibancadas vazias e um cão em plena corrida. Cores suaves e de pouco contraste, como as de filme, luz nublada, retratos de corpo inteiro contra uma parede branca e detalhes de veludo, tricô e xadrez; há também um curta em 4:3."
+  },
+  {
+    "slug": "yun-gao",
+    "titulo": "Yun Gao",
+    "autoria": [
+      "Yun Gao"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade",
+      "design-grafico"
+    ],
+    "esteticas": [
+      "doodle",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.yun-gao.com/",
+    "captura": "https://www.yun-gao.com/",
+    "cor": "#FFF06A",
+    "fontes": [
+      "https://www.yun-gao.com/about"
+    ],
+    "porque": "Portfólio da designer Yun Gao, que vive em Nova York e se formou na Cooper Union em 2023, feito por ela no Readymag. A página inicial é amarela e é um jogo de vestir: em volta de uma cara redonda desenhada em traço preto ficam orelhas de gato, uma flor, um laço, óculos e uma xícara, sob DRAG TO CREATE YOUR DESIGNER LOOK em letras pretas enormes; quem visita monta o próprio \"visual de designer\" e pode mandar o resultado para um mural."
+  },
+  {
+    "slug": "kerstin-brueller",
+    "titulo": "Kerstin Brueller",
+    "autoria": [
+      "Kerstin Brueller"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Áustria",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "artesanal-handmade",
+      "luxo-editorial"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://kerstinbrueller.com/",
+    "captura": "https://kerstinbrueller.com/",
+    "cor": "#A82828",
+    "fontes": [
+      "https://kerstinbrueller.com/"
+    ],
+    "porque": "Site da designer de marca e ilustradora austríaca Kerstin Brueller, que trabalha para empreendedoras veganas e marcas que respeitam os animais e é ativista pelos direitos animais. O logo é uma assinatura em pincel vermelho; abaixo, uma foto dela recortada em semicírculo sobre azul-claro, com \"Authentic Brand Strategy & Design\" em serifa branca, ao lado de um painel vermelho com um bordado de um cachorro entre flores, que leva à loja de arte original."
+  },
+  {
+    "slug": "spiral-getty",
+    "titulo": "Spiral Getty",
+    "autoria": [
+      "Shaheer Tarar"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "interatividade",
+      "design-digital"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "line-art"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://spiralgetty.wiki/",
+    "captura": "https://spiralgetty.wiki/",
+    "cor": "#0A0A0A",
+    "fontes": [
+      "https://shaheer.info/"
+    ],
+    "porque": "Ferramenta de pesquisa visual de Shaheer Tarar, que trabalha com arte de mídia e geografia em Londres. Sobre preto, uma espiral de linhas brancas finas envolve uma caixa \"Search Wikipedia\": a partir da imagem da página de um termo, ela segue uma toca de coelho de link em link e desenha o caminho, como na viagem que vai da obra de land art Spiral Jetty até os livros eletrônicos."
+  },
+  {
+    "slug": "yy-wang",
+    "titulo": "YY Wang",
+    "autoria": [
+      "YY Wang"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web",
+      "design-grafico"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://yywang.cargo.site/",
+    "captura": "https://yywang.cargo.site/",
+    "cor": "#B8B8B8",
+    "fontes": [
+      "https://yywang.cargo.site/Info"
+    ],
+    "porque": "Site da artista multimídia YY Wang, que trabalha entre o Reino Unido e a China e expõe em Glasgow, Londres e Nova York, feito por ela no Cargo. Sobre cinza, o nome em rosa e os nomes das seções, como Sculptures, Paintings, Performance e Magic Shop!, espalhados pela tela em letras miúdas, como ícones soltos numa área de trabalho; reúne esculturas, pinturas, vídeo, capas e design gráfico de uma obra marcada pela cultura da internet dos anos 2000."
+  },
+  {
+    "slug": "tast-coffee",
+    "titulo": "tāst Coffee",
+    "autoria": [
+      "Golden Launch Creative",
+      "Happy Site Club"
+    ],
+    "cliente": "tāst Coffee",
+    "ano": 2024,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "documental"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://tastcoffee.com/",
+    "captura": "https://tastcoffee.com/",
+    "cor": "#E8425A",
+    "fontes": [
+      "https://tastcoffee.com/"
+    ],
+    "porque": "Loja da torrefação tāst Coffee, de Washington, feita pelos estúdios Golden Launch Creative, de Atlanta, e Happy Site Club. COFFEE FOR THE LIVE ONES, em letras condensadas vermelho-rosadas, com LIVE em itálico serifado, emoldura um vídeo de um homem passando café no coador numa cozinha de casa; um cartão rosa traz o verbete \"(tāst) verb. To ascertain the flavor of.\" Os cafés saem em \"volumes\" sazonais, como edições de revista."
+  },
+  {
+    "slug": "journey-digital",
+    "titulo": "Journey Digital",
+    "autoria": [
+      "Journey Digital"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Nova Zelândia",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://journey-digital.com/",
+    "captura": "https://journey-digital.com/",
+    "cor": "#0B1B33",
+    "fontes": [
+      "https://journey-digital.com/"
+    ],
+    "porque": "Site da agência independente de design e estratégia Journey Digital, de Auckland e Londres, feito por ela mesma no Framer. Abre num céu estrelado sobre o mar à noite, com o logo, uma estrela de pontas irregulares, entre \"Brave Navigators\" e \"for Bold Journeys\", e os relógios das duas cidades nas pontas."
+  },
+  {
+    "slug": "ocean-films",
+    "titulo": "Ocean",
+    "autoria": [
+      "Cuchillo"
+    ],
+    "cliente": "Ocean",
+    "ano": 2025,
+    "pais": "Brasil",
+    "disciplinas": [
+      "ui-ux-web",
+      "video"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "organico"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://oceanfilms.com.br/",
+    "captura": "https://oceanfilms.com.br/",
+    "cor": "#F2E600",
+    "fontes": [
+      "https://www.awwwards.com/sites/ocean-2"
+    ],
+    "porque": "Site da produtora brasileira Ocean, fundada em 2000, com casas no Rio de Janeiro e em São Paulo, feito pelo estúdio espanhol Cuchillo. OCEAN em amarelo, na vertical, ocupa toda a altura da tela ao lado de um filme em tela cheia, aqui uma árvore vista de cima entre samambaias, com um círculo amarelo fino por cima e o menu em amarelo. Foi Site do Dia no Awwwards em novembro de 2025."
+  },
+  {
+    "slug": "235-music-publishing",
+    "titulo": "235 Music Publishing",
+    "autoria": [
+      "TPS"
+    ],
+    "cliente": "235 Music Publishing",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "portrait"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://235musicpublishing.com/",
+    "captura": "https://235musicpublishing.com/",
+    "cor": "#2B2B2B",
+    "fontes": [
+      "https://235musicpublishing.com/about/",
+      "https://tristanpalmerstudio.com/"
+    ],
+    "porque": "Site da editora musical londrina 235 Music Publishing, que cuida de compositores e licenças de sincronização, feito pelo estúdio de marca TPS, também de Londres. O elenco gira numa roda de nomes em letras condensadas sobre um retrato escurecido, aqui uma mulher de vestido vermelho apoiada numa esfera de pedra, com Bess Atwell em destaque na roda."
+  },
+  {
+    "slug": "hannah-miles",
+    "titulo": "Hannah Miles",
+    "autoria": [
+      "Extract Studio"
+    ],
+    "cliente": "Hannah Miles",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web",
+      "fotografia"
+    ],
+    "esteticas": [
+      "luxo-editorial",
+      "portrait"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://www.hannahmiles.com/",
+    "captura": "https://www.hannahmiles.com/",
+    "cor": "#F7F5F1",
+    "fontes": [
+      "https://www.awwwards.com/sites/hannah-miles",
+      "https://extract.studio/"
+    ],
+    "porque": "Portfólio de Hannah Miles, que fotografa moda masculina, retrato e publicidade em Londres, feito pelo estúdio Extract, também de Londres. Sobre off-white, uma grade de fotos se entrelaça com HANNAH MILES em letras condensadas altíssimas, que passam por trás de umas e pela frente de outras. Ganhou menção honrosa no Awwwards em 2025."
+  },
+  {
+    "slug": "studio-joiedooi",
+    "titulo": "studioJOIEDOOI",
+    "autoria": [
+      "Joie Minsoo Kim"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Coreia do Sul",
+    "disciplinas": [
+      "ui-ux-web",
+      "design-grafico"
+    ],
+    "esteticas": [
+      "line-art",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://joiedooi.com/",
+    "captura": "https://joiedooi.com/",
+    "cor": "#3D3DD8",
+    "fontes": [
+      "https://joiedooi.com/"
+    ],
+    "porque": "Site do studioJOIEDOOI, estúdio de cinema, impressos, web e design gráfico fundado por Joie Minsoo Kim, que fez o próprio site. Sobre cinza-claro, arcos concêntricos azuis finos, como um diagrama, cercam uma foto em formato oval de impressos sobre uma mesa de madeira, com o texto em letras mono azuis miúdas. Lista projetos como o site do HOO Festival, um festival de música clássica numa cidade rural nas montanhas, e um documentário sobre uma oficina de hanok, a casa tradicional coreana."
+  },
+  {
+    "slug": "maskatorium",
+    "titulo": "Maskatorium",
+    "autoria": [
+      "Wix Studio",
+      "Dor Moshe",
+      "Sari Lorber",
+      "Matan Shomer"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Israel",
+    "disciplinas": [
+      "ui-ux-web",
+      "ilustracao-3d",
+      "interatividade"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "still-life"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://www.maskatorium.com/",
+    "captura": "https://www.maskatorium.com/",
+    "cor": "#1E1E1E",
+    "fontes": [
+      "https://www.awwwards.com/sites/maskatorium"
+    ],
+    "porque": "Museu interativo de máscaras rituais do Web.Lab, o laboratório de experimentos do Wix Studio, desenhado por Dor Moshe, montado por Sari Lorber e programado por Matan Shomer. Sobre preto texturizado, máscaras fotografadas de madeira, bronze e fibra trançada surgem nas bordas em volta do título em serifa com brilho, \"7000 BCE – Today\"; seis culturas ganham vida com paralaxe que segue o mouse, e cada máscara, em 3D, gira e conta seu simbolismo. Ganhou menção honrosa no Awwwards em 2025."
+  },
+  {
+    "slug": "shifting-senses",
+    "titulo": "Shifting Senses",
+    "autoria": [
+      "Wix Studio",
+      "Jean Lorenzo",
+      "Saleena Aggarwal",
+      "May Goldshtain"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Israel",
+    "disciplinas": [
+      "ui-ux-web",
+      "storytelling",
+      "impacto-social"
+    ],
+    "esteticas": [
+      "gradiente-aurora-mesh",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://risingtemps.com/",
+    "captura": "https://risingtemps.com/",
+    "cor": "#E86A2C",
+    "fontes": [
+      "https://www.awwwards.com/sites/shifting-senses"
+    ],
+    "porque": "História visual do Web.Lab, o laboratório do Wix Studio, sobre o que o aquecimento faz com os animais selvagens, do alto das montanhas ao fundo do mar, feita por Jean Lorenzo, Saleena Aggarwal e May Goldshtain. Abre em preto com faixas horizontais borradas de laranja, rosa e azul, como um mapa de calor, sob o título em serifa condensada; cada parada é um animal e uma altitude, como o condor-dos-andes a 5.500 metros, que depende das correntes de ar quente para voar quase sem bater as asas, com as fontes de cada dado. Ganhou menção honrosa no Awwwards em 2025."
+  },
+  {
+    "slug": "malavikas-notes",
+    "titulo": "Malavika's Notes",
+    "autoria": [
+      "Malavika"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "organico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://malavikainmotion.com/",
+    "captura": "https://malavikainmotion.com/",
+    "cor": "#3A1630",
+    "fontes": [
+      "https://malavikainmotion.com/about"
+    ],
+    "porque": "Caderno de notas de Malavika, designer de Bangalore que trabalha na Tandem, em Nova York, e se descreve como \"web-developer mediana\"; o site roda num tema feito sob medida. Sobre papel quadriculado creme, as notas viram uma rede de pontos roxo-escuros e verdes ligados por linhas finas, que se juntam como uma constelação; os temas vão de dança e animação a sites interativos e movimentos sociais."
+  },
+  {
+    "slug": "vitamins-studio",
+    "titulo": "vitamins.studio",
+    "autoria": [
+      "vitamins.studio"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "colagem",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://vitaminsstudio.work/",
+    "captura": "https://vitaminsstudio.work/",
+    "cor": "#F2E21B",
+    "fontes": [
+      "https://vitaminsstudio.work/"
+    ],
+    "porque": "Site e identidade do coletivo de design vitamins.studio, de Nova York, feitos por ele mesmo e atualizados em julho de 2025. Sobre cinza-claro, \"vitamins | studio\" em letras grandes, com uma cápsula amarela no lugar da barra e duas pessoas recortadas se esticando nas pontas como parênteses. Tudo segue a metáfora da vitamina: os serviços viram pílulas, como a \"Identity Booster Pill\" para marcas e o \"Editorial Sunshine\" para revistas e livros."
+  },
+  {
+    "slug": "seated",
+    "titulo": "SEATED",
+    "autoria": [
+      "Valeriia Babicheva"
+    ],
+    "cliente": "SEATED",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding"
+    ],
+    "esteticas": [
+      "sketch-esboco",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://seated.nyc/",
+    "captura": "https://seated.nyc/",
+    "cor": "#1A1A1A",
+    "fontes": [
+      "https://www.awwwards.com/sites/seated"
+    ],
+    "porque": "Site e identidade visual da SEATED, agência de experiências gastronômicas de Nova York que faz coquetéis, jantares, viagens e oficinas, criados do zero por Valeriia Babicheva, designer digital que vive na Geórgia. No papel cinza, o nome toma a largura da tela com S e ED em preto maciço e EAT rabiscado a giz de cera no meio, e \"CONNECT\" ganha um círculo feito à mão. Ganhou menção honrosa no Awwwards em janeiro de 2026."
+  },
+  {
+    "slug": "prototype-studio",
+    "titulo": "Prototype",
+    "autoria": [
+      "Beaucoup"
+    ],
+    "cliente": "Prototype",
+    "ano": 2025,
+    "pais": "França",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.prototypestudio.fr/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.prototypestudio.fr/legal"
+    ],
+    "porque": "Site da Prototype, casa criativa de Paris fundada em 2017 por Sophie Goussin e Fred Bauer, que junta consultoria, produção e fábrica digital, desenhado e programado pelo estúdio Beaucoup, de Lyon. Abre com um contador de 00 a 100 e organiza os serviços em quatro frentes numeradas: marca, narrativa criativa, produção e pós-produção."
+  },
+  {
+    "slug": "ukwial",
+    "titulo": "UKWIAŁ",
+    "autoria": [
+      "Justyna Bugajczyk"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "fotografia",
+      "artesanato"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "surrealismo"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://ukwial.com/",
+    "captura": "https://ukwial.com/",
+    "cor": "#D8262B",
+    "fontes": [
+      "https://ukwial.com/info"
+    ],
+    "porque": "Site de UKWIAŁ, nome artístico de Justyna Bugajczyk, artista polonesa que vive em Los Angeles e trabalha com fotografia, cerâmica, instalação e direção de arte; feito no Framer. UKWIAŁ, em letras vermelhas condensadas, ocupa a largura da tela, e no meio uma mulher de cabelos longos emerge de uma forma azul e mole, como uma peça de cerâmica; o menu tem quatro caixas, uma para cada frente."
+  },
+  {
+    "slug": "minor-rose",
+    "titulo": "Minor Rose",
+    "autoria": [
+      "Graphics Dept."
+    ],
+    "cliente": "Minor Rose",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "glitch",
+      "organico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://minorrose.com/",
+    "captura": "https://minorrose.com/",
+    "cor": "#E2672E",
+    "fontes": [
+      "https://minorrose.com/",
+      "https://graphicsdept.com/"
+    ],
+    "porque": "Site do salão de cabeleireiro Minor Rose, em Gramercy, Nova York, feito pelo estúdio de marca Graphics Dept. Uma foto de um jardim com flores laranja vira tela inteira, e a rosa do nome aparece no meio desfeita em pontos e pixels, que escorrem em riscos verticais; o menu fica nos cantos, em branco."
+  },
+  {
+    "slug": "sage-wizdom-labs",
+    "titulo": "Sage",
+    "autoria": [
+      "Fantik Studio"
+    ],
+    "cliente": "Wizdom Labs",
+    "ano": 2025,
+    "pais": "Ucrânia",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding",
+      "ilustracao-3d"
+    ],
+    "esteticas": [
+      "futurista",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://sage.fantik.studio/",
+    "captura": "https://sage.fantik.studio/",
+    "cor": "#0A0A0A",
+    "fontes": [
+      "https://www.awwwards.com/sites/sage-r",
+      "https://fantik.studio/"
+    ],
+    "porque": "Marca e página de lançamento em 3D da Sage, plataforma da Wizdom Labs para comprar, vender e trocar modelos de IA, feitas pelo Fantik Studio, fundado em Kiev em 2024. Abre em preto com um disco de vidro escuro em 3D que gira mostrando a porcentagem do carregamento, sobre o logo SAGE em letras largas e retas. Ganhou menção honrosa no Awwwards em novembro de 2025."
+  },
+  {
+    "slug": "something-familiar",
+    "titulo": "Something Familiar",
+    "autoria": [
+      "Something Familiar"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://somethingfamiliar.co.uk/",
+    "captura": "https://somethingfamiliar.co.uk/",
+    "cor": "#111111",
+    "fontes": [
+      "https://somethingfamiliar.co.uk/"
+    ],
+    "porque": "Site da agência de marca e digital Something Familiar, de Bristol, empresa B Corp, feito por ela mesma. Abre em preto com uma frase só, \"Brands outgrow themselves. We help them catch up.\", e os relógios de Bristol e Nova York nos cantos; abaixo, os casos aparecem em cartões claros com o resultado em números, como os 117% a mais de leads qualificados que o site da Appcast passou a gerar."
+  },
+  {
+    "slug": "nektar",
+    "titulo": "Nektar",
+    "autoria": [
+      "Union Union"
+    ],
+    "cliente": "Nektar",
+    "ano": 2025,
+    "pais": "Suíça",
+    "disciplinas": [
+      "ui-ux-web",
+      "video"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.nektar.tv/",
+    "captura": "https://www.nektar.tv/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.nektar.tv/impressum",
+      "https://unionunion.ch/"
+    ],
+    "porque": "Site da produtora suíça Nektar, de filme, fotografia e animação, desenhado e programado pelo estúdio Union Union. NEKTAR, em letras largas e pesadas, fica no alto de uma montagem de imagens dos trabalhos, aqui mãos segurando uma pedra no trabalho \"A Study of: Body, Material, Terrain\", para a Arc'teryx, ao lado de uma foto em preto e branco e da lista de serviços em letras miúdas."
+  },
+  {
+    "slug": "victoria-gee",
+    "titulo": "Victoria Gee",
+    "autoria": [
+      "Cuchillo"
+    ],
+    "cliente": "Victoria Gee",
+    "ano": 2025,
+    "pais": "Espanha",
+    "disciplinas": [
+      "ui-ux-web",
+      "fotografia"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "documental"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://victoriagee.es/",
+    "captura": "https://victoriagee.es/",
+    "cor": "#0A0A0A",
+    "fontes": [
+      "https://victoriagee.es/"
+    ],
+    "porque": "Portfólio da fotógrafa e realizadora espanhola Victoria Gee, que trabalha com identidade, memória do território e música, feito pelo estúdio Cuchillo. Sobre preto, VICTORIA GEE em letras cinza condensadas enormes atravessa uma coluna vertical de fotos pequenas, entre retratos e paisagens, que corre pelo meio da tela."
+  },
+  {
+    "slug": "atc-2025",
+    "titulo": "2025 Art & Technology Conference",
+    "autoria": [
+      "Hyunji Kim",
+      "Sunmyeong Lee",
+      "Junsu Kim",
+      "Seoyoung Kim"
+    ],
+    "cliente": "Universidade Sogang",
+    "ano": 2025,
+    "pais": "Coreia do Sul",
+    "disciplinas": [
+      "ui-ux-web",
+      "design-grafico",
+      "interatividade"
+    ],
+    "esteticas": [
+      "doodle",
+      "line-art",
+      "ludico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.2025atc.com/main",
+    "captura": "https://www.2025atc.com/main",
+    "cor": "#D8EDDB",
+    "fontes": [
+      "https://www.2025atc.com/about"
+    ],
+    "porque": "Site da mostra anual do curso de Arte e Tecnologia da Universidade Sogang, em Seul, que em 2025 se chamou 울퉁불퉁하게 말아리, algo como \"falar aos solavancos\", sobre falar com a própria voz sem pedir licença. Sobre verde-menta, uma linha rabiscada e cheia de curvas vai ligando balõezinhos de fala, estrelas e uma mancha laranja. Feito pelos alunos: direção criativa de Hyunji Kim, equipe de design visual com Sunmyeong Lee e equipe de desenvolvimento web com Junsu Kim, Seoyoung Kim e Sunmyeong Lee."
   }
 ]

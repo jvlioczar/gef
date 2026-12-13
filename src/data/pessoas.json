@@ -2,11 +2,23 @@
   "Adhemas Batista": {
     "site": "https://adhemas.com/"
   },
+  "Adi Dizdarevic": {
+    "site": "https://www.adidizdarevic.com/"
+  },
+  "Andrea Dell'Anna": {
+    "site": "https://andreadellanna.com/"
+  },
   "Angela Milosevic": {
     "site": "https://www.angelamilosevic.com/"
   },
+  "Anjali Darbha": {
+    "site": "https://www.anjalidarbha.com/"
+  },
   "Aristide Benoist": {
     "site": "https://www.awwwards.com/aristidebenoist/"
+  },
+  "Asim Hameed": {
+    "site": "https://www.asimorb.com/"
   },
   "Axel Durand": {
     "site": "https://axeldurand.eu/"
@@ -26,6 +38,15 @@
   },
   "Camille Mormal": {
     "site": "https://camillemormal.com/"
+  },
+  "Chad Lamson": {
+    "site": "https://chadlamson.dev/"
+  },
+  "Chi Quach": {
+    "site": "https://chiquach.com/"
+  },
+  "Chus Margallo": {
+    "site": "https://chusmargallo.com/"
   },
   "Clara Kirkpatrick": {
     "site": "https://clarakirkpatrick.com/"
@@ -58,6 +79,9 @@
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Earl_R._Dean"
     }
+  },
+  "Edgard Kozlowski": {
+    "site": "https://edkf.com.br/"
   },
   "Eduardo Terrazas": {
     "wikipedia": {
@@ -113,6 +137,12 @@
   "Iris Kwon": {
     "site": "https://childappetite.com/"
   },
+  "Joie Minsoo Kim": {
+    "site": "https://joiedooi.com/"
+  },
+  "Joo Eon Park": {
+    "site": "https://jooeonpark.com/"
+  },
   "Josef Müller-Brockmann": {
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann"
@@ -121,11 +151,23 @@
   "Josh Chant": {
     "site": "https://joshchant.com/"
   },
+  "Justin Lerner": {
+    "site": "https://jlern.com/"
+  },
+  "Justyna Bugajczyk": {
+    "site": "https://ukwial.com/"
+  },
   "Kaixa": {
     "instagram": "https://www.instagram.com/kaixa.219/"
   },
+  "Karin Kiho": {
+    "site": "https://karinkiho.com/"
+  },
   "Kash Lingat": {
     "site": "https://geokash.com/"
+  },
+  "Kerstin Brueller": {
+    "site": "https://kerstinbrueller.com/"
   },
   "Kurt Winter": {
     "site": "https://www.kurtwinterdesign.com/"
@@ -138,6 +180,12 @@
   },
   "Lucas Roßmann": {
     "site": "https://nexene.at/"
+  },
+  "Luke Drummond-Dupuis": {
+    "site": "https://www.lukedd.com/"
+  },
+  "Malavika": {
+    "site": "https://malavikainmotion.com/"
   },
   "Mees Verberne": {
     "site": "https://meesverberne.com/"
@@ -160,16 +208,28 @@
     "instagram": "https://www.instagram.com/kuntzeldeygas/",
     "vimeo": "https://vimeo.com/kuntzeldeygas"
   },
+  "Oliwia Mikołajczak": {
+    "site": "https://omikolajczak.com/"
+  },
+  "Omi Bahuguna": {
+    "site": "https://www.omibahuguna.com/"
+  },
   "Pedro Ramírez Vázquez": {
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Pedro_Ram%C3%ADrez_V%C3%A1zquez"
     }
+  },
+  "Purvish Prajapati": {
+    "site": "https://purvish.design/"
   },
   "Romain Granai": {
     "site": "https://romaingranai.xyz/"
   },
   "Ronald de Groot": {
     "site": "https://ronalddegroot.com/"
+  },
+  "Rory James Allen": {
+    "site": "https://rory.hogwild.uk/"
   },
   "Saul Bass": {
     "wikipedia": {
@@ -184,10 +244,34 @@
     },
     "instagram": "https://www.instagram.com/sebastiaosalgadooficial/"
   },
+  "Shaheer Tarar": {
+    "site": "https://shaheer.info/"
+  },
   "Siarhiej Lisoŭski": {
     "site": "https://lisouski.com/"
   },
+  "Steve Salgado": {
+    "site": "https://stash.cool/"
+  },
+  "Sébastien Lempens": {
+    "site": "https://sebastien-lempens.com/"
+  },
+  "Tanaya Khadke": {
+    "site": "https://tanayakhadke.com/"
+  },
   "Ty Finck": {
     "site": "https://tyfromtheinternet.com/"
+  },
+  "Vianna Kwok": {
+    "site": "https://thepeopleiknow.site/"
+  },
+  "Yann Calinski": {
+    "site": "https://yanncalinski.com/"
+  },
+  "Yun Gao": {
+    "site": "https://www.yun-gao.com/"
+  },
+  "YY Wang": {
+    "site": "https://yywang.cargo.site/"
   }
 }

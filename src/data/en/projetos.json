@@ -595,5 +595,319 @@
     "cliente": "Self-initiated",
     "pais": "Canada",
     "porque": "The personal archive of Vancouver developer and maker Kash Lingat, who designed and built the site. Beside a list of projects in typewriter-style type, split into hardware and software, a pale blue ground holds loose cut-out photos of things she made and collected, from a computer built into a carrying case to stones, twigs and flowers, alongside an ASCII cat and a working MP3 player. A button picks a random page, and you can change the background color."
+  },
+  "pattern-breaking": {
+    "titulo": "Pattern Breaking",
+    "pais": "United Kingdom",
+    "porque": "A digital intervention by British impact agency Driftime, made in a two-week internal hackathon from a team member's master's thesis. It recreates an ultra-fast-fashion store's interface and labels each manipulative design trick as a specimen: fake urgency timers, low-stock warnings, hidden fees, pre-ticked cookies. A counter tallies the truckloads of dumped clothing since the page opened. It won an Honorable Mention on Awwwards in 2026.",
+    "cliente": "Self-initiated"
+  },
+  "joo-eon-park": {
+    "titulo": "Joo Eon Park",
+    "pais": "United States",
+    "porque": "The portfolio of New York designer, developer and artist Joo Eon Park, who designed and coded the site. It opens on black with MULTI DISCIPLINARY in white letters cut into strips that rebuild like a screen glitch, above \"Creative Technologist\"; it mixes websites, posters for Brooklyn techno nights and 3D visual experiments in an ASCII effect, with light and dark modes, its own cursor and a live section of Joo's most-played albums.",
+    "cliente": "Self-initiated"
+  },
+  "bonded": {
+    "titulo": "Bonded",
+    "pais": "United States",
+    "porque": "The Madison, Wisconsin, brand studio, whose clients include Target, AARP and the ACLU, built its own site in Framer: its name in huge, heavy cream letters in front of red spheres and a chrome ribbon curling in 3D, project videos, an ALL ARE WELCOME strip and a clock counting to the next \"Bond Session\". It won an Honorable Mention on Awwwards in 2025.",
+    "cliente": "Self-initiated"
+  },
+  "hogwild": {
+    "titulo": "Hogwild",
+    "pais": "United Kingdom",
+    "porque": "London's Rory James Allen drew the map of Tinsel Town, the town in the made-up Wild West of the Wild Hogs, in isometric pixel art and hand-coded it all; each building leads to a site Rory made or to a friend's site. Smoke rises from chimneys, a handcar runs along the tracks, a radio tower broadcasts messages letter by letter, and there is a minesweeper and a noticeboard visitors can draw on.",
+    "cliente": "Self-initiated"
+  },
+  "the-people-i-know": {
+    "titulo": "The People I Know",
+    "pais": "United States",
+    "porque": "An archive of conversations with people in architecture, art and tech whom Vianna Kwok admires; Vianna designed and coded it. It opens on a cozy hand-drawn room with a blue whale having tea, and each interview is a door; clicks make sounds, there is confetti and a custom cursor.",
+    "cliente": "Self-initiated"
+  },
+  "chus-margallo": {
+    "titulo": "Chus Margallo Space",
+    "pais": "Spain",
+    "porque": "The portfolio of Barcelona art director and interface designer Chus Margallo, built as an old operating system: it loads like an amber terminal with scanlines, then opens a pixel desktop with a beach, palm trees and a wave, holding Paint, a music player, a guestbook, a skateboarding game and the trash. The site was built with Lovable, a tool that generates apps with AI. It won an Honorable Mention on Awwwards and was Site of the Month on Orpetron.",
+    "cliente": "Self-initiated"
+  },
+  "anima": {
+    "titulo": "Anima",
+    "pais": "France",
+    "porque": "The site of Paris venture studio Anima, which backs nature-inspired tech companies, made by the Lyon studio Beaucoup. After a counter from 0 to 100, the headline appears on greenish gray with thin frames, crossed by a dry 3D branch with moss that turns as you scroll. It won an Honorable Mention on Awwwards in 2026."
+  },
+  "tanaya-khadke": {
+    "titulo": "Tanaya Khadke",
+    "pais": "United States",
+    "porque": "The portfolio of illustrator and motion designer Tanaya Khadke, who is Indian, is based in Brooklyn and designed it as a visual journal, building it in Framer with designer Anjali Darbha. On grid paper, the name in huge black brush script and a draggable collage of work: a newspaper, a painted card, a tea can, a tiger, a stamp, among pink and green shapes.",
+    "cliente": "Self-initiated"
+  },
+  "digital-meadow": {
+    "titulo": "Digital Meadow",
+    "pais": "Australia",
+    "porque": "Laird Kruger's one-man studio in Eumundi, on Australia's Sunshine Coast, which makes websites, graphics, games and \"obscure tech\", has a site that imitates a code editor: a file tree on the left, line numbers, falling character rain, scrambling letters and a list of achievements, such as visiting the meadow and petting the dogs.",
+    "cliente": "Self-initiated"
+  },
+  "camila-rosa": {
+    "titulo": "Camila Rosa website",
+    "pais": "United States",
+    "porque": "The site of Brazilian illustrator Camila Rosa, who lives in Brooklyn and has drawn for The New Yorker, Nike and Apple, made by Brazilian designer Edgard Kozlowski. On white, a minimal menu and a small drawn face in the center; below, on a hot-pink band, a reel of Camila's work, such as a skatepark painted in Rio, then a list of clients in big letters, each with a small illustration beside it. It won an Honorable Mention on Awwwards in 2025."
+  },
+  "justin-lerner": {
+    "titulo": "Justin Lerner",
+    "pais": "United States",
+    "porque": "The portfolio of Portland developer and animator Justin Lerner, made by Justin to spark curiosity and play. Thin lines draw a grid of white squares, where the letters J-L-E-R-N, in a heavy slab serif, alternate with project icons: a yellow pixel speech bubble, a granola bowl, an umbrella. It won an Honorable Mention on Awwwards in 2026.",
+    "cliente": "Self-initiated"
+  },
+  "maxime-sibue": {
+    "titulo": "Maxime Sibué website",
+    "pais": "France",
+    "porque": "The site of Grenoble video director Maxime Sibué, made by Lyon's Bureau Nicolas Leuliet. Thirteen black-and-white stills flash behind a giant white SIBUE and slide away upward; then the chosen project's film fills the screen, with the titles in a row across the middle, a bar that fills as the video plays and a timecode like an editing suite's."
+  },
+  "omi-bahuguna": {
+    "titulo": "Omi Bahuguna",
+    "pais": "United States",
+    "porque": "The portfolio of Omi Bahuguna, an NYU ITP graduate now at Google, who designed the site and coded it with help from Claude Code. On dotted near-black, projects are scattered across a table you drag with the mouse; one card says HI, I'M OMI., and a button swaps the mess for a grid.",
+    "cliente": "Self-initiated"
+  },
+  "san-rita": {
+    "titulo": "San Rita",
+    "pais": "Canada",
+    "porque": "Montreal creative studio San Rita turned its own site into a 3D map: after a TERRAFORMING ACTIVATED notice come reddish mountains, rivers and forests built from real elevation data, with a satellite-photo texture, pale green trails and hotspots leading to projects, and the line \"A creative studio where brands and stories move off-trails\" in condensed letters. It was Site of the Day on Awwwards in 2026 and won the Developer Award.",
+    "cliente": "Self-initiated"
+  },
+  "conversation-design": {
+    "titulo": "Conversation Design",
+    "pais": "United States",
+    "porque": "A site that Saigon-born product designer Chi Quach spent two months making to explain conversation design, the craft of dialogue between people and machines. It opens on a turquoise sky with puffy cartoon clouds and the word \"conversation\" rising from the bottom of the screen; scrolling runs down a timeline from oral tradition, 50,000 years ago, to the AI agents of 2026, with illustrated objects from each era.",
+    "cliente": "Self-initiated"
+  },
+  "caspers-caviar": {
+    "titulo": "Casper's Caviar",
+    "pais": "United States",
+    "porque": "A New York sturgeon caviar store, designed by the New York studio A Unified Whole. A dark full-screen video shows a sea of roe in close-up, with the serif and script logo in the center; the logo leaves and slots into the menu as you scroll, and then the three tins sit side by side. It won an Honorable Mention on Awwwards in 2026."
+  },
+  "divided-by-13": {
+    "titulo": "Divided by 13",
+    "pais": "United States",
+    "porque": "The site of Divided by 13, a California maker of tube amplifiers built by hand one at a time, designed and coded by Chad Lamson. It opens on a full-screen photo cut by a diagonal cream panel, the headline \"Turn it up. Break the rules.\" and a cut-out amp on top; below, a marquee runs \"Hand built amplifiers from California, USA\"."
+  },
+  "stash": {
+    "titulo": "Stash",
+    "pais": "Australia",
+    "porque": "A resource directory for designers kept by Steve Salgado in Australia, which began as a bookmark folder that got out of hand. The hand-coded site opens with its name in huge letters, \"Open 24 Hours\" at the top and a numbered table of tools, studios and foundries; dead sites crumble on screen. It won an Honorable Mention on Awwwards in 2026.",
+    "cliente": "Self-initiated"
+  },
+  "asim-hameed": {
+    "titulo": "ASIM.O",
+    "pais": "Norway",
+    "porque": "The portfolio of Norway-based architect and researcher Asim Hameed, where the Arabic letters of Asim's name are the menu: four letters in Nastaliq script that you can move, rotate, scale and mirror, on cream, beside a blurred orb of light that slowly changes color, with grain on top.",
+    "cliente": "Self-initiated"
+  },
+  "topograph": {
+    "titulo": "Topograph",
+    "pais": "Bosnia and Herzegovina",
+    "porque": "A browser app that turns elevation data, real or procedural, into printable topographic maps, designed and coded by Bosnian designer Adi Dizdarevic. The page opens on a 3D relief of contour lines and the headline \"From data to art.\" in a serif; as you scroll, the terrain moves through six numbered features.",
+    "cliente": "Self-initiated"
+  },
+  "the-find": {
+    "titulo": "The Find",
+    "pais": "India",
+    "porque": "A 25-seat supper club in a 140-year-old mansion in Bandra, Mumbai, with identity and site by the Mumbai studio Naughty Naughty. A gate of black-and-white travel photos that change as the mouse moves leads to a beige page full of crayon drawings, such as a flower stall, a long set table, a cloche and a bicycle, around the line \"The More You Look, The More You Find.\" It made the First List of the 2026 Kyoorius Design Awards."
+  },
+  "luke-drummond-dupuis": {
+    "titulo": "Luke Drummond-Dupuis",
+    "pais": "Canada",
+    "porque": "The portfolio of Montreal artist and designer Luke Drummond-Dupuis, who put it together on Wix. A cut-out torso with an old TV for a head, video playing on its screen, and on top the sections in hand-drawn red letters: videography, graphic design, animation, 3D and photography.",
+    "cliente": "Self-initiated"
+  },
+  "jasmine-gunarto": {
+    "titulo": "Jasmine Gunarto website",
+    "pais": "United States",
+    "porque": "The portfolio of Indonesian motion designer Jasmine Gunarto, who lives in New York, designed by Diar Adelita Sury and coded by Raihan Rachman, both in Indonesia. A counter from 000 to 100 in condensed numerals gives way to a huge black JASMINE GUNARTO across the top of an off-white page, with a video between the words A MOTION and DESIGNER. It was Site of the Day on Awwwards in 2026."
+  },
+  "karin-kiho": {
+    "titulo": "Karin Kiho",
+    "pais": "United Kingdom",
+    "porque": "The portfolio of Japanese interaction designer Karin Kiho, who lives in London and designed and coded it, in English and Japanese. It opens by drawing the name in a giant outline on white; then, beside the intro, little blue blobs with eyes hop around a grid you can play with, and the menu marks the current page with a hand-drawn circle.",
+    "cliente": "Self-initiated"
+  },
+  "rabenrifaie": {
+    "titulo": "RabenRifaie",
+    "pais": "Poland",
+    "porque": "The Polish-Singaporean brand, web and 3D studio built its own site in Framer. After a black gate with a counter and a Welcome button, a 3D video of grassy hills with spheres glowing like moons fills the screen, with sound and horizontal scrolling. It won an Honorable Mention on Awwwards and was Website of the Day on CSS Design Awards in 2026.",
+    "cliente": "Self-initiated"
+  },
+  "emily-durham": {
+    "titulo": "Emily Durham website",
+    "pais": "Canada",
+    "porque": "The site of Toronto recruiter and career creator Emily Durham, with identity and design by Britt Taylor of Vancouver's Tiny Coast Digital. Retro and Y2K: a purple sky with pink clouds, the name in a huge cream serif and a polaroid-framed photo of Emily in a green suit holding an old phone, on a pink set."
+  },
+  "the-red": {
+    "titulo": "The Red",
+    "pais": "United States",
+    "porque": "The leasing site for the 44-story red tower in downtown Chicago that SHVO renamed The Red in 2025, made by the studio Made Thought with developer Aristide Benoist. It opens on the red tower among the downtown buildings at dusk, with a red strip along the bottom; as you scroll, a 3D tunnel whose walls are lined with heavy wine-colored letters: BUILT TO BE BOLD. It won an Honorable Mention on Awwwards in 2026."
+  },
+  "searching-for-utopian-living": {
+    "titulo": "Searching for Utopian Living",
+    "pais": "United Kingdom",
+    "porque": "A long read about Shrewsbury Market Hall, a 1965 Brutalist building in England, made by &Something, Tony Clarkson's studio in the same town, for the building's 60th anniversary. Huge condensed letters, SMH, fill the screen and darken as you scroll; then come black-and-white photos, the list of traders and an audio interview.",
+    "cliente": "Self-initiated"
+  },
+  "born-social": {
+    "titulo": "Born Social",
+    "pais": "United Kingdom",
+    "porque": "The site of social media agency Born Social, in London and New York, made by Human After All along with its new brand in 2021. On white, the name in electric blue and a blue pill contact button; below, a full-screen video of work for its clients."
+  },
+  "hot-dang-press": {
+    "titulo": "Hot Dang Press",
+    "pais": "United States",
+    "porque": "A shoot by Atlanta photography studio Tropico, Forrest Aguar and Michelle Norris, for Hot Dang Press, a family brand of iron-on art for clothes. Hard, even studio light, flat color backdrops in mustard, blue, red and green, models in printed shirts and jackets, transfers stuck on faces like stickers, and a still life with cut-out bananas, ducks, tomatoes and flowers."
+  },
+  "meta-human-after-all": {
+    "titulo": "Meta design and brand systems",
+    "pais": "United Kingdom",
+    "porque": "More than five years of work by London's Human After All for Meta and its apps, from 2020 on, with design direction by Andrea Dell'Anna: a system for the Meta brand to sit alongside Facebook, Instagram and WhatsApp in ads and communications, art direction with iridescent 3D glass shapes, the book Build Brilliant Brands with its holographic cover, and the title film for Reels for Business."
+  },
+  "yann-calinski": {
+    "titulo": "Yann Calinski's photographs",
+    "cliente": "Self-initiated",
+    "pais": "Netherlands",
+    "porque": "French photographer Yann Calinski, born in 1988 and based in Amsterdam, shoots only black-and-white film and prints by hand in a personal darkroom, on gelatin silver paper. The series travel through Amsterdam, Marseille, Scotland, Morocco, Myanmar and Laos: close, wide-angle street portraits in natural light, with visible grain and deep blacks, in the line of French humanist photography."
+  },
+  "chasing-echo": {
+    "titulo": "Chasing Echo",
+    "cliente": "Self-initiated",
+    "pais": "France",
+    "porque": "An editorial by Paris photographer and director Mathieu Maury, produced by Paris's Cortège, at a greyhound track: muzzled dogs in numbered jackets, young models holding them, empty grandstands and a dog at full stretch. Soft, low-contrast color like film, overcast light, full-length portraits against a white wall and close details of corduroy, knit and tartan; there is also a short film in 4:3."
+  },
+  "yun-gao": {
+    "titulo": "Yun Gao",
+    "pais": "United States",
+    "porque": "The portfolio of designer Yun Gao, who lives in New York and graduated from Cooper Union in 2023, made by her in Readymag. The yellow home page is a dress-up game: around a round face drawn in black line sit cat ears, a flower, a bow, glasses and a mug, under DRAG TO CREATE YOUR DESIGNER LOOK in huge black letters; visitors build their own \"designer look\" and can send the result to a wall.",
+    "cliente": "Self-initiated"
+  },
+  "kerstin-brueller": {
+    "titulo": "Kerstin Brueller",
+    "pais": "Austria",
+    "porque": "The site of Austrian brand designer and illustrator Kerstin Brueller, who works for vegan women entrepreneurs and animal-friendly brands and is an animal rights activist. The logo is a red brush signature; below, a photo of her cropped in a half circle on pale blue, with \"Authentic Brand Strategy & Design\" in white serif, beside a red panel with an embroidered dog among flowers that leads to her original art shop.",
+    "cliente": "Self-initiated"
+  },
+  "spiral-getty": {
+    "titulo": "Spiral Getty",
+    "pais": "United Kingdom",
+    "porque": "A visual research tool by Shaheer Tarar, a London-based media artist and geographer. On black, a spiral of thin white lines wraps a \"Search Wikipedia\" box: starting from the image on a term's page, it follows a rabbit hole from link to link and draws the path, as in the journey from the land art piece Spiral Jetty to electronic books.",
+    "cliente": "Self-initiated"
+  },
+  "yy-wang": {
+    "titulo": "YY Wang",
+    "pais": "United Kingdom",
+    "porque": "The site of mixed media artist YY Wang, who works between the UK and China and shows in Glasgow, London and New York, made by her in Cargo. On gray, her name in pink and the section names, such as Sculptures, Paintings, Performance and Magic Shop!, scattered across the screen in tiny type, like loose icons on a desktop; it gathers sculpture, painting, video, covers and graphic design from a practice shaped by 2000s internet culture.",
+    "cliente": "Self-initiated"
+  },
+  "tast-coffee": {
+    "titulo": "tāst Coffee",
+    "pais": "United States",
+    "porque": "The store of Washington, DC, roaster tāst Coffee, made by Atlanta's Golden Launch Creative and Happy Site Club. COFFEE FOR THE LIVE ONES, in condensed coral-red letters with LIVE in serif italic, frames a video of a man making pour-over coffee in a home kitchen; a pink card carries the entry \"(tāst) verb. To ascertain the flavor of.\" The coffees come out in seasonal \"volumes,\" like magazine issues."
+  },
+  "journey-digital": {
+    "titulo": "Journey Digital",
+    "pais": "New Zealand",
+    "porque": "The site of independent design and strategy agency Journey Digital, from Auckland and London, made in-house in Framer. It opens on a starry sky over the sea at night, with the logo, a ragged star, between \"Brave Navigators\" and \"for Bold Journeys,\" and the clocks of both cities at the edges.",
+    "cliente": "Self-initiated"
+  },
+  "ocean-films": {
+    "titulo": "Ocean",
+    "pais": "Brazil",
+    "porque": "The site of Brazilian production company Ocean, founded in 2000, with offices in Rio de Janeiro and São Paulo, made by the Spanish studio Cuchillo. OCEAN in yellow runs vertically up the full height of the screen beside a full-screen film, here a tree seen from above among ferns, with a thin yellow circle on top and the menu in yellow. It was Site of the Day on Awwwards in November 2025."
+  },
+  "235-music-publishing": {
+    "titulo": "235 Music Publishing",
+    "pais": "United Kingdom",
+    "porque": "The site of London music publisher 235 Music Publishing, which looks after songwriters and sync licensing, made by the London brand studio TPS. The roster turns on a wheel of names in condensed letters over a darkened portrait, here a woman in a red dress leaning on a stone sphere, with Bess Atwell highlighted on the wheel."
+  },
+  "hannah-miles": {
+    "titulo": "Hannah Miles",
+    "pais": "United Kingdom",
+    "porque": "The portfolio of Hannah Miles, a London photographer of menswear, people and commercial work, made by the London studio Extract. On off-white, a grid of photos interlaces with HANNAH MILES in very tall condensed letters that pass behind some pictures and in front of others. It won an Honorable Mention on Awwwards in 2025."
+  },
+  "studio-joiedooi": {
+    "titulo": "studioJOIEDOOI",
+    "pais": "South Korea",
+    "porque": "The site of studioJOIEDOOI, a film, print, web and graphic design studio founded by Joie Minsoo Kim, who made the site. On light gray, thin blue concentric arcs, like a diagram, surround an oval photo of printed matter on a wooden table, with text in tiny blue monospace. It lists projects such as the site for HOO Festival, a classical music festival in a rural mountain town, and a documentary about a workshop on hanok, the traditional Korean house.",
+    "cliente": "Self-initiated"
+  },
+  "maskatorium": {
+    "titulo": "Maskatorium",
+    "pais": "Israel",
+    "porque": "An interactive museum of ritual masks from Web.Lab, the Wix Studio experiments lab, designed by Dor Moshe, built by Sari Lorber and developed by Matan Shomer. On textured black, photographed masks of wood, bronze and woven fiber rise from the edges around the glowing serif title, \"7000 BCE – Today\"; six cultures come alive with parallax that follows the mouse, and each 3D mask turns and tells its symbolism. It won an Honorable Mention on Awwwards in 2025.",
+    "cliente": "Self-initiated"
+  },
+  "shifting-senses": {
+    "titulo": "Shifting Senses",
+    "pais": "Israel",
+    "porque": "A visual story from Web.Lab, the Wix Studio lab, about what warming does to wild animals, from mountaintops to the seabed, made by Jean Lorenzo, Saleena Aggarwal and May Goldshtain. It opens on black with blurred horizontal bands of orange, pink and blue, like a heat map, under the title in condensed serif; each stop is an animal and an altitude, such as the Andean condor at 18,000 feet, who relies on rising warm air to fly almost without flapping, with sources for every figure. It won an Honorable Mention on Awwwards in 2025.",
+    "cliente": "Self-initiated"
+  },
+  "malavikas-notes": {
+    "titulo": "Malavika's Notes",
+    "pais": "United States",
+    "porque": "The notebook of Malavika, a designer from Bangalore at Tandem in New York who claims to be a \"mediocre web-developer\"; the site runs on a custom theme. On cream grid paper, the notes become a network of dark purple and green dots joined by fine lines, clustering like a constellation; topics run from dance and animation to interactive websites and grassroots movements.",
+    "cliente": "Self-initiated"
+  },
+  "vitamins-studio": {
+    "titulo": "vitamins.studio",
+    "pais": "United States",
+    "porque": "The site and identity of New York design collective vitamins.studio, made in-house and last updated in July 2025. On light gray, \"vitamins | studio\" in big letters, with a yellow capsule in place of the bar and two cut-out people stretching at either end like parentheses. Everything follows the vitamin metaphor: services become pills, such as the \"Identity Booster Pill\" for brands and \"Editorial Sunshine\" for magazines and books.",
+    "cliente": "Self-initiated"
+  },
+  "seated": {
+    "titulo": "SEATED",
+    "pais": "United States",
+    "porque": "The site and visual identity of SEATED, a New York culinary experience agency that does cocktails, dinners, getaways and workshops, built from scratch by Valeriia Babicheva, a digital designer based in Georgia. On gray paper, the name fills the width of the screen with S and ED in solid black and EAT scrawled in crayon in between, and \"CONNECT\" gets a hand-drawn circle. It won an Honorable Mention on Awwwards in January 2026."
+  },
+  "prototype-studio": {
+    "titulo": "Prototype",
+    "pais": "France",
+    "porque": "The site of Prototype, a Paris creative house founded in 2017 by Sophie Goussin and Fred Bauer that combines consulting, production and a digital factory, designed and developed by the Lyon studio Beaucoup. It opens with a counter from 00 to 100 and sorts its services into four numbered strands: branding, creative storytelling, production and post-production."
+  },
+  "ukwial": {
+    "titulo": "UKWIAŁ",
+    "pais": "United States",
+    "porque": "The site of UKWIAŁ, the artist name of Justyna Bugajczyk, a Polish-born artist based in Los Angeles who works in photography, ceramics, installation and art direction; built in Framer. UKWIAŁ, in condensed red letters, fills the width of the screen, and in the middle a long-haired woman rises from a soft blue form like a piece of ceramics; the menu has four boxes, one for each strand.",
+    "cliente": "Self-initiated"
+  },
+  "minor-rose": {
+    "titulo": "Minor Rose",
+    "pais": "United States",
+    "porque": "The site of Minor Rose, a hair salon in Gramercy, New York, made by the brand studio Graphics Dept. A photo of a garden with orange flowers fills the screen, and the rose of the name sits in the middle broken into dots and pixels that run down in vertical streaks; the menu sits in the corners, in white."
+  },
+  "sage-wizdom-labs": {
+    "titulo": "Sage",
+    "pais": "Ukraine",
+    "porque": "The brand and 3D landing page for Sage, a Wizdom Labs platform to buy, sell and trade AI models, made by Fantik Studio, founded in Kyiv in 2024. It opens on black with a dark 3D glass disc that spins while showing the loading percentage, above the SAGE logo in wide, straight letters. It won an Honorable Mention on Awwwards in November 2025."
+  },
+  "something-familiar": {
+    "titulo": "Something Familiar",
+    "pais": "United Kingdom",
+    "porque": "The site of Bristol brand and digital agency Something Familiar, a certified B Corp, made in-house. It opens on black with a single line, \"Brands outgrow themselves. We help them catch up.\", and the clocks of Bristol and New York in the corners; below, case studies appear on light cards with their results in figures, such as Appcast's 117% increase in sales-qualified leads from its website.",
+    "cliente": "Self-initiated"
+  },
+  "nektar": {
+    "titulo": "Nektar",
+    "pais": "Switzerland",
+    "porque": "The site of Swiss film, photo and animation production company Nektar, designed and developed by the studio Union Union. NEKTAR, in wide, heavy letters, sits atop a montage of stills from the work, here hands holding a rock from \"A Study of: Body, Material, Terrain\" for Arc'teryx, beside a black-and-white photo and a list of services in tiny type."
+  },
+  "victoria-gee": {
+    "titulo": "Victoria Gee",
+    "pais": "Spain",
+    "porque": "The portfolio of Spanish photographer and filmmaker Victoria Gee, whose work deals with identity, the memory of a place and music, made by the studio Cuchillo. On black, VICTORIA GEE in huge condensed gray letters cuts across a vertical column of small photos, portraits and landscapes, running down the middle of the screen."
+  },
+  "atc-2025": {
+    "titulo": "2025 Art & Technology Conference",
+    "pais": "South Korea",
+    "porque": "The site of the annual show of the Art & Technology program at Sogang University, in Seoul, titled 울퉁불퉁하게 말아리 in 2025, roughly \"speaking in bumps,\" about speaking in your own voice without asking permission. On mint green, a bumpy scribbled line links little speech bubbles, stars and an orange blob. Made by students: creative direction by Hyunji Kim, a visual design team including Sunmyeong Lee and a web development team of Junsu Kim, Seoyoung Kim and Sunmyeong Lee.",
+    "cliente": "Sogang University"
   }
 }
