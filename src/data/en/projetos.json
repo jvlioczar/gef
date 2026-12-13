@@ -909,5 +909,68 @@
     "pais": "South Korea",
     "porque": "The site of the annual show of the Art & Technology program at Sogang University, in Seoul, titled 울퉁불퉁하게 말아리 in 2025, roughly \"speaking in bumps,\" about speaking in your own voice without asking permission. On mint green, a bumpy scribbled line links little speech bubbles, stars and an orange blob. Made by students: creative direction by Hyunji Kim, a visual design team including Sunmyeong Lee and a web development team of Junsu Kim, Seoyoung Kim and Sunmyeong Lee.",
     "cliente": "Sogang University"
+  },
+  "komma-komma": {
+    "titulo": "Komma Komma",
+    "pais": "Iceland",
+    "porque": "The site of Komma Komma, an Icelandic product design and web experience studio run by Óliver and Freyr. It opens by framing, as if through a dark window, a full-screen photo of the featured project, here buildings with mountains behind, with the intro in white in the corner: a studio \"for brands that refuse to blend in.\" It won an Honorable Mention on Awwwards in 2026.",
+    "cliente": "Self-initiated"
+  },
+  "a-unified-whole": {
+    "titulo": "A Unified Whole",
+    "pais": "United States",
+    "porque": "The site of A Unified Whole, a New York design studio that builds brands in technology, fashion, hospitality, culture and consumer goods, made in-house. On white, just the motto \"Creating brands that feel inevitable.\" in tiny condensed letters and, right below, a wide video of the work, here a canvas greenhouse with a hand-painted logo.",
+    "cliente": "Self-initiated"
+  },
+  "coparadiso": {
+    "titulo": "CoParadiso",
+    "pais": "Australia",
+    "porque": "The site of CoParadiso, a coworking space in a Brunswick East warehouse in Melbourne, with hot desks, permanent desks and private studios. A beach at dusk, with a palm tree leaning over the sand, fills the screen, and in the middle sits the yellow retro logo, with a drawing of the warehouse between palms and the address below, like a postcard; the menu is a brown and yellow pill. The website is by Allan Pooley, the brand by Wayne Smith and the photos by Hayden Dib."
+  },
+  "cure51": {
+    "titulo": "Cure51",
+    "pais": "France",
+    "porque": "The site of Cure51, a Paris techbio company that studies why certain patients survive serious cancers for a long time, the \"outliers,\" to find new drug targets; built in Framer by the French agency Bruno. On a pale grid, uppercase monospace announces \"The biology of exceptional cancer survivors unlocked.\" above a cloud of beige dots, with labels for lung, pancreatic and brain cancer cases floating around it."
+  },
+  "jason-bergh": {
+    "titulo": "Jason Bergh",
+    "pais": "United States",
+    "porque": "The portfolio of Emmy-winning American director, cinematographer and producer Jason Bergh, made by the studio BL/S® with Artycoders and Serhii Polyvanyi. Each project opens like a film on a dark screen, with its title in italic serif split around the central image, here \"The Symphony of Dance\" for Hulu, thumbnails like film frames above and below, and a timecode in the corner. It was Site of the Day on Awwwards in March 2026."
+  },
+  "the-future-in-black": {
+    "titulo": "The Future in Black",
+    "pais": "United States",
+    "porque": "The site of The Future in Black, a New York cultural intelligence studio founded by Joy Fennell so that Black creatives don't just take part in the future but build it; made in Squarespace by Atlanta's Golden Launch Creative. THE FUTURE IN BLACK, in ultra-heavy black letters on white, is partly covered by a surreal portrait: a Black woman in a turtleneck and a cap with an embroidered eye, before a green hill under a starry sky. It won an Honorable Mention on Awwwards in 2026."
+  },
+  "celtic-sea-salt": {
+    "titulo": "Celtic Sea Salt",
+    "pais": "United States",
+    "porque": "The store of Celtic Sea Salt, a sea salt brand based in Arden, North Carolina, made by the studio View Source. It opens with an engraving-style illustration of the salt marshes, with blue pans, tall grass and a salt worker raking the salt, which curves like a label around CELTIC SEA SALT in white serif, above the line \"Salt as Nature Intended.\""
+  },
+  "stripe-press": {
+    "titulo": "Stripe Press",
+    "pais": "United States",
+    "porque": "The store of Stripe Press, Stripe's publishing imprint, which publishes books about economic and technological progress, made in-house at Stripe. On a khaki background, titles run across the top in gold serif, some in italic, and a 3D book floats over a photo of a snowy mountain with pines, in faded colors like an old postcard; the menu and buttons sit in monospace between brackets.",
+    "autoria": [
+      "Stripe (in-house team)"
+    ]
+  },
+  "eunjeong-yoo": {
+    "titulo": "Eunjeong Yoo",
+    "pais": "Japan",
+    "porque": "The portfolio of 3D artist and art director Eunjeong Yoo, who works between Tokyo and Seoul with everyday objects and familiar scenes. On white, 3D renders of ordinary things full of attitude: a black jacket on a hanger with \"artist\" stitched on it, tags and trinkets, and a bowl of noodles lifted by pink chopsticks, sprinkled with colorful charms; the series is called \"Objects with attitude.\"",
+    "cliente": "Self-initiated"
+  },
+  "amitch-design": {
+    "titulo": "amitch.design",
+    "pais": "Israel",
+    "porque": "The site of Amit Peretz, a brand designer and creative director who works as a one-person agency, with the motto \"Saving brands from being boring.\" On a dark background, a 3D keychain gathers brand work like charms: a red carabiner, a chrome chain, a coin pouch, a blue \"VANI BLU\" jar, a head in sunglasses with a \"work in progress\" note and chrome letters.",
+    "cliente": "Self-initiated"
+  },
+  "kate-fm": {
+    "titulo": "kate.fm",
+    "pais": "France",
+    "porque": "The site of French creative developer Kate Mosquito, who builds precise, tactile interfaces for independent brands, start-ups and stores. On black, a fogged pane of glass with soft edges and running droplets reveals a garden of pink and white flowers, with \"Interfaces you can almost touch\" etched in the mist; visitors wipe the glass, tune the weather by hand and listen to the garden breathe.",
+    "cliente": "Self-initiated"
   }
 }

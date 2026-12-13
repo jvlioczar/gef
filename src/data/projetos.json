@@ -4445,5 +4445,326 @@
       "https://www.2025atc.com/about"
     ],
     "porque": "Site da mostra anual do curso de Arte e Tecnologia da Universidade Sogang, em Seul, que em 2025 se chamou 울퉁불퉁하게 말아리, algo como \"falar aos solavancos\", sobre falar com a própria voz sem pedir licença. Sobre verde-menta, uma linha rabiscada e cheia de curvas vai ligando balõezinhos de fala, estrelas e uma mancha laranja. Feito pelos alunos: direção criativa de Hyunji Kim, equipe de design visual com Sunmyeong Lee e equipe de desenvolvimento web com Junsu Kim, Seoyoung Kim e Sunmyeong Lee."
+  },
+  {
+    "slug": "komma-komma",
+    "titulo": "Komma Komma",
+    "autoria": [
+      "Komma Komma"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Islândia",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual",
+      "premiado",
+      "autoral"
+    ],
+    "link": "https://kommakomma.is/",
+    "captura": "https://kommakomma.is/",
+    "cor": "#2A2420",
+    "fontes": [
+      "https://www.awwwards.com/sites/komma-komma"
+    ],
+    "porque": "Site do Komma Komma, estúdio islandês de design de produto e de experiências na web tocado por Óliver e Freyr. Abre emoldurando, como por uma janela escura, a foto em tela cheia do projeto em destaque, aqui prédios com montanhas ao fundo, e a apresentação em branco no canto: um estúdio \"para marcas que se recusam a se misturar\". Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "a-unified-whole",
+    "titulo": "A Unified Whole",
+    "autoria": [
+      "A Unified Whole"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "cinematografico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://auw.studio/",
+    "captura": "https://auw.studio/",
+    "cor": "#111111",
+    "fontes": [
+      "https://auw.studio/"
+    ],
+    "porque": "Site do A Unified Whole, estúdio de design de Nova York que cria marcas para tecnologia, moda, hotelaria, cultura e bens de consumo, feito por ele mesmo. Sobre branco, só o mote \"Creating brands that feel inevitable.\" em letras condensadas miúdas e, logo abaixo, um vídeo largo dos trabalhos, aqui uma estufa de lona com um logo pintado à mão."
+  },
+  {
+    "slug": "coparadiso",
+    "titulo": "CoParadiso",
+    "autoria": [
+      "Allan Pooley",
+      "Wayne Smith"
+    ],
+    "cliente": "CoParadiso",
+    "ano": 2025,
+    "pais": "Austrália",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "ludico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.coparadiso.com/",
+    "captura": "https://www.coparadiso.com/",
+    "cor": "#E8C21A",
+    "fontes": [
+      "https://www.coparadiso.com/"
+    ],
+    "porque": "Site do CoParadiso, espaço de coworking num galpão de Brunswick East, Melbourne, com mesas rotativas, mesas fixas e estúdios privados. Uma praia ao entardecer, com uma palmeira caindo sobre a areia, ocupa a tela, e no meio o logo retrô amarelo, com o desenho do galpão entre palmeiras e o endereço embaixo, como num cartão-postal; o menu é uma pílula marrom e amarela. O site é de Allan Pooley, a marca de Wayne Smith e as fotos de Hayden Dib."
+  },
+  {
+    "slug": "cure51",
+    "titulo": "Cure51",
+    "autoria": [
+      "Bruno"
+    ],
+    "cliente": "Cure51",
+    "ano": 2026,
+    "pais": "França",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "futurista"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.cure51.com/",
+    "captura": "https://www.cure51.com/",
+    "cor": "#0A0A0A",
+    "fontes": [
+      "https://www.framer.com/community/gallery/cure51/",
+      "https://www.framer.com/@bruno/"
+    ],
+    "porque": "Site da Cure51, empresa de biotecnologia de Paris que estuda por que certos pacientes sobrevivem por muito tempo a cânceres graves, os \"outliers\", para achar novos alvos de remédios; feito no Framer pela agência francesa Bruno. Sobre uma grade clara, letras mono em caixa-alta anunciam \"The biology of exceptional cancer survivors unlocked.\" acima de uma nuvem de pontos bege, com etiquetas de casos de câncer de pulmão, pâncreas e cérebro flutuando em volta."
+  },
+  {
+    "slug": "jason-bergh",
+    "titulo": "Jason Bergh",
+    "autoria": [
+      "BL/S®",
+      "Artycoders",
+      "Serhii Polyvanyi"
+    ],
+    "cliente": "Jason Bergh",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "video"
+    ],
+    "esteticas": [
+      "cinematografico",
+      "luxo-editorial"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://www.jasonbergh.com/",
+    "captura": "https://www.jasonbergh.com/",
+    "cor": "#0A0A0A",
+    "fontes": [
+      "https://www.awwwards.com/sites/jason-bergh"
+    ],
+    "porque": "Portfólio do diretor, diretor de fotografia e produtor americano Jason Bergh, vencedor do Emmy, feito pelo estúdio BL/S® com a Artycoders e Serhii Polyvanyi. Cada trabalho abre como um filme em tela escura, com o título em serifa itálica partido em volta da imagem central, aqui \"The Symphony of Dance\", para a Hulu, miniaturas como fotogramas acima e abaixo, e um contador de tempo no canto. Foi Site do Dia no Awwwards em março de 2026."
+  },
+  {
+    "slug": "the-future-in-black",
+    "titulo": "The Future in Black",
+    "autoria": [
+      "Golden Launch Creative"
+    ],
+    "cliente": "The Future in Black",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "surrealismo"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://www.thefutureinblack.com/",
+    "captura": "https://www.thefutureinblack.com/",
+    "cor": "#0A0A0A",
+    "fontes": [
+      "https://www.awwwards.com/sites/the-future-in-black",
+      "https://www.thefutureinblack.com/"
+    ],
+    "porque": "Site do The Future in Black, estúdio de inteligência cultural de Nova York fundado por Joy Fennell para que criadores negros não só participem do futuro, mas o construam; feito no Squarespace pela Golden Launch Creative, de Atlanta. THE FUTURE IN BLACK, em letras pretas pesadíssimas sobre branco, fica parcialmente coberto por um retrato surreal: uma mulher negra de gola alta e touca com um olho bordado, diante de um morro verde sob um céu estrelado. Ganhou menção honrosa no Awwwards em 2026."
+  },
+  {
+    "slug": "celtic-sea-salt",
+    "titulo": "Celtic Sea Salt",
+    "autoria": [
+      "View Source"
+    ],
+    "cliente": "Celtic Sea Salt",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "organico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://celticseasalt.com/",
+    "captura": "https://celticseasalt.com/",
+    "cor": "#2E5FB8",
+    "fontes": [
+      "https://celticseasalt.com/"
+    ],
+    "porque": "Loja da Celtic Sea Salt, marca de sal marinho com sede em Arden, na Carolina do Norte, feita pelo estúdio View Source. Abre com uma ilustração em estilo de gravura das salinas, com tanques azuis, capim alto e um salineiro puxando o sal com o rodo, que se curva como um rótulo em volta de CELTIC SEA SALT em serifa branca, sobre a frase \"Salt as Nature Intended\"."
+  },
+  {
+    "slug": "stripe-press",
+    "titulo": "Stripe Press",
+    "autoria": [
+      "Stripe (equipe interna)"
+    ],
+    "cliente": "Stripe",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "design-editorial"
+    ],
+    "esteticas": [
+      "luxo-editorial",
+      "cinematografico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://stripe.press/",
+    "captura": "https://stripe.press/",
+    "cor": "#6E6450",
+    "fontes": [
+      "https://web.archive.org/web/20231128211636/https://stripe.com/jobs/team/web-presence-platform",
+      "https://stripe.press/"
+    ],
+    "porque": "Loja da Stripe Press, a editora da Stripe, que publica livros sobre progresso econômico e tecnológico, feita dentro da própria Stripe. Sobre um fundo cáqui, os títulos correm no alto em serifa dourada, uns em itálico, e um livro em 3D flutua sobre uma foto de montanha nevada com pinheiros, de cores desbotadas como as de um cartão-postal antigo; menu e botões ficam em letras mono entre colchetes."
+  },
+  {
+    "slug": "eunjeong-yoo",
+    "titulo": "Eunjeong Yoo",
+    "autoria": [
+      "Eunjeong Yoo"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Japão",
+    "disciplinas": [
+      "ui-ux-web",
+      "ilustracao-3d"
+    ],
+    "esteticas": [
+      "still-life",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://eunjeongyoo.com/",
+    "captura": "https://eunjeongyoo.com/",
+    "cor": "#F4F4F2",
+    "fontes": [
+      "https://eunjeongyoo.com/about"
+    ],
+    "porque": "Portfólio da artista 3D e diretora de arte Eunjeong Yoo, que trabalha entre Tóquio e Seul com objetos do dia a dia e cenas familiares. Sobre branco, renders em 3D de coisas comuns cheias de personalidade: uma jaqueta preta num cabide com \"artist\" bordado, etiquetas e penduricalhos, e uma tigela de macarrão erguida por palitos rosa, salpicada de berloques coloridos; a série se chama \"Objects with attitude\"."
+  },
+  {
+    "slug": "amitch-design",
+    "titulo": "amitch.design",
+    "autoria": [
+      "Amit Peretz"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Israel",
+    "disciplinas": [
+      "ui-ux-web",
+      "branding"
+    ],
+    "esteticas": [
+      "ludico",
+      "cromado"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.amitchdesign.com/",
+    "captura": "https://www.amitchdesign.com/",
+    "cor": "#1A1A1A",
+    "fontes": [
+      "https://www.amitchdesign.com/about",
+      "https://www.designrush.com/agency/profile/amitch-design"
+    ],
+    "porque": "Site de Amit Peretz, que faz design de marca e direção criativa como uma agência de uma pessoa só, com o mote \"Saving brands from being boring\". Sobre fundo escuro, um chaveiro em 3D junta trabalhos de marca como berloques: um mosquetão vermelho, corrente cromada, um porta-moedas, um pote azul \"VANI BLU\", uma cabeça de óculos escuros com um bilhete \"work in progress\" e letras cromadas."
+  },
+  {
+    "slug": "kate-fm",
+    "titulo": "kate.fm",
+    "autoria": [
+      "Kate Mosquito"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "França",
+    "disciplinas": [
+      "ui-ux-web",
+      "interatividade"
+    ],
+    "esteticas": [
+      "organico",
+      "cinematografico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://kate.fm/",
+    "captura": "https://kate.fm/",
+    "cor": "#14101A",
+    "fontes": [
+      "https://www.awwwards.com/sites/kate-fm",
+      "https://www.awwwards.com/katefm/"
+    ],
+    "porque": "Site da desenvolvedora criativa francesa Kate Mosquito, que faz interfaces precisas e táteis para marcas independentes, start-ups e lojas. No preto, um vidro embaçado de bordas moles, com gotas escorrendo, deixa ver um jardim de flores rosa e brancas, e \"Interfaces you can almost touch\" aparece gravado no vapor; quem visita limpa o vidro, mexe no tempo com a mão e ouve o jardim respirar."
   }
 ]
