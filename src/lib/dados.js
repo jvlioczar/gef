@@ -46,6 +46,8 @@ const Projeto = z.object({
   selos: z.array(z.enum(Object.keys(selosNomes))),
   link: z.string().url(),
   captura: z.string().url().optional(),
+  // De onde veio a imagem, quando não é um print do `link` (logos montados a partir da Wikimedia, por exemplo).
+  origemPrint: z.string().url().optional(),
   cor: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   foco: z.string().optional(),
   // Fontes da ficha, como o link do prêmio de um Premiado. Aparecem pelo nome do site.

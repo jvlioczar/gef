@@ -28,6 +28,7 @@ const relacionadas = projetos
 const ilhaDepois = obra.redesign ? await paraIlha(obra, 1600) : null;
 const ilhaAntes = obra.redesign && obra.printAntes ? { ...ilhaDepois, src: await versao(obra.printAntes, 1600) } : null;
 const dominio = new URL(obra.link).hostname.replace(/^www\./, '');
+const origem = obra.origemPrint ? new URL(obra.origemPrint).hostname.replace(/^www\./, '') : dominio;
 // Fontes (o prêmio de um Premiado, por exemplo) aparecem pelo nome do site, sem autor.
 const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 ---
@@ -56,7 +57,7 @@ const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostn
           <span class="selecao" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="etiqueta-selecao" aria-hidden="true">{obra.arquivo}</span>
         </div>
-        <p class="mono mt-4 text-grafite">{t.printDe(dominio)}</p>
+        <p class="mono mt-4 text-grafite">{t.printDe(origem)}</p>
       </div>
 
       <div class="@container lg:col-span-5">

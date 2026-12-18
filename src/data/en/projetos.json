@@ -901,5 +901,60 @@
     "pais": "France",
     "porque": "The site of French creative developer Kate Mosquito, who builds precise, tactile interfaces for independent brands, start-ups and stores. On black, a fogged pane of glass with soft edges and running droplets reveals a garden of pink and white flowers, with \"Interfaces you can almost touch\" etched in the mist; visitors wipe the glass, tune the weather by hand and listen to the garden breathe.",
     "cliente": "Self-initiated"
+  },
+  "animal-planet": {
+    "titulo": "Animal Planet logo",
+    "pais": "United States",
+    "porque": "The redesign of the Animal Planet logo, for the Discovery TV network, by New York firm Chermayeff & Geismar & Haviv, launched in fall 2018. The green 2008 wordmark, with its M on its side, gave way to a blue elephant mid-leap above the name in lowercase. The firm started from the channel’s first logo, an elephant with a globe, which audiences still recognized fondly."
+  },
+  "kodak": {
+    "titulo": "Kodak K symbol",
+    "pais": "United States",
+    "porque": "Kodak’s K, designed by Peter J. Oestreich in 1971: a yellow square with a red K whose point forms an arrow, and the Kodak name inside it. It replaced the 1960 logo, a yellow triangle with a turned-up corner, and stayed in use until 2006, with the name redrawn in 1987. In 2016 it returned to the brand, redrawn by Work-Order."
+  },
+  "logitech": {
+    "titulo": "Logitech logo",
+    "pais": "Switzerland",
+    "porque": "Logitech’s 2015 redesign, by London agency DesignStudio, now Further, after a year of work with the company. The eye and thin wordmark gave way to a logo in heavy lowercase, built from simple geometric shapes and inspired by Paul Renner’s experimental sketches for Futura. It came with the Logi label, for new product categories."
+  },
+  "jeem-tv": {
+    "titulo": "Jeem TV logo",
+    "pais": "Qatar",
+    "porque": "The logo of Jeem TV, the children’s channel of the Al Jazeera network in Qatar, designed by Tarek Atrissi, of the studio Tarek Atrissi Design in the Netherlands, in 2013. The channel stopped being JCC, Al Jazeera Children’s Channel, and the studio helped create the new name: Jeem, the Arabic letter ج, first letter of “Jazeera.” The magenta sphere with the Al Jazeera calligraphy gave way to that hand-lettered letter, in teal, with a round orange diacritic dot that became one of the brand’s elements. It came with a font family, Latin and Arabic, in three weights, made for the screen."
+  },
+  "calendly": {
+    "titulo": "Calendly identity",
+    "pais": "United States",
+    "porque": "The identity of Calendly, the American scheduling platform, designed by Pentagram in 2021 with partner Eddie Opara leading, eight years after the service launched. The gray calendar with a C inside gave way to a hollow C that fills with overlapping colored shapes, like schedules meeting in a calendar. The name got a capital C and heavier, tighter letters. Not everyone loved it: at the time, the symbol was compared to a toilet seen from above, and in 2026 Calendly launched another brand."
+  },
+  "amperos": {
+    "titulo": "Amperos identity",
+    "pais": "United States",
+    "porque": "The identity of Amperos, an American company that recovers what health insurers owe doctors and hospitals, designed by the London studio Together in 2026. Amperos Health, with a lightning bolt in a square for a logo, became just Amperos, with a sine wave in the crossbar of the A, a nod to the electric current in the name and to money flowing back. Hospital blue is gone; in came stone tones and a black that is really mahogany. The system is built from collages of billing forms and denial letters torn by hand, and the studio sums up the dose as 90% trust and 10% punk."
+  },
+  "amazonia": {
+    "titulo": "Amazônia identity",
+    "pais": "Brazil",
+    "porque": "The destination brand for the Amazon, the first shared by the nine states of Brazil’s Legal Amazon, designed by FutureBrand São Paulo for Embratur and Rotas Amazônicas Integradas and launched in 2026. The whole alphabet comes from the real curves of the region’s roughly 25,000 kilometers of navigable rivers, traced from satellite images. Colors and elements change to show the fauna, flora and culture of each state, and the work brought in illustrators, photographers and sign painters from the region. It came with the Feito de Amazônia seal for local products. It won a Silver Lion in Design at Cannes."
+  },
+  "arko-narrativo": {
+    "titulo": "Arko Narrativo",
+    "pais": "Brazil",
+    "porque": "The identity of Arko Narrativo, a São Paulo marketing agency focused on story-driven content, designed by Visant Studio in 2026. The core idea is that storytelling is the oldest technology we have, and the identity pairs that age, in a bronze relief medal, with a geometric lowercase logotype and an orange that bleeds out of black. To lift the agency out of the generic, the studio started from the founder’s personality."
+  },
+  "purple-garden": {
+    "titulo": "Purple Garden identity",
+    "pais": "United States",
+    "porque": "The identity of Purple Garden, a platform that connects people with spiritual advisors by video, voice and chat, designed by the London studio Mother Design in 2026. The project began with a séance, led by one of the platform’s own practitioners, with automatic drawing exercises inspired by the painter Hilma af Klint. Out of it came an ornate wordmark with ligatures that sprout like plants, a glyph inspired by flowers, crystals and energy, and seven warm purples, far from the bluish purple the whole category uses."
+  },
+  "the-linda-hall": {
+    "titulo": "The Linda Hall identity",
+    "pais": "United States",
+    "porque": "The identity of The Linda Hall, a science library in Kansas City, designed by the studio Jekyll, from the same city, in 2026, the year the institution turned 80. Linda Hall Library became The Linda Hall: Science Library and Arboretum and swapped its three windows with a planet, a compass and DNA for a swan, the Cygnus, taken from the Hall family crest. The aim was to open to the general public a place that holds original works by Galileo, Newton and Darwin and was seen as a place for researchers, with the invitation “Unleash Your Curiosity.”"
+  },
+  "sanamekan": {
+    "titulo": "Sanamekan",
+    "pais": "Turkey",
+    "porque": "The identity and platform of Sanamekan, a Turkish service that gathers venues for parties, events and shoots, designed by the Istanbul studio FUHA in 2026. Sanamekan had not touched its identity since it started, six years earlier. The concept is curated windows: the As in the name become windows that open onto different places, inspired by the windows of the venues in the network. The studio also rebuilt search and booking, with filters by style, neighborhood and venue type, and made a card game to take the idea of discovery off the screen."
   }
 }
