@@ -1,21 +1,4 @@
 {
-  "mastercard": {
-    "titulo": "Mastercard identity",
-    "pais": "United States",
-    "porque": "It boiled the brand down to its essence: two overlapping circles. The system grew so strong that, from 2019, the symbol started appearing without the name."
-  },
-  "mexico-68": {
-    "titulo": "Mexico 68 Olympic Games identity",
-    "cliente": "Organizing Committee of the Games of the XIX Olympiad",
-    "pais": "Mexico",
-    "porque": "Concentric lines that vibrate like op art and echo Huichol art. The identity ran from the logotype to the pictograms and the city’s signage."
-  },
-  "rio-2016": {
-    "titulo": "Rio 2016 Olympic Games emblem",
-    "cliente": "Rio 2016 Organizing Committee",
-    "pais": "Brazil",
-    "porque": "Three figures holding hands trace the shape of Sugarloaf Mountain. Presented as the first three-dimensional Olympic emblem, it works as a sculpture and as a symbol."
-  },
   "duolingo": {
     "titulo": "The voice of Duo the owl",
     "autoria": [
@@ -24,31 +7,10 @@
     "pais": "United States",
     "porque": "The owl nags, insists and gets dramatic in the notifications. The tone became a character, and the character became a talking point online."
   },
-  "beethoven": {
-    "titulo": "Beethoven poster",
-    "pais": "Switzerland",
-    "porque": "Arcs that open out in rhythm, like the music, over a mathematical grid. One of the pieces that defined the International Typographic Style."
-  },
   "ray-gun": {
     "titulo": "Ray Gun magazine",
     "pais": "United States",
     "porque": "Carson broke the grid on purpose: type overlapped, cropped, sometimes unreadable. A generation of designers learned there that typography is also expression."
-  },
-  "braun-sk4": {
-    "titulo": "Braun SK 4 radio-phonograph",
-    "pais": "Germany",
-    "porque": "A clear acrylic lid on a radio-phonograph, at a time when the device still hid inside a wooden cabinet. It earned the nickname Snow White’s Coffin."
-  },
-  "vermelha": {
-    "titulo": "Vermelha chair",
-    "pais": "Brazil",
-    "porque": "About 500 meters of rope woven by hand over a steel frame. The gesture of Brazilian craft walked into Italian industry through the front door."
-  },
-  "garrafa-contour": {
-    "slug": "coca-cola-contour-bottle",
-    "titulo": "Coca-Cola contour bottle",
-    "pais": "United States",
-    "porque": "The brief asked for a bottle you could recognize in the dark, by touch alone, or broken on the floor. More than a hundred years later, the silhouette is still the brand."
   },
   "stripe": {
     "titulo": "Stripe website",
@@ -57,16 +19,6 @@
     ],
     "pais": "United States",
     "porque": "Animated gradient, precise typography and technical illustration. The site and its docs became the benchmark for digital products, and half the world copied the gradient."
-  },
-  "liquid-glass": {
-    "titulo": "Liquid Glass",
-    "pais": "United States",
-    "porque": "A translucent material that reflects and refracts whatever sits behind it, rolled out across every Apple platform at once. The company’s biggest visual change since iOS 7."
-  },
-  "ibooks": {
-    "titulo": "iBooks bookshelf",
-    "pais": "United States",
-    "porque": "Books on a wooden shelf and pages that turn under your finger. The most complete portrait of the iPad’s skeuomorphic era."
   },
   "bruno-simon": {
     "titulo": "Bruno Simon’s portfolio",
@@ -85,12 +37,6 @@
     "cliente": "Self-initiated",
     "pais": "Canada",
     "porque": "Hand-drawn animation, frame by frame, like 1930s American cartoons, with watercolor backgrounds. A whole game in the rhythm of another era."
-  },
-  "genesis": {
-    "titulo": "Genesis",
-    "cliente": "Self-initiated",
-    "pais": "Brazil",
-    "porque": "Eight years photographing places on the planet still barely touched, in high-contrast black and white. A series as big as its subject."
   },
   "anatomia-de-um-crime": {
     "slug": "anatomy-of-a-murder",
@@ -119,12 +65,6 @@
     "cliente": "Self-initiated",
     "pais": "Germany",
     "porque": "Hard science in flawless flat animation, with a palette you can spot in a single frame. The channel became a studio and a school of style."
-  },
-  "gov-uk": {
-    "titulo": "GOV.UK",
-    "cliente": "UK Government",
-    "pais": "United Kingdom",
-    "porque": "It merged the websites of British ministries and agencies into a single address, written in plain language. It became a model for digital public services worldwide."
   },
   "xbox-adaptive-controller": {
     "titulo": "Xbox Adaptive Controller",
@@ -765,11 +705,6 @@
     "pais": "United States",
     "porque": "A shoot by Atlanta photography studio Tropico, Forrest Aguar and Michelle Norris, for Hot Dang Press, a family brand of iron-on art for clothes. Hard, even studio light, flat color backdrops in mustard, blue, red and green, models in printed shirts and jackets, transfers stuck on faces like stickers, and a still life with cut-out bananas, ducks, tomatoes and flowers."
   },
-  "meta-human-after-all": {
-    "titulo": "Meta design and brand systems",
-    "pais": "United Kingdom",
-    "porque": "More than five years of work by London's Human After All for Meta and its apps, from 2020 on, with design direction by Andrea Dell'Anna: a system for the Meta brand to sit alongside Facebook, Instagram and WhatsApp in ads and communications, art direction with iridescent 3D glass shapes, the book Build Brilliant Brands with its holographic cover, and the title film for Reels for Business."
-  },
   "yann-calinski": {
     "titulo": "Yann Calinski's photographs",
     "cliente": "Self-initiated",
@@ -798,12 +733,6 @@
     "titulo": "Spiral Getty",
     "pais": "United Kingdom",
     "porque": "A visual research tool by Shaheer Tarar, a London-based media artist and geographer. On black, a spiral of thin white lines wraps a \"Search Wikipedia\" box: starting from the image on a term's page, it follows a rabbit hole from link to link and draws the path, as in the journey from the land art piece Spiral Jetty to electronic books.",
-    "cliente": "Self-initiated"
-  },
-  "yy-wang": {
-    "titulo": "YY Wang",
-    "pais": "United Kingdom",
-    "porque": "The site of mixed media artist YY Wang, who works between the UK and China and shows in Glasgow, London and New York, made by her in Cargo. On gray, her name in pink and the section names, such as Sculptures, Paintings, Performance and Magic Shop!, scattered across the screen in tiny type, like loose icons on a desktop; it gathers sculpture, painting, video, covers and graphic design from a practice shaped by 2000s internet culture.",
     "cliente": "Self-initiated"
   },
   "tast-coffee": {

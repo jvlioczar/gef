@@ -8,9 +8,6 @@
   "Amit Peretz": {
     "site": "https://www.amitchdesign.com/"
   },
-  "Andrea Dell'Anna": {
-    "site": "https://andreadellanna.com/"
-  },
   "Angela Milosevic": {
     "site": "https://www.angelamilosevic.com/"
   },
@@ -68,44 +65,17 @@
     "site": "https://www.davidcarsondesign.com/",
     "instagram": "https://www.instagram.com/davidcarsondesigner/"
   },
-  "Dieter Rams": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Dieter_Rams",
-      "pt": "https://pt.wikipedia.org/wiki/Dieter_Rams"
-    },
-    "site": "https://rams-foundation.org/"
-  },
   "Droowlen": {
     "site": "https://droowlen.com/"
   },
-  "Earl R. Dean": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Earl_R._Dean"
-    }
-  },
   "Edgard Kozlowski": {
     "site": "https://edkf.com.br/"
-  },
-  "Eduardo Terrazas": {
-    "wikipedia": {
-      "outra": "https://gl.wikipedia.org/wiki/Eduardo_Terrazas"
-    },
-    "site": "https://eduardoterrazas.com/"
   },
   "Eunjeong Yoo": {
     "site": "https://eunjeongyoo.com/"
   },
   "Eylon Malkevich": {
     "site": "https://www.eylonmalkevich.com/"
-  },
-  "Fernando Campana": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Campana_brothers",
-      "pt": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Campana"
-    },
-    "site": "https://estudiocampana.com.br/",
-    "instagram": "https://www.instagram.com/estudiocampana/",
-    "vimeo": "https://vimeo.com/estudiocampana"
   },
   "Florence Deygas": {
     "wikipedia": {
@@ -121,24 +91,8 @@
   "Hank Brentlinger": {
     "site": "https://www.hankmakes.com/"
   },
-  "Hans Gugelot": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Hans_Gugelot",
-      "pt": "https://pt.wikipedia.org/wiki/Hans_Gugelot"
-    },
-    "site": "https://hansgugelot.com/"
-  },
   "Henri Heymans": {
     "site": "https://henriheymans.com/"
-  },
-  "Humberto Campana": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Campana_brothers",
-      "pt": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Campana"
-    },
-    "site": "https://estudiocampana.com.br/",
-    "instagram": "https://www.instagram.com/estudiocampana/",
-    "vimeo": "https://vimeo.com/estudiocampana"
   },
   "Iris Kwon": {
     "site": "https://childappetite.com/"
@@ -148,11 +102,6 @@
   },
   "Joo Eon Park": {
     "site": "https://jooeonpark.com/"
-  },
-  "Josef Müller-Brockmann": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann"
-    }
   },
   "Josh Chant": {
     "site": "https://joshchant.com/"
@@ -181,12 +130,6 @@
   "Kurt Winter": {
     "site": "https://www.kurtwinterdesign.com/"
   },
-  "Lance Wyman": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Lance_Wyman"
-    },
-    "instagram": "https://www.instagram.com/lancewymannews/"
-  },
   "Lucas Roßmann": {
     "site": "https://nexene.at/"
   },
@@ -198,13 +141,6 @@
   },
   "Mees Verberne": {
     "site": "https://meesverberne.com/"
-  },
-  "Michael Bierut": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Michael_Bierut"
-    },
-    "site": "https://www.pentagram.com/about/michael-bierut",
-    "instagram": "https://www.instagram.com/mbierut/"
   },
   "Nanna de Jong": {
     "site": "https://nannadejong.com/"
@@ -223,11 +159,6 @@
   "Omi Bahuguna": {
     "site": "https://www.omibahuguna.com/"
   },
-  "Pedro Ramírez Vázquez": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Pedro_Ram%C3%ADrez_V%C3%A1zquez"
-    }
-  },
   "Purvish Prajapati": {
     "site": "https://purvish.design/"
   },
@@ -245,13 +176,6 @@
       "en": "https://en.wikipedia.org/wiki/Saul_Bass",
       "pt": "https://pt.wikipedia.org/wiki/Saul_Bass"
     }
-  },
-  "Sebastião Salgado": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Sebasti%C3%A3o_Salgado",
-      "pt": "https://pt.wikipedia.org/wiki/Sebasti%C3%A3o_Salgado"
-    },
-    "instagram": "https://www.instagram.com/sebastiaosalgadooficial/"
   },
   "Shaheer Tarar": {
     "site": "https://shaheer.info/"
@@ -279,8 +203,5 @@
   },
   "Yun Gao": {
     "site": "https://www.yun-gao.com/"
-  },
-  "YY Wang": {
-    "site": "https://yywang.cargo.site/"
   }
 }

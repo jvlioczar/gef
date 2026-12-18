@@ -1,78 +1,5 @@
 [
   {
-    "slug": "mastercard",
-    "titulo": "Identidade Mastercard",
-    "autoria": [
-      "Pentagram",
-      "Michael Bierut"
-    ],
-    "cliente": "Mastercard",
-    "ano": 2016,
-    "pais": "Estados Unidos",
-    "disciplinas": [
-      "branding",
-      "redesign"
-    ],
-    "esteticas": [
-      "minimalismo",
-      "flat-design"
-    ],
-    "selos": [
-      "classico"
-    ],
-    "link": "https://www.pentagram.com/work/mastercard",
-    "captura": "https://www.pentagram.com/work/mastercard",
-    "cor": "#EB5B1F",
-    "porque": "Reduziu a marca ao essencial: dois círculos que se sobrepõem. O sistema ficou tão forte que, a partir de 2019, o símbolo passou a aparecer sem o nome."
-  },
-  {
-    "slug": "mexico-68",
-    "titulo": "Identidade dos Jogos Olímpicos México 68",
-    "autoria": [
-      "Lance Wyman",
-      "Eduardo Terrazas",
-      "Pedro Ramírez Vázquez"
-    ],
-    "cliente": "Comitê Organizador dos Jogos da XIX Olimpíada",
-    "ano": 1968,
-    "pais": "México",
-    "disciplinas": [
-      "branding"
-    ],
-    "esteticas": [
-      "op-art"
-    ],
-    "selos": [
-      "classico"
-    ],
-    "link": "https://www.lancewyman.com/",
-    "cor": "#D6246E",
-    "porque": "Linhas concêntricas que vibram como op art e ecoam a arte huichol. A identidade foi do logotipo aos pictogramas e à sinalização da cidade."
-  },
-  {
-    "slug": "rio-2016",
-    "titulo": "Marca dos Jogos Olímpicos Rio 2016",
-    "autoria": [
-      "Tátil Design"
-    ],
-    "cliente": "Comitê Organizador Rio 2016",
-    "ano": 2010,
-    "pais": "Brasil",
-    "disciplinas": [
-      "branding"
-    ],
-    "esteticas": [
-      "tropical",
-      "organico"
-    ],
-    "selos": [
-      "brasil"
-    ],
-    "link": "https://tatil.com.br/",
-    "cor": "#1E9E5A",
-    "porque": "Três figuras de mãos dadas desenham o Pão de Açúcar. Apresentada como a primeira marca olímpica em três dimensões, funciona como escultura e como símbolo."
-  },
-  {
     "slug": "duolingo",
     "titulo": "A voz da coruja Duo",
     "autoria": [
@@ -93,29 +20,6 @@
     "captura": "https://www.duolingo.com/",
     "cor": "#58CC02",
     "porque": "A coruja cobra, insiste e faz drama nas notificações. O tom virou personagem, e o personagem virou assunto nas redes."
-  },
-  {
-    "slug": "beethoven",
-    "titulo": "Cartaz Beethoven",
-    "autoria": [
-      "Josef Müller-Brockmann"
-    ],
-    "cliente": "Tonhalle-Gesellschaft Zürich",
-    "ano": 1955,
-    "pais": "Suíça",
-    "disciplinas": [
-      "design-grafico"
-    ],
-    "esteticas": [
-      "estilo-internacional-suico",
-      "minimalismo"
-    ],
-    "selos": [
-      "classico"
-    ],
-    "link": "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann",
-    "cor": "#D8D3C8",
-    "porque": "Arcos que se abrem em ritmo, como a música, sobre uma grade matemática. É uma das peças que definiram o Estilo Internacional Suíço."
   },
   {
     "slug": "ray-gun",
@@ -141,79 +45,6 @@
     "porque": "Carson quebrou a grade de propósito: texto sobreposto, cortado, às vezes ilegível. Uma geração de designers aprendeu ali que tipografia também é expressão."
   },
   {
-    "slug": "braun-sk4",
-    "titulo": "Rádio-vitrola Braun SK 4",
-    "autoria": [
-      "Dieter Rams",
-      "Hans Gugelot"
-    ],
-    "cliente": "Braun",
-    "ano": 1956,
-    "pais": "Alemanha",
-    "disciplinas": [
-      "design-de-produto"
-    ],
-    "esteticas": [
-      "minimalismo",
-      "mid-century-modern"
-    ],
-    "selos": [
-      "classico"
-    ],
-    "link": "https://en.wikipedia.org/wiki/Dieter_Rams",
-    "cor": "#CFC8B8",
-    "porque": "Tampa de acrílico transparente num rádio-vitrola, quando o aparelho ainda se escondia em móvel de madeira. Ganhou o apelido de caixão da Branca de Neve."
-  },
-  {
-    "slug": "vermelha",
-    "titulo": "Cadeira Vermelha",
-    "autoria": [
-      "Fernando Campana",
-      "Humberto Campana"
-    ],
-    "cliente": "Edra",
-    "ano": 1998,
-    "pais": "Brasil",
-    "disciplinas": [
-      "design-de-produto",
-      "artesanato"
-    ],
-    "esteticas": [
-      "artesanal-handmade",
-      "organico"
-    ],
-    "selos": [
-      "classico",
-      "brasil"
-    ],
-    "link": "https://en.wikipedia.org/wiki/Fernando_and_Humberto_Campana",
-    "cor": "#C7281F",
-    "porque": "Cerca de 500 metros de corda trançados à mão sobre uma estrutura de aço. O gesto do artesanato brasileiro entrou na indústria italiana pela porta da frente."
-  },
-  {
-    "slug": "garrafa-contour",
-    "titulo": "Garrafa contour da Coca-Cola",
-    "autoria": [
-      "Earl R. Dean",
-      "Root Glass Company"
-    ],
-    "cliente": "Coca-Cola",
-    "ano": 1915,
-    "pais": "Estados Unidos",
-    "disciplinas": [
-      "design-de-embalagem"
-    ],
-    "esteticas": [
-      "organico"
-    ],
-    "selos": [
-      "classico"
-    ],
-    "link": "https://en.wikipedia.org/wiki/Contour_bottle",
-    "cor": "#7FA394",
-    "porque": "O briefing pedia uma garrafa reconhecível no escuro, só pelo tato, ou quebrada no chão. Mais de cem anos depois, a silhueta ainda é a marca."
-  },
-  {
     "slug": "stripe",
     "titulo": "Site da Stripe",
     "autoria": [
@@ -234,52 +65,6 @@
     "captura": "https://stripe.com/",
     "cor": "#635BFF",
     "porque": "Gradiente animado, tipografia precisa e ilustração técnica. O site e a documentação viraram régua para produto digital, e o gradiente foi copiado por meio mundo."
-  },
-  {
-    "slug": "liquid-glass",
-    "titulo": "Liquid Glass",
-    "autoria": [
-      "Apple"
-    ],
-    "cliente": "Apple",
-    "ano": 2025,
-    "pais": "Estados Unidos",
-    "disciplinas": [
-      "ui-ux-web"
-    ],
-    "esteticas": [
-      "liquid-glass",
-      "glassmorfismo"
-    ],
-    "selos": [
-      "atual"
-    ],
-    "link": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/",
-    "captura": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/",
-    "cor": "#8DB6E0",
-    "porque": "Um material translúcido que reflete e refrata o que está atrás, aplicado a todos os sistemas da Apple de uma vez. A maior mudança visual da empresa desde o iOS 7."
-  },
-  {
-    "slug": "ibooks",
-    "titulo": "Estante do iBooks",
-    "autoria": [
-      "Apple"
-    ],
-    "cliente": "Apple",
-    "ano": 2010,
-    "pais": "Estados Unidos",
-    "disciplinas": [
-      "ui-ux-web"
-    ],
-    "esteticas": [
-      "skeuomorfismo"
-    ],
-    "selos": [
-      "classico"
-    ],
-    "link": "https://en.wikipedia.org/wiki/Apple_Books",
-    "cor": "#8A5A2E",
-    "porque": "Livros numa estante de madeira e páginas que viram sob o dedo. O retrato mais completo da era skeuomórfica do iPad."
   },
   {
     "slug": "bruno-simon",
@@ -352,30 +137,6 @@
     "captura": "https://cupheadgame.com/",
     "cor": "#C49A5A",
     "porque": "Animação desenhada à mão, quadro a quadro, como nos desenhos americanos dos anos 1930, com cenários em aquarela. Um jogo inteiro no ritmo de outra época."
-  },
-  {
-    "slug": "genesis",
-    "titulo": "Gênesis",
-    "autoria": [
-      "Sebastião Salgado"
-    ],
-    "cliente": "Projeto autoral",
-    "ano": 2013,
-    "pais": "Brasil",
-    "disciplinas": [
-      "fotografia"
-    ],
-    "esteticas": [
-      "alto-contraste",
-      "documental"
-    ],
-    "selos": [
-      "classico",
-      "brasil"
-    ],
-    "link": "https://en.wikipedia.org/wiki/Sebasti%C3%A3o_Salgado",
-    "cor": "#5E5D58",
-    "porque": "Oito anos fotografando lugares do planeta ainda pouco tocados, em preto e branco de alto contraste. Uma série do tamanho do assunto."
   },
   {
     "slug": "anatomia-de-um-crime",
@@ -468,31 +229,6 @@
     "captura": "https://kurzgesagt.org/",
     "cor": "#3B3FA8",
     "porque": "Ciência difícil em animação flat impecável, com uma paleta que se reconhece em um quadro. O canal virou estúdio e escola de estilo."
-  },
-  {
-    "slug": "gov-uk",
-    "titulo": "GOV.UK",
-    "autoria": [
-      "Government Digital Service"
-    ],
-    "cliente": "Governo do Reino Unido",
-    "ano": 2012,
-    "pais": "Reino Unido",
-    "disciplinas": [
-      "design-de-servico",
-      "ui-ux-web"
-    ],
-    "esteticas": [
-      "minimalismo"
-    ],
-    "selos": [
-      "premiado",
-      "classico"
-    ],
-    "link": "https://www.gov.uk/",
-    "captura": "https://www.gov.uk/",
-    "cor": "#1D70B8",
-    "porque": "Juntou os sites de ministérios e órgãos britânicos num endereço só, escrito em linguagem simples. Virou modelo de serviço público digital no mundo todo."
   },
   {
     "slug": "xbox-adaptive-controller",
@@ -3685,34 +3421,6 @@
     "porque": "Ensaio do estúdio de fotografia Tropico, de Forrest Aguar e Michelle Norris, de Atlanta, para a Hot Dang Press, marca familiar de estampas para passar a ferro na roupa. Luz de estúdio dura e uniforme, fundos de cor chapada em amarelo-mostarda, azul, vermelho e verde, modelos de camisa e jaqueta estampadas, adesivos colados no rosto e uma natureza-morta com banana, pato, tomate e flores recortados."
   },
   {
-    "slug": "meta-human-after-all",
-    "titulo": "Design e sistemas de marca da Meta",
-    "autoria": [
-      "Human After All",
-      "Andrea Dell'Anna"
-    ],
-    "cliente": "Meta",
-    "ano": 2020,
-    "pais": "Reino Unido",
-    "disciplinas": [
-      "branding",
-      "design-grafico",
-      "design-editorial",
-      "motion-graphics"
-    ],
-    "esteticas": [
-      "holografico-iridescente",
-      "gradiente-aurora-mesh"
-    ],
-    "selos": [],
-    "link": "https://andreadellanna.com/meta",
-    "cor": "#0164D9",
-    "fontes": [
-      "https://andreadellanna.com/meta"
-    ],
-    "porque": "Mais de cinco anos de trabalho da Human After All, de Londres, para a Meta e seus apps, de 2020 em diante, com direção de design de Andrea Dell'Anna: um sistema para a marca Meta aparecer junto do Facebook, do Instagram e do WhatsApp em anúncios e comunicação, direção de arte com formas de vidro iridescente em 3D, o livro Build Brilliant Brands, de capa holográfica, e a vinheta do Reels para empresas."
-  },
-  {
     "slug": "yann-calinski",
     "titulo": "Fotografias de Yann Calinski",
     "autoria": [
@@ -3858,34 +3566,6 @@
       "https://shaheer.info/"
     ],
     "porque": "Ferramenta de pesquisa visual de Shaheer Tarar, que trabalha com arte de mídia e geografia em Londres. Sobre preto, uma espiral de linhas brancas finas envolve uma caixa \"Search Wikipedia\": a partir da imagem da página de um termo, ela segue uma toca de coelho de link em link e desenha o caminho, como na viagem que vai da obra de land art Spiral Jetty até os livros eletrônicos."
-  },
-  {
-    "slug": "yy-wang",
-    "titulo": "YY Wang",
-    "autoria": [
-      "YY Wang"
-    ],
-    "cliente": "Projeto autoral",
-    "ano": 2025,
-    "pais": "Reino Unido",
-    "disciplinas": [
-      "ui-ux-web",
-      "design-grafico"
-    ],
-    "esteticas": [
-      "minimalismo"
-    ],
-    "selos": [
-      "atual",
-      "autoral"
-    ],
-    "link": "https://yywang.cargo.site/",
-    "captura": "https://yywang.cargo.site/",
-    "cor": "#B8B8B8",
-    "fontes": [
-      "https://yywang.cargo.site/Info"
-    ],
-    "porque": "Site da artista multimídia YY Wang, que trabalha entre o Reino Unido e a China e expõe em Glasgow, Londres e Nova York, feito por ela no Cargo. Sobre cinza, o nome em rosa e os nomes das seções, como Sculptures, Paintings, Performance e Magic Shop!, espalhados pela tela em letras miúdas, como ícones soltos numa área de trabalho; reúne esculturas, pinturas, vídeo, capas e design gráfico de uma obra marcada pela cultura da internet dos anos 2000."
   },
   {
     "slug": "tast-coffee",

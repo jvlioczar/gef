@@ -5,13 +5,9 @@ export const piadas = {
   pt: {
     // Comentários do cliente presos a obras da prancheta.
     prancheta: {
-      mastercard: 'E se fossem três círculos?',
-      beethoven: 'Dá pra colocar uma foto do Beethoven?',
       'ray-gun': 'Não consigo ler. Aumenta a fonte?',
-      'gov-uk': 'Tá simples demais. Coloca um carrossel?',
       duolingo: 'Dá pra ser menos passivo-agressivo?',
       'monument-valley': 'Pode deixar mais realista?',
-      'garrafa-contour': 'E se fosse quadrada? Empilha melhor.',
       cuphead: 'Dá pra fazer em 3D?',
     },
     // Comentários que caem na tela no modo cliente.
@@ -38,13 +34,9 @@ export const piadas = {
   },
   en: {
     prancheta: {
-      mastercard: 'What if it were three circles?',
-      beethoven: 'Could we add a photo of Beethoven?',
       'ray-gun': 'I can’t read it. Make the font bigger?',
-      'gov-uk': 'It’s too simple. Can we add a carousel?',
       duolingo: 'Could it be a bit less passive-aggressive?',
       'monument-valley': 'Can you make it more realistic?',
-      'garrafa-contour': 'What if it were square? Stacks better.',
       cuphead: 'Can we get it in 3D?',
     },
     modoCliente: [
