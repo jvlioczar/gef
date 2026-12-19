@@ -2477,7 +2477,7 @@
   },
   {
     "slug": "papercraft",
-    "epoca": "técnica de sempre, o origami japonês vem do século VI",
+    "epoca": "técnica antiga; a primeira menção escrita clara a um origami japonês é de 1680",
     "definicao": "Mundo montado em papel dobrado, recortado e empilhado, com bordas finas e sombras suaves entre as camadas.",
     "sinais": [
       "camadas de papel com sombras entre elas",
@@ -2493,6 +2493,7 @@
     ],
     "fontes": [
       "https://en.wikipedia.org/wiki/Paper_craft",
+      "https://en.wikipedia.org/wiki/History_of_origami",
       "https://en.wikipedia.org/wiki/Tearaway_(video_game)"
     ],
     "verificado_em": "2026-12-12"
