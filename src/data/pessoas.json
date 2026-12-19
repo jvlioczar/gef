@@ -57,14 +57,6 @@
   "Cody Wall": {
     "site": "https://cody.software/"
   },
-  "David Carson": {
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/David_Carson_(graphic_designer)",
-      "pt": "https://pt.wikipedia.org/wiki/David_Carson"
-    },
-    "site": "https://www.davidcarsondesign.com/",
-    "instagram": "https://www.instagram.com/davidcarsondesigner/"
-  },
   "Droowlen": {
     "site": "https://droowlen.com/"
   },
@@ -206,5 +198,47 @@
   },
   "Yun Gao": {
     "site": "https://www.yun-gao.com/"
+  },
+  "Rob Clarke": {
+    "site": "https://robclarke.com/",
+    "behance": "https://www.behance.net/RobClarkeType"
+  },
+  "Martin Naumann": {
+    "site": "https://martin-naumann.com/",
+    "behance": "https://www.behance.net/mnaumanndesign"
+  },
+  "Jhonata Bastos": {
+    "behance": "https://www.behance.net/jhonatabastos"
+  },
+  "Matheus Ferreira": {
+    "behance": "https://www.behance.net/ferrmatheus"
+  },
+  "Anastasiya Boltah": {
+    "behance": "https://www.behance.net/toritoworii"
+  },
+  "Berik Yergaliyev": {
+    "site": "https://madebyberik.com/",
+    "behance": "https://www.behance.net/madebyberik"
+  },
+  "Ali Mamdouh": {
+    "behance": "https://www.behance.net/alixiber"
+  },
+  "Thales Molina": {
+    "behance": "https://www.behance.net/thalesmolina"
+  },
+  "John Plunkett": {
+    "site": "https://plunkettkuhr.com/"
+  },
+  "Barbara Kuhr": {
+    "site": "https://plunkettkuhr.com/"
+  },
+  "Feu": {
+    "behance": "https://www.behance.net/feuuu"
+  },
+  "May Tanferri": {
+    "behance": "https://www.behance.net/maytanferri"
+  },
+  "Mayra Martins": {
+    "behance": "https://www.behance.net/mayramartins"
   }
 }

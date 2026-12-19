@@ -22,29 +22,6 @@
     "porque": "A coruja cobra, insiste e faz drama nas notificações. O tom virou personagem, e o personagem virou assunto nas redes."
   },
   {
-    "slug": "ray-gun",
-    "titulo": "Revista Ray Gun",
-    "autoria": [
-      "David Carson"
-    ],
-    "cliente": "Ray Gun",
-    "ano": 1992,
-    "pais": "Estados Unidos",
-    "disciplinas": [
-      "design-editorial"
-    ],
-    "esteticas": [
-      "desconstrutivismo-tipografico",
-      "grunge"
-    ],
-    "selos": [
-      "classico"
-    ],
-    "link": "https://www.davidcarsondesign.com/",
-    "cor": "#B8432A",
-    "porque": "Carson quebrou a grade de propósito: texto sobreposto, cortado, às vezes ilegível. Uma geração de designers aprendeu ali que tipografia também é expressão."
-  },
-  {
     "slug": "stripe",
     "titulo": "Site da Stripe",
     "autoria": [
@@ -201,9 +178,13 @@
       "maximalismo"
     ],
     "selos": [],
-    "link": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+    "link": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
     "cor": "#1ED760",
-    "porque": "Transforma um ano de música ouvida em cartões feitos para compartilhar. Todo dezembro, a campanha é postada pelos próprios usuários."
+    "fontes": [
+      "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+      "https://en.wikipedia.org/wiki/Spotify_Wrapped"
+    ],
+    "porque": "Transforma um ano de música ouvida em cartões feitos para compartilhar. Todo fim de ano, a campanha é postada pelos próprios usuários. A imagem é da edição de 2026, com formas inspiradas nas curvas dos mapas topográficos."
   },
   {
     "slug": "kurzgesagt",
@@ -1063,36 +1044,6 @@
       "https://www.awwwards.com/sites/camille-mormal-portfolio-22"
     ],
     "porque": "O portfólio da diretora de arte mostra um projeto por vez, em tela cheia sobre quase preto, com o título centralizado e pequenas cruzes dos lados. Rolando ou arrastando, a imagem recua e vira uma faixa de miniaturas. Foi Site do Dia no Awwwards em 2022, com Developer Award para o movimento de Aristide Benoist."
-  },
-  {
-    "slug": "aim",
-    "titulo": "AIM, AI Modernism of Kharkiv",
-    "autoria": [
-      "Obys",
-      "Viacheslav Olianishyn",
-      "Roman Salo"
-    ],
-    "cliente": "Projeto autoral",
-    "ano": 2024,
-    "pais": "Ucrânia",
-    "disciplinas": [
-      "ui-ux-web"
-    ],
-    "esteticas": [
-      "construtivismo"
-    ],
-    "selos": [
-      "atual",
-      "premiado",
-      "autoral"
-    ],
-    "link": "https://aim.obys.agency/",
-    "cor": "#141414",
-    "fontes": [
-      "https://www.awwwards.com/sites/aim-ai-modernism-of-kharkiv",
-      "https://www.awwwards.com/aim-ai-modernism-of-kharkiv-ukraine-wins-site-of-the-month-january-2024.html"
-    ],
-    "porque": "A Obys, nascida em Kharkiv, revisita o modernismo da cidade entre 1910 e 1930 com imagens feitas no Midjourney a partir de cinco artistas. O logo, três letras modulares, se monta com a rolagem até lembrar o Gosprom, o prédio construtivista de Kharkiv. Foi Site do Mês no Awwwards em janeiro de 2024."
   },
   {
     "slug": "nanna-de-jong",
@@ -2197,7 +2148,8 @@
     "pais": "Reino Unido",
     "disciplinas": [
       "ui-ux-web",
-      "branding"
+      "branding",
+      "redesign"
     ],
     "esteticas": [
       "construtivismo",
@@ -2210,9 +2162,10 @@
     "captura": "https://www.newcontemporaries.org.uk/",
     "cor": "#0E29EB",
     "fontes": [
-      "https://www.itsnicethat.com/articles/hato-new-contemporaries-graphic-design-project-140125"
+      "https://www.itsnicethat.com/articles/hato-new-contemporaries-graphic-design-project-140125",
+      "https://web.archive.org/web/20241202220754/https://newcontemporaries.org.uk/"
     ],
-    "porque": "A organização londrina que apoia artistas em início de carreira, desde 1949, ganhou do estúdio Hato marca e site novos. O nome ocupa a largura toda, com o NEW espaçado e letras geométricas tiradas da obra da artista construtivista Marlow Moss; abaixo, manchetes enormes em caixa-alta separadas por fios, preto no branco, e uma barra fixa em azul e verde."
+    "porque": "A organização londrina que apoia artistas em início de carreira, desde 1949, ganhou do estúdio Hato uma marca nova, em 2025, e um site novo, em 2026. Antes, o nome vinha pequeno, no canto da página. Agora ocupa a largura toda, com o NEW espaçado e letras geométricas tiradas da obra da artista construtivista Marlow Moss; abaixo, manchetes enormes em caixa-alta separadas por fios, preto no branco, e uma barra fixa em azul e verde."
   },
   {
     "slug": "backbipoc",
@@ -2227,7 +2180,8 @@
     "pais": "Estados Unidos",
     "disciplinas": [
       "ui-ux-web",
-      "branding"
+      "branding",
+      "redesign"
     ],
     "esteticas": [
       "vintage-retro",
@@ -2243,7 +2197,7 @@
     "fontes": [
       "https://laro.studio/work/backbipoc"
     ],
-    "porque": "Guia de pequenos negócios de donos negros, indígenas e de outras pessoas racializadas, hoje também queer e trans, criado pela designer Paulina Laroya, do LARO Studio, que redesenhou marca e site em 2024. A abertura é a foto de um cetim verde amassado, com BACK e POCKET em contorno, na vertical, nas laterais, e um selo redondo laranja; o botão usa uma fonte de desenho caprichoso, com ar dos anos 1970."
+    "porque": "Guia de pequenos negócios de donos negros, indígenas e de outras pessoas racializadas, hoje também queer e trans, criado em 2021 pela designer Paulina Laroya, do LARO Studio, que redesenhou marca e site em 2024. A abertura quase não mudou: é a foto de um cetim verde amassado, com BACK e POCKET em contorno, na vertical, nas laterais, e um selo redondo laranja; o botão usa uma fonte de desenho caprichoso, com ar dos anos 1970. Mudou o resto: o bege clareou, um sol laranja desfocado entrou atrás dos títulos e o menu encolheu."
   },
   {
     "slug": "motion-sickness",
@@ -3377,7 +3331,8 @@
     "pais": "Reino Unido",
     "disciplinas": [
       "ui-ux-web",
-      "branding"
+      "branding",
+      "redesign"
     ],
     "esteticas": [
       "minimalismo"
@@ -3386,9 +3341,12 @@
     "link": "https://bornsocial.com/",
     "cor": "#1E49FF",
     "fontes": [
-      "https://www.itsnicethat.com/news/human-after-all-born-social-graphic-design-230821"
+      "https://www.itsnicethat.com/news/human-after-all-born-social-graphic-design-230821",
+      "https://web.archive.org/web/20210716124537/https://bornsocial.com/",
+      "https://web.archive.org/web/20190716215517/https://bornsocial.co.uk/"
     ],
-    "porque": "Site da agência de redes sociais Born Social, de Londres e Nova York, feito pela Human After All junto com a nova marca, em 2021. Sobre branco, o nome em azul elétrico e um botão de contato em pílula azul; abaixo, um vídeo em tela cheia com o trabalho para os clientes."
+    "porque": "Site da agência de redes sociais Born Social, de Londres e Nova York, feito pela Human After All junto com a nova marca, em 2021. O azul ficou, agora menos violeta. Saiu o slogan sobre Davi e Golias, e entrou a ideia de domar o caos das redes, \"Harness the Chaos\". Na abertura de 2021, metade da tela é azul chapado com essa frase, e a outra metade é uma mão em 3D que toca bolhas verdes e azuis.",
+    "origemPrint": "https://web.archive.org/web/20210716124537/https://bornsocial.com/"
   },
   {
     "slug": "hot-dang-press",
@@ -4566,31 +4524,33 @@
     "slug": "calendly",
     "titulo": "Marca da Calendly",
     "autoria": [
-      "Pentagram"
+      "Smith & Diction"
     ],
     "cliente": "Calendly",
-    "ano": 2021,
+    "ano": 2026,
     "pais": "Estados Unidos",
     "disciplinas": [
       "redesign",
       "branding"
     ],
     "esteticas": [
-      "flat-design",
-      "corporativo"
+      "organico",
+      "gradiente-aurora-mesh"
     ],
-    "selos": [],
-    "link": "https://www.pentagram.com/work/calendly",
-    "origemPrint": "https://en.wikipedia.org/wiki/File:Calendly_company_logo.png",
-    "cor": "#006BFF",
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.creativebloq.com/design/logos-icons/calendlys-finally-fixed-its-toilet-bowl-of-a-logo-design",
+    "origemPrint": "https://calendly.com/",
+    "cor": "#4793EB",
     "fontes": [
+      "https://www.creativebloq.com/design/logos-icons/calendlys-finally-fixed-its-toilet-bowl-of-a-logo-design",
+      "https://fastcompany.co.za/co-design/2026-08-25-inside-calendly-rebrand-for-the-ai-age/",
+      "https://abduzeedo.com/brand-identity-calendly-rebrand-smith-diction",
       "https://www.pentagram.com/work/calendly",
-      "https://www.dexigner.com/news/33714",
-      "https://www.creativebloq.com/news/calendly-logo-mocked",
-      "https://web.archive.org/web/20200210000000/https://calendly.com/",
-      "https://radar.zurb.com/article/calendly-dropped-the-calendar-from-its-logo-because-13-years-of-name-recognition-let-it"
+      "https://www.creativebloq.com/news/calendly-logo-mocked"
     ],
-    "porque": "Marca da Calendly, a plataforma de agendamento americana, feita pela Pentagram em 2021, com o sócio Eddie Opara à frente, oito anos depois do lançamento do serviço. O calendário cinza com um C dentro deu lugar a um C vazado, que se enche de formas coloridas sobrepostas, como horários que se encontram numa agenda. O nome ganhou C maiúsculo e letras mais pesadas e mais juntas. Não foi unanimidade: na época, o símbolo foi comparado a um vaso sanitário visto de cima, e em 2026 a Calendly lançou outra marca."
+    "porque": "Marca da Calendly, a plataforma americana de agendamento, refeita pelo estúdio Smith & Diction, da Filadélfia, em 2026, quando o serviço ganhou um assistente de e-mail e um anotador de reuniões. O estúdio testou nasceres do sol e ampulhetas e acabou voltando ao C, agora com uma única ondulação em volta: um link enviado que vai longe. O nome ficou mais firme, com letras que se emendam umas nas outras. Sai a marca da Pentagram, de 2021, que virou piada por parecer um vaso sanitário visto de cima."
   },
   {
     "slug": "amperos",
@@ -4691,7 +4651,8 @@
     "pais": "Estados Unidos",
     "disciplinas": [
       "branding",
-      "ilustracao-2d"
+      "ilustracao-2d",
+      "redesign"
     ],
     "esteticas": [
       "organico",
@@ -4705,9 +4666,11 @@
     "cor": "#7A3B8F",
     "fontes": [
       "https://www.motherdesign.com/work/PurpleGarden",
-      "https://www.creativeboom.com/work/how-mother-design-turned-a-seance-into-a-new-identity-for-purple-garden/"
+      "https://www.creativeboom.com/work/how-mother-design-turned-a-seance-into-a-new-identity-for-purple-garden/",
+      "https://www.creativebloq.com/features/how-a-seance-shaped-this-beautiful-psychic-app-rebrand",
+      "https://web.archive.org/web/20241203053951/https://purplegarden.co/"
     ],
-    "porque": "Marca da Purple Garden, plataforma que liga pessoas a conselheiros espirituais por vídeo, voz e chat, feita pelo estúdio londrino Mother Design em 2026. O projeto começou com uma sessão mediúnica, guiada por quem atende na própria plataforma, com exercícios de desenho automático inspirados na pintora Hilma af Klint. Daí saíram um logotipo ornamentado, com ligaduras que brotam como plantas, um símbolo inspirado em flores, cristais e energia, e sete roxos quentes, longe do roxo azulado que o setor inteiro usa."
+    "porque": "Marca da Purple Garden, plataforma que liga pessoas a conselheiros espirituais por vídeo, voz e chat, feita pelo estúdio londrino Mother Design em 2026. O projeto começou com uma sessão mediúnica, guiada por quem atende na própria plataforma, com exercícios de desenho automático inspirados na pintora Hilma af Klint. Daí saíram um logotipo ornamentado, com ligaduras que brotam como plantas, um símbolo inspirado em flores, cristais e energia, e sete roxos quentes, longe do roxo azulado que o setor inteiro usa. Sai a flor roxa com um olho no centro."
   },
   {
     "slug": "the-linda-hall",
@@ -4750,7 +4713,8 @@
     "pais": "Turquia",
     "disciplinas": [
       "branding",
-      "ui-ux-web"
+      "ui-ux-web",
+      "redesign"
     ],
     "esteticas": [
       "alto-contraste"
@@ -4761,8 +4725,775 @@
     "link": "https://fuha.co/works/sanamekan",
     "cor": "#F2541B",
     "fontes": [
-      "https://fuha.co/works/sanamekan"
+      "https://fuha.co/works/sanamekan",
+      "https://web.archive.org/web/20250520041949/https://sanamekan.com/"
     ],
-    "porque": "Marca e plataforma da Sanamekan, serviço turco que reúne espaços para festas, eventos e filmagens, feitas pelo estúdio FUHA, de Istambul, em 2026. A Sanamekan não mexia na identidade desde que nasceu, seis anos antes. O conceito é o das janelas com curadoria: os As do nome viram janelas que se abrem para lugares diferentes, inspiradas nas janelas dos próprios espaços da rede. O estúdio também refez a busca e a reserva, com filtros por estilo, bairro e tipo de lugar, e criou um jogo de cartas para levar a ideia de descoberta para fora da tela."
+    "porque": "Marca e plataforma da Sanamekan, serviço turco que reúne espaços para festas, eventos e filmagens, feitas pelo estúdio FUHA, de Istambul, em 2026. A Sanamekan não mexia na identidade desde que nasceu, seis anos antes: era um trapézio laranja ao lado do nome em letras finas. O conceito é o das janelas com curadoria: os As do nome viram janelas que se abrem para lugares diferentes, inspiradas nas janelas dos próprios espaços da rede. O estúdio também refez a busca e a reserva, com filtros por estilo, bairro e tipo de lugar, e criou um jogo de cartas para levar a ideia de descoberta para fora da tela."
+  },
+  {
+    "slug": "affinity",
+    "titulo": "Logo da Affinity",
+    "autoria": [
+      "Rob Clarke",
+      "Design by Twist"
+    ],
+    "cliente": "Affinity",
+    "ano": 2025,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "organico",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/239029707/Affinity-Logo",
+    "origemPrint": "https://www.affinity.studio/",
+    "cor": "#A6F26D",
+    "fontes": [
+      "https://www.behance.net/gallery/239029707/Affinity-Logo",
+      "https://www.itsnicethat.com/articles/affinity-rebrand-canva-graphic-design-product-design-project-301025",
+      "https://www.creativebloq.com/design/branding/im-absolutely-loving-the-affinity-rebrand",
+      "https://web.archive.org/web/20250814172125/https://affinity.serif.com/en-us/"
+    ],
+    "porque": "Logo da Affinity, o programa de design da britânica Serif, comprada pela Canva em 2024. Rob Clarke desenhou o símbolo e o nome para a marca nova, de 2025, conduzida pela equipe criativa da Canva com o estúdio Design by Twist. O triângulo de linhas retas deu lugar a um \"a\" minúsculo que mistura curvas largas, de quem ilustra, e pontas afiadas, de quem faz design gráfico. Essa letra abre o nome e também funciona sozinha, como ícone do aplicativo. A Ohno adaptou a fonte Swear para a marca, e a Made By James fez os selos."
+  },
+  {
+    "slug": "peixou",
+    "titulo": "Marca do Peixôu",
+    "autoria": [
+      "Bortoletto Studio"
+    ],
+    "cliente": "Peixôu",
+    "ano": 2025,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "ludico",
+      "analogico"
+    ],
+    "selos": [
+      "atual",
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/229470025/Peixou",
+    "cor": "#FF7A00",
+    "fontes": [
+      "https://www.behance.net/gallery/229470025/Peixou"
+    ],
+    "porque": "Nome, estratégia e identidade do Peixôu, uma comedoria do mar na Mooca, em São Paulo, criados pelo Bortoletto Studio em 2025. O Ô é o peixe: um círculo com um olho dentro e o acento por cima, que funciona sozinho como assinatura. O conceito \"Do mar pra Mooca\" aparece em tudo, até numa placa como as das estações de trem. O laranja, o amarelo e o azul sobre creme, as fotos com grão de filme e os personagens de traço grosso afastam a marca do clichê de peixaria."
+  },
+  {
+    "slug": "apollo",
+    "titulo": "Marca da Apollo",
+    "autoria": [
+      "Ensemble"
+    ],
+    "cliente": "Apollo.io",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "motion-graphics",
+      "redesign"
+    ],
+    "esteticas": [
+      "gradiente-aurora-mesh",
+      "corporativo"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/222647489/Apollo-Brand-Identity",
+    "cor": "#F7FF4A",
+    "fontes": [
+      "https://www.behance.net/gallery/222647489/Apollo-Brand-Identity",
+      "https://weareensemble.co.uk/",
+      "https://www.martechcube.com/?p=252603",
+      "https://web.archive.org/web/20250114235720/https://www.apollo.io/"
+    ],
+    "porque": "Marca da Apollo, plataforma americana de vendas, feita pelo estúdio Ensemble, de Manchester, com a equipe de design da própria empresa, em 2025. A ideia vem do deus grego da luz, da profecia, do arco e da música. O símbolo evoluiu do A antigo, parece um sol e representa as quatro cordas de Apolo. O sistema, chamado Beams, nasceu pensado para o movimento: feixes de luz atravessam fotos, gráficos, ícones e telas e costuram tudo, do site ao evento anual."
+  },
+  {
+    "slug": "cactus",
+    "titulo": "Marca da Cactus",
+    "autoria": [
+      "Jhonata Bastos"
+    ],
+    "cliente": "Cactus",
+    "ano": 2023,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "monoline",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/197573905/cactus",
+    "cor": "#B5520F",
+    "fontes": [
+      "https://www.behance.net/gallery/197573905/cactus"
+    ],
+    "porque": "Identidade da Cactus, uma construtora, desenhada por Jhonata Bastos, do Rio de Janeiro, em 2023. O símbolo é um cacto feito de uma linha só, sempre da mesma grossura, e guarda um jogo: virando e cortando o desenho, aparecem as letras c, a, t, u e s. O cacto fala de resistência sem recorrer a tijolo, guindaste ou telhado. Ampliado, o traço vira moldura nas fotos, na sacola e na placa da obra, sempre em terracota e verde-escuro."
+  },
+  {
+    "slug": "martin-naumann",
+    "titulo": "Identidade pessoal de Martin Naumann",
+    "autoria": [
+      "Martin Naumann"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2021,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [
+      "autoral"
+    ],
+    "link": "https://www.behance.net/gallery/110755485/Personal-Branding-2021",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.behance.net/gallery/110755485/Personal-Branding-2021"
+    ],
+    "porque": "Marca que Martin Naumann, designer da Alemanha, fez para si em 2021. O monograma junta o M e o N numa forma só, montada com quadrados girados a 45 graus e círculos que cavam as laterais. O projeto mostra cada passo: a malha, as versões em quadrado e em círculo e o teste de tamanho, até o ponto em que o desenho ainda se lê. A Helvetica Now acompanha, e a paleta é preto, branco e, nas palavras do projeto, tudo o que há no meio."
+  },
+  {
+    "slug": "sol",
+    "titulo": "Marca do café Sol",
+    "autoria": [
+      "Anastasiya Boltah"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2025,
+    "pais": "Belarus",
+    "disciplinas": [
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "doodle",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.behance.net/gallery/234381905/SOL-bakery-cafe-brand-identity",
+    "cor": "#6E1A14",
+    "fontes": [
+      "https://www.behance.net/gallery/234381905/SOL-bakery-cafe-brand-identity"
+    ],
+    "porque": "Identidade de uma padaria e café que não existe: é um projeto de estudo de Anastasiya Boltah, de Belarus, feito em 2025. O nome é escrito à mão, num traço só, e em volta dele vive um elenco de rabiscos: um gato agarrado a um pretzel, uma pilha de baguetes que sai andando, pães e xícaras recortados como carimbos. Os cartazes brincam com as palavras em inglês, e o bordô, o verde-oliva e o mostarda dão cara de forno aceso."
+  },
+  {
+    "slug": "blue-coastal",
+    "titulo": "Marca da Blue Coastal",
+    "autoria": [
+      "Matheus Ferreira"
+    ],
+    "cliente": "Blue Coastal",
+    "ano": 2023,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "gradiente-granulado",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/191018701/Blue-Coastal",
+    "cor": "#1B5066",
+    "fontes": [
+      "https://www.behance.net/gallery/191018701/Blue-Coastal",
+      "https://www.bluecoastal.com/"
+    ],
+    "porque": "Identidade criada por Matheus Ferreira, do Brasil, em 2023 para a Blue Coastal, que aluga casas de temporada no litoral. No B do nome, o espaço vazio desenha a cauda de uma baleia, e a letra vira símbolo sem precisar de mais nada. Os degradês granulados vão do azul do mar ao coral do pôr do sol e cobrem cartazes, revistas e avisos de porta. O site da empresa, que fica na Flórida, usa outro logo."
+  },
+  {
+    "slug": "globex",
+    "titulo": "Marca da Globex",
+    "autoria": [
+      "Obrazur Brands"
+    ],
+    "cliente": "Globex",
+    "ano": 2024,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "corporativo",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/207933731/Globex",
+    "cor": "#2A3EF4",
+    "fontes": [
+      "https://www.behance.net/gallery/207933731/Globex"
+    ],
+    "porque": "Identidade da Globex, uma empresa de consultoria e marketing, feita pelo estúdio Obrazur Brands em 2024. O símbolo junta três coisas num círculo só: um globo, um X e uma estrela, desenhados numa malha de 9 por 9 e com um leve efeito de volume. Ampliado, um pedaço dele vira uma órbita azul que atravessa cartões, livros, painéis e até um prédio. Azul vivo, preto e Helvetica Now: o vocabulário de sempre das consultorias, aqui com tensão e escala."
+  },
+  {
+    "slug": "olympique-de-marseille",
+    "titulo": "Marca do Olympique de Marseille",
+    "autoria": [
+      "Olympique de Marseille (equipe interna)",
+      "Leroy Tremblot"
+    ],
+    "cliente": "Olympique de Marseille",
+    "ano": 2026,
+    "pais": "França",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "organico",
+      "minimalismo"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.om.fr/en/branding",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_2026_logo.svg",
+    "cor": "#0B61AC",
+    "fontes": [
+      "https://www.om.fr/en/branding",
+      "https://www.leroytremblot.com/om",
+      "https://madeinmarseille.net/actualite/201099-lolympique-de-marseille-devoile-son-nouveau-logo-bleu-et-blanc/",
+      "https://ligue1.com/en/articles/l1_article_4823-",
+      "https://grapheine.com/en/magazine/new-logo-for-om-analyzing-a-sports-crest/",
+      "https://fr.wikipedia.org/wiki/Fichier:Logo_Olympique_de_Marseille_-_2004.svg"
+    ],
+    "porque": "A marca nova do Olympique de Marseille, lançada em abril de 2026. O escudo e as cores saíram de dentro do clube: o M agora cabe inteiro num círculo, com vãos em forma de gota, e o azul junta os dos brasões antigos, o do céu e o das placas de rua da cidade. Em cima disso, a agência francesa Leroy Tremblot criou o resto do sistema, com fonte própria, texturas feitas de fotos da torcida e três níveis de tratamento de imagem. Sai o escudo de 2004, com a estrela e o lema. A torcida se dividiu."
+  },
+  {
+    "slug": "airbnb",
+    "titulo": "Marca do Airbnb",
+    "autoria": [
+      "DesignStudio"
+    ],
+    "cliente": "Airbnb",
+    "ano": 2014,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "monoline",
+      "minimalismo"
+    ],
+    "selos": [
+      "premiado",
+      "classico"
+    ],
+    "link": "https://www.further.group/work/airbnb",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Airbnb_Logo_Bélo.svg",
+    "cor": "#FF5A5F",
+    "fontes": [
+      "https://www.further.group/work/airbnb",
+      "https://lovethework.com/work-awards/entries/airbnb-rebrand-103479",
+      "https://awards.europeandesign.org/winner/158901",
+      "https://www.dezeen.com/2014/07/16/airbnb-rebrand-designstudio/",
+      "https://www.creativebloq.com/news/the-new-airbnb-logo-was-widely-mocked-in-2014-heres-how-the-brand-had-the-last-laugh",
+      "https://web.archive.org/web/20140614195848/https://www.airbnb.com/",
+      "https://fr.wikipedia.org/wiki/Fichier:Airbnb_2013_-_logo.png"
+    ],
+    "porque": "A marca que a agência londrina DesignStudio, hoje Further, criou para o Airbnb em 2014. Até ali os logos tinham sido desenhados pelos próprios fundadores, e o último era o nome em letras brancas com contorno azul. No lugar entrou o Bélo, símbolo de linha única que soma pessoa, lugar, coração e a letra A, simples o bastante para qualquer um desenhar. A internet riu e viu nele partes do corpo. Em 2015 a marca levou prata em Cannes e nos European Design Awards, e o símbolo segue em uso."
+  },
+  {
+    "slug": "starbucks",
+    "titulo": "Logo da Starbucks",
+    "autoria": [
+      "Terry Heckler"
+    ],
+    "cliente": "Starbucks",
+    "ano": 1987,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "line-art",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://about.starbucks.com/history/the-evolution-of-our-logo/",
+    "origemPrint": "https://www.creativebloq.com/features/starbucks-logo-history",
+    "cor": "#006545",
+    "fontes": [
+      "https://about.starbucks.com/history/the-evolution-of-our-logo/",
+      "https://www.creativebloq.com/features/starbucks-logo-history",
+      "https://thebrandingjournal.com/2023/03/starbucks-logo-evolution-meaning"
+    ],
+    "porque": "O logo verde da Starbucks, de 1987, assinado por Terry Heckler, que também tinha feito o primeiro, marrom, de 1971. Naquele ano Howard Schultz, dono dos cafés Il Giornale, comprou a Starbucks e quis os dois logos num só. O formato redondo ficou, o marrom virou o verde do Il Giornale, a sereia ganhou traços mais simples e cabelos que cobrem o peito, e o texto encolheu para Starbucks Coffee. O recorte de 1992 e o símbolo sem nome de 2011 partem deste desenho."
+  },
+  {
+    "slug": "bolt",
+    "titulo": "Marca da Bolt",
+    "autoria": [
+      "Koto"
+    ],
+    "cliente": "Bolt",
+    "ano": 2023,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "flat-design"
+    ],
+    "selos": [],
+    "link": "https://koto.studio/work/bolt/",
+    "origemPrint": "https://www.behance.net/gallery/237706505/Bolt-Redesign-Brand-Guidelines-2024",
+    "cor": "#E1FF00",
+    "fontes": [
+      "https://koto.studio/work/bolt/",
+      "https://www.itsnicethat.com/news/koto-bolt-graphic-design-230123",
+      "https://www.creativeboom.com/work/bolt-gets-a-striking-new-identity-by-koto/",
+      "https://www.behance.net/gallery/237706505/Bolt-Redesign-Brand-Guidelines-2024",
+      "https://web.archive.org/web/20220930165657/https://www.bolt.com/"
+    ],
+    "porque": "A marca que o estúdio Koto criou para a Bolt, empresa americana de compras com um clique, lançada em janeiro de 2023. O raio, que era um símbolo azul ao lado do nome, agora é o vão entre o L e o T: em vez de enfeitar a palavra, nasce do corte das letras. O azul, cor de quase toda empresa de pagamento, deu lugar a um amarelo-limão elétrico, e o mote \"Shockingly Simple\" resume o tom. Não é a Bolt dos aplicativos de transporte."
+  },
+  {
+    "slug": "western-union",
+    "titulo": "Marca da Western Union",
+    "autoria": [
+      "Love Street & Company",
+      "Darrin Crescenzi"
+    ],
+    "cliente": "Western Union",
+    "ano": 2023,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "corporativo",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://www.behance.net/gallery/199697819/Western-Union-Brand-Identity",
+    "cor": "#FFD900",
+    "fontes": [
+      "https://www.behance.net/gallery/199697819/Western-Union-Brand-Identity",
+      "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_western_union_by_love_street_co.php",
+      "https://logos-world.net/western-union-launches-dynamic-rebrand-for-the-digital-age/",
+      "https://brandfetch.com/blog/western-union-new-logo-and-brand",
+      "https://commons.wikimedia.org/wiki/File:Western_Union_Logo_2019.svg"
+    ],
+    "porque": "A marca atual da Western Union, empresa americana de remessas de dinheiro, criada pela agência Love Street & Company, de Los Angeles, com símbolo de Darrin Crescenzi, e apresentada em 2023. Antes, o nome vinha colado à sigla WU, com duas barras inclinadas no meio. A sigla saiu, e entrou um símbolo: um monograma de diagonais grossas, com pontas cortadas e arredondadas, em que o W e o U se fundem. As mesmas diagonais dividem cartazes e fotos. O amarelo e o preto ficaram."
+  },
+  {
+    "slug": "dmfa",
+    "titulo": "Marca da DMFA",
+    "autoria": [
+      "Dawn"
+    ],
+    "cliente": "Digital Marketing for Asia (DMFA)",
+    "ano": 2023,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "gradiente-aurora-mesh",
+      "line-art"
+    ],
+    "selos": [],
+    "link": "https://www.wearedawn.co.uk/partnerships/dmfa",
+    "cor": "#E3234B",
+    "fontes": [
+      "https://www.wearedawn.co.uk/partnerships/dmfa",
+      "https://web.archive.org/web/20220503051347/https://digitalmarketingforasia.com/"
+    ],
+    "porque": "Nova marca da Digital Marketing for Asia, empresa do grupo SoftBank que ajuda marcas a entrar no mercado asiático, feita pela agência inglesa Dawn em 2023. A ideia vem do Akai Ito, o fio vermelho do destino das lendas asiáticas, que liga quem está destinado a se encontrar. O fio laça o M do logo, atravessa as fotos e vira as ilustrações de linha única de Alexandra Francis. Padrões japoneses tradicionais aparecem nas cores de néon de Tóquio à noite. Sai o logo cinza com quadradinhos azuis."
+  },
+  {
+    "slug": "biobrush",
+    "titulo": "Marca e embalagem da Biobrush",
+    "autoria": [
+      "EIGA Design"
+    ],
+    "cliente": "Biobrush",
+    "ano": 2023,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "organico",
+      "ludico"
+    ],
+    "selos": [
+      "premiado"
+    ],
+    "link": "https://eiga.design/biobrush",
+    "cor": "#0B4A4F",
+    "fontes": [
+      "https://eiga.design/biobrush",
+      "https://www.red-dot.org/project/biobrush-a-compostable-toothbrush-66091",
+      "https://thedieline.com/blog/2023/5/5/biobrush",
+      "https://www.dandad.org/work/d-ad-awards-archive/an-eco-modern-packaging-for-the-biodegradable-toothbrush",
+      "https://web.archive.org/web/20211127235344/https://biobrush-berlin.com/"
+    ],
+    "porque": "Nova marca e embalagem da Biobrush, escova de dentes de Berlim feita de bioplástico de sobras de madeira, criadas pela EIGA Design, de Hamburgo, em 2023. Nas embalagens de papel, ramos e folhas coloridos sobem ao redor da escova, como se ela brotasse dali, e o símbolo da marca é uma arvorezinha. Segundo a marca, produto e embalagem são 96% biodegradáveis. Ganhou o Red Dot em 2023. Antes, o logo era o nome em letras finas, turquesa e preto."
+  },
+  {
+    "slug": "mouz",
+    "titulo": "Marca da MOUZ",
+    "autoria": [
+      "EIGA Design"
+    ],
+    "cliente": "mousesports",
+    "ano": 2021,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "flat-design"
+    ],
+    "selos": [
+      "premiado"
+    ],
+    "link": "https://eiga.design/mouz",
+    "cor": "#FE0000",
+    "fontes": [
+      "https://eiga.design/mouz",
+      "https://www.behance.net/gallery/135122671/Brand-Identity-Relaunch-for-Mousesports",
+      "https://www.red-dot.org/project/mouz-60779",
+      "https://www.corporate-design-preis.de/preistraeger/2022/projekt/2655/mouz-rebranding-mousesports/",
+      "https://www.adc.de/content/uploads/2022/05/ADC_Wettbewerb_2022_GewinnerInnen_Uebersicht.pdf",
+      "https://logos-world.net/mouz-instead-of-mousesports/"
+    ],
+    "porque": "Rebranding do mousesports, clube de e-sports de Hamburgo, feito pela EIGA Design e lançado em 2021. O nome encolheu para MOUZ, e o rato vermelho que vinha desde 2002 virou um escudo em forma de coração que é, ao mesmo tempo, uma cara de rato e um M. Em volta, vermelho puro, preto e branco, uma fonte larga e um sistema de setas, miras e números enormes, pensado para telas e camisas. Em 2022 ganhou dois ouros no ADC alemão, um Red Dot e o Corporate Design Preis."
+  },
+  {
+    "slug": "eat-curious",
+    "titulo": "Marca da Eat Curious",
+    "autoria": [
+      "Fiasco Design"
+    ],
+    "cliente": "Eat Curious",
+    "ano": 2023,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "branding",
+      "design-de-embalagem",
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "ludico",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://fiasco.design/work/plant-based-brand-eat-curious",
+    "cor": "#FF73B4",
+    "fontes": [
+      "https://fiasco.design/work/plant-based-brand-eat-curious",
+      "https://bristolcreativeindustries.com/?p=29311"
+    ],
+    "porque": "Marca da Eat Curious, empresa britânica de comida à base de plantas, criada pelo estúdio Fiasco Design, de Bristol, em 2023, com embalagens e site. No lugar do verde comportado das prateleiras veganas, rosa-chiclete, laranja e verde-escuro, letras gordas que se esticam e se curvam e frases com graça, como \"Meat-free your mind\". Cada cor marca um tipo de comida, e as fotos ampliam a textura dos nuggets até virarem estampa. As ilustrações são de Miguel Angel Camprubi, de Madri."
+  },
+  {
+    "slug": "the-house-of-wonders",
+    "titulo": "Marca da House Of Wonders",
+    "autoria": [
+      "EIGA Design"
+    ],
+    "cliente": "House Of Wonders",
+    "ano": 2024,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "branding",
+      "motion-graphics"
+    ],
+    "esteticas": [
+      "maximalismo",
+      "ludico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://eiga.design/houseofwonders",
+    "cor": "#E619FF",
+    "fontes": [
+      "https://eiga.design/houseofwonders",
+      "https://www.behance.net/gallery/196051653/House-of-Wonders",
+      "https://worldbranddesign.com/eiga-design-brand-development-for-artist-collective-house-of-wonders"
+    ],
+    "porque": "Marca da House Of Wonders, coletivo de artistas 3D que produz imagens e vídeos, criada pela EIGA Design, de Hamburgo, e publicada em 2024. Em movimento, o nome encolhe até virar a sigla HOW, um trocadilho com \"como\", em inglês. Para não brigar com o 3D, tudo na marca é plano e em preto e branco, com três fontes próprias: uma inflada e sonhadora, uma de pixels e uma que imita metal. O barulho fica por conta de um pacote de adesivos roxos e azuis, cheio de olhos, bocas e mãos."
+  },
+  {
+    "slug": "birdie",
+    "titulo": "Marca e embalagem da Birdie",
+    "autoria": [
+      "Berik Yergaliyev"
+    ],
+    "cliente": "Birdie",
+    "ano": 2026,
+    "pais": "Portugal",
+    "disciplinas": [
+      "branding",
+      "design-de-embalagem",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "line-art",
+      "ludico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/259917811/Birdie-Coffee-Shop-Brand-Identity-Packaging",
+    "cor": "#C9FF63",
+    "fontes": [
+      "https://www.behance.net/gallery/259917811/Birdie-Coffee-Shop-Brand-Identity-Packaging",
+      "https://worldbranddesign.com/birdie-coffee-shop-brand-identity-packaging-design",
+      "https://madebyberik.com/"
+    ],
+    "porque": "Marca e embalagens da cafeteria Birdie, criadas por Berik Yergaliyev, designer que trabalha em Lisboa, em 2026. O B do nome tem cabeça e bico, e a clientela virou um bando: tucanos de paletó, pombos de camisa aberta e uma cacatua de topete, todos em traço fino, tomando café entre vasos de planta. Verde-limão e verde-escuro cobrem copos, sacolas e toldo, e as frases seguem a brincadeira, como \"Too Good to Share with the Flock\"."
+  },
+  {
+    "slug": "amores",
+    "titulo": "Marca da Amores",
+    "autoria": [
+      "A4DH"
+    ],
+    "cliente": "Amores",
+    "ano": 2024,
+    "pais": "Emirados Árabes Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "luxo-editorial",
+      "vintage-retro"
+    ],
+    "selos": [
+      "premiado",
+      "atual"
+    ],
+    "link": "https://a4.design/projects/amores/",
+    "cor": "#C46F50",
+    "fontes": [
+      "https://a4.design/projects/amores/",
+      "https://competition.adesignaward.com/169511",
+      "https://museaward.com/winner-info.php?id=233099"
+    ],
+    "porque": "Marca do salão de beleza Amores, de Dubai, criada pela A4DH em 2024. As letras do logo são altas, finas e cheias de curvas, e o estúdio diz que elas representam mulheres reunidas. Em volta, um conjunto de carimbos mistura objetos de salão, como espelho, batom e tesoura, com palmeiras, arabescos e a silhueta do Burj Al Arab, tudo em traço de gravura antiga. Terracota, areia e vinho vêm da paisagem do deserto. Ganhou a prata do A’ Design Award em 2025."
+  },
+  {
+    "slug": "embre",
+    "titulo": "Marca do Embré",
+    "autoria": [
+      "A4DH"
+    ],
+    "cliente": "Embré",
+    "ano": 2026,
+    "pais": "Irã",
+    "disciplinas": [
+      "branding",
+      "ilustracao-2d",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "sketch-esboco",
+      "organico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://worldbranddesign.com/embre-restaurant",
+    "cor": "#DCD0BB",
+    "fontes": [
+      "https://worldbranddesign.com/embre-restaurant",
+      "https://a4.design/about/"
+    ],
+    "porque": "Marca do Embré, restaurante de frango na brasa em Teerã, criada pela A4DH e publicada em 2026. O nome junta as palavras inglesas para brasa e âmbar, e os desenhos parecem feitos pelo chef com um pedaço de carvão, enquanto a comida não fica pronta. As figuras que dançam em roda partem de \"A Dança\", de Matisse. O logo tem duas versões, uma lisa e outra áspera, e cada embalagem combina desenhos e frases diferentes: o pedido nunca chega igual."
+  },
+  {
+    "slug": "cuna-chocolate",
+    "titulo": "Embalagem da Cuna Chocolate",
+    "autoria": [
+      "Ali Mamdouh"
+    ],
+    "cliente": "Cuna",
+    "ano": 2025,
+    "pais": "Arábia Saudita",
+    "disciplinas": [
+      "design-de-embalagem",
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "luxo-editorial",
+      "vintage-retro"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/230006351/Cuna-Chocolate",
+    "cor": "#B2945B",
+    "fontes": [
+      "https://www.behance.net/gallery/230006351/Cuna-Chocolate"
+    ],
+    "porque": "Embalagens e marca da Cuna, chocolate artesanal de luxo da Arábia Saudita, criadas por Ali Mamdouh, designer do Cairo, em 2025. O logo é bilíngue: o nome em árabe, com uma letra que se estica como um traço de pena, pousa sobre o nome em latim, os dois em dourado. Na caixa azul-claro, o mesmo galho de cacau se repete em todos os sabores, e só muda o vizinho: tâmara, figo, morango, amêndoa. A cor da etiqueta acompanha o recheio, e a linha fica organizada sem perder a delicadeza."
+  },
+  {
+    "slug": "heisman",
+    "titulo": "Marca do Heisman",
+    "autoria": [
+      "Sibling Rivalry"
+    ],
+    "cliente": "Heisman",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "luxo-editorial"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.siblingrivalry.com/studio/work/heisman",
+    "cor": "#CFA046",
+    "fontes": [
+      "https://www.siblingrivalry.com/studio/work/heisman",
+      "https://www.contentgrip.com/heisman-brand-identity/",
+      "https://bleacherreport.com/articles/10082261-heisman-trophy-logo-changed-ahead-of-2023-college-football-season",
+      "https://web.archive.org/web/20261002220801/https://www.heisman.com/"
+    ],
+    "porque": "Rebranding do Heisman, o troféu que premia desde 1935 o melhor jogador do futebol americano universitário, feito pela Sibling Rivalry e apresentado em dezembro de 2026. O jogador de braço esticado continua, mas menor, mais simples e sem o chão; quem cresceu foi o nome, em letras largas e douradas. A moldura das fotos sai da placa do troféu e da letra H, e o clube, a fundação e o Hopefuls, a votação dos fãs, ganham cores e placas próprias. Couro, gramado e tecido viram textura."
+  },
+  {
+    "slug": "superinteressante",
+    "titulo": "Revista Superinteressante",
+    "autoria": [
+      "Thales Molina",
+      "Ricardo Davino"
+    ],
+    "cliente": "Superinteressante",
+    "ano": 2017,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "papercraft",
+      "line-art"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/115897221/Infographic-Compilation-Superinteressante",
+    "cor": "#7DB5D8",
+    "fontes": [
+      "https://www.behance.net/gallery/115897221/Infographic-Compilation-Superinteressante",
+      "https://super.abril.com.br/historia/15-anos-de-super/",
+      "https://pt.wikipedia.org/wiki/Superinteressante"
+    ],
+    "porque": "Revista brasileira de ciência e curiosidades da Editora Abril, nas bancas desde 1987 e conhecida pelos infográficos. A página aqui é o Mapa Literário do Brasil, de julho de 2017, com design de Thales Molina e ilustração de Ricardo Davino: o país surge recortado em camadas de papel roxo, vinho e laranja, e cada estado vira o retrato de um nome da literatura, como Guimarães Rosa em Minas e Clarice Lispector no Rio. A revista conta que, em 2002, o prêmio Malofiej, da Espanha, a elegeu a que melhor usa infográficos no mundo."
+  },
+  {
+    "slug": "wired",
+    "titulo": "Revista WIRED",
+    "autoria": [
+      "John Plunkett",
+      "Barbara Kuhr"
+    ],
+    "cliente": "WIRED",
+    "ano": 1993,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "maximalismo"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://collections.lacma.org/object/265158",
+    "cor": "#FF7F5C",
+    "fontes": [
+      "https://collections.lacma.org/object/265158",
+      "https://eyemagazine.com/feature/article/reputations-john-plunkett",
+      "https://eyeondesign.aiga.org/the-cover-of-wireds-25th-anniversary-special/",
+      "https://en.wikipedia.org/wiki/Wired_(magazine)"
+    ],
+    "porque": "Primeira edição da WIRED, de março de 1993, com projeto de John Plunkett e Barbara Kuhr, que cuidaram do design da revista até 1998. O logo alterna letras com e sem serifa, para mostrar a tensão entre o impresso e o eletrônico. Coral, verde e azul-petróleo se chocam na capa, com foto de Neil Selkirk, e no sumário os títulos descem em degraus por cima da imagem. Plunkett dizia que era mais importante a revista ser viva do que sutil. O exemplar está no acervo do LACMA, o museu de arte de Los Angeles."
+  },
+  {
+    "slug": "galileu",
+    "titulo": "Revista Galileu",
+    "autoria": [
+      "Feu",
+      "May Tanferri",
+      "Mayra Martins",
+      "Thais Solano"
+    ],
+    "cliente": "Galileu",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial",
+      "redesign"
+    ],
+    "esteticas": [
+      "surrealismo",
+      "ludico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/84959505/Galileu-Magazine-Redesign-2018",
+    "cor": "#6AB9E0",
+    "fontes": [
+      "https://www.behance.net/gallery/84959505/Galileu-Magazine-Redesign-2018",
+      "https://ojs.uel.br/revistas/uel/index.php/projetica/article/view/27351"
+    ],
+    "porque": "Projeto gráfico de 2018 da revista brasileira de ciência da Editora Globo, com direção de criação de Feu e direção de arte de May Tanferri e Mayra Martins; Thais Solano completa a equipe. Em vez de romper com o projeto de 2015, a equipe guardou o que ele tinha de melhor: o logo pesado continua no alto, agora sem a moldura preta. Cada edição tem três cores, que saem da capa e atravessam as páginas, e as seções ficaram mais fáceis de achar. No comparador, uma capa do projeto de 2015 e uma do de 2018."
   }
 ]

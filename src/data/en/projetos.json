@@ -7,11 +7,6 @@
     "pais": "United States",
     "porque": "The owl nags, insists and gets dramatic in the notifications. The tone became a character, and the character became a talking point online."
   },
-  "ray-gun": {
-    "titulo": "Ray Gun magazine",
-    "pais": "United States",
-    "porque": "Carson broke the grid on purpose: type overlapped, cropped, sometimes unreadable. A generation of designers learned there that typography is also expression."
-  },
   "stripe": {
     "titulo": "Stripe website",
     "autoria": [
@@ -58,7 +53,7 @@
       "Spotify (in-house team)"
     ],
     "pais": "Sweden",
-    "porque": "It turns a year of listening into cards made for sharing. Every December, the users post the campaign themselves."
+    "porque": "It turns a year of listening into cards made for sharing. At the end of every year, the users post the campaign themselves. The image is from the 2026 edition, with shapes inspired by the contours of topographic maps."
   },
   "kurzgesagt": {
     "titulo": "Kurzgesagt",
@@ -241,12 +236,6 @@
     "cliente": "Self-initiated",
     "pais": "United States",
     "porque": "The art director's portfolio shows one project at a time, full screen on near-black, with the title centered and small crosses on either side. Scroll or drag and the image pulls back into a strip of thumbnails. It was Site of the Day on Awwwards in 2022, with a Developer Award for Aristide Benoist's motion work."
-  },
-  "aim": {
-    "titulo": "AIM, AI Modernism of Kharkiv",
-    "cliente": "Self-initiated",
-    "pais": "Ukraine",
-    "porque": "Obys, born in Kharkiv, revisits the city's 1910–1930 modernism with images made in Midjourney from five artists. The logo, three modular letters, assembles as you scroll until it recalls Gosprom, Kharkiv's constructivist landmark. It was Site of the Month on Awwwards in January 2024."
   },
   "nanna-de-jong": {
     "titulo": "Nanna de Jong website",
@@ -470,13 +459,13 @@
   "new-contemporaries": {
     "titulo": "New Contemporaries",
     "pais": "United Kingdom",
-    "porque": "The London organization that has supported early-career artists since 1949 got a new brand and site from the studio Hato. The name spans the full width, with NEW spread out and geometric letters drawn from the work of the Constructivist artist Marlow Moss; below come huge uppercase headlines separated by rules, black on white, and a fixed bar in blue and green."
+    "porque": "The London organization that has supported early-career artists since 1949 got a new brand from the studio Hato in 2025 and a new site in 2026. Before, the name sat small in the corner of the page. Now it spans the full width, with NEW spread out and geometric letters drawn from the work of the Constructivist artist Marlow Moss; below come huge uppercase headlines separated by rules, black on white, and a fixed bar in blue and green."
   },
   "backbipoc": {
     "titulo": "backBIPOC",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "A directory of small businesses owned by Black, Indigenous and other people of color, now also queer and trans, created by the designer Paulina Laroya of LARO Studio, who redesigned its brand and site in 2024. The opening is a photo of crumpled green satin, with BACK and POCKET in outline, set vertically at the sides, and a round orange badge; the button uses a whimsical typeface with a 1970s feel."
+    "porque": "A directory of small businesses owned by Black, Indigenous and other people of color, now also queer and trans, created in 2021 by the designer Paulina Laroya of LARO Studio, who redesigned its brand and site in 2024. The opening barely changed: it is a photo of crumpled green satin, with BACK and POCKET in outline, set vertically at the sides, and a round orange badge; the button uses a whimsical typeface with a 1970s feel. The rest did change: the beige got lighter, a blurred orange sun moved in behind the headings and the menu shrank."
   },
   "motion-sickness": {
     "titulo": "Motion Sickness",
@@ -698,7 +687,7 @@
   "born-social": {
     "titulo": "Born Social",
     "pais": "United Kingdom",
-    "porque": "The site of social media agency Born Social, in London and New York, made by Human After All along with its new brand in 2021. On white, the name in electric blue and a blue pill contact button; below, a full-screen video of work for its clients."
+    "porque": "The site of social media agency Born Social, in London and New York, made by Human After All along with its new brand in 2021. The blue stayed, now less violet. The slogan about David and Goliath is gone, replaced by the idea of taming the chaos of social media, \"Harness the Chaos\". In the 2021 opening, half the screen is flat blue with that line, and the other half is a 3D hand touching green and blue bubbles."
   },
   "hot-dang-press": {
     "titulo": "Hot Dang Press",
@@ -925,7 +914,7 @@
   "calendly": {
     "titulo": "Calendly identity",
     "pais": "United States",
-    "porque": "The identity of Calendly, the American scheduling platform, designed by Pentagram in 2021 with partner Eddie Opara leading, eight years after the service launched. The gray calendar with a C inside gave way to a hollow C that fills with overlapping colored shapes, like schedules meeting in a calendar. The name got a capital C and heavier, tighter letters. Not everyone loved it: at the time, the symbol was compared to a toilet seen from above, and in 2026 Calendly launched another brand."
+    "porque": "The identity of Calendly, the American scheduling platform, redrawn by the Philadelphia studio Smith & Diction in 2026, when the service added an email assistant and a meeting notetaker. The studio tried sunrises and hourglasses and ended up back at the C, now with a single ripple around it: one link sent that travels far. The name got firmer, with letters that flow into each other. It replaces Pentagram's 2021 identity, which became a joke for looking like a toilet seen from above."
   },
   "amperos": {
     "titulo": "Amperos identity",
@@ -945,7 +934,7 @@
   "purple-garden": {
     "titulo": "Purple Garden identity",
     "pais": "United States",
-    "porque": "The identity of Purple Garden, a platform that connects people with spiritual advisors by video, voice and chat, designed by the London studio Mother Design in 2026. The project began with a séance, led by one of the platform’s own practitioners, with automatic drawing exercises inspired by the painter Hilma af Klint. Out of it came an ornate wordmark with ligatures that sprout like plants, a glyph inspired by flowers, crystals and energy, and seven warm purples, far from the bluish purple the whole category uses."
+    "porque": "The identity of Purple Garden, a platform that connects people with spiritual advisors by video, voice and chat, designed by the London studio Mother Design in 2026. The project began with a séance, led by one of the platform’s own practitioners, with automatic drawing exercises inspired by the painter Hilma af Klint. Out of it came an ornate wordmark with ligatures that sprout like plants, a glyph inspired by flowers, crystals and energy, and seven warm purples, far from the bluish purple the whole category uses. Out goes the purple flower with an eye at its center."
   },
   "the-linda-hall": {
     "titulo": "The Linda Hall identity",
@@ -955,6 +944,142 @@
   "sanamekan": {
     "titulo": "Sanamekan",
     "pais": "Turkey",
-    "porque": "The identity and platform of Sanamekan, a Turkish service that gathers venues for parties, events and shoots, designed by the Istanbul studio FUHA in 2026. Sanamekan had not touched its identity since it started, six years earlier. The concept is curated windows: the As in the name become windows that open onto different places, inspired by the windows of the venues in the network. The studio also rebuilt search and booking, with filters by style, neighborhood and venue type, and made a card game to take the idea of discovery off the screen."
+    "porque": "The identity and platform of Sanamekan, a Turkish service that gathers venues for parties, events and shoots, designed by the Istanbul studio FUHA in 2026. Sanamekan had not touched its identity since it started, six years earlier: it was an orange trapezoid beside the name in thin letters. The concept is curated windows: the As in the name become windows that open onto different places, inspired by the windows of the venues in the network. The studio also rebuilt search and booking, with filters by style, neighborhood and venue type, and made a card game to take the idea of discovery off the screen."
+  },
+  "affinity": {
+    "titulo": "Affinity logo",
+    "pais": "United Kingdom",
+    "porque": "The logo of Affinity, the design software from Britain's Serif, which Canva bought in 2024. Rob Clarke drew the symbol and the wordmark for the new 2025 identity, led by Canva's creative team with the studio Design by Twist. The straight-edged triangle gave way to a lowercase \"a\" that mixes sweeping curves, for illustrators, with razor-sharp points, for graphic designers. The letter opens the name and also stands alone as the app icon. Ohno adapted its typeface Swear for the brand, and Made By James drew the badges."
+  },
+  "peixou": {
+    "titulo": "Peixôu identity",
+    "pais": "Brazil",
+    "porque": "Name, strategy and identity for Peixôu, a seafood eatery in Mooca, São Paulo, created by Bortoletto Studio in 2025. The Ô is the fish: a circle with an eye inside and the accent on top, which works alone as a signature. The idea \"From the sea to Mooca\" runs through everything, down to a sign like the ones in train stations. Orange, yellow and blue on cream, photos with film grain and thick-lined characters keep the brand away from fish-market clichés."
+  },
+  "apollo": {
+    "titulo": "Apollo identity",
+    "pais": "United States",
+    "porque": "The identity of Apollo, an American sales platform, made by the Manchester studio Ensemble with the company's own design team in 2025. The idea comes from the Greek god of light, prophecy, archery and music. The symbol evolved from the old A, looks like a sun and stands for the four strings of Apollo. The system, called Beams, was designed for motion first: shafts of light run through photos, charts, icons and screens and tie everything together, from the website to the yearly event."
+  },
+  "cactus": {
+    "titulo": "Cactus identity",
+    "pais": "Brazil",
+    "porque": "Identity for Cactus, a construction company, designed by Jhonata Bastos, from Rio de Janeiro, in 2023. The symbol is a cactus drawn in lines of a single, even weight, and it hides a game: turn and crop the drawing and the letters c, a, t, u and s appear. The cactus speaks of resilience without reaching for bricks, cranes or rooftops. Enlarged, the line becomes a frame on photos, the tote bag and the site banner, always in terracotta and dark green."
+  },
+  "martin-naumann": {
+    "titulo": "Martin Naumann personal identity",
+    "pais": "Germany",
+    "porque": "The identity Martin Naumann, a designer from Germany, made for their own practice in 2021. The monogram fuses the M and the N into one shape, built from squares turned 45 degrees and circles that carve the sides. The project shows every step: the grid, the versions in a square and in a circle, and the size test, down to the point where the drawing can still be read. Helvetica Now goes with it, and the palette is black, white and, as the project puts it, everything in between.",
+    "cliente": "Self-initiated"
+  },
+  "sol": {
+    "titulo": "Sol café identity",
+    "pais": "Belarus",
+    "porque": "Identity for a bakery café that does not exist: it is a student project by Anastasiya Boltah, from Belarus, made in 2025. The name is handwritten in a single stroke, and a cast of doodles lives around it: a cat clinging to a pretzel, a stack of baguettes walking away, loaves and cups cut out like stamps. The posters play with words, and the burgundy, olive green and mustard feel like a warm oven.",
+    "cliente": "Self-initiated"
+  },
+  "blue-coastal": {
+    "titulo": "Blue Coastal identity",
+    "pais": "United States",
+    "porque": "Identity created by the Brazilian designer Matheus Ferreira in 2023 for Blue Coastal, which rents vacation homes by the sea. In the B of the name, the empty space draws a whale's tail, and the letter becomes a symbol without needing anything else. The grainy gradients run from sea blue to sunset coral and cover posters, magazines and door hangers. The website of the company, based in Florida, uses another logo."
+  },
+  "globex": {
+    "titulo": "Globex identity",
+    "pais": "United States",
+    "porque": "Identity for Globex, a consulting and marketing company, made by the studio Obrazur Brands in 2024. The symbol brings three things together in one circle: a globe, an X and a star, drawn on a 9 by 9 grid with a slight sense of volume. Enlarged, a piece of it becomes a blue orbit that runs across cards, books, billboards and even a building. Bright blue, black and Helvetica Now: the usual vocabulary of consultancies, here with tension and scale."
+  },
+  "olympique-de-marseille": {
+    "titulo": "Olympique de Marseille identity",
+    "autoria": [
+      "Olympique de Marseille (in-house team)",
+      "Leroy Tremblot"
+    ],
+    "pais": "France",
+    "porque": "The new identity of the French soccer club Olympique de Marseille, launched in April 2026. The crest and the colors came from inside the club: the M now fits whole inside a circle, with drop-shaped gaps, and the blue blends those of the old badges, the sky and the city’s street signs. On top of that, the French agency Leroy Tremblot built the rest of the system, with a custom typeface, textures made from photos of the crowd and three levels of image treatment. Out goes the 2004 crest, with its star and motto. Fans were divided."
+  },
+  "airbnb": {
+    "titulo": "Airbnb identity",
+    "pais": "United States",
+    "porque": "The identity the London agency DesignStudio, now Further, created for Airbnb in 2014. Until then the logos had been designed by the founders themselves, and the last one was the name in white letters with a blue outline. In its place came the Bélo, a single-line symbol that adds up a person, a place, a heart and the letter A, simple enough for anyone to draw. The internet laughed and saw body parts in it. In 2015 the identity won silver at Cannes and at the European Design Awards, and the symbol is still in use."
+  },
+  "starbucks": {
+    "titulo": "Starbucks logo",
+    "pais": "United States",
+    "porque": "The green Starbucks logo of 1987, by Terry Heckler, who had also made the first one, in brown, in 1971. That year Howard Schultz, owner of the Il Giornale cafés, bought Starbucks and wanted the two logos in one. The round format stayed, the brown became the green of Il Giornale, the siren got simpler lines and hair that covers her chest, and the text shrank to Starbucks Coffee. The 1992 crop and the nameless symbol of 2011 both start from this drawing."
+  },
+  "bolt": {
+    "titulo": "Bolt identity",
+    "pais": "United States",
+    "porque": "The identity the studio Koto created for Bolt, an American one-click checkout company, launched in January 2023. The lightning bolt, once a blue symbol beside the name, is now the gap between the L and the T: instead of decorating the word, it comes from the way the letters are cut. Blue, the color of nearly every payments company, gave way to an electric lime yellow, and the line \"Shockingly Simple\" sums up the tone. This is not the Bolt of the ride-hailing app."
+  },
+  "western-union": {
+    "titulo": "Western Union identity",
+    "pais": "United States",
+    "porque": "The current identity of Western Union, the American money transfer company, created by the Los Angeles agency Love Street & Company, with a symbol by Darrin Crescenzi, and presented in 2023. Before, the name was glued to the initials WU, with two slanted bars in between. The initials are gone, replaced by a symbol: a monogram of thick diagonals, with cut and rounded ends, in which the W and the U merge. The same diagonals divide posters and photos. The yellow and black stayed."
+  },
+  "dmfa": {
+    "titulo": "DMFA identity",
+    "pais": "United Kingdom",
+    "porque": "The new identity of Digital Marketing for Asia, a SoftBank group company that helps brands enter the Asian market, made by the English agency Dawn in 2023. The idea comes from Akai Ito, the red thread of destiny in Asian folklore, which ties together those who are meant to meet. The thread loops through the M in the logo, runs across photos and becomes the single-line illustrations by Alexandra Francis. Traditional Japanese patterns show up in the neon colors of Tokyo at night. Out goes the gray logo with little blue squares."
+  },
+  "biobrush": {
+    "titulo": "Biobrush identity and packaging",
+    "pais": "Germany",
+    "porque": "The new identity and packaging of Biobrush, a toothbrush from Berlin made of bioplastic from wood waste, created by EIGA Design, in Hamburg, in 2023. On the paper packs, colorful branches and leaves climb around the brush, as if it were sprouting from them, and the symbol of the brand is a little tree. According to the brand, product and packaging are 96% biodegradable. It won a Red Dot in 2023. Before, the logo was the name in thin letters, turquoise and black."
+  },
+  "mouz": {
+    "titulo": "MOUZ identity",
+    "pais": "Germany",
+    "porque": "The rebrand of mousesports, an esports club from Hamburg, by EIGA Design, launched in 2021. The name shrank to MOUZ, and the red mouse in use since 2002 became a heart-shaped badge that is both a mouse face and an M. Around it, pure red, black and white, a wide typeface and a system of arrows, crosshairs and huge numbers made for screens and jerseys. In 2022 it won two golds at the German ADC, a Red Dot and the Corporate Design Preis."
+  },
+  "eat-curious": {
+    "titulo": "Eat Curious identity",
+    "pais": "United Kingdom",
+    "porque": "The identity of Eat Curious, a British plant-based food company, created by the Bristol studio Fiasco Design in 2023, along with packaging and website. Instead of the polite green of the vegan shelf, it has bubblegum pink, orange and dark green, chunky letters that stretch and bend, and witty lines such as \"Meat-free your mind\". Each color marks a type of food, and the photos enlarge the texture of the nuggets until it becomes a pattern. The illustrations are by Miguel Angel Camprubi, from Madrid."
+  },
+  "the-house-of-wonders": {
+    "titulo": "The House Of Wonders identity",
+    "pais": "Germany",
+    "porque": "The identity of The House Of Wonders, a collective of 3D artists that produces images and videos, created by EIGA Design, in Hamburg, and published in 2024. In motion, the name shrinks until it becomes the initials HOW, a play on words. So as not to fight with the 3D, everything in the brand is flat and black and white, with three custom typefaces: one puffy and dreamy, one made of pixels and one that imitates metal. The noise comes from a pack of purple and blue stickers full of eyes, mouths and hands."
+  },
+  "birdie": {
+    "titulo": "Birdie identity and packaging",
+    "pais": "Portugal",
+    "porque": "Identity and packaging for the Birdie coffee shop, created by Berik Yergaliyev, a designer working in Lisbon, in 2026. The B in the name has a head and a beak, and the customers became a flock: toucans in blazers, pigeons in open shirts and a crested cockatoo, all in thin lines, having coffee among potted plants. Lime and dark green cover cups, bags and awning, and the lines keep up the joke, as in \"Too Good to Share with the Flock\"."
+  },
+  "amores": {
+    "titulo": "Amores identity",
+    "pais": "United Arab Emirates",
+    "porque": "The identity of the Amores beauty lounge, in Dubai, created by A4DH in 2024. The letters in the logo are tall, thin and full of curves, and the studio says they stand for women gathered together. Around them, a set of stamps mixes salon objects, such as a mirror, a lipstick and scissors, with palm trees, arabesques and the silhouette of the Burj Al Arab, all drawn like old engravings. Terracotta, sand and burgundy come from the desert landscape. It won silver at the A’ Design Award in 2025."
+  },
+  "embre": {
+    "titulo": "Embré identity",
+    "pais": "Iran",
+    "porque": "The identity of Embré, a grilled chicken restaurant in Tehran, created by A4DH and published in 2026. The name blends the words \"ember\" and \"amber\", and the drawings look as if the chef had made them with a piece of charcoal while the food was on the fire. The figures dancing in a circle start from \"Dance\", by Matisse. The logo has two versions, one smooth and one rough, and each package combines different drawings and lines: no two orders arrive the same."
+  },
+  "cuna-chocolate": {
+    "titulo": "Cuna Chocolate packaging",
+    "pais": "Saudi Arabia",
+    "porque": "Packaging and identity for Cuna, a handcrafted luxury chocolate from Saudi Arabia, created by Ali Mamdouh, a designer from Cairo, in 2025. The logo is bilingual: the name in Arabic, with one letter stretched like a pen stroke, rests on top of the name in Latin script, both in gold. On the pale blue box, the same cacao branch appears on every flavor, and only its neighbor changes: date, fig, strawberry, almond. The color of the label follows the filling, so the line stays organized without losing its delicacy."
+  },
+  "heisman": {
+    "titulo": "Heisman identity",
+    "pais": "United States",
+    "porque": "The rebrand of the Heisman, the trophy that has honored the best player in college football since 1935, by Sibling Rivalry, presented in December 2026. The stiff-arm player is still there, but smaller, simpler and without the ground under his feet; what grew is the name, in wide gold letters. The frame for the photos comes from the trophy plaque and the letter H, and the club, the foundation and Hopefuls, the fan vote, get their own colors and plaques. Leather, turf and fabric become textures."
+  },
+  "superinteressante": {
+    "titulo": "Superinteressante magazine",
+    "pais": "Brazil",
+    "porque": "A Brazilian magazine of science and curiosities, published by Editora Abril since 1987 and known for its infographics. The spread here is the Literary Map of Brazil, from July 2017, designed by Thales Molina and illustrated by Ricardo Davino: the country appears cut into layers of purple, wine and orange paper, and each state becomes the portrait of a writer, like Guimarães Rosa in Minas Gerais and Clarice Lispector in Rio. The magazine says that in 2002 the Malofiej awards, in Spain, named it the best user of infographics in the world."
+  },
+  "wired": {
+    "titulo": "WIRED magazine",
+    "pais": "United States",
+    "porque": "The first issue of WIRED, from March 1993, designed by John Plunkett and Barbara Kuhr, who looked after the design of the magazine until 1998. The logo alternates letters with and without serifs, to show the tension between print and electronic media. Coral, green and teal clash on the cover, with a photo by Neil Selkirk, and on the contents page the titles step down over the image. Plunkett used to say it was more important for the magazine to be alive than subtle. This copy is in the collection of LACMA, the Los Angeles art museum."
+  },
+  "galileu": {
+    "titulo": "Galileu magazine",
+    "pais": "Brazil",
+    "porque": "The 2018 design of the Brazilian science magazine published by Editora Globo, with creative direction by Feu, art direction by May Tanferri and Mayra Martins, and Thais Solano on the team. Instead of breaking with the 2015 design, the team kept the best of it: the heavy logo stays at the top, now without the black frame. Each issue has three colors, which start on the cover and run through the pages, and the sections are easier to find. In the comparison, one cover from the 2015 design and one from the 2018 design."
   }
 }

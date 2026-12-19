@@ -5,7 +5,6 @@ export const piadas = {
   pt: {
     // Comentários do cliente presos a obras da prancheta.
     prancheta: {
-      'ray-gun': 'Não consigo ler. Aumenta a fonte?',
       duolingo: 'Dá pra ser menos passivo-agressivo?',
       'monument-valley': 'Pode deixar mais realista?',
       cuphead: 'Dá pra fazer em 3D?',
@@ -34,7 +33,6 @@ export const piadas = {
   },
   en: {
     prancheta: {
-      'ray-gun': 'I can’t read it. Make the font bigger?',
       duolingo: 'Could it be a bit less passive-aggressive?',
       'monument-valley': 'Can you make it more realistic?',
       cuphead: 'Can we get it in 3D?',
