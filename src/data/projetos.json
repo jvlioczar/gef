@@ -5637,5 +5637,98 @@
       "https://www.behance.net/gallery/258676747/EQUOS"
     ],
     "porque": "Marca inventada por Jurr van Hout, designer de Utrecht, e publicada em 2026. Equōs é \"cavalos\" em latim, e a história é a do cavalo de Troia: o projeto cita o verso da Eneida que manda desconfiar dele. Tudo nasceu de uma letra de que o designer gostou, a GD Optio, da Garde Design, e da Odisseia de Christopher Nolan. O cavalo parece feito do mesmo material do nome: as pernas abrem na base como hastes de letra, e a pata da frente se solta, como o traço em cima do O. Um azul só, entre estátuas em preto e branco, deixa o antigo com cara de novo."
+  },
+  {
+    "slug": "garden-pizza",
+    "titulo": "Marca da Garden Pizza",
+    "autoria": [
+      "Requena Office"
+    ],
+    "cliente": "Garden Pizza",
+    "ano": 2024,
+    "pais": "Espanha",
+    "disciplinas": [
+      "branding",
+      "redesign"
+    ],
+    "esteticas": [
+      "organico",
+      "ludico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/217835207/Garden-Pizza",
+    "cor": "#00BF54",
+    "fontes": [
+      "https://www.behance.net/gallery/217835207/Garden-Pizza",
+      "https://www.itsnicethat.com/articles/requena-office-garden-pizza-graphic-design-project-100425",
+      "https://web.archive.org/web/20221208092808/https://www.gardenpizza.cat/",
+      "https://web.archive.org/web/20241119030822/https://gardenpizza.cat/"
+    ],
+    "porque": "Nova marca da Garden Pizza, rede de pizzarias catalã que nasceu num antigo jardim ao pé da serra de Collserola, feita pelo Requena Office, de Barcelona. No ar desde 2024, ela trocou um logo de maiúsculas altas e estreitas por letras que brotam. O estúdio partiu da Avant Garde, a fonte geométrica de Herb Lubalin, e entortou as hastes retas até nascer outra, a Avant Garden, com letras que parecem flores e frases que parecem plantas. O g virou símbolo porque lembra um 8: oito fatias de pizza, oito pétalas. O resto são formas recortadas em verde, laranja e amarelo, grandes o bastante para tomar a tampa da caixa."
+  },
+  {
+    "slug": "toundra",
+    "titulo": "Marca da Toundra",
+    "autoria": [
+      "LG2",
+      "Nicolas Poulin"
+    ],
+    "cliente": "Serres Toundra",
+    "ano": 2023,
+    "pais": "Canadá",
+    "disciplinas": [
+      "branding",
+      "design-de-embalagem",
+      "ilustracao-2d",
+      "redesign"
+    ],
+    "esteticas": [
+      "ludico",
+      "monoline"
+    ],
+    "selos": [
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/174632409/Toundra-LG2",
+    "cor": "#E0FF0C",
+    "fontes": [
+      "https://www.behance.net/gallery/174632409/Toundra-LG2",
+      "https://packagingoftheworld.com/2023/07/toundra-friendly-nordic-veggies.html",
+      "https://bpando.org/?p=119398",
+      "https://theadcc.ca/archive/toundra_2023_bronze_brand-identity-rebrand",
+      "https://web.archive.org/web/20221208001041/https://www.serrestoundra.com/"
+    ],
+    "porque": "Nova marca da Serres Toundra, que cultiva pepinos o ano inteiro em estufas de Saint-Félicien, no norte do Quebec, criada pela agência LG2 em 2023, com ilustrações de Nicolas Poulin. O logo antigo tinha letras finas e um triângulo no lugar do A, com jeito de empresa de tecnologia. O novo é gordo e redondo, com um t minúsculo puxando a fila de maiúsculas, e fica à vontade até impresso numa caixa de papelão. Verde-floresta e amarelo-sol seguram o conjunto, e desenhos de linha única, como o sol que sorri, os pinheiros e a estufa, aparecem nos rótulos e nas sacolas. Ganhou bronze em rebranding no ADCC, do Canadá, em 2023."
+  },
+  {
+    "slug": "nimph",
+    "titulo": "Nimph",
+    "autoria": [
+      "Julia Jay"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2023,
+    "pais": "Ucrânia",
+    "disciplinas": [
+      "branding",
+      "design-de-embalagem",
+      "sintografia"
+    ],
+    "esteticas": [
+      "acid-graphics",
+      "surrealismo"
+    ],
+    "selos": [
+      "autoral",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/165492923/Nimph-perfume",
+    "cor": "#F85BE0",
+    "fontes": [
+      "https://www.behance.net/gallery/165492923/Nimph-perfume"
+    ],
+    "porque": "Um perfume que não existe, criado por Julia Jay, designer de Kyiv, em 2023, para testar o que a inteligência artificial podia fazer no trabalho de quem desenha. A divisão está escrita no próprio projeto: as letras derretidas do logo, a embalagem, o frasco em 3D e as telas do aplicativo são de Julia; as florestas de cogumelos do fundo saíram do Midjourney, o nome veio de um gerador e os slogans, do ChatGPT. Julia não apresenta essas imagens como suas, fala em colaboração e avisa que a IA ainda comete erros bobos, que qualquer artista vê a olho nu. Está aqui pelo resultado e pela franqueza. Ganhou prata no W3 Awards de 2023."
   }
 ]
