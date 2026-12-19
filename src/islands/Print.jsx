@@ -27,7 +27,7 @@ export default function Print({ obra }) {
       style={{ backgroundColor: obra.cor, color: tinta }}
     >
       <span>
-        <span className="titulo block text-[clamp(14px,1.25vw,19px)] leading-[0.95]">{obra.titulo}</span>
+        <span className="titulo block text-[clamp(14px,1.25vw,19px)] leading-[1.03]">{obra.titulo}</span>
         <span className="mono mt-2 block opacity-70">{t.pendente}</span>
       </span>
     </div>

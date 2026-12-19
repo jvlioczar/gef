@@ -12,8 +12,21 @@ const largura = (palavra) => [...palavra.toLocaleUpperCase()].reduce((soma, c) =
 // "Pintura a óleo" quebra antes do "a", não depois: palavrinha de ligação fica com a palavra curta que vem a seguir.
 export const semPonta = (texto) => texto.replace(/ (a|e|de|do|da|&) (?=\S{1,5}(\s|$))/gi, ' $1\u00a0');
 
+// A entrelinha dos títulos é fechada (0,86). Acento numa palavra que pode cair na linha de baixo, ou cedilha
+// e vírgula na de cima, encostariam na outra linha: nesses títulos ela abre só o necessário.
+// Medidas da fonte, em em: quanto o sinal sobe ou desce a partir da linha de base.
+const ALTURA = 0.734, ACENTO = 0.953, CEDILHA = 0.234, VIRGULA = 0.156, REDONDA = 0.016, RESPIRO = 0.06;
+function entrelinha(texto) {
+  const palavras = texto.normalize('NFD').split(/ +|(?<=-)/);
+  const deCima = palavras.slice(0, -1).join(' '), deBaixo = palavras.slice(1).join(' ');
+  const desce = /\u0327/.test(deCima) ? CEDILHA : /[,;]/.test(deCima) ? VIRGULA : 0;
+  const sobe = /[\u0300-\u0326\u0328-\u036f]/.test(deBaixo);
+  return Math.max(desce && desce + ALTURA + RESPIRO, sobe && REDONDA + ACENTO + RESPIRO);
+}
+
 export function caber(texto, tamanho, { icone = false } = {}) {
   const maior = Math.max(...String(texto).split(/ +|(?<=-)/).map(largura));
   const em = (maior + (icone ? ICONE : 0)) * FOLGA;
-  return `font-size:min(${tamanho}, 100cqi / ${em.toFixed(3)})`;
+  const linha = entrelinha(String(texto));
+  return `font-size:min(${tamanho}, 100cqi / ${em.toFixed(3)})${linha ? `;line-height:${linha.toFixed(2)}` : ''}`;
 }

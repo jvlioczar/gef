@@ -15,7 +15,7 @@ const tinta = tintaSobre(obra.cor);
         <img src={src} alt={t.alt(obra.titulo, obra.autoriaTexto)} loading="lazy" class="print size-full object-cover" style={`object-position:${obra.foco};background-color:${obra.corCarregando}`} />
       ) : (
         <div class="print flex size-full flex-col justify-end p-4" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={t.pendenteRotulo(obra.titulo)}>
-          <span><span class="titulo block text-[17px] leading-[0.95]">{obra.titulo}</span><span class="mono mt-2 block opacity-70">{t.pendente}</span></span>
+          <span><span class="titulo block text-[17px] leading-[1.03]">{obra.titulo}</span><span class="mono mt-2 block opacity-70">{t.pendente}</span></span>
         </div>
       )}
     </div>
