@@ -61,7 +61,6 @@ const conteudo = {
       texto: 'Tainá e Julio são designers gráficos de longa data e fazem a curadoria a quatro mãos.',
       behance: ' no Behance',
       etiqueta: 'curadoria',
-      sim: 'sim',
       retratos: {
         taina: 'Cabeça de Tainá em 3D, como personagem de animação: cabelo vermelho curto, olhos verdes, argolas douradas e gargantilha preta.',
         julio: 'Cabeça de Julio em 3D, como personagem de animação: cabelo castanho bagunçado, barba, olhos azuis e alargador preto.',
@@ -127,7 +126,6 @@ const conteudo = {
       texto: 'Tainá and Julio are longtime graphic designers, and the curation takes all four hands.',
       behance: ' on Behance',
       etiqueta: 'curator',
-      sim: 'yes',
       retratos: {
         taina: 'Tainá’s head in 3D, like an animated character: short red hair, green eyes, gold hoops and a black choker.',
         julio: 'Julio’s head in 3D, like an animated character: tousled brown hair, a beard, blue eyes and a black ear plug.',
@@ -239,7 +237,7 @@ const ld = {
                 <Image src={cabeca} alt={c.quem.retratos[id]} widths={[360, 720, cabeca.width]} sizes="(min-width: 1024px) 25vw, 42vw" format="webp" quality={84} class="criador-cabeca" />
               </span>
               <span class="selecao" aria-hidden="true"><i /><i /><i /><i /></span>
-              <span class="etiqueta-selecao" aria-hidden="true"><span>{c.quem.etiqueta}</span><span>{c.quem.sim}</span></span>
+              <span class="etiqueta-selecao" aria-hidden="true">{c.quem.etiqueta}</span>
             </span>
             <span class="criador-nome titulo" aria-hidden="true">{linhas.map((l) => <span>{l}</span>)}</span>
             <span class="criador-behance mono" aria-hidden="true">
@@ -288,7 +286,7 @@ const ld = {
   }
   document.addEventListener('astro:page-load', ligarPedido);
 
-  // As cabeças acompanham o mouse. No toque e com movimento reduzido, ficam paradas.
+  // As cabeças acompanham o mouse, de leve. No toque e com movimento reduzido, ficam paradas.
   if (matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
     const limitar = (x: number) => Math.min(Math.max(x, -1), 1);
     let quadro = 0;
@@ -300,8 +298,8 @@ const ld = {
           if (r.bottom < 0 || r.top > innerHeight) continue;
           const x = limitar((clientX - r.left - r.width / 2) / (innerWidth / 2));
           const y = limitar((clientY - r.top - r.height / 2) / (innerHeight / 2));
-          giro.style.setProperty('--giro-x', `${(-y * 10).toFixed(2)}deg`);
-          giro.style.setProperty('--giro-y', `${(x * 16).toFixed(2)}deg`);
+          giro.style.setProperty('--giro-x', `${(-y * 3).toFixed(2)}deg`);
+          giro.style.setProperty('--giro-y', `${(x * 5).toFixed(2)}deg`);
         }
       });
     }, { passive: true });
