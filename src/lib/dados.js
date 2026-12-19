@@ -7,12 +7,15 @@ import projetosBrutos from '../data/projetos.json';
 import verbetesBrutos from '../data/verbetes.json';
 import projetosEnBrutos from '../data/en/projetos.json';
 import verbetesEnBrutos from '../data/en/verbetes.json';
+import termosBrutos from '../data/termos.json';
+import termosEnBrutos from '../data/en/termos.json';
 import definicoesBrutas from '../data/disciplinas.json';
 import definicoesEnBrutas from '../data/en/disciplinas.json';
 import autoriaBruta from '../data/autoria.json';
 import pessoasBrutas from '../data/pessoas.json';
-import { familias, disciplinas, esteticas, gruposEsteticas, slugify } from '../data/taxonomia.js';
+import { familias, disciplinas, esteticas, gruposEsteticas, gruposTermos, slugify } from '../data/taxonomia.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
+import { slugsComFigura } from './figuras.js';
 
 const coresArquivo = import.meta.glob('../data/cores.json', { eager: true, import: 'default' });
 const coresExtraidas = Object.values(coresArquivo)[0] ?? {};
@@ -99,6 +102,37 @@ for (const v of verbetesBase) {
   if (en.sinais.length !== v.sinais.length) throw new Error(`Verbete ${v.slug}: o inglês tem ${en.sinais.length} sinais e o português, ${v.sinais.length}`);
   if (Boolean(en.nota) !== Boolean(v.nota)) throw new Error(`Verbete ${v.slug}: a nota existe num idioma e falta no outro`);
 }
+// Termos do glossário: o vocabulário do ofício (layout, tipografia, gráfica, técnicas), que não é estética.
+// `veja_tambem` aceita termos, estéticas e disciplinas. `para` só quando o logo pede outra forma ("Good Eye For Widows").
+const Termo = z.object({
+  slug: slugUrl,
+  nome: z.string().min(1),
+  en: z.string().min(1),
+  para: z.string().min(1).optional(),
+  grupo: z.enum(gruposTermos.map((g) => g.slug)),
+  definicao: z.string().min(20),
+  nota: z.string().min(20),
+  piada: z.string().min(1),
+  veja_tambem: z.array(z.string()).length(3),
+  fontes: z.array(z.string().url()).min(1),
+  verificado_em: z.string().min(1),
+}).strict();
+const TermoEn = z.object({ definicao: z.string().min(20), nota: z.string().min(20), piada: z.string().min(1) }).strict();
+const termosBase = z.array(Termo).parse(termosBrutos);
+const termosEn = z.record(z.string(), TermoEn).parse(termosEnBrutos);
+{
+  const slugsTermo = termosBase.map((t) => t.slug);
+  const todos = new Set([...slugsTermo, ...slugsEstetica, ...slugsDisciplina]);
+  if (todos.size !== slugsTermo.length + slugsEstetica.length + slugsDisciplina.length) throw new Error('Um termo do glossário repete o slug de outro termo, de uma estética ou de uma disciplina.');
+  for (const t of termosBase) {
+    if (!termosEn[t.slug]) throw new Error(`Termo sem versão em inglês (src/data/en/termos.json): ${t.slug}`);
+    for (const s of t.veja_tambem) if (!todos.has(s) || s === t.slug) throw new Error(`Termo ${t.slug}: "veja também" aponta para ${s}`);
+  }
+  const perdidos = [...Object.keys(termosEn), ...slugsComFigura].filter((s) => !slugsTermo.includes(s));
+  if (perdidos.length) throw new Error(`Texto em inglês ou figura sem termo em português: ${perdidos.join(', ')}`);
+  for (const s of gruposTermos.flatMap((g) => g.tambem)) if (!todos.has(s)) throw new Error(`gruposTermos cita ${s}, que não existe`);
+}
+
 // Cada disciplina tem uma definição de uma frase em cada idioma (o grupo Áreas e disciplinas do glossário).
 const Definicoes = z.record(z.enum(slugsDisciplina), z.string().min(20));
 const definicoes = { pt: Definicoes.parse(definicoesBrutas), en: Definicoes.parse(definicoesEnBrutas) };
@@ -150,6 +184,7 @@ if (sobras.length) throw new Error(`Textos em inglês sem ficha ou verbete em po
 // O endereço de cada coisa em cada idioma: em português, o slug; em inglês, o nome em inglês.
 const urlProjeto = (lang, slug) => (lang === 'en' ? projetosEn[slug].slug ?? slug : slug);
 const esteticaPorSlug = Object.fromEntries(esteticas.map((e) => [e.slug, e]));
+const urlTermo = (lang, termo) => (lang === 'en' ? slugify(termo.en) : termo.slug);
 const urlEstetica = (lang, slug) => (lang === 'en' ? slugify(esteticaPorSlug[slug].en) : slug);
 
 function semRepetir(lista, onde) {
@@ -177,12 +212,22 @@ function montar(lang) {
     alternativa: rota(outra, 'glossario', urlDisciplina(outra, d)),
   }));
   const esteticasL = esteticas.map((e) => ({ ...e, nome: en ? e.en : e.nome, outroNome: en ? e.nome : e.en, url: urlEstetica(lang, e.slug) }));
+  const termos = termosBase.map((t) => ({
+    ...t,
+    ...(en ? termosEn[t.slug] : {}),
+    nome: en ? t.en : t.nome,
+    outroNome: en ? t.nome : t.en,
+    url: urlTermo(lang, t),
+    href: rota(lang, 'glossario', urlTermo(lang, t)),
+    alternativa: rota(outra, 'glossario', urlTermo(outra, t)),
+  }));
+  const gruposTermosL = gruposTermos.map((g) => ({ ...g, nome: en ? g.en : g.nome }));
   const gruposL = gruposEsteticas.map((g) => ({ ...g, nome: en ? g.en : g.nome }));
   const selos = Object.entries(selosNomes).map(([slug, nomes]) => ({ slug, nome: nomes[lang], url: en ? slugify(nomes.en) : slug }));
   semRepetir(familiasL, 'famílias');
   semRepetir(disciplinasL, 'disciplinas');
   semRepetir(esteticasL, 'estéticas');
-  semRepetir([...disciplinasL, ...esteticasL], 'glossário (disciplinas e estéticas dividem a mesma pasta)');
+  semRepetir([...disciplinasL, ...esteticasL, ...termos], 'glossário (disciplinas, estéticas e termos dividem a mesma pasta)');
 
   const disciplinaPorSlug = Object.fromEntries(disciplinasL.map((d) => [d.slug, d]));
   const familiaPorSlug = Object.fromEntries(familiasL.map((f) => [f.slug, f]));
@@ -228,6 +273,9 @@ function montar(lang) {
   }));
   const verbetePorSlug = Object.fromEntries(verbetes.map((v) => [v.slug, v]));
 
+  // Qualquer página do glossário pelo slug em português: termo, estética ou disciplina.
+  const noGlossario = Object.fromEntries([...termos, ...verbetes, ...disciplinasL].map(({ slug, nome, href }) => [slug, { slug, nome, href }]));
+
   const obrasComEstetica = (slug) => projetos.filter((p) => p.esteticas.includes(slug));
   const obrasDaDisciplina = (slug) => projetos.filter((p) => p.disciplinas.includes(slug));
 
@@ -239,6 +287,9 @@ function montar(lang) {
     disciplinas: disciplinasL,
     esteticas: esteticasL,
     gruposEsteticas: gruposL,
+    termos,
+    gruposTermos: gruposTermosL,
+    itemGlossario: (slug) => noGlossario[slug],
     selos,
     obrasComEstetica,
     obrasDaDisciplina,

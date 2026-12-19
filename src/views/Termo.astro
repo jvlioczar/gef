@@ -1,0 +1,66 @@
+---
+// Página de um termo no glossário: o nome nos dois idiomas, a definição, como isso aparece na prática,
+// a figura (quando ver explica melhor que ler), a piada, as ligações e as fontes.
+import Base from '../layouts/Base.astro';
+import { caber, semPonta } from '../lib/titulos.js';
+import { figura } from '../lib/figuras.js';
+import { dadosDe } from '../lib/dados.js';
+import { rota, locais } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang, termo } = Astro.props;
+const tt = textos[lang];
+const t = tt.paginas.termo;
+const tv = tt.paginas.verbete;
+const { termos, gruposTermos, itemGlossario } = dadosDe(lang);
+
+const grupo = gruposTermos.find((g) => g.slug === termo.grupo);
+const vejaTambem = termo.veja_tambem.map(itemGlossario);
+const doGrupo = termos.filter((x) => x.grupo === termo.grupo && x.slug !== termo.slug && !termo.veja_tambem.includes(x.slug));
+const desenho = figura(termo.slug, lang, t.figura(termo.nome, termo.definicao));
+// Fonte aparece pelo nome do site, sem autor.
+const fontes = termo.fontes.map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
+const conferido = new Date(`${termo.verificado_em}T12:00:00`).toLocaleDateString(locais[lang].datas, { month: 'long', year: 'numeric' });
+---
+<Base lang={lang} titulo={termo.nome} atual="glossario" descricao={termo.definicao} para={termo.para ?? termo.en} alternativa={termo.alternativa}>
+  <article class="margem @container pt-[clamp(40px,8vh,96px)]">
+    <p class="mono text-grafite">
+      <a href={rota(lang, 'glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / <a href={`${rota(lang, 'glossario')}#termos-${grupo.slug}`} class="hover:text-papel">{grupo.nome}</a>
+    </p>
+    <h1 class="titulo mt-5 leading-[0.86]" style={caber(semPonta(termo.nome), 'clamp(52px,10vw,190px)')}>{semPonta(termo.nome)}</h1>
+    {termo.outroNome !== termo.nome && <p class="mono mt-5 text-grafite">{t.outroNome(termo.outroNome)}</p>}
+
+    <div class="mt-14 grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-6">
+        <p class="max-w-[30ch] text-[clamp(24px,2.6vw,38px)] font-semibold leading-[1.18] tracking-[-0.01em]">{termo.definicao}</p>
+        <p class="mt-6 max-w-[50ch] text-[17px] text-grafite">{termo.nota}</p>
+        {desenho && <p class="balao mt-10 inline-block max-w-[34ch] -rotate-2 text-[17px]">{termo.piada}</p>}
+      </div>
+      <div class="lg:col-span-5 lg:col-start-8">
+        {desenho
+          ? <div class="figura-termo" set:html={desenho} />
+          : <p class="balao inline-block max-w-[34ch] -rotate-2 text-[17px]">{termo.piada}</p>}
+      </div>
+    </div>
+
+    <section class="mt-24" aria-labelledby="veja-titulo">
+      <h2 id="veja-titulo" class="text-[14px] text-grafite">{tv.vejaTambem}</h2>
+      <ul class="mt-4 flex flex-wrap gap-2">
+        {vejaTambem.map((x) => <li><a href={x.href} class="chip inline-flex items-center">{x.nome}</a></li>)}
+      </ul>
+    </section>
+
+    {doGrupo.length > 0 && (
+      <section class="mt-12" aria-labelledby="grupo-titulo">
+        <h2 id="grupo-titulo" class="text-[14px] text-grafite">{t.maisDoGrupo(grupo.nome)}</h2>
+        <ul class="mt-4 flex max-w-[90ch] flex-wrap gap-x-5 gap-y-2 text-[16px]">
+          {doGrupo.map((x) => <li><a href={x.href} class="hover:text-selecao">{x.nome}</a></li>)}
+        </ul>
+      </section>
+    )}
+
+    <p class="mono mt-16 text-grafite">
+      {tv.fontes}{fontes.map((f, i) => (<>{i > 0 && ', '}<a href={f.url} target="_blank" rel="noopener" class="sublinhado hover:text-papel">{f.site}</a></>))}{tv.conferido(conferido)}
+    </p>
+  </article>
+</Base>

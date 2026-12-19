@@ -3406,5 +3406,136 @@
       "https://en.wikipedia.org/wiki/Portrait_photography"
     ],
     "verificado_em": "2026-12-12"
+  },
+  {
+    "slug": "abstracionismo",
+    "epoca": "desde o começo do século XX",
+    "definicao": "Arte que não representa nada do mundo visível: forma, cor, linha e textura são o próprio assunto.",
+    "sinais": [
+      "nenhuma figura reconhecível",
+      "formas geométricas ou manchas livres",
+      "cor e ritmo no lugar da cena"
+    ],
+    "piada": "“Não entendi.” Nem precisa. “E o logo, onde entra?”",
+    "nota": "Kandinsky, Mondrian e Malevich são os nomes mais citados, mas a sueca Hilma af Klint já pintava séries abstratas em 1906, antes deles.",
+    "veja_tambem": [
+      "expressionismo-abstrato",
+      "suprematismo",
+      "concretismo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Abstract_art",
+      "https://en.wikipedia.org/wiki/Hilma_af_Klint"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "steampunk",
+    "epoca": "desde os anos 1980",
+    "definicao": "Um passado que não aconteceu: a era vitoriana com máquinas a vapor fazendo o trabalho do futuro.",
+    "sinais": [
+      "engrenagens, válvulas e tubos à mostra",
+      "latão, ferro e madeira escura",
+      "cartola, relógio de bolso e óculos de aviador"
+    ],
+    "piada": "Muita engrenagem para um botão que só abre o menu.",
+    "nota": "O nome aparece numa carta do escritor K. W. Jeter à revista Locus, em 1987, como brincadeira com cyberpunk. Em Paris, a estação de metrô Arts et Métiers ganhou em 1994 um projeto nesse estilo, de François Schuiten, em homenagem a Júlio Verne.",
+    "veja_tambem": [
+      "vitoriano",
+      "cyberpunk",
+      "futurista"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Steampunk"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "metro-design",
+    "epoca": "anos 2010",
+    "definicao": "A interface da Microsoft feita de tipografia grande, ícones simples e blocos de cor chapada.",
+    "sinais": [
+      "blocos coloridos em grade, que mudam de conteúdo",
+      "texto grande na fonte Segoe",
+      "nenhuma sombra, brilho ou textura"
+    ],
+    "piada": "O botão Iniciar sumiu. As ligações para o suporte, não.",
+    "nota": "Ganhou esse nome no Windows Phone 7, em 2010, depois de ensaios no Zune e no Windows Media Center. As referências eram o design gráfico suíço e a sinalização do transporte público. Em 2012 a Microsoft parou de usar o nome, e o Fluent Design, de 2017, foi tomando o lugar.",
+    "veja_tambem": [
+      "flat-design",
+      "estilo-internacional-suico",
+      "bento-grid"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Metro_(design_language)",
+      "https://en.wikipedia.org/wiki/Fluent_Design_System"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "quadrinhos",
+    "epoca": "desde o fim do século XIX",
+    "definicao": "A linguagem do gibi levada ao design: quadro, balão, contorno preto e cor de impressão barata.",
+    "sinais": [
+      "quadros, balões de fala e onomatopeias",
+      "contorno a nanquim com sombras em preto",
+      "cores chapadas e pontos de retícula"
+    ],
+    "piada": "POW! O som do briefing mudando no último quadro.",
+    "nota": "O traço vai do cartum ao realista, conforme a história. Superman estreou em Action Comics nº 1, em 1938, marco do gibi moderno. Os pontinhos vêm do processo Ben Day, criado em 1879 para imprimir tons com pouca tinta.",
+    "veja_tambem": [
+      "quadrinho-underground",
+      "pop-art",
+      "reticula-halftone"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Comics",
+      "https://en.wikipedia.org/wiki/Comic_book",
+      "https://en.wikipedia.org/wiki/Ben_Day_process"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "estilo-disney",
+    "epoca": "desde os anos 1930",
+    "definicao": "O desenho animado clássico dos estúdios Disney: personagens expressivos, gesto exagerado e movimento com peso de verdade.",
+    "sinais": [
+      "olhos grandes e rosto muito expressivo",
+      "corpo que estica e achata ao se mexer",
+      "cenário pintado atrás do personagem de cor chapada"
+    ],
+    "piada": "Até a planilha de custos ganhou um número musical.",
+    "nota": "Branca de Neve e os Sete Anões, de 1937, foi o primeiro longa de animação feito nos Estados Unidos. Ollie Johnston e Frank Thomas, animadores da casa, explicaram o método em doze princípios no livro The Illusion of Life, de 1981.",
+    "veja_tambem": [
+      "cartoon-classico",
+      "rubber-hose",
+      "estilo-pixar"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation",
+      "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "estilo-pixar",
+    "epoca": "desde 1995",
+    "definicao": "Animação em 3D com formas simples de brinquedo, luz de cinema e personagens que contam tudo com o olhar.",
+    "sinais": [
+      "formas arredondadas e proporção de brinquedo",
+      "luz suave que acompanha a emoção da cena",
+      "textura realista em corpo de desenho animado"
+    ],
+    "piada": "O abajur atua melhor que você na reunião de segunda.",
+    "nota": "Toy Story, de 1995, foi o primeiro longa feito inteiro em computação gráfica. O estúdio nasceu em 1979 dentro da divisão de computação da Lucasfilm e virou empresa em 1986, com dinheiro de Steve Jobs.",
+    "veja_tambem": [
+      "estilo-disney",
+      "massinha-claymation",
+      "ludico"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Pixar"
+    ],
+    "verificado_em": "2026-12-19"
   }
 ]

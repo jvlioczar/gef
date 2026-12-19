@@ -152,21 +152,21 @@ Candidatos para depois do lançamento: podcasts, newsletters, museus e acervos, 
 
 Cada projeto leva de **1 a 3 estéticas**, a principal primeiro. As pessoas herdam as estéticas recorrentes dos projetos delas (cálculo automático). Cada estética tem um verbete no glossário, e o verbete mostra sozinho todas as obras do catálogo que a usam.
 
-São 155 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
+São 161 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
 
 **1. Antes de 1900:** Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts
 
-**2. Vanguardas e modernismo (1890–1945):** Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up
+**2. Vanguardas e modernismo (1890–1945):** Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Abstracionismo · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up
 
 **3. Pós-guerra (1945–1979):** Estilo Internacional Suíço · Mid-century modern · Concretismo · Neoconcretismo · Expressionismo abstrato · Googie / Era atômica · Space age · Pop art · Op art · Arte cinética · Psicodelia · Tropicália · Minimalismo · Hard-edge · Fluxus · Hiper-realismo
 
-**4. Pós-modernos e subculturas (1980–1999):** Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Superflat
+**4. Pós-modernos e subculturas (1980–1999):** Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Steampunk · Superflat
 
 **5. Internet e nostalgia digital (2000 →):** Y2K · Frutiger Aero · Web 1.0 · Vaporwave · Synthwave / Outrun · Acid graphics · Cottagecore · Dark academia · Whimsigoth · Kawaii · Lo-fi · Solarpunk
 
-**6. Interfaces:** Skeuomorfismo · Flat design · Material Design · Neumorfismo · Glassmorfismo · Liquid Glass · Claymorfismo · Neobrutalismo · Bento grid · Gradiente aurora / mesh · Terminal retrô
+**6. Interfaces:** Skeuomorfismo · Flat design · Metro Design · Material Design · Neumorfismo · Glassmorfismo · Liquid Glass · Claymorfismo · Neobrutalismo · Bento grid · Gradiente aurora / mesh · Terminal retrô
 
-**7. Ilustração e traço:** Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground
+**7. Ilustração e traço:** Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Estilo Disney · Estilo Pixar · Quadrinhos · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground
 
 **8. Textura e técnica (quando a técnica vira estética):** Risografia · Serigrafia · Letterpress · Retícula / halftone · Xerox · Colagem · Overpainting · Papercraft · Aquarela · Guache · Grão de filme · Glitch · Dithering · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado
 
@@ -178,7 +178,7 @@ Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e o
 
 ### 4.4 Glossário (em Aprender → Entender)
 
-O glossário reúne **as estéticas, as 30 disciplinas** e, depois do lançamento, termos técnicos (kerning, grid, retícula…). É rápido e direto: cada verbete cabe numa tela de celular sem rolar.
+O glossário reúne **as estéticas, os termos do ofício e as 30 disciplinas**, nessa ordem, com atalhos para as três partes no alto da página. É rápido e direto: uma frase que explica e, nas estéticas e nos termos, uma piada.
 
 **Formato do verbete:**
 1. Nome + época, numa linha
@@ -208,7 +208,15 @@ O glossário reúne **as estéticas, as 30 disciplinas** e, depois do lançament
 
 Um verbete sem obra no catálogo mostra: *"Ainda nenhuma obra irretocável nesta estética. Aceitamos indicações (e argumentos)."*
 
-**Página de disciplina** (na mesma pasta dos verbetes): nome, área, número de obras, a definição de uma frase, as outras disciplinas da área, as obras do catálogo (com link para a lista filtrada) e as estéticas que aparecem nessas obras, da mais frequente para a menos. Não há sinais nem piada: só entra o que os dados já sustentam. O build recusa um endereço de disciplina igual ao de uma estética.
+**Página de disciplina** (na mesma pasta dos verbetes): nome, área, número de obras, a definição de uma frase, as outras disciplinas da área, as obras do catálogo (com link para a lista filtrada) e as estéticas que aparecem nessas obras, da mais frequente para a menos. Não há sinais nem piada: só entra o que os dados já sustentam. O build recusa um endereço de disciplina igual ao de uma estética ou de um termo.
+
+**Termos** (desde 2026-12-19): o vocabulário do ofício, 73 verbetes em 7 grupos: Página e layout · Tipografia e texto · Redação e edição · Fechamento de arquivo · Impressão e acabamento · Técnicas artísticas · Gêneros de ilustração. A divisão é simples: **se é um estilo que se reconhece numa obra, é estética; se é uma parte, um processo ou um ofício, é termo.** O que já é estética ou disciplina não vira termo de novo: o grupo aponta para ela na linha "Também são daqui" (`tambem`, em `gruposTermos`, `src/data/taxonomia.js`).
+
+Cada termo tem página própria, na mesma pasta: grupo, nome, o nome no outro idioma (os programas estão em inglês), a definição de uma frase, uma nota prática, a piada, três ligações (termos, estéticas ou disciplinas), o resto do grupo e as fontes com o mês da checagem. Não há obras. Os textos ficam em `src/data/termos.json` e `src/data/en/termos.json`.
+
+**Figuras dos termos** (`src/lib/figuras.js`): 44 termos têm um desenho em SVG, só onde ver explica melhor que ler. Todas usam a mesma prancheta (400 × 300), o papel claro, o texto em barras cinza e o azul da seleção, que marca sempre o assunto do verbete (nos processos de impressão, o azul é a tinta). Os rótulos mudam com o idioma. A única exceção de cor é CMYK, RGB e Pantone, em que a cor é o assunto.
+
+Quando os manuais discordam (viúva e órfã, forca, olho, boneco, medianiz), o verbete dá o uso mais comum e diz que há outro.
 
 ### 4.5 Selos (marcas transversais)
 
@@ -410,6 +418,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Redes | `/learn/networks/` | `/pt/aprender/redes/` |
 | Glossário | `/learn/glossary/` | `/pt/aprender/glossario/` |
 | Verbete | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
+| Termo (73) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Disciplina (30) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
 
@@ -437,6 +446,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 - Glossário com busca e filtro por grupo
 - Busca ⌘K sobre projetos, pessoas, lugares e verbetes (índice gerado no build, sem servidor)
   - Todas as estéticas entram na busca, procuradas pelo nome em português e em inglês. Toda estética leva ao seu verbete; sem termo, a busca sugere as que já têm obras.
+  - Os termos do ofício também entram, com o nome nos dois idiomas ("widow" acha Viúva).
   - Quem chega ao glossário por um #estética (pela busca ou pela ficha) encontra o item no meio da tela, dentro da caixa de seleção azul.
 - Antes/depois em Redesign
 - **Me surpreenda:** abre uma obra aleatória
@@ -866,3 +876,8 @@ gef/
 - **2026-12-19, Redheads:** a pedido do Julio, entra a marca dos fósforos australianos (Oliver Grace, 2026) em Redesign, Branding e Design de embalagem, com comparador. O catálogo vai a 195 obras, e o estilo internacional suíço ganha uma obra.
   - **O antes e o depois:** o Julio mandou duas imagens com as datas trocadas; a gravura da Retro Print Merchants é a versão antiga, e o arquivo do redheads.com.au, a de 2026. O antes usa a imagem de 1971 da linha do tempo do próprio site da marca, porque a da loja tem marca-d'água e selo de venda.
   - **Datas:** a linha do tempo do redheads.com.au dá Rupert Hing em 1946, Brian Sadgrove em 1971, a caixa vermelha em 1975 e um redesign em 2018, sem dizer quem o fez. A cabeleira em chama já estava no logo do site em 2024, um pouco diferente; a agência diz que a simplificou. Por isso o texto não diz que ela nasceu em 2026.
+- **2026-12-19, termos no glossário:** a pedido do Julio, o glossário ganha a parte Termos (§4.4), com 73 verbetes a partir da lista dele, e 44 figuras. O que na lista era estilo foi para as estéticas.
+  - **Seis estéticas novas, com verbete checado:** Abstracionismo, Steampunk, Metro Design, Estilo Disney, Estilo Pixar e Quadrinhos. São 161. Os outros movimentos e estilos da lista já tinham verbete.
+  - **Definições da lista que foram corrigidas:** página espelhada (o que se espelha são as margens, não o conteúdo), linha de base (as pernas das letras passam dela), forca (não é kerning negativo), ajuste óptico (é automático, pela forma das letras), linha fina (é o texto abaixo do título, não um traço), rotogravura (gravada para dentro, não em relevo), sangria (vai para fora do corte; a margem de segurança, para dentro) e Metro (é do Windows Phone 7, de 2010, não do Windows 10).
+  - **Código de barras:** a lembrança do Julio está em CMYK, RGB e Pantone, conferida na GS1 US: uma tinta só, escura, em fundo claro, nunca em quatro cores e nunca em vermelho.
+  - **Artistas da lista fora dos verbetes:** os nomes e links do Behance que vieram junto dos estilos não entraram, à espera de decisão. Corporate Memphis costuma ser usado como crítica, e o verbete não deve colar o rótulo em ninguém.

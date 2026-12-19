@@ -18,7 +18,7 @@ import { textos } from '../i18n/textos.js';
 const { lang, titulo, descricao, atual = '', para = '', alternativa, imagem, imagemAlt } = Astro.props;
 const t = textos[lang];
 const outra = outroIdioma(lang);
-const { projetos, familias, disciplinas, esteticas, obrasComEstetica, hrefEstetica } = dadosDe(lang);
+const { projetos, familias, disciplinas, esteticas, termos, gruposTermos, obrasComEstetica, hrefEstetica } = dadosDe(lang);
 
 const descricaoPagina = descricao ?? t.base.descricao;
 // Endereço canônico no domínio do site (astro.config.mjs), sem parâmetros de filtro.
@@ -33,6 +33,7 @@ const indiceBusca = {
   obras: projetos.map((p) => ({ titulo: p.titulo, autoria: p.autoriaTexto, disciplina: p.disciplina.nome, href: p.href })),
   // Todas as estéticas entram, procuradas pelo nome nos dois idiomas; cada uma leva ao seu verbete.
   esteticas: esteticas.map((e) => ({ nome: e.nome, outroNome: e.outroNome, obras: obrasComEstetica(e.slug).length, href: hrefEstetica(e.slug) })),
+  termos: termos.map((x) => ({ nome: x.nome, outroNome: x.outroNome, grupo: gruposTermos.find((g) => g.slug === x.grupo).nome, href: x.href })),
   disciplinas: disciplinas.map((d) => ({ nome: d.nome, outroNome: d.outroNome, familia: familias.find((f) => f.slug === d.familia)?.nome, href: d.href })),
 };
 

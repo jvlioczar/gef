@@ -1,0 +1,367 @@
+{
+  "layout": {
+    "definicao": "The arrangement of everything on the page: where text, images and empty space go, and the order the eye takes them in.",
+    "nota": "Good layout starts with the reader: what to see first, what to read next, what can wait. Empty space is part of it, because it separates, groups and gives the eye a rest.",
+    "piada": "“Just a quick layout,” they said, attaching 40 pages of copy."
+  },
+  "pagina": {
+    "definicao": "One side of a leaf. Every leaf has two pages: the recto, on the right when the book is open, and the verso, on the left.",
+    "nota": "Leaf and page get mixed up when it’s time to quote a job: 100 leaves make 200 pages. In a stapled booklet the page count has to be a multiple of four, because each sheet folded in half gives you four pages.",
+    "piada": "“It’s a one-pager.” It comes with an appendix."
+  },
+  "pagina-dupla": {
+    "definicao": "Two facing pages, open side by side and designed as one.",
+    "nota": "A photo or a headline can run across both, but the fold swallows the middle, so keep faces and words away from it. Except at the center of each section, the two halves are printed on different parts of the sheet and can land slightly off.",
+    "piada": "Perfect across two pages, until the binding ate the middle of the headline."
+  },
+  "pagina-espelhada": {
+    "definicao": "Left and right pages with mirrored margins: the inner one always sits by the spine, and the outer one by the edge.",
+    "nota": "What gets mirrored is the structure, not the content: the text and images on each page are different. InDesign calls this setting Facing Pages, and Word calls it Mirror Margins.",
+    "piada": "Left and right finally agree on something: the margins."
+  },
+  "grid": {
+    "definicao": "The mesh of lines that organizes a page: it splits the space into columns, rows and gutters, and everything lines up with it.",
+    "nota": "A grid can have a single column, several, modules (columns crossed with rows) or rows that follow the baselines of the text. Breaking one works when people can tell it was there.",
+    "piada": "Everything on the grid, except the starburst the client sent at 5 p.m."
+  },
+  "coluna": {
+    "definicao": "A vertical block of text or images, set apart from its neighbor by a gutter, so lines don’t get too long to read.",
+    "nota": "For printed running text, 45 to 75 characters per line is a comfortable range. Newspapers go narrower, to fit several stories on the same page.",
+    "piada": "Narrow column, long words, no hyphenation. Good luck in there."
+  },
+  "linha-guia": {
+    "definicao": "A horizontal or vertical helper line used to align things. It never prints.",
+    "nota": "You drag it from the ruler, snap objects to it and lock it so nobody moves it by accident. The grid is the structure of the project; a guide settles one alignment.",
+    "piada": "Forty-seven guides, and the logo still looks two pixels off."
+  },
+  "linha-de-base": {
+    "definicao": "The invisible line letters sit on. The tails of g, j, p, q and y drop below it.",
+    "nota": "Round letters such as “o” dip slightly under the line on purpose; if they stopped right on it, they would look smaller. In books and magazines, a baseline grid keeps the text in neighboring columns at the same height.",
+    "piada": "The only line everyone on the team agreed to follow."
+  },
+  "margem": {
+    "definicao": "The space between the content and the edges of the page. It protects the text, lets it breathe and leaves room for thumbs.",
+    "nota": "In books, all four often have different widths. In CSS, margin is the space outside an element and padding is the space inside it.",
+    "piada": "“Can we put something in all that empty space?” That space has a job."
+  },
+  "margem-interna": {
+    "definicao": "In publications, the margin on the spine side. It’s the tricky one, because the binding swallows part of it.",
+    "nota": "It’s also called the gutter margin. The more pages a book has, the wider it needs to be. On screen, the closest idea is padding: the space between the content and the edge of its own box.",
+    "piada": "To read the last word on each line, please break the spine."
+  },
+  "margem-externa": {
+    "definicao": "In publications, the margin on the side away from the spine, where the reader holds the book.",
+    "nota": "One classic canon makes it twice as wide as the inner margin: when the book is open, the two inner ones add up in the middle and even things out. In CSS, the outer space is margin, which keeps an element away from its neighbors.",
+    "piada": "Home to thumbs, coffee rings and strong opinions in pencil."
+  },
+  "numeracao-de-pagina": {
+    "definicao": "The number that tells you which page you’re on. In publishing, it’s called the folio.",
+    "nota": "In books that read left to right, right-hand pages are odd and left-hand pages are even. Front matter counts too, but often carries no number or uses lowercase Roman numerals.",
+    "piada": "“See page 00.” Nobody went back to fix it."
+  },
+  "hierarquia-visual": {
+    "definicao": "The order of importance you can see: what grabs you first, what comes next and what can wait.",
+    "nota": "It comes from contrast in size, weight, color, position and surrounding space. To test it, squint or step back from the screen: whatever you still see is in charge.",
+    "piada": "When everything is bold, nothing is. Please forward to the client."
+  },
+  "capa": {
+    "definicao": "The outside of a book or magazine. It protects the pages, introduces the title and talks someone into opening it.",
+    "nota": "Printers count four: the front cover, the inside front, the inside back and the back. Between front and back runs the spine, and its width depends on the page count and the paper.",
+    "piada": "Don’t judge a book by its cover, unless you designed it."
+  },
+  "miolo": {
+    "definicao": "Everything inside the cover: the full set of pages of a book or magazine.",
+    "nota": "Book people also call it the text block. It’s printed separately from the cover, usually on lighter paper, so a quote asks about each one on its own: paper and colors inside, paper and colors outside.",
+    "piada": "The cover gets the awards. The interior gets the widows and orphans."
+  },
+  "fonte-e-tipografia": {
+    "definicao": "A typeface is the design of a family of letters; a font is the file, or the specific cut, that you use from it.",
+    "nota": "Helvetica is a typeface; Helvetica Bold is a font. In the days of metal type, every size and weight was a font of its own. Today most people use the two words interchangeably.",
+    "piada": "Correcting someone who says “font” has never once improved a dinner."
+  },
+  "letra": {
+    "definicao": "Each sign in an alphabet. It usually stands for a sound of speech and joins others to form words.",
+    "nota": "Every letter is a character, but not every character is a letter: digits, commas and the space count too. To a computer, the uppercase and lowercase versions of the same letter are two different characters.",
+    "piada": "Three weeks of meetings about a logo with five of them."
+  },
+  "caractere": {
+    "definicao": "Each unit of digital text: a letter, digit, punctuation mark, symbol or even a blank space.",
+    "nota": "The character is the idea; the glyph is the drawing. The letter “a” is a single character with a different drawing in every font. Computers give each one a Unicode code: “a” is U+0061.",
+    "piada": "The button fits 12 characters. Legal sent a paragraph."
+  },
+  "glifo": {
+    "definicao": "The drawing of a character in a font. One character can have several glyphs: the regular “a,” the small cap, the alternate.",
+    "nota": "A ligature does the opposite: it joins two characters, such as f and i, into a single glyph. The Glyphs panel in InDesign and Illustrator shows everything a font has, including what isn’t on your keyboard.",
+    "piada": "Bought the typeface for the swashes. Used them once, on an invoice."
+  },
+  "kerning": {
+    "definicao": "Adjusting the space between one specific pair of letters, such as A and V, so the gap looks like all the others.",
+    "nota": "It’s done by eye, not by ruler: gaps that measure the same can look different. It matters most in headlines and logos. Negative kerning pulls letters together; overdo it and they collide, and the word gets hard to read.",
+    "piada": "If you just read “keming,” this page is for you."
+  },
+  "tracking": {
+    "definicao": "Adjusting the space between all the letters in a word, line or block by the same amount.",
+    "nota": "CSS calls it letter-spacing. Opening it up helps all caps and very small type; tightening it a little helps big headlines. Running text is usually best left alone. If the problem is a single pair, what you want is kerning.",
+    "piada": "The more space between the letters, the more the candle costs."
+  },
+  "ajuste-optico": {
+    "definicao": "Automatic kerning in which the software looks at the shapes of neighboring letters and works out the space between them.",
+    "nota": "It’s an option in InDesign. It helps when a font has few built-in kerning pairs, or when different fonts and sizes share a line. It isn’t the same as kerning by hand, which comes later, in headlines, if your eye still complains.",
+    "piada": "The software eyeballed it. Now you eyeball the software."
+  },
+  "ajuste-metrico": {
+    "definicao": "Automatic kerning that follows the pairs the type designer built into the font.",
+    "nota": "It’s the default in InDesign. The pairs cover the combinations that cause the most trouble, such as To, Wa and Ya. With a well-made font, you get the work of someone who tuned those pairs one at a time.",
+    "piada": "Trust the type designer. They’ve seen pairs you wouldn’t believe."
+  },
+  "justificacao": {
+    "definicao": "Text aligned on both sides of the column: the software stretches or tightens the spaces so every line ends at the same point.",
+    "nota": "It works in wide columns with hyphenation turned on. In narrow ones, the extra space piles up between words and rivers appear. When in doubt, especially on the web, align left.",
+    "piada": "Both edges are perfect. Don’t look at the middle."
+  },
+  "viuva": {
+    "definicao": "The last line of a paragraph, alone at the top of the next page or column.",
+    "nota": "Manuals disagree: some swap widow and orphan, and many people also say widow for the stray word at the end of a paragraph, the runt. To fix it, adjust the tracking, edit a sentence or turn on your software’s widow and orphan control.",
+    "piada": "Somewhere on the previous page there’s an adverb nobody would miss."
+  },
+  "orfa": {
+    "definicao": "The first line of a paragraph, alone at the bottom of the page or column while the rest moves on to the next.",
+    "nota": "It’s less serious than a widow, and some accept it: the 16th edition of The Chicago Manual of Style allows a page to end with the first line of a paragraph. Some manuals swap the two names.",
+    "piada": "All alone at the bottom of the page, waiting for the paragraph to text back."
+  },
+  "caminho-de-rato": {
+    "definicao": "A white gap that runs down through the text when the spaces between words happen to line up, line after line.",
+    "nota": "It’s common in justified text set in narrow columns. To spot one, turn the page upside down or squint. To fix it, turn on hyphenation, widen the column or align left. In Brazil it’s called caminho de rato, the mouse’s path.",
+    "piada": "You can’t step in the same river twice, but you can reset the paragraph."
+  },
+  "forca": {
+    "definicao": "A very short last line: one small word, or the tail of a hyphenated one, alone at the end of a paragraph.",
+    "nota": "Usage varies, and many people call it a widow or an orphan. A practical rule: the last line should fill at least a quarter of the column.",
+    "piada": "A beautiful paragraph, and then, on a line of its own: “so.”"
+  },
+  "estilo-de-paragrafo": {
+    "definicao": "Formatting saved under a name and applied to whole paragraphs: font, size, leading, indents, alignment and spacing.",
+    "nota": "Change the style and every paragraph changes with it, across 3 pages or 300. Start with at least three: title, subhead and body. Well-built styles can also generate the table of contents.",
+    "piada": "There are two kinds of designers: those who use paragraph styles and those who work weekends."
+  },
+  "estilo-de-caractere": {
+    "definicao": "Formatting saved under a name and applied to a stretch of text inside a paragraph: a word in italics, a number in bold, a link.",
+    "nota": "It sits on top of the paragraph style and changes only what you defined. So leave everything else blank: a bold style should store nothing but the weight.",
+    "piada": "One italic word, saved as a style. Future you says thanks."
+  },
+  "linha-fina": {
+    "definicao": "The sentence right below a headline, in smaller type, that completes what the headline says.",
+    "nota": "Names vary by newsroom: deck, dek or subhead in the US, standfirst in the UK. In Brazil it’s the linha fina, literally the thin line.",
+    "piada": "The headline makes the promise. The deck reads the fine print."
+  },
+  "chamada": {
+    "definicao": "A short phrase on the cover of a magazine or newspaper that announces what’s inside and pulls the reader in.",
+    "nota": "Cover lines share the space with the photo, so a few, with one clearly bigger, work better than many of the same size. On a website, the same job belongs to the teaser on the home page.",
+    "piada": "Seven cover lines, and every editor swears theirs is the main one."
+  },
+  "olho": {
+    "definicao": "A phrase lifted from the article and set in larger type in the middle of the text.",
+    "nota": "It gives crowded pages some air and hooks people who are just flipping through. Keep it away from the passage it came from, or it reads like a mistake.",
+    "piada": "The story came in four lines short. Behold, a pull quote."
+  },
+  "espelho-editorial": {
+    "definicao": "The map of an issue: every page in miniature, in order, with a place for each story and each ad.",
+    "nota": "It shows the rhythm before anyone starts on the layout: where the issue breathes, where colors repeat and what lands in each printed section.",
+    "piada": "The plan for the issue. The issue has other plans."
+  },
+  "boneco": {
+    "definicao": "A mock-up of the publication made before the print run, with the final size, the page count and, if possible, the real paper.",
+    "nota": "It can be a folded sheet with page numbers in pencil or a printed, bound proof. It reveals what the screen hides: how thick the spine is, which words vanish in the fold and which page is out of order.",
+    "piada": "Folded, stapled, numbered in pencil and already wiser than the PDF."
+  },
+  "sangria": {
+    "definicao": "The extra strip of image or color that runs past the trim line, so no white sliver shows at the edge of the finished piece.",
+    "nota": "Paper shifts a little in the cutter, so the artwork has to keep going. The usual amount is 1/8 inch in the US and about 3 mm elsewhere. Only put in the bleed what can be cut off.",
+    "piada": "No bleed, no sleep."
+  },
+  "margem-de-seguranca": {
+    "definicao": "The strip just inside the trim line where nothing important goes, because the cut can vary.",
+    "nota": "It’s the other half of the bleed: one goes outward, the other inward. An eighth of an inch is a common minimum. Leave more in stapled pieces, long booklets or anything with a thin frame around it.",
+    "piada": "“Put the logo closer to the edge,” they said. The cutter agreed."
+  },
+  "marca-de-corte": {
+    "definicao": "Thin lines at the corners, outside the artwork, that show the printer where to cut.",
+    "nota": "InDesign and Illustrator add them when you export the PDF, so there’s no need to draw them. Set them beyond the bleed, so they don’t show up on the finished piece. The crosses with a circle are something else: registration marks, which line up the colors.",
+    "piada": "The only lines in the file nobody has asked you to move."
+  },
+  "preflight": {
+    "definicao": "The check a file goes through before it heads to the printer: fonts, image resolution, colors, bleed and text spilling out of its box.",
+    "nota": "The name comes from the checklist pilots run before takeoff. In InDesign, the Preflight panel flags errors while you work. It doesn’t proofread, and it won’t tell you the price is wrong.",
+    "piada": "No errors found. The typo is on page one."
+  },
+  "prova": {
+    "definicao": "A sample made before the print run to check text, layout and color, and to get the client’s approval.",
+    "nota": "A PDF on screen is fine for text and position. For color, ask for a calibrated printed proof, because every screen shows it differently. An approved proof works as an agreement between client and printer.",
+    "piada": "Signed without reading. Spotted the typo from across the parking lot."
+  },
+  "imposicao-de-paginas": {
+    "definicao": "The arrangement of pages on the large printing sheet, so they end up in the right order after folding and cutting.",
+    "nota": "That’s why page 1 may be printed next to page 8, with others upside down. The printer usually handles it: send single pages in reading order unless they ask for something else.",
+    "piada": "It looks like a mistake until you fold it."
+  },
+  "cmyk-rgb-e-pantone": {
+    "definicao": "Three ways to define color: CMYK mixes inks on paper, RGB mixes light on a screen and Pantone is a catalog of inks, each with a code.",
+    "nota": "Not every bright color on screen exists in CMYK, so convert before anyone approves. Small text goes in black only. So do barcodes: a single dark ink on a light background, never in four-color process and never in red, which the scanner can’t see.",
+    "piada": "The blue on your screen has never met your printer."
+  },
+  "pdf-e-epub": {
+    "definicao": "A PDF freezes the page exactly as you designed it; an EPUB lets the text flow to fit the screen and the type size.",
+    "nota": "Use PDF for printing and for anything that depends on the layout, and EPUB for books that are mostly text. Inside, an EPUB is a package of files much like a website. Fixed-layout EPUBs exist too.",
+    "piada": "final.pdf, final_v2.pdf, final_FINAL.pdf: fixed layout, moving target."
+  },
+  "ttf-e-otf": {
+    "definicao": "The two most common font file formats. TrueType (.ttf) dates from the 1980s; OpenType (.otf) grew out of it and holds more features.",
+    "nota": "Small caps, ligatures and alternate figures are OpenType features, and a modern .ttf can have them too. The technical difference is in the curves: quadratic in TTF, cubic in OTF, like the ones in Illustrator. For websites there’s WOFF, which is lighter.",
+    "piada": "You installed both, just in case. Now the menu lists everything twice."
+  },
+  "indd-idml-e-indb": {
+    "definicao": "The three InDesign files: INDD is the document, IDML is the version that opens in older editions of the software and INDB is the book that gathers several documents.",
+    "nota": "Save as IDML for anyone on an earlier version (CS4 or later); recent features may be lost. The INDB doesn’t hold the pages, only the list and order of the INDD files. To send everything with fonts and images, use the Package command.",
+    "piada": "“It won’t open on my end.” Somewhere, an IDML is born."
+  },
+  "ebook": {
+    "definicao": "A book in digital form, to read on a computer, phone, tablet or dedicated reader.",
+    "nota": "Ebook is the product; EPUB and PDF are file formats. Running text calls for a layout that adapts. Test on more than one device, because readers can change the typeface, the size and the background color.",
+    "piada": "Three weeks choosing the typeface. The reader switched it on page one."
+  },
+  "offset": {
+    "definicao": "Printing in which the ink goes from the plate to a rubber cylinder, the blanket, and only then to the paper.",
+    "nota": "It builds on a principle from lithography: water and grease don’t mix, so ink only sticks where there’s an image. Plates cost money to make, so it pays off in long runs: the more copies, the cheaper each one gets.",
+    "piada": "Ask for 500, get quoted for 5,000."
+  },
+  "impressao-digital": {
+    "definicao": "Printing straight from the file to the paper, with inkjet or toner and no plates.",
+    "nota": "Good for small runs, tight deadlines and variable data, such as a different name on each invitation. In large quantities, offset usually costs less per copy.",
+    "piada": "For people who need 50 copies, today, by lunch."
+  },
+  "flexografia": {
+    "definicao": "Printing with a flexible raised plate, made of rubber or polymer, that stamps ink on almost any material.",
+    "nota": "It’s the one behind packaging: plastic film, cardboard, labels, bags. Very thin lines and tiny type can thicken, so agree on the minimums with the printer before you draw.",
+    "piada": "Your most widely printed work to date is a bag of chips."
+  },
+  "rotogravura": {
+    "definicao": "Printing with a metal cylinder engraved below the surface: tiny cells hold the ink and pass it straight to the paper.",
+    "nota": "Deeper or larger cells release more ink, and that’s where the tones come from. It’s a fast process for medium and long runs, such as magazines and packaging. It’s the opposite of flexography, where the raised part prints.",
+    "piada": "The cylinder is engraved. The typo is now heritage."
+  },
+  "litografia": {
+    "definicao": "Printing from a smooth stone: you draw with something greasy, wet the stone, and the ink sticks only to the grease.",
+    "nota": "Alois Senefelder invented it in Bavaria in 1796, and at first it was used mostly for sheet music and maps. In the late 19th century it brought color to the posters of Paris. The same principle drives offset printing today.",
+    "piada": "Grease and water don’t mix. Neither do Fridays and feedback."
+  },
+  "gravura-em-metal": {
+    "definicao": "Printing from a plate with grooves: ink fills the grooves, the surface is wiped clean, and the press pushes the paper in to fetch it.",
+    "nota": "The grooves can be cut with a burin, scratched with a drypoint needle or eaten away by acid, as in etching. Plates are made of copper or zinc. It’s the opposite of woodcut, where the raised part prints.",
+    "piada": "No undo, just acid."
+  },
+  "relevo-seco": {
+    "definicao": "A raised image pressed into paper between two dies. Without ink, it’s called blind embossing.",
+    "nota": "When the image sinks instead of rising, it’s debossing. It can be combined with ink or foil. It needs a sturdy stock and a drawing without tiny details.",
+    "piada": "Looks like nothing in the PDF. Costs like something on the invoice."
+  },
+  "sublimacao": {
+    "definicao": "Printing in which heat moves dye from paper to fabric or an object, where it bonds with the material.",
+    "nota": "It works on polyester and on items with a polymer coating, such as mugs and plaques. On pure cotton the color doesn’t hold. The name comes from the idea that the dye went from solid straight to gas; we now know some of it melts along the way.",
+    "piada": "Behind every office kitchen is a mug printed like this."
+  },
+  "pintura-tradicional": {
+    "definicao": "Painting with real paint on a real surface: watercolor, gouache, acrylic or oil on paper, canvas or wood.",
+    "nota": "Nobody needed the word “traditional” until digital painting came along. Watercolor and gouache thin with water and do well on paper. Acrylic uses water too, dries fast and, once dry, no longer dissolves.",
+    "piada": "The undo button is a rag."
+  },
+  "pintura-a-oleo": {
+    "definicao": "Painting with pigment mixed into a slow-drying oil, often linseed, on canvas or wood.",
+    "nota": "Slow drying lets you blend colors right on the canvas and work in layers. The oldest known examples date from the 7th century, made by Buddhist artists in Afghanistan. In Europe it became the usual medium in the 15th century, with painters such as Jan van Eyck.",
+    "piada": "Approved on Monday. Dry by spring."
+  },
+  "desenho-a-lapis": {
+    "definicao": "Drawing with graphite or colored pencils, where the pressure of the hand and the hardness of the lead make the lights and darks.",
+    "nota": "The scale runs from H, harder and lighter, to B, softer and darker, with HB in the middle. Mixing graphite with clay, which makes that hardness controllable, dates from 1795 and Nicolas-Jacques Conté.",
+    "piada": "Forty sharpened pencils and a favorite, two inches long."
+  },
+  "escultura": {
+    "definicao": "Art in three dimensions: take material away, as with stone, add it, as with clay, or assemble it from parts.",
+    "nota": "The oldest known examples, such as the Venus of Hohle Fels, are 35,000 to 40,000 years old. 3D modeling on a computer inherited the same logic of taking away and adding.",
+    "piada": "“Could it be a bit smaller?” Yes, but only once."
+  },
+  "instalacao-artistica": {
+    "definicao": "Work that takes over a whole space and is made for the people who walk into it: objects, light, sound and architecture all count.",
+    "nota": "Many are conceived for a single place. The format came to prominence in the 1970s, with roots in Marcel Duchamp’s readymades and Kurt Schwitters’s Merz objects.",
+    "piada": "Three days to install, two hours to find an outlet."
+  },
+  "gravura": {
+    "definicao": "Art printed from a matrix of wood, metal, stone, linoleum or mesh, which makes multiple copies possible.",
+    "nota": "Every copy is an original work. Artists usually sign and number them: 3/50 is print 3 from an edition of 50. On wood it’s woodcut; on linoleum, linocut; on stone, lithography; on mesh, screen printing.",
+    "piada": "Signed, numbered and impossible to attach to an email."
+  },
+  "caligrafia-e-lettering": {
+    "definicao": "Calligraphy is writing letters beautifully, in a gesture; lettering is drawing them, with sketches, corrections and final artwork.",
+    "nota": "In calligraphy the tool is in charge: pen, brush or broad nib. In lettering, each word is a one-off drawing made for that use. Type is a third thing: letters ready to repeat.",
+    "piada": "One slip, start over. Two slips, call it expressive."
+  },
+  "storyboard": {
+    "definicao": "The story told in drawn frames, in sequence, before anyone films or animates it.",
+    "nota": "Its modern form comes from the Disney studio in the early 1930s. It settles framing and pacing while changes are still cheap. Apps and services use it too, to show an experience step by step.",
+    "piada": "Stick figures today, a six-figure budget tomorrow."
+  },
+  "infografia": {
+    "definicao": "Information explained with drawings: data, maps, diagrams and short text working together.",
+    "nota": "One landmark dates from 1786, when William Playfair published line and bar charts of the English economy. In 1857, Florence Nightingale used diagrams to persuade Queen Victoria to improve military hospitals.",
+    "piada": "The data fits in one sentence. The client wants an infographic."
+  },
+  "tatuagem": {
+    "definicao": "A drawing made in the skin with pigment, placed in the dermis, the layer beneath the surface.",
+    "nota": "It’s among the oldest known arts: Ötzi the Iceman lived around 3300 BCE and had 61 tattoos. The design has to work with a body that curves, stretches and ages.",
+    "piada": "The proofreader should be in the room."
+  },
+  "matte-painting": {
+    "definicao": "A painted setting that, combined with the footage, creates a place that doesn’t exist or would cost too much to visit.",
+    "nota": "It began with paint on glass: the first known shot dates from 1907, by Norman Dawn. Today it’s done on a computer, with painting, photos and 3D models.",
+    "piada": "Location scouting without leaving the chair."
+  },
+  "ilustracao-anatomica": {
+    "definicao": "Drawings of the body, human or of other animals, made to teach and guide: bones, muscles and organs in the right place.",
+    "nota": "One landmark is Andreas Vesalius’s De humani corporis fabrica, published in 1543 with woodcuts based on dissections. A photo shows everything at once; an illustration chooses what you need to see.",
+    "piada": "An adult has 206 bones. The reviewer will find the missing one."
+  },
+  "ilustracao-infantil": {
+    "definicao": "Illustration made for children, in books, games and learning materials, where the pictures tell as much as the words.",
+    "nota": "There’s no required style: it goes from delicate watercolor to collage. What changes is the reader, who notices every detail and asks for it again. One classic is Beatrix Potter’s The Tale of Peter Rabbit, from 1902.",
+    "piada": "The toughest reviewers in the business are four years old."
+  },
+  "ilustracao-editorial": {
+    "definicao": "Illustration that goes with a story, an article or a book and adds a reading of its own instead of repeating the text.",
+    "nota": "It leans on metaphor, because the subject is often abstract: the economy, mental health, politics. In newspapers, the deadline can be overnight.",
+    "piada": "Topic: burnout. Banned: matches, batteries and anyone with their head on a desk."
+  },
+  "ilustracao-de-moda": {
+    "definicao": "Drawing that shows clothes in motion: drape, fabric and attitude.",
+    "nota": "It’s used to create, before the garment exists, and to publish. It lost ground from the late 1930s, when Vogue began to swap illustrated covers for photographs.",
+    "piada": "Drawn in ten seconds, after ten years of practice."
+  },
+  "design-de-personagens": {
+    "definicao": "Creating characters you can recognize from a distance, with a silhouette, a manner and a story of their own.",
+    "nota": "A good test is to fill everything in black: if you can still tell who it is, the silhouette works. So that a whole team draws them the same way, there’s the model sheet, with the character from several angles and in several moods.",
+    "piada": "They have a favorite song, a fear of heights and no approved color yet."
+  },
+  "paisagem-digital": {
+    "definicao": "A natural or urban setting created on a computer, with digital painting, 3D modeling or both.",
+    "nota": "You’ll find it in games, films and covers. Depth comes from an old trick, aerial perspective: distant things look paler, bluer and lower in contrast. When the setting is combined with footage, it’s called matte painting.",
+    "piada": "The closest you got to nature this month."
+  },
+  "caricatura": {
+    "definicao": "A portrait that exaggerates someone’s most striking features and still looks like them.",
+    "nota": "It can flatter or criticize, and the political press has used it for centuries. One line worth remembering: exaggerating one person’s features is caricature; drawing a whole people with the same features is a stereotype.",
+    "piada": "“My nose isn’t that big.” The room goes quiet."
+  },
+  "satira": {
+    "definicao": "Humor with a target: it ridicules a vice, a power or an institution to make people think.",
+    "nota": "It uses irony, exaggeration and parody, and shows up in cartoons, posters, magazine covers and memes. It doesn’t always make you laugh: the criticism is the point.",
+    "piada": "Hard to write these days. Reality keeps stealing the punch lines."
+  }
+}

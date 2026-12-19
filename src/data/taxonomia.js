@@ -51,12 +51,12 @@ export const disciplinas = [
 // Estéticas em 10 grupos. O slug sai do nome (sem acento, minúsculo, hífens).
 const gruposBrutos = [
   ['antes-de-1900', 'Antes de 1900', 'Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts'],
-  ['vanguardas', 'Vanguardas e modernismo', 'Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up'],
+  ['vanguardas', 'Vanguardas e modernismo', 'Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Abstracionismo · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up'],
   ['pos-guerra', 'Pós-guerra', 'Estilo Internacional Suíço · Mid-century modern · Concretismo · Neoconcretismo · Expressionismo abstrato · Googie / Era atômica · Space age · Pop art · Op art · Arte cinética · Psicodelia · Tropicália · Minimalismo · Hard-edge · Fluxus · Hiper-realismo'],
-  ['pos-modernos', 'Pós-modernos e subculturas', 'Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Superflat'],
+  ['pos-modernos', 'Pós-modernos e subculturas', 'Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Steampunk · Superflat'],
   ['internet', 'Internet e nostalgia digital', 'Y2K · Frutiger Aero · Web 1.0 · Vaporwave · Synthwave / Outrun · Acid graphics · Cottagecore · Dark academia · Whimsigoth · Kawaii · Lo-fi · Solarpunk'],
-  ['interfaces', 'Interfaces', 'Skeuomorfismo · Flat design · Material Design · Neumorfismo · Glassmorfismo · Liquid Glass · Claymorfismo · Neobrutalismo · Bento grid · Gradiente aurora / mesh · Terminal retrô'],
-  ['ilustracao', 'Ilustração e traço', 'Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground'],
+  ['interfaces', 'Interfaces', 'Skeuomorfismo · Flat design · Metro Design · Material Design · Neumorfismo · Glassmorfismo · Liquid Glass · Claymorfismo · Neobrutalismo · Bento grid · Gradiente aurora / mesh · Terminal retrô'],
+  ['ilustracao', 'Ilustração e traço', 'Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Estilo Disney · Estilo Pixar · Quadrinhos · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground'],
   ['textura', 'Textura e técnica', 'Risografia · Serigrafia · Letterpress · Retícula / halftone · Xerox · Colagem · Overpainting · Papercraft · Aquarela · Guache · Grão de filme · Glitch · Dithering · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado'],
   ['atitude', 'Atitude e tom', 'Maximalismo · Rústico · Artesanal / handmade · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Brega / kitsch · Vernacular popular brasileiro · Tropical · Neon noturno · Corporativo · Lúdico'],
   ['fotografia', 'Fotografia', 'Analógico · Flash direto · Cinematográfico · Alto contraste · Pastel / dreamy · Documental · Boudoir · Portrait · Still life'],
@@ -67,7 +67,7 @@ export function slugify(texto) {
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
-    .replace(/&/g, '')
+    .replace(/[&’']/g, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 }
@@ -108,6 +108,7 @@ const esteticasEn = {
   'bauhaus': ['Bauhaus'],
   'art-deco': ['Art Deco'],
   'streamline-moderne': ['Streamline Moderne'],
+  'abstracionismo': ['Abstract art'],
   'modernismo-brasileiro': ['Brazilian modernism'],
   'muralismo': ['Muralism'],
   'rubber-hose': ['Rubber hose'],
@@ -138,6 +139,7 @@ const esteticasEn = {
   'grafite-e-hip-hop': ['Graffiti & hip-hop'],
   'neoexpressionismo': ['Neo-expressionism'],
   'cyberpunk': ['Cyberpunk'],
+  'steampunk': ['Steampunk'],
   'superflat': ['Superflat'],
   'y2k': ['Y2K'],
   'frutiger-aero': ['Frutiger Aero'],
@@ -153,6 +155,7 @@ const esteticasEn = {
   'solarpunk': ['Solarpunk'],
   'skeuomorfismo': ['Skeuomorphism'],
   'flat-design': ['Flat design'],
+  'metro-design': ['Metro design'],
   'material-design': ['Material Design'],
   'neumorfismo': ['Neumorphism'],
   'glassmorfismo': ['Glassmorphism'],
@@ -169,6 +172,9 @@ const esteticasEn = {
   'monoline': ['Monoline'],
   'ligne-claire': ['Ligne claire'],
   'cartoon-classico': ['Classic cartoon', 'Classic cartoons'],
+  'estilo-disney': ['Disney style'],
+  'estilo-pixar': ['Pixar style'],
+  'quadrinhos': ['Comics'],
   'manga-anime': ['Manga / anime'],
   'chibi': ['Chibi'],
   'ilustracao-flat': ['Flat illustration'],
@@ -259,3 +265,15 @@ export const esteticas = gruposBrutos.flatMap(([grupo, , lista]) =>
     return { slug, nome, grupo, en, ...(para && { para }) };
   })
 );
+
+// Termos do glossário (src/data/termos.json), em sete grupos: o vocabulário do ofício, que não é estética.
+// `tambem`: estéticas e disciplinas que também são técnica, processo ou gênero e já têm página própria.
+export const gruposTermos = [
+  { slug: 'layout', nome: 'Página e layout', en: 'Page & layout', tambem: [] },
+  { slug: 'tipografia', nome: 'Tipografia e texto', en: 'Type & text', tambem: [] },
+  { slug: 'redacao', nome: 'Redação e edição', en: 'Newsroom & editing', tambem: [] },
+  { slug: 'fechamento', nome: 'Fechamento de arquivo', en: 'File prep', tambem: [] },
+  { slug: 'impressao', nome: 'Impressão e acabamento', en: 'Printing & finishing', tambem: ['serigrafia', 'letterpress', 'risografia', 'reticula-halftone', 'xerox'] },
+  { slug: 'tecnicas', nome: 'Técnicas artísticas', en: 'Art techniques', tambem: ['pintura-digital', 'aquarela', 'guache', 'colagem', 'overpainting', 'papercraft', 'grafite-e-hip-hop', 'ilustracao-3d', 'sintografia'] },
+  { slug: 'generos', nome: 'Gêneros de ilustração', en: 'Illustration genres', tambem: ['ilustracao-botanica-e-cientifica', 'vetorial', 'vexel', 'cartoon-classico', 'quadrinhos', 'manga-anime', 'concept-art'] },
+];

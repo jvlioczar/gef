@@ -10,9 +10,10 @@ import cabecaTaina from '../criadores/taina.webp';
 import cabecaJulio from '../criadores/julio.webp';
 
 const { lang } = Astro.props;
-const { projetos, disciplinas, esteticas } = dadosDe(lang);
+const { projetos, disciplinas, esteticas, termos } = dadosDe(lang);
 const nd = disciplinas.length;
 const ne = esteticas.length;
+const nt = termos.length;
 const no = projetos.length;
 
 // O Sobre é texto corrido: cada idioma tem o seu, escrito nele.
@@ -26,7 +27,7 @@ const conteudo = {
       lead: 'Um catálogo de design e arte feito com curadoria e uma regra só: entra o que é irretocável.',
       paragrafos: [
         'Cada obra aparece num print, explicada em duas linhas, com crédito e link para conferir no original. Não é um Pinterest, porque não junta tudo. Não é um portfólio, porque não guarda as obras, só aponta para elas.',
-        `São três caminhos. Em Projetos, as obras, divididas em ${nd} disciplinas. Em Pessoas, quem as fez. Em Aprender, livros, cursos, sites e redes para aprender, descobrir e mostrar o que você faz. O glossário reúne as ${ne} estéticas que aparecem pelo caminho.`,
+        `São três caminhos. Em Projetos, as obras, divididas em ${nd} disciplinas. Em Pessoas, quem as fez. Em Aprender, livros, cursos, sites e redes para aprender, descobrir e mostrar o que você faz. O glossário reúne as ${ne} estéticas que aparecem pelo caminho e ${nt} termos do ofício.`,
       ],
     },
     nome: {
@@ -91,7 +92,7 @@ const conteudo = {
       lead: 'A curated design and art catalog with a single rule: only flawless work gets in.',
       paragrafos: [
         'Each work appears as a screenshot, explained in two lines, with a credit and a link to see the original. It isn’t Pinterest, because it doesn’t collect everything. It isn’t a portfolio, because it doesn’t host the work, it only points to it.',
-        `There are three paths. Projects holds the work, split into ${nd} disciplines. People holds the ones who made it. Learn holds books, courses, sites and networks to learn, discover and show what you make. The glossary gathers the ${ne} aesthetics you’ll meet along the way.`,
+        `There are three paths. Projects holds the work, split into ${nd} disciplines. People holds the ones who made it. Learn holds books, courses, sites and networks to learn, discover and show what you make. The glossary gathers the ${ne} aesthetics you’ll meet along the way and ${nt} terms of the trade.`,
       ],
     },
     nome: {

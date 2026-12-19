@@ -188,6 +188,10 @@
     box-shadow: 0 10px 28px rgb(0 0 0 / 0.4);
   }
 
+  /* Figura de um termo do glossário (src/lib/figuras.js): o desenho na prancheta. */
+  .figura-termo { background: var(--color-superficie); }
+  .figura-termo > svg { display: block; width: 100%; height: auto; }
+
   /* Sobre → Quem faz: as duas cabeças selecionadas como camadas, uma de cada lado, com o texto
      no meio. No hover, a cabeça faz que sim e a etiqueta troca "curadoria" por "sim". */
   .criadores {

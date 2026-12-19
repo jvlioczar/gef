@@ -14,7 +14,7 @@ import Marca from '../components/Marca.astro';
 
 const { lang } = Astro.props;
 const t = textos[lang];
-const { projetos, familias, disciplinas, esteticas, obrasDaDisciplina, hrefDisciplina } = dadosDe(lang);
+const { projetos, familias, disciplinas, esteticas, termos, obrasDaDisciplina, hrefDisciplina } = dadosDe(lang);
 
 const obras = await paraIlhas(projetos, 760);
 
@@ -34,7 +34,7 @@ const portas = [
   { href: rota(lang, 'projetos'), icone: 'projetos', titulo: t.nav.projetos, contagem: t.obras(projetos.length), descricao: t.inicio.portas.projetos, ...(await imagemPorta('cuphead')) },
   { href: rota(lang, 'pessoas'), icone: 'pessoas', titulo: t.nav.pessoas, contagem: t.pessoas.contagem(new Set(projetos.flatMap((p) => p.autoriaPessoas)).size), descricao: t.inicio.portas.pessoas, ...(await imagemPorta('anatomia-de-um-crime')) },
   { href: rota(lang, 'aprender'), icone: 'aprender', titulo: t.nav.aprender, contagem: t.inicio.portas.aprenderContagem, descricao: t.inicio.portas.aprender, ...(await imagemPorta('kurzgesagt')) },
-  { href: rota(lang, 'glossario'), icone: 'glossario', titulo: t.nav.glossario, contagem: t.inicio.esteticas(esteticas.length), descricao: t.inicio.portas.glossario, ...(await imagemPorta('prenda-me-se-for-capaz')) },
+  { href: rota(lang, 'glossario'), icone: 'glossario', titulo: t.nav.glossario, contagem: t.inicio.esteticas(esteticas.length, termos.length), descricao: t.inicio.portas.glossario, ...(await imagemPorta('prenda-me-se-for-capaz')) },
 ];
 
 // O espaço vira espaço fixo: num span inline-block, um espaço comum some.

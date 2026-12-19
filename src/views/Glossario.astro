@@ -8,9 +8,18 @@ import { textos } from '../i18n/textos.js';
 const { lang } = Astro.props;
 const tt = textos[lang];
 const t = tt.paginas.glossario;
-const { gruposEsteticas, esteticas, obrasComEstetica, hrefEstetica, familias, disciplinas, obrasDaDisciplina } = dadosDe(lang);
+const { gruposEsteticas, esteticas, obrasComEstetica, hrefEstetica, familias, disciplinas, obrasDaDisciplina, termos, gruposTermos, itemGlossario } = dadosDe(lang);
 
-// Depois das estéticas: as áreas do site com as suas disciplinas, na ordem do site. Cada uma leva à sua página.
+// Os termos do ofício, por grupo. `tambem`: estéticas e disciplinas que também são do grupo e já têm página.
+const termosPorGrupo = gruposTermos.map((g) => ({ ...g, itens: termos.filter((x) => x.grupo === g.slug), tambem: g.tambem.map(itemGlossario) }));
+
+const partes = [
+  { id: 'esteticas', nome: t.esteticas, total: esteticas.length },
+  { id: 'termos', nome: t.termos, total: termos.length },
+  { id: 'disciplinas', nome: t.areas, total: disciplinas.length },
+];
+
+// Por último: as áreas do site com as suas disciplinas, na ordem do site. Cada uma leva à sua página.
 const areas = familias.map((f) => ({
   ...f,
   itens: disciplinas.filter((d) => d.familia === f.slug).map((d) => ({ ...d, obras: obrasDaDisciplina(d.slug).length })),
@@ -27,14 +36,18 @@ const grupos = gruposEsteticas.map((g) => ({
 <Base lang={lang} titulo={t.titulo} atual="glossario" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'glossario')}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite"><a href={rota(lang, 'aprender')} class="hover:text-papel">{tt.nav.aprender}</a> / {tt.paginas.aprender.entender}</p>
-    <CabecalhoSecao titulo={t.titulo} icone="glossario" intro={t.intro(esteticas.length, disciplinas.length)} class="mt-4" larguraIntro="max-w-[38ch]" />
+    <CabecalhoSecao titulo={t.titulo} icone="glossario" intro={t.intro(esteticas.length, termos.length, disciplinas.length)} class="mt-4" larguraIntro="max-w-[38ch]" />
 
-    <p class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-grafite">
+    <nav class="mt-10 flex flex-wrap gap-2" aria-label={t.indice}>
+      {partes.map((p) => <a href={`#${p.id}`} class="chip inline-flex items-center gap-2">{p.nome}<span class="mono text-grafite">{p.total}</span></a>)}
+    </nav>
+
+    <p class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-grafite">
       <span class="flex items-center gap-2"><span class="size-2.5 bg-selecao"></span>{t.comObras}</span>
       <span class="flex items-center gap-2"><span class="size-2.5 bg-linha"></span>{t.semObras}</span>
     </p>
 
-    <h2 class="mono mt-12 text-grafite">{t.esteticas}</h2>
+    <h2 id="esteticas" class="titulo mt-16 scroll-mt-24 text-[clamp(28px,3.6vw,52px)]">{t.esteticas}</h2>
     <div>
       {grupos.map((g) => (
         <section class="grid gap-y-4 py-8 lg:grid-cols-12" aria-labelledby={`grupo-${g.slug}`}>
@@ -53,7 +66,34 @@ const grupos = gruposEsteticas.map((g) => ({
       ))}
     </div>
 
-    <h2 id="grupo-areas" class="mono mt-8 border-t border-linha pt-10 text-grafite">{t.areas}</h2>
+    <h2 id="termos" class="titulo mt-20 scroll-mt-24 text-[clamp(28px,3.6vw,52px)]">{t.termos}</h2>
+    <p class="mt-4 max-w-[52ch] text-[17px] text-grafite">{t.termosTexto}</p>
+    <div>
+      {termosPorGrupo.map((g) => (
+        <section class="grid gap-y-4 py-8 lg:grid-cols-12" aria-labelledby={`termos-${g.slug}`}>
+          <h3 id={`termos-${g.slug}`} class="titulo scroll-mt-24 text-[18px] lg:col-span-3">{g.nome}</h3>
+          <div class="lg:col-span-9">
+            <ul class="grid gap-x-8 gap-y-5 sm:grid-cols-2 xl:grid-cols-3">
+              {g.itens.map((x) => (
+                <li id={x.url} class="glossario-item scroll-mt-24">
+                  <a href={x.href} class="group block">
+                    <span class="block text-[16px] text-papel group-hover:text-selecao">{x.nome}</span>
+                    <span class="mt-1 block text-[14px] leading-snug text-grafite">{x.definicao}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            {g.tambem.length > 0 && (
+              <p class="mt-7 text-[14px] leading-relaxed text-grafite">
+                {t.tambem} {g.tambem.map((x, i) => (<>{i > 0 && ', '}<a href={x.href} class="sublinhado text-papel hover:text-selecao">{x.nome}</a></>))}.
+              </p>
+            )}
+          </div>
+        </section>
+      ))}
+    </div>
+
+    <h2 id="disciplinas" class="titulo mt-20 scroll-mt-24 text-[clamp(28px,3.6vw,52px)]">{t.areas}</h2>
     <div>
       {areas.map((a) => (
         <section class="grid gap-y-4 py-8 lg:grid-cols-12" aria-labelledby={`area-grupo-${a.slug}`}>

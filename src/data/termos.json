@@ -1,0 +1,1399 @@
+[
+  {
+    "slug": "layout",
+    "nome": "Layout",
+    "en": "Layout",
+    "para": "Layouts",
+    "grupo": "layout",
+    "definicao": "A organização de tudo o que aparece na página: onde ficam os textos, as imagens e os vazios, e em que ordem o olho passa por eles.",
+    "nota": "Em livros, jornais e revistas, também se diz diagramação. O vazio faz parte do layout: é ele que separa, agrupa e dá descanso.",
+    "piada": "O cliente só queria ver “uma ideiazinha”. Era o layout inteiro.",
+    "veja_tambem": [
+      "grid",
+      "hierarquia-visual",
+      "design-editorial"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Page_layout",
+      "https://pt.wikipedia.org/wiki/Diagrama%C3%A7%C3%A3o"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "pagina",
+    "nome": "Página",
+    "en": "Page",
+    "para": "Pages",
+    "grupo": "layout",
+    "definicao": "Um lado de uma folha. Cada folha tem duas páginas: a frente, que no livro aberto fica à direita, e o verso, à esquerda.",
+    "nota": "Folha e página se confundem na hora do orçamento: 100 folhas são 200 páginas. Em revista grampeada, o total precisa ser múltiplo de 4, porque cada folha dobrada ao meio dá quatro páginas.",
+    "piada": "“São só duas páginas.” Eram duas folhas, frente e verso.",
+    "veja_tambem": [
+      "pagina-dupla",
+      "numeracao-de-pagina",
+      "miolo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Page_(paper)",
+      "https://en.wikipedia.org/wiki/Book_design",
+      "https://www.printi.com.br/assets/final/pdf/Guia-de-impressao.pdf"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "pagina-dupla",
+    "nome": "Página dupla",
+    "en": "Spread",
+    "para": "Spreads",
+    "grupo": "layout",
+    "definicao": "Duas páginas vizinhas, abertas lado a lado e pensadas como uma coisa só.",
+    "nota": "Uma foto ou um título pode atravessar as duas, mas a dobra engole o meio: rostos e palavras, longe dali. Fora da página central de cada caderno, as duas metades são impressas em lugares diferentes da folha, e a emenda pode sair um pouco desalinhada.",
+    "piada": "O rosto da modelo caiu bem na dobra. Sempre cai.",
+    "veja_tambem": [
+      "pagina-espelhada",
+      "margem-interna",
+      "espelho-editorial"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Book_design"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "pagina-espelhada",
+    "nome": "Página espelhada",
+    "en": "Facing pages",
+    "grupo": "layout",
+    "definicao": "Páginas da esquerda e da direita com as margens em espelho: a interna fica sempre do lado da lombada, e a externa, do lado de fora.",
+    "nota": "O que se espelha é a estrutura, não o conteúdo: texto e imagens são diferentes em cada página. No Word, a opção se chama Margens espelho; no InDesign em inglês, Facing Pages.",
+    "piada": "Pediram para espelhar a página. Alguém espelhou o texto também.",
+    "veja_tambem": [
+      "pagina-dupla",
+      "margem-interna",
+      "margem-externa"
+    ],
+    "fontes": [
+      "https://kdp.amazon.com/pt_BR/help/topic/G202145400",
+      "https://en.wikipedia.org/wiki/Book_design"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "grid",
+    "nome": "Grid",
+    "en": "Grid",
+    "para": "Grids",
+    "grupo": "layout",
+    "definicao": "A malha de linhas que organiza a página: divide o espaço em colunas, linhas e vãos, e tudo se alinha por ela.",
+    "nota": "Em português também se diz malha ou grade. Há grid de uma coluna, de várias, modular (colunas cruzadas com linhas) e de linhas de base. Quebrar o grid funciona quando dá para perceber que ele existia.",
+    "piada": "Tudo no grid, até chegar o selo de promoção do cliente.",
+    "veja_tambem": [
+      "coluna",
+      "linha-guia",
+      "estilo-internacional-suico"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "coluna",
+    "nome": "Coluna",
+    "en": "Column",
+    "para": "Columns",
+    "grupo": "layout",
+    "definicao": "Um bloco vertical de texto ou imagem, separado do vizinho por um vão, para a linha não ficar comprida demais de ler.",
+    "nota": "Em texto corrido impresso, de 45 a 75 caracteres por linha é uma medida confortável. Jornais usam colunas mais estreitas, para encaixar várias matérias na mesma página.",
+    "piada": "Coluna estreita, palavra comprida. Adivinha quem ganha.",
+    "veja_tambem": [
+      "grid",
+      "justificacao",
+      "caminho-de-rato"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Column_(typography)",
+      "https://en.wikipedia.org/wiki/Line_length"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "linha-guia",
+    "nome": "Linha guia",
+    "en": "Guide",
+    "para": "Guides",
+    "grupo": "layout",
+    "definicao": "Linha de apoio, horizontal ou vertical, que serve para alinhar elementos e não sai na impressão.",
+    "nota": "Você puxa da régua, encaixa os objetos nela e pode travar para ninguém arrastar sem querer. O grid é a estrutura do projeto; a guia resolve um alinhamento específico.",
+    "piada": "Apertei o atalho para esconder as guias. Escondi tudo, menos as guias.",
+    "veja_tambem": [
+      "grid",
+      "margem",
+      "marca-de-corte"
+    ],
+    "fontes": [
+      "https://helpx.adobe.com/indesign/using/ruler-guides.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "linha-de-base",
+    "nome": "Linha de base",
+    "en": "Baseline",
+    "para": "Baselines",
+    "grupo": "layout",
+    "definicao": "A linha invisível em que as letras se apoiam. As pernas de g, j, p, q e y passam para baixo dela.",
+    "nota": "Letras redondas, como o “o”, descem um fio abaixo da linha de propósito: se parassem exatamente nela, pareceriam menores. Em livros e revistas, a malha de linhas de base mantém na mesma altura o texto de colunas vizinhas.",
+    "piada": "Todo mundo na linha, menos o g, o j, o p, o q e o y.",
+    "veja_tambem": [
+      "grid",
+      "coluna",
+      "glifo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Baseline_(typography)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "margem",
+    "nome": "Margem",
+    "en": "Margin",
+    "para": "Margins",
+    "grupo": "layout",
+    "definicao": "O espaço entre o conteúdo e as bordas da página. Protege o texto, dá respiro e deixa lugar para os dedos.",
+    "nota": "Em livros, as quatro costumam ter larguras diferentes. No CSS, margin é o espaço do lado de fora de um elemento, e padding, o do lado de dentro.",
+    "piada": "“Dá para usar esse espaço vazio?” Não dá. É a margem.",
+    "veja_tambem": [
+      "margem-interna",
+      "margem-externa",
+      "margem-de-seguranca"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Margin_(typography)",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "margem-interna",
+    "nome": "Margem interna",
+    "en": "Inner margin",
+    "para": "Inner margins",
+    "grupo": "layout",
+    "definicao": "Nas publicações, a margem do lado da lombada. É a mais traiçoeira, porque a encadernação engole parte dela.",
+    "nota": "Também se chama medianiz. Quanto mais páginas o livro tem, maior ela precisa ser. Nas telas, a ideia mais próxima é o padding: o espaço entre o conteúdo e a borda do próprio elemento.",
+    "piada": "Para ler o fim da linha, abra o livro até ele reclamar.",
+    "veja_tambem": [
+      "margem-externa",
+      "pagina-espelhada",
+      "pagina-dupla"
+    ],
+    "fontes": [
+      "https://kdp.amazon.com/pt_BR/help/topic/G202145400",
+      "https://en.wikipedia.org/wiki/Margin_(typography)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "margem-externa",
+    "nome": "Margem externa",
+    "en": "Outer margin",
+    "para": "Outer margins",
+    "grupo": "layout",
+    "definicao": "Nas publicações, a margem do lado oposto à lombada, por onde o leitor segura o livro.",
+    "nota": "Um cânone clássico dá a ela o dobro da margem interna: no livro aberto, as duas internas se somam no meio e equilibram a conta. No CSS, o espaço de fora é a margin, que separa um elemento dos vizinhos.",
+    "piada": "Reservada para o polegar e para as anotações do revisor.",
+    "veja_tambem": [
+      "margem-interna",
+      "pagina-espelhada",
+      "margem"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Canons_of_page_construction",
+      "https://kdp.amazon.com/pt_BR/help/topic/G202145400"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "numeracao-de-pagina",
+    "nome": "Numeração de página",
+    "en": "Page numbering",
+    "grupo": "layout",
+    "definicao": "O número que diz em que página você está. Na linguagem editorial, ele se chama fólio.",
+    "nota": "Em livros lidos da esquerda para a direita, a página da direita é ímpar, e a da esquerda, par. As páginas de abertura também contam, mas é comum saírem sem número ou em algarismos romanos.",
+    "piada": "O sumário ficou pronto. Aí entrou mais uma página.",
+    "veja_tambem": [
+      "pagina",
+      "imposicao-de-paginas",
+      "espelho-editorial"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Page_numbering",
+      "https://en.wikipedia.org/wiki/Book_design"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "hierarquia-visual",
+    "nome": "Hierarquia visual",
+    "en": "Visual hierarchy",
+    "grupo": "layout",
+    "definicao": "A ordem de importância que dá para ver: o que chama primeiro, o que vem depois e o que pode esperar.",
+    "nota": "Nasce do contraste de tamanho, peso, cor, posição e espaço em volta. Para testar, aperte os olhos ou se afaste da tela: o que ainda aparece é o que está mandando.",
+    "piada": "O cliente pediu tudo em destaque. Conseguiu nada em destaque.",
+    "veja_tambem": [
+      "layout",
+      "grid",
+      "minimalismo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Visual_hierarchy"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "capa",
+    "nome": "Capa",
+    "en": "Cover",
+    "para": "Covers",
+    "grupo": "layout",
+    "definicao": "A parte de fora de um livro ou revista. Protege o miolo, apresenta o título e convence alguém a abrir.",
+    "nota": "Na gráfica, cada face tem nome: a primeira capa é a frente, a segunda e a terceira são os lados de dentro, e a quarta é o verso. Entre a frente e o verso fica a lombada, com largura que depende do número de páginas e do papel.",
+    "piada": "Vinte e sete versões da capa. Aprovaram a primeira.",
+    "veja_tambem": [
+      "miolo",
+      "chamada",
+      "design-editorial"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Book_cover",
+      "https://en.wikipedia.org/wiki/Book_design"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "miolo",
+    "nome": "Miolo",
+    "en": "Interior pages",
+    "grupo": "layout",
+    "definicao": "Tudo o que está dentro da capa: o conjunto de folhas de um livro ou revista.",
+    "nota": "É impresso à parte da capa, quase sempre em papel mais leve, e montado em cadernos. Por isso o orçamento pergunta as duas coisas em separado: papel e cores do miolo, papel e cores da capa.",
+    "piada": "A capa levou um mês. O miolo, um fim de semana.",
+    "veja_tambem": [
+      "capa",
+      "imposicao-de-paginas",
+      "boneco"
+    ],
+    "fontes": [
+      "https://pt.wikipedia.org/wiki/Miolo",
+      "https://pt.wikipedia.org/wiki/Encaderna%C3%A7%C3%A3o",
+      "https://en.wikipedia.org/wiki/Bookbinding"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "fonte-e-tipografia",
+    "nome": "Fonte e tipografia",
+    "en": "Font & typeface",
+    "para": "Fonts & typefaces",
+    "grupo": "tipografia",
+    "definicao": "Tipografia é o desenho da família de letras; fonte é o arquivo, ou o corte específico, que você usa dela.",
+    "nota": "Helvetica é a tipografia; Helvetica Bold é uma fonte. No tempo do chumbo, cada corpo e cada peso era uma fonte à parte. Hoje as duas palavras se misturam no dia a dia, e tipografia também é o nome do ofício de compor com letras.",
+    "piada": "“Qual é essa fonte?” Adeus, jantar tranquilo.",
+    "veja_tambem": [
+      "glifo",
+      "caractere",
+      "ttf-e-otf"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Typeface",
+      "https://en.wikipedia.org/wiki/Font"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "letra",
+    "nome": "Letra",
+    "en": "Letter",
+    "para": "Letters",
+    "grupo": "tipografia",
+    "definicao": "Cada sinal de um alfabeto. Em geral, representa um som da fala e se junta a outros para formar palavras.",
+    "nota": "Toda letra é um caractere, mas nem todo caractere é letra: algarismos, vírgulas e o espaço também contam. Para o computador, a maiúscula e a minúscula da mesma letra são dois caracteres diferentes.",
+    "piada": "Vinte e seis letras, e o cliente implicou justo com o g.",
+    "veja_tambem": [
+      "caractere",
+      "glifo",
+      "caligrafia-e-lettering"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Letter_(alphabet)",
+      "https://en.wikipedia.org/wiki/Character_(symbol)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "caractere",
+    "nome": "Caractere",
+    "en": "Character",
+    "para": "Characters",
+    "grupo": "tipografia",
+    "definicao": "Cada unidade de um texto digital: letra, algarismo, sinal de pontuação, símbolo e até o espaço em branco.",
+    "nota": "O caractere é a ideia; o glifo é o desenho. O “a” é um caractere só, com um desenho diferente em cada fonte. No computador, cada um tem um código do Unicode: o do “a” é U+0061.",
+    "piada": "O limite é de 60 caracteres. O slogan veio com 214, sem os espaços.",
+    "veja_tambem": [
+      "glifo",
+      "letra",
+      "estilo-de-caractere"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Character_(symbol)",
+      "https://en.wikipedia.org/wiki/Glyph"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "glifo",
+    "nome": "Glifo",
+    "en": "Glyph",
+    "para": "Glyphs",
+    "grupo": "tipografia",
+    "definicao": "O desenho de um caractere numa fonte. O mesmo caractere pode ter vários glifos: o “a” comum, o de versalete, o alternativo.",
+    "nota": "Uma ligadura faz o contrário: junta dois caracteres, como f e i, num glifo só. O painel Glifos do InDesign e do Illustrator mostra tudo o que a fonte tem, inclusive o que não está no teclado.",
+    "piada": "Comprou a fonte pelos glifos alternativos. Usou o padrão.",
+    "veja_tambem": [
+      "caractere",
+      "fonte-e-tipografia",
+      "ttf-e-otf"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Glyph",
+      "https://en.wikipedia.org/wiki/OpenType"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "kerning",
+    "nome": "Kerning",
+    "en": "Kerning",
+    "grupo": "tipografia",
+    "definicao": "O ajuste do espaço entre um par específico de letras, como A e V, para o vão parecer igual ao dos outros pares.",
+    "nota": "É questão de olho, não de régua: vãos que medem o mesmo podem parecer diferentes. Faz mais falta em títulos e logos. O kerning negativo aproxima as letras; em excesso, elas se encostam e a palavra fica difícil de ler.",
+    "piada": "Depois que você aprende a ver, nunca mais lê uma placa em paz.",
+    "veja_tambem": [
+      "tracking",
+      "ajuste-optico",
+      "ajuste-metrico"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Kerning",
+      "https://helpx.adobe.com/indesign/using/kerning-tracking.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "tracking",
+    "nome": "Tracking",
+    "en": "Tracking",
+    "grupo": "tipografia",
+    "definicao": "O ajuste do espaço entre todas as letras de uma palavra, linha ou bloco, na mesma medida.",
+    "nota": "No CSS, é o letter-spacing. Abrir ajuda textos em caixa alta e corpos muito pequenos; fechar um pouco ajuda títulos grandes. Em texto corrido, o melhor costuma ser não mexer. Se o problema é um par só, o nome é kerning.",
+    "piada": "L E T R A S  A B E R T A S: o uniforme da marca de luxo.",
+    "veja_tambem": [
+      "kerning",
+      "luxo-editorial",
+      "justificacao"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Letter_spacing",
+      "https://helpx.adobe.com/indesign/using/kerning-tracking.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ajuste-optico",
+    "nome": "Ajuste óptico",
+    "en": "Optical kerning",
+    "grupo": "tipografia",
+    "definicao": "Kerning automático em que o programa olha a forma das letras vizinhas e calcula o espaço entre elas.",
+    "nota": "É uma opção do InDesign. Ajuda quando a fonte traz poucos pares de kerning ou quando há fontes e corpos diferentes na mesma linha. Não é o ajuste feito à mão: esse vem depois, nos títulos, se o seu olho ainda reclamar.",
+    "piada": "O programa calculou a olho. Você, com três cafés, calculou melhor.",
+    "veja_tambem": [
+      "ajuste-metrico",
+      "kerning",
+      "tracking"
+    ],
+    "fontes": [
+      "https://helpx.adobe.com/indesign/using/kerning-tracking.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ajuste-metrico",
+    "nome": "Ajuste métrico",
+    "en": "Metrics kerning",
+    "grupo": "tipografia",
+    "definicao": "Kerning automático que segue os pares gravados na fonte por quem a desenhou.",
+    "nota": "É o padrão do InDesign. Os pares cobrem as combinações que mais dão problema, como To, Wa e Ya. Com uma fonte bem-feita, você recebe pronto o trabalho de quem ajustou um par de cada vez.",
+    "piada": "Alguém ajustou 2 mil pares à mão. Baixaram a versão pirata.",
+    "veja_tambem": [
+      "ajuste-optico",
+      "kerning",
+      "fonte-e-tipografia"
+    ],
+    "fontes": [
+      "https://helpx.adobe.com/indesign/using/kerning-tracking.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "justificacao",
+    "nome": "Justificação",
+    "en": "Justification",
+    "grupo": "tipografia",
+    "definicao": "Texto alinhado dos dois lados da coluna: o programa abre ou fecha os espaços para todas as linhas terminarem juntas.",
+    "nota": "Funciona em colunas largas e com a hifenização ligada. Em coluna estreita, sobra espaço entre as palavras e aparecem os caminhos de rato. Na dúvida, e sobretudo na web, alinhe à esquerda.",
+    "piada": "Toda linha chega ao fim. Algumas chegam arrastadas.",
+    "veja_tambem": [
+      "caminho-de-rato",
+      "coluna",
+      "tracking"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Typographic_alignment",
+      "https://en.wikipedia.org/wiki/River_(typography)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "viuva",
+    "nome": "Viúva",
+    "en": "Widow",
+    "para": "Widows",
+    "grupo": "tipografia",
+    "definicao": "A última linha de um parágrafo, sozinha no topo da página ou da coluna seguinte.",
+    "nota": "Os manuais não concordam: alguns invertem viúva e órfã, e muita gente chama de viúva também a palavra solta no fim do parágrafo, a forca. Para resolver, ajuste o tracking, edite uma frase ou ligue o controle de viúvas e órfãs do programa.",
+    "piada": "Um adjetivo a menos e ela volta para a família.",
+    "veja_tambem": [
+      "orfa",
+      "forca",
+      "caminho-de-rato"
+    ],
+    "fontes": [
+      "https://editora.uemg.br/pdfs/guia_prod_graf.pdf",
+      "https://en.wikipedia.org/wiki/Widows_and_orphans"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "orfa",
+    "nome": "Órfã",
+    "en": "Orphan",
+    "para": "Orphans",
+    "grupo": "tipografia",
+    "definicao": "A primeira linha de um parágrafo, sozinha no pé da página ou da coluna, enquanto o resto segue na próxima.",
+    "nota": "É menos grave que a viúva, e há quem aceite: a 16ª edição do Chicago Manual of Style admite terminar a página com a primeira linha de um parágrafo. Alguns manuais invertem os dois nomes.",
+    "piada": "Começou o assunto e acabou a página. Quem nunca.",
+    "veja_tambem": [
+      "viuva",
+      "forca",
+      "coluna"
+    ],
+    "fontes": [
+      "https://editora.uemg.br/pdfs/guia_prod_graf.pdf",
+      "https://en.wikipedia.org/wiki/Widows_and_orphans"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "caminho-de-rato",
+    "nome": "Caminho de rato",
+    "en": "River",
+    "para": "Rivers",
+    "grupo": "tipografia",
+    "definicao": "Falha branca que escorre pelo texto quando os espaços entre as palavras se alinham por acaso, linha após linha.",
+    "nota": "É comum em texto justificado com coluna estreita. Para enxergar, vire a página de cabeça para baixo ou aperte os olhos. Para resolver, ligue a hifenização, alargue a coluna ou alinhe à esquerda. Em inglês, o nome é river, rio.",
+    "piada": "Você estava lendo. Agora só vê o caminho.",
+    "veja_tambem": [
+      "justificacao",
+      "coluna",
+      "viuva"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/River_(typography)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "forca",
+    "nome": "Forca",
+    "en": "Runt",
+    "para": "Runts",
+    "grupo": "tipografia",
+    "definicao": "Uma palavra curta, ou o resto de uma palavra hifenizada, sozinha na última linha do parágrafo.",
+    "nota": "O uso varia: há manual que chama de forca só a sílaba que sobra de uma palavra quebrada, e outros falam em palavra viúva. Uma regra prática: a última linha deve ocupar pelo menos um quarto da coluna.",
+    "piada": "O parágrafo inteiro lindo e, no fim: “ção.”",
+    "veja_tambem": [
+      "viuva",
+      "orfa",
+      "justificacao"
+    ],
+    "fontes": [
+      "https://editora.uemg.br/pdfs/guia_prod_graf.pdf",
+      "https://manual-editorial.incaper.es.gov.br/capitulo_nove.htm",
+      "https://en.wikipedia.org/wiki/Widows_and_orphans"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "estilo-de-paragrafo",
+    "nome": "Estilo de parágrafo",
+    "en": "Paragraph style",
+    "para": "Paragraph styles",
+    "grupo": "tipografia",
+    "definicao": "Formatação salva com nome e aplicada a parágrafos inteiros: fonte, corpo, entrelinha, recuo, alinhamento e espaços.",
+    "nota": "Mude o estilo e todos os parágrafos mudam juntos, em 3 páginas ou em 300. Crie pelo menos três: título, subtítulo e corpo. Estilos bem montados também servem para gerar o sumário.",
+    "piada": "Trezentas páginas formatadas à mão. O cliente pediu para trocar a fonte.",
+    "veja_tambem": [
+      "estilo-de-caractere",
+      "hierarquia-visual",
+      "layout"
+    ],
+    "fontes": [
+      "https://helpx.adobe.com/indesign/using/paragraph-character-styles.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "estilo-de-caractere",
+    "nome": "Estilo de caractere",
+    "en": "Character style",
+    "para": "Character styles",
+    "grupo": "tipografia",
+    "definicao": "Formatação salva com nome e aplicada a um trecho dentro do parágrafo: uma palavra em itálico, um número em negrito, um link.",
+    "nota": "Ele entra por cima do estilo de parágrafo e muda só o que você definiu. Por isso, deixe em branco o que não precisa mudar: um estilo de negrito deve guardar só o peso.",
+    "piada": "Estilo “Negrito 2 novo usar este”. Todo arquivo herdado tem um.",
+    "veja_tambem": [
+      "estilo-de-paragrafo",
+      "caractere",
+      "hierarquia-visual"
+    ],
+    "fontes": [
+      "https://helpx.adobe.com/indesign/using/paragraph-character-styles.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "linha-fina",
+    "nome": "Linha fina",
+    "en": "Deck",
+    "para": "Decks",
+    "grupo": "redacao",
+    "definicao": "A frase logo abaixo do título de uma matéria, em corpo menor, que completa o que ele diz.",
+    "nota": "O nome engana: é texto, não um traço de espessura fina. Conforme a redação e a região, chama-se também subtítulo, sutiã ou bigode.",
+    "piada": "O título promete. A linha fina explica que não é bem assim.",
+    "veja_tambem": [
+      "olho",
+      "chamada",
+      "hierarquia-visual"
+    ],
+    "fontes": [
+      "https://manualderedacaoufr.wixsite.com/jornalismoufrj-1/post/jarg%C3%B5es-jornal%C3%ADsticos",
+      "https://en.wikipedia.org/wiki/Lead_paragraph"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "chamada",
+    "nome": "Chamada",
+    "en": "Cover line",
+    "para": "Cover lines",
+    "grupo": "redacao",
+    "definicao": "Frase curta na capa de uma revista ou jornal que anuncia o que há dentro e leva o leitor até lá.",
+    "nota": "Ela divide espaço com a foto: poucas chamadas, com uma claramente maior, funcionam melhor que muitas do mesmo tamanho. Num site, o mesmo papel é do teaser, na página inicial.",
+    "piada": "“10 dicas para fechar no prazo.” Esta edição atrasou.",
+    "veja_tambem": [
+      "capa",
+      "linha-fina",
+      "hierarquia-visual"
+    ],
+    "fontes": [
+      "https://manualderedacaoufr.wixsite.com/jornalismoufrj-1/post/jarg%C3%B5es-jornal%C3%ADsticos"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "olho",
+    "nome": "Olho",
+    "en": "Pull quote",
+    "para": "Pull quotes",
+    "grupo": "redacao",
+    "definicao": "Frase tirada da matéria e posta em destaque no meio do texto, em corpo maior.",
+    "nota": "Dá respiro a páginas cheias e fisga quem só folheia. Em algumas redações, olho também é a frase logo abaixo do título. Evite colocar ao lado do trecho de onde a frase saiu: parece repetição sem querer.",
+    "piada": "Faltou texto para fechar a página? Nasceu um olho.",
+    "veja_tambem": [
+      "linha-fina",
+      "coluna",
+      "hierarquia-visual"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Pull_quote",
+      "https://manualderedacaoufr.wixsite.com/jornalismoufrj-1/post/jarg%C3%B5es-jornal%C3%ADsticos"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "espelho-editorial",
+    "nome": "Espelho editorial",
+    "en": "Flatplan",
+    "para": "Flatplans",
+    "grupo": "redacao",
+    "definicao": "O mapa da edição: todas as páginas em miniatura, em ordem, com o lugar de cada matéria e de cada anúncio.",
+    "nota": "Serve para ver o ritmo antes de diagramar: onde a edição respira, onde as cores se repetem e o que cai em cada caderno de impressão. Em algumas redações, o nome é boneco.",
+    "piada": "Fechado na segunda. Na quinta, venderam mais um anúncio.",
+    "veja_tambem": [
+      "boneco",
+      "pagina-dupla",
+      "imposicao-de-paginas"
+    ],
+    "fontes": [
+      "https://pdf.blucher.com.br/designproceedings/11ped/00362.pdf",
+      "https://en.wikipedia.org/wiki/Flatplan"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "boneco",
+    "nome": "Boneco",
+    "en": "Dummy",
+    "para": "Page dummies",
+    "grupo": "redacao",
+    "definicao": "Modelo da publicação montado antes da tiragem, com o formato, o número de páginas e, se possível, o papel final.",
+    "nota": "Pode ser uma folha dobrada com as páginas numeradas a lápis ou uma prova impressa e encadernada. Revela o que a tela esconde: a grossura da lombada, o texto que some na dobra e a página fora de ordem.",
+    "piada": "Dobre, numere e descubra que a página 7 é a 10.",
+    "veja_tambem": [
+      "espelho-editorial",
+      "prova",
+      "miolo"
+    ],
+    "fontes": [
+      "https://graficabarueri.com/producao-de-bonecos-de-revistas-catalogos-e-manuais/",
+      "https://pdf.blucher.com.br/designproceedings/11ped/00362.pdf"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "sangria",
+    "nome": "Sangria",
+    "en": "Bleed",
+    "para": "Bleeds",
+    "grupo": "fechamento",
+    "definicao": "A sobra de imagem ou cor que passa da linha de corte, para não aparecer um filete branco na borda da peça pronta.",
+    "nota": "O papel se mexe um pouco na guilhotina, então a arte precisa continuar para fora. O comum são 3 mm de cada lado, e há gráfica que pede 5 mm. Só vai para a sangria o que pode ser cortado fora.",
+    "piada": "Três milímetros: a distância entre a paz e a reimpressão.",
+    "veja_tambem": [
+      "margem-de-seguranca",
+      "marca-de-corte",
+      "preflight"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Bleed_(printing)",
+      "https://www.printi.com.br/assets/final/pdf/Guia-de-impressao.pdf"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "margem-de-seguranca",
+    "nome": "Margem de segurança",
+    "en": "Safety margin",
+    "para": "Safety margins",
+    "grupo": "fechamento",
+    "definicao": "A faixa para dentro da linha de corte onde não se põe nada importante, porque o corte pode variar.",
+    "nota": "É o par da sangria: uma vai para fora, a outra para dentro. De 3 a 5 mm costuma bastar. Dê mais folga em peças grampeadas, com muitas páginas ou com moldura fina em volta.",
+    "piada": "O telefone do cliente foi parar no chão da gráfica.",
+    "veja_tambem": [
+      "sangria",
+      "marca-de-corte",
+      "margem"
+    ],
+    "fontes": [
+      "https://www.printi.com.br/assets/final/pdf/Guia-de-impressao.pdf",
+      "https://en.wikipedia.org/wiki/Bleed_(printing)"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "marca-de-corte",
+    "nome": "Marca de corte",
+    "en": "Crop marks",
+    "grupo": "fechamento",
+    "definicao": "Traços finos nos cantos, fora da área da arte, que mostram à gráfica onde cortar.",
+    "nota": "O InDesign e o Illustrator colocam sozinhos na exportação do PDF; não precisa desenhar. Deixe as marcas além da sangria, para não aparecerem na peça pronta. As cruzes com círculo são outra coisa: marcas de registro, que alinham as cores.",
+    "piada": "“Pode tirar esses risquinhos do canto?” Não pode.",
+    "veja_tambem": [
+      "sangria",
+      "margem-de-seguranca",
+      "imposicao-de-paginas"
+    ],
+    "fontes": [
+      "https://helpx.adobe.com/indesign/using/printers-marks-bleeds.html",
+      "https://helpx.adobe.com/illustrator/using/printers-marks-bleeds.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "preflight",
+    "nome": "Preflight",
+    "en": "Preflight",
+    "grupo": "fechamento",
+    "definicao": "A conferência do arquivo antes de mandar para a gráfica: fontes, resolução das imagens, cores, sangria e texto sobrando fora da caixa.",
+    "nota": "O nome vem da lista que os pilotos checam antes de decolar. No InDesign, o painel Comprovação aponta os erros enquanto você trabalha. Ele não lê ortografia nem avisa que o preço está errado.",
+    "piada": "Zero erros no painel. O telefone estava errado.",
+    "veja_tambem": [
+      "prova",
+      "sangria",
+      "pdf-e-epub"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Preflight_(printing)",
+      "https://helpx.adobe.com/indesign/using/preflighting-files-handoff.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "prova",
+    "nome": "Prova",
+    "en": "Proof",
+    "para": "Proofs",
+    "grupo": "fechamento",
+    "definicao": "Amostra feita antes da tiragem para conferir texto, montagem e cor, e para o cliente aprovar.",
+    "nota": "O PDF na tela serve para texto e posição. Para cor, peça uma prova impressa e calibrada, porque cada tela mostra de um jeito. A prova aprovada funciona como um acordo entre o cliente e a gráfica.",
+    "piada": "Aprovado sem ler. O erro apareceu 5 mil vezes.",
+    "veja_tambem": [
+      "preflight",
+      "boneco",
+      "cmyk-rgb-e-pantone"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Prepress_proofing"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "imposicao-de-paginas",
+    "nome": "Imposição de páginas",
+    "en": "Imposition",
+    "grupo": "fechamento",
+    "definicao": "A arrumação das páginas na folha grande de impressão, para ficarem na ordem certa depois de dobrar e cortar.",
+    "nota": "É por isso que a página 1 pode ser impressa ao lado da 8, com outras de cabeça para baixo. Quem costuma fazer é a gráfica: mande o PDF em páginas soltas, na ordem de leitura, a não ser que peçam diferente.",
+    "piada": "A 1 ao lado da 8, a 5 de ponta-cabeça. Está tudo certo.",
+    "veja_tambem": [
+      "numeracao-de-pagina",
+      "miolo",
+      "boneco"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Imposition"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "cmyk-rgb-e-pantone",
+    "nome": "CMYK, RGB e Pantone",
+    "en": "CMYK, RGB & Pantone",
+    "grupo": "fechamento",
+    "definicao": "Três jeitos de definir cor: CMYK mistura tintas no papel, RGB mistura luz na tela e Pantone é um catálogo de tintas com código.",
+    "nota": "Nem toda cor viva da tela existe em CMYK, então converta antes de aprovar. Texto pequeno vai só no preto. O código de barras também: uma tinta só, escura, em fundo claro, nunca em quatro cores e nunca em vermelho, que o leitor não enxerga.",
+    "piada": "“Quero esse azul aqui”, disse, apontando para o monitor.",
+    "veja_tambem": [
+      "prova",
+      "offset",
+      "preflight"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/CMYK_color_model",
+      "https://en.wikipedia.org/wiki/RGB_color_model",
+      "https://en.wikipedia.org/wiki/Pantone",
+      "https://www.gs1us.org/upcs-barcodes-prefixes/how-to-use-your-upc-barcodes/place-barcodes-on-products"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "pdf-e-epub",
+    "nome": "PDF e EPUB",
+    "en": "PDF & EPUB",
+    "grupo": "fechamento",
+    "definicao": "O PDF congela a página do jeito que você desenhou; o EPUB solta o texto, que se adapta ao tamanho da tela e da letra.",
+    "nota": "PDF para imprimir e para tudo o que depende do layout; EPUB para livro de leitura corrida. Por dentro, o EPUB é um pacote de arquivos parecido com um site. Também existe EPUB de layout fixo.",
+    "piada": "O cliente pediu o PDF em Word.",
+    "veja_tambem": [
+      "ebook",
+      "preflight",
+      "indd-idml-e-indb"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/PDF",
+      "https://en.wikipedia.org/wiki/EPUB",
+      "https://www.w3.org/TR/epub-33/"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ttf-e-otf",
+    "nome": "TTF e OTF",
+    "en": "TTF & OTF",
+    "grupo": "fechamento",
+    "definicao": "Os dois formatos mais comuns de arquivo de fonte. O TrueType (.ttf) é dos anos 1980; o OpenType (.otf) partiu dele e guarda mais recursos.",
+    "nota": "Versaletes, ligaduras e algarismos alternativos são recursos do OpenType, e um .ttf atual também pode ter. A diferença técnica está nas curvas do desenho: quadráticas no TTF, cúbicas no OTF, como as do Illustrator. Para sites, existe o WOFF, mais leve.",
+    "piada": "Cinco cópias da fonte na pasta Downloads, nenhuma com a licença.",
+    "veja_tambem": [
+      "fonte-e-tipografia",
+      "glifo",
+      "ajuste-metrico"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/TrueType",
+      "https://en.wikipedia.org/wiki/OpenType",
+      "https://en.wikipedia.org/wiki/Web_Open_Font_Format"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "indd-idml-e-indb",
+    "nome": "INDD, IDML e INDB",
+    "en": "INDD, IDML & INDB",
+    "grupo": "fechamento",
+    "definicao": "Os três arquivos do InDesign: INDD é o documento, IDML é a versão que abre em edições mais antigas do programa e INDB é o livro que reúne vários documentos.",
+    "nota": "Salve em IDML para mandar a quem usa uma versão anterior (do CS4 em diante); recursos recentes podem se perder. O INDB não guarda as páginas, só a lista e a ordem dos INDD. Para enviar tudo com fontes e imagens, use o comando de empacotar.",
+    "piada": "“Não abre aqui.” E começa a novela das versões.",
+    "veja_tambem": [
+      "pdf-e-epub",
+      "estilo-de-paragrafo",
+      "preflight"
+    ],
+    "fontes": [
+      "https://helpx.adobe.com/indesign/using/saving-documents.html",
+      "https://helpx.adobe.com/indesign/using/creating-book-files.html"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ebook",
+    "nome": "Ebook",
+    "en": "Ebook",
+    "para": "Ebooks",
+    "grupo": "fechamento",
+    "definicao": "Livro em formato digital, para ler no computador, no celular, no tablet ou num leitor próprio.",
+    "nota": "Ebook é o produto; EPUB e PDF são formatos de arquivo. Texto corrido pede layout que se adapta. Teste em mais de um aparelho, porque quem lê pode trocar a letra, o tamanho e a cor do fundo.",
+    "piada": "“Faz um ebook rapidinho?” Eram doze páginas de post do LinkedIn.",
+    "veja_tambem": [
+      "pdf-e-epub",
+      "miolo",
+      "estilo-de-paragrafo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Ebook",
+      "https://en.wikipedia.org/wiki/Reflowable_document"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "offset",
+    "nome": "Offset",
+    "en": "Offset printing",
+    "grupo": "impressao",
+    "definicao": "Impressão em que a tinta passa da chapa para um cilindro de borracha, a blanqueta, e só então para o papel.",
+    "nota": "Parte de um princípio da litografia: água e gordura não se misturam, então a tinta só pega onde há imagem. Fazer as chapas custa caro, por isso compensa em tiragem alta: quanto mais cópias, mais barata sai cada uma.",
+    "piada": "Mil saem quase pelo preço de quinhentos. Eis a origem do depósito lotado.",
+    "veja_tambem": [
+      "litografia",
+      "impressao-digital",
+      "cmyk-rgb-e-pantone"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Offset_printing"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "impressao-digital",
+    "nome": "Impressão digital",
+    "en": "Digital printing",
+    "grupo": "impressao",
+    "definicao": "Impressão direto do arquivo para o papel, com jato de tinta ou toner, sem chapa nem matriz.",
+    "nota": "Boa para tiragem pequena, prazo curto e dado variável, como um nome diferente em cada convite. Em quantidade grande, o offset costuma sair mais barato por unidade.",
+    "piada": "Não confundir com a outra impressão digital, a que ficou no papel couché.",
+    "veja_tambem": [
+      "offset",
+      "prova",
+      "risografia"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Digital_printing"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "flexografia",
+    "nome": "Flexografia",
+    "en": "Flexography",
+    "grupo": "impressao",
+    "definicao": "Impressão com chapa flexível em relevo, de borracha ou polímero, que carimba a tinta em quase qualquer material.",
+    "nota": "É a das embalagens: filme plástico, papelão, rótulo, saquinho. Traço muito fino e letra miúda podem engrossar, então combine os mínimos com a gráfica antes de desenhar.",
+    "piada": "Seu trabalho mais impresso até hoje: um saco de pão.",
+    "veja_tambem": [
+      "rotogravura",
+      "letterpress",
+      "design-de-embalagem"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Flexography"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "rotogravura",
+    "nome": "Rotogravura",
+    "en": "Rotogravure",
+    "grupo": "impressao",
+    "definicao": "Impressão com um cilindro de metal gravado para dentro: a tinta fica em furinhos minúsculos e passa direto para o papel.",
+    "nota": "Furo mais fundo ou mais largo solta mais tinta, e daí vêm os tons. É um processo rápido, para tiragens médias e longas, como revistas e embalagens. É o contrário da flexografia, em que imprime a parte alta.",
+    "piada": "O cilindro já foi gravado? Então a vírgula fica.",
+    "veja_tambem": [
+      "flexografia",
+      "gravura-em-metal",
+      "offset"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Rotogravure",
+      "https://pt.wikipedia.org/wiki/Rotogravura"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "litografia",
+    "nome": "Litografia",
+    "en": "Lithography",
+    "grupo": "impressao",
+    "definicao": "Impressão a partir de uma pedra lisa: desenha-se com material gorduroso, molha-se a pedra, e a tinta só pega na gordura.",
+    "nota": "Alois Senefelder inventou o processo em 1796, na Baviera, e no início ele servia sobretudo para partituras e mapas. No fim do século XIX, deu cor aos cartazes de Paris. O mesmo princípio move o offset de hoje.",
+    "piada": "Água e gordura não se misturam. Criação e financeiro também não.",
+    "veja_tambem": [
+      "offset",
+      "gravura",
+      "art-nouveau"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Lithography"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "gravura-em-metal",
+    "nome": "Gravura em metal",
+    "en": "Intaglio",
+    "grupo": "impressao",
+    "definicao": "Impressão a partir de uma placa com sulcos: a tinta entra nos sulcos, a superfície é limpa, e a prensa força o papel a buscá-la.",
+    "nota": "Os sulcos podem ser cortados com buril, riscados com ponta-seca ou corroídos com ácido, como na água-forte. As placas são de cobre ou zinco. É o contrário da xilogravura, em que imprime a parte alta.",
+    "piada": "Enfim um lugar para gastar o ácido que sobrou da reunião.",
+    "veja_tambem": [
+      "gravura",
+      "rotogravura",
+      "litografia"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Intaglio_(printmaking)",
+      "https://pt.wikipedia.org/wiki/Gravura_em_metal"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "relevo-seco",
+    "nome": "Relevo seco",
+    "en": "Embossing",
+    "grupo": "impressao",
+    "definicao": "Relevo feito no papel por pressão entre dois moldes, sem tinta: aparece com a luz e se sente com o dedo.",
+    "nota": "Quando a imagem sobe, é alto-relevo; quando afunda, baixo-relevo (debossing, em inglês). Dá para combinar com tinta ou com folha metálica, e aí deixa de ser seco. Pede papel encorpado e desenho sem detalhe miúdo.",
+    "piada": "Invisível no PDF. Boa sorte para aprovar por e-mail.",
+    "veja_tambem": [
+      "letterpress",
+      "prova",
+      "design-de-embalagem"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Paper_embossing"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "sublimacao",
+    "nome": "Sublimação",
+    "en": "Dye-sublimation",
+    "grupo": "impressao",
+    "definicao": "Impressão em que o calor passa o corante do papel para o tecido ou o objeto, e ele se fixa no material.",
+    "nota": "Funciona em poliéster e em peças com revestimento de polímero, como canecas e placas. Em algodão puro, a cor não se fixa. O nome vem da ideia de que o corante ia do sólido direto ao gás; hoje se sabe que parte dele derrete no caminho.",
+    "piada": "Todo parente tem uma caneca com a sua fase de estudante.",
+    "veja_tambem": [
+      "serigrafia",
+      "impressao-digital",
+      "design-textil"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Dye-sublimation_printing"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "pintura-tradicional",
+    "nome": "Pintura tradicional",
+    "en": "Traditional painting",
+    "grupo": "tecnicas",
+    "definicao": "Pintura feita com tinta e superfície de verdade: aquarela, guache, acrílica ou óleo sobre papel, tela ou madeira.",
+    "nota": "O nome só passou a fazer falta com a pintura digital. Aquarela e guache se diluem em água e vão bem no papel. A acrílica também usa água, seca rápido e, depois de seca, não dissolve mais.",
+    "piada": "Errou? Pano úmido e cara de quem fez de propósito.",
+    "veja_tambem": [
+      "pintura-a-oleo",
+      "aquarela",
+      "guache"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Painting",
+      "https://en.wikipedia.org/wiki/Acrylic_paint"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "pintura-a-oleo",
+    "nome": "Pintura a óleo",
+    "en": "Oil painting",
+    "grupo": "tecnicas",
+    "definicao": "Pintura com pigmento misturado a um óleo que seca devagar, muitas vezes o de linhaça, sobre tela ou madeira.",
+    "nota": "A secagem lenta deixa misturar as cores na própria tela e trabalhar em camadas. As mais antigas que se conhecem são do século VII, feitas por artistas budistas no Afeganistão. Na Europa, virou a técnica de costume no século XV, com pintores como Jan van Eyck.",
+    "piada": "Prazo de entrega: quando secar.",
+    "veja_tambem": [
+      "pintura-tradicional",
+      "renascimento",
+      "barroco"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Oil_painting",
+      "https://en.wikipedia.org/wiki/Linseed_oil"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "desenho-a-lapis",
+    "nome": "Desenho a lápis",
+    "en": "Pencil drawing",
+    "grupo": "tecnicas",
+    "definicao": "Desenho com grafite ou lápis de cor, em que a pressão da mão e a dureza da mina fazem o claro e o escuro.",
+    "nota": "A escala vai do H, mais duro e claro, ao B, mais macio e escuro, com o HB no meio. A mistura de grafite com argila, que permite controlar essa dureza, é de 1795, de Nicolas-Jacques Conté.",
+    "piada": "6B para o rascunho, 2H para o arrependimento.",
+    "veja_tambem": [
+      "sketch-esboco",
+      "line-art",
+      "ilustracao-de-moda"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Pencil",
+      "https://en.wikipedia.org/wiki/Pencil_drawing"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "escultura",
+    "nome": "Escultura",
+    "en": "Sculpture",
+    "grupo": "tecnicas",
+    "definicao": "Arte em três dimensões: tirar material, como na pedra, juntar, como na argila, ou montar com peças.",
+    "nota": "As mais antigas que se conhecem, como a Vênus de Hohle Fels, têm de 35 mil a 40 mil anos. A modelagem 3D no computador herdou a mesma lógica de tirar e acrescentar.",
+    "piada": "Aqui, “tira só um pouquinho do lado” não tem volta.",
+    "veja_tambem": [
+      "ilustracao-3d",
+      "massinha-claymation",
+      "instalacao-artistica"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Sculpture"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "instalacao-artistica",
+    "nome": "Instalação artística",
+    "en": "Installation art",
+    "grupo": "tecnicas",
+    "definicao": "Obra que ocupa o espaço inteiro e é feita para quem entra nele: objeto, luz, som e arquitetura contam juntos.",
+    "nota": "Muitas são pensadas para um lugar só. O formato ganhou força nos anos 1970, com raízes nos ready-mades de Marcel Duchamp e nos objetos Merz de Kurt Schwitters.",
+    "piada": "O orçamento previa a obra. Ninguém previu as quarenta extensões.",
+    "veja_tambem": [
+      "escultura",
+      "interatividade",
+      "arte-cinetica"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Installation_art"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "gravura",
+    "nome": "Gravura",
+    "en": "Printmaking",
+    "grupo": "tecnicas",
+    "definicao": "Arte impressa a partir de uma matriz de madeira, metal, pedra, linóleo ou tela, que permite fazer várias cópias.",
+    "nota": "Cada cópia é uma obra original. O artista costuma assinar e numerar: 3/50 é a cópia 3 de uma tiragem de 50. Na madeira é xilogravura; no linóleo, linogravura; na pedra, litografia; na tela, serigrafia.",
+    "piada": "Assinada e numerada. O PDF nunca recebeu esse carinho.",
+    "veja_tambem": [
+      "gravura-em-metal",
+      "litografia",
+      "cordel-xilogravura-popular"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Printmaking"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "caligrafia-e-lettering",
+    "nome": "Caligrafia e lettering",
+    "en": "Calligraphy & lettering",
+    "grupo": "tecnicas",
+    "definicao": "Caligrafia é escrever letras com beleza, no gesto; lettering é desenhar letras, com esboço, correção e arte-final.",
+    "nota": "Na caligrafia, quem manda é a ferramenta: pena, pincel ou caneta de ponta chata. No lettering, cada palavra é um desenho único, feito para aquele uso. Tipografia é uma terceira coisa: letras prontas para repetir.",
+    "piada": "Três ofícios que a família resume em “letra bonita”.",
+    "veja_tambem": [
+      "letra",
+      "fonte-e-tipografia",
+      "arte-islamica"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Calligraphy",
+      "https://en.wikipedia.org/wiki/Lettering"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "storyboard",
+    "nome": "Storyboard",
+    "en": "Storyboard",
+    "para": "Storyboards",
+    "grupo": "tecnicas",
+    "definicao": "A história contada em quadros desenhados, em sequência, antes de filmar ou animar.",
+    "nota": "O formato de hoje nasceu nos estúdios Disney no começo dos anos 1930. Serve para acertar enquadramento e ritmo enquanto mudar ainda é barato. Também se usa em aplicativos e serviços, para mostrar a experiência passo a passo.",
+    "piada": "Boneco de palito aprovado. “No vídeo vai ficar igualzinho?”",
+    "veja_tambem": [
+      "video",
+      "storytelling",
+      "quadrinhos"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Storyboard"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "infografia",
+    "nome": "Infografia",
+    "en": "Infographics",
+    "grupo": "tecnicas",
+    "definicao": "Informação explicada com desenho: dados, mapas, esquemas e texto curto trabalhando juntos.",
+    "nota": "Um marco é de 1786, quando William Playfair publicou gráficos de linha e de barras sobre a economia inglesa. Em 1857, Florence Nightingale usou diagramas para convencer a rainha Vitória a melhorar os hospitais militares.",
+    "piada": "“Faz um infográfico?” Veio um Word com dez parágrafos.",
+    "veja_tambem": [
+      "hierarquia-visual",
+      "ilustracao-botanica-e-cientifica",
+      "design-grafico"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Infographic"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "tatuagem",
+    "nome": "Tatuagem",
+    "en": "Tattoo",
+    "para": "Tattoos",
+    "grupo": "tecnicas",
+    "definicao": "Desenho feito na pele com pigmento, colocado na derme, a camada que fica abaixo da superfície.",
+    "nota": "É das artes mais antigas que se conhecem: Ötzi, o homem do gelo, viveu por volta de 3300 a.C. e tinha 61 tatuagens. O desenho precisa contar com o corpo, que curva, estica e envelhece.",
+    "piada": "Aprovação final de verdade: não existe v2.",
+    "veja_tambem": [
+      "tatuagem-tradicional",
+      "line-art",
+      "caligrafia-e-lettering"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Tattoo"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "matte-painting",
+    "nome": "Matte painting",
+    "en": "Matte painting",
+    "grupo": "tecnicas",
+    "definicao": "Cenário pintado que, somado à filmagem, cria um lugar que não existe ou que custaria caro demais visitar.",
+    "nota": "Começou com tinta sobre vidro: a primeira tomada conhecida é de 1907, de Norman Dawn. Hoje se faz no computador, com pintura, fotos e modelos 3D.",
+    "piada": "O reino inteiro cabe numa camada chamada “fundo_ok2”.",
+    "veja_tambem": [
+      "concept-art",
+      "efeitos-especiais",
+      "paisagem-digital"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Matte_painting"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ilustracao-anatomica",
+    "nome": "Ilustração anatômica",
+    "en": "Anatomical illustration",
+    "grupo": "generos",
+    "definicao": "Desenho do corpo, humano ou de outros animais, para ensinar e orientar: ossos, músculos e órgãos no lugar certo.",
+    "nota": "Um marco é De humani corporis fabrica, de Andreas Vesalius, publicado em 1543 com xilogravuras feitas a partir de dissecações. A foto mostra tudo de uma vez; a ilustração escolhe o que interessa ver.",
+    "piada": "Enfim um trabalho em que “falta um osso” é feedback objetivo.",
+    "veja_tambem": [
+      "ilustracao-botanica-e-cientifica",
+      "infografia",
+      "desenho-a-lapis"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Medical_illustration"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ilustracao-infantil",
+    "nome": "Ilustração infantil",
+    "en": "Children’s illustration",
+    "grupo": "generos",
+    "definicao": "Ilustração feita para crianças, em livros, jogos e materiais de aprender, em que a imagem conta tanto quanto o texto.",
+    "nota": "Não existe um traço obrigatório: vai da aquarela delicada à colagem. O que muda é quem lê, que repara em cada detalhe e pede para ler de novo. Um clássico é A história de Pedro Coelho, de Beatrix Potter, de 1902.",
+    "piada": "O público percebe que o casaco do urso mudou de cor na página 12.",
+    "veja_tambem": [
+      "aquarela",
+      "ludico",
+      "design-de-personagens"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Picture_book"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ilustracao-editorial",
+    "nome": "Ilustração editorial",
+    "en": "Editorial illustration",
+    "grupo": "generos",
+    "definicao": "Ilustração que acompanha uma matéria, um artigo ou um livro e acrescenta uma leitura, em vez de repetir o texto.",
+    "nota": "Trabalha muito com metáfora, porque o assunto costuma ser abstrato: economia, saúde mental, política. Em jornal, o prazo pode ser de um dia para o outro.",
+    "piada": "Tema: inflação. Proibido: balão, seta para cima e porquinho.",
+    "veja_tambem": [
+      "satira",
+      "caricatura",
+      "design-editorial"
+    ],
+    "fontes": [
+      "https://qbcentre.org.uk/glossary/editorial-illustration",
+      "https://www.udit.es/en/ilustracion-editorial-que-es-formatos-y-ejemplos"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "ilustracao-de-moda",
+    "nome": "Ilustração de moda",
+    "en": "Fashion illustration",
+    "grupo": "generos",
+    "definicao": "Desenho que mostra a roupa em movimento: caimento, tecido e atitude.",
+    "nota": "Serve para criar, antes de a peça existir, e para publicar. Perdeu espaço a partir do fim dos anos 1930, quando a Vogue começou a trocar as capas ilustradas por fotografia.",
+    "piada": "Nove cabeças de altura e nenhum bolso.",
+    "veja_tambem": [
+      "design-de-moda",
+      "desenho-a-lapis",
+      "art-deco"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Fashion_illustration"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "design-de-personagens",
+    "nome": "Design de personagens",
+    "en": "Character design",
+    "grupo": "generos",
+    "definicao": "Criação de personagens que se reconhecem de longe, com silhueta, jeito e história próprios.",
+    "nota": "Um bom teste é pintar tudo de preto: se ainda dá para saber quem é, a silhueta funciona. Para uma equipe inteira desenhar igual, existe a model sheet, com o personagem em vários ângulos e expressões.",
+    "piada": "Ficha completa, três traumas e um medo de altura. “Pode ser uma gota sorrindo?”",
+    "veja_tambem": [
+      "concept-art",
+      "chibi",
+      "estilo-disney"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Model_sheet"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "paisagem-digital",
+    "nome": "Paisagem digital",
+    "en": "Digital landscape",
+    "para": "Digital landscapes",
+    "grupo": "generos",
+    "definicao": "Cenário natural ou urbano criado no computador, com pintura digital, modelagem 3D ou as duas coisas.",
+    "nota": "Aparece em jogos, filmes e capas. A profundidade vem de um truque antigo, a perspectiva aérea: o que está longe fica mais claro, mais azulado e com menos contraste. Quando o cenário se junta a uma filmagem, o nome é matte painting.",
+    "piada": "Pôr do sol perfeito, às três da manhã, de cortina fechada.",
+    "veja_tambem": [
+      "matte-painting",
+      "pintura-digital",
+      "concept-art"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Digital_art",
+      "https://en.wikipedia.org/wiki/Aerial_perspective"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "caricatura",
+    "nome": "Caricatura",
+    "en": "Caricature",
+    "para": "Caricatures",
+    "grupo": "generos",
+    "definicao": "Retrato que exagera os traços mais marcantes de alguém e, mesmo assim, fica parecido.",
+    "nota": "Pode elogiar ou criticar, e é velha conhecida da imprensa política. Há um limite que vale lembrar: exagerar o traço de uma pessoa é caricatura; desenhar um povo inteiro com o mesmo traço é estereótipo.",
+    "piada": "“Ficou ótimo, mas o meu nariz não é assim.” É.",
+    "veja_tambem": [
+      "satira",
+      "cartoon-classico",
+      "ilustracao-editorial"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Caricature",
+      "https://en.wikipedia.org/wiki/Political_cartoon"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "satira",
+    "nome": "Sátira",
+    "en": "Satire",
+    "grupo": "generos",
+    "definicao": "Humor com alvo: ridiculariza um vício, um poder ou uma instituição para fazer pensar.",
+    "nota": "Usa ironia, exagero e paródia, e aparece em charge, cartaz, capa de revista e meme. Nem sempre faz rir: o que interessa é a crítica.",
+    "piada": "Tentamos parodiar o briefing. Já era uma paródia.",
+    "veja_tambem": [
+      "caricatura",
+      "ilustracao-editorial",
+      "quadrinho-underground"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Satire"
+    ],
+    "verificado_em": "2026-12-19"
+  }
+]

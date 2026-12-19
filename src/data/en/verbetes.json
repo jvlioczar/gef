@@ -1703,5 +1703,71 @@
     ],
     "piada": "Three-point lighting and four people with opinions on the crop.",
     "nota": "Butterfly lighting, or Paramount lighting, puts the key light above the camera and draws a butterfly-shaped shadow under the nose. In 1932, Don English photographed Marlene Dietrich this way in Shanghai Express."
+  },
+  "abstracionismo": {
+    "epoca": "since the early 20th century",
+    "definicao": "Art that depicts nothing from the visible world: shape, color, line and texture are the subject.",
+    "sinais": [
+      "no recognizable figure",
+      "geometric shapes or loose patches of paint",
+      "color and rhythm instead of a scene"
+    ],
+    "piada": "Nobody asked what it represents. Then the client walked in.",
+    "nota": "Kandinsky, Mondrian and Malevich are the names cited most, but the Swedish artist Hilma af Klint was already painting abstract series in 1906, before them."
+  },
+  "steampunk": {
+    "epoca": "since the 1980s",
+    "definicao": "A past that never happened: the Victorian era, with steam machines doing the work of the future.",
+    "sinais": [
+      "exposed gears, valves and pipes",
+      "brass, iron and dark wood",
+      "top hats, pocket watches and flying goggles"
+    ],
+    "piada": "Forty-two gears, and the button still just says “Submit.”",
+    "nota": "The name shows up in a letter from the writer K. W. Jeter to Locus magazine in 1987, as a joke on cyberpunk. In Paris, the Arts et Métiers metro station got a design in this style in 1994, by François Schuiten, in honor of Jules Verne."
+  },
+  "metro-design": {
+    "epoca": "2010s",
+    "definicao": "Microsoft’s interface style, made of large type, simple icons and blocks of flat color.",
+    "sinais": [
+      "a grid of colored tiles that update themselves",
+      "large text set in Segoe",
+      "no shadows, shine or texture"
+    ],
+    "piada": "Big type, flat squares and a million people looking for the Start button.",
+    "nota": "It got its name with Windows Phone 7, in 2010, after early versions on Zune and Windows Media Center. The references were Swiss graphic design and public transport signs. Microsoft dropped the name in 2012, and Fluent Design, from 2017, gradually took over."
+  },
+  "quadrinhos": {
+    "epoca": "since the late 19th century",
+    "definicao": "The language of comics brought into design: panels, speech balloons, black outlines and the color of cheap printing.",
+    "sinais": [
+      "panels, speech balloons and sound effects",
+      "ink outlines with solid black shadows",
+      "flat colors and printed dots"
+    ],
+    "piada": "KA-POW! The scope just changed on the last page.",
+    "nota": "The drawing goes from cartoonish to realistic, depending on the story. Superman debuted in Action Comics #1, in 1938, a landmark of the modern comic book. The dots come from the Ben Day process, developed in 1879 to print tints with little ink."
+  },
+  "estilo-disney": {
+    "epoca": "since the 1930s",
+    "definicao": "The classic look of Disney’s animation studio: expressive characters, exaggerated gestures and movement with real weight.",
+    "sinais": [
+      "large eyes and a very expressive face",
+      "bodies that squash and stretch as they move",
+      "painted backgrounds behind flat-colored characters"
+    ],
+    "piada": "By act two, even the budget gets a song.",
+    "nota": "Snow White and the Seven Dwarfs, from 1937, was the first animated feature made in the United States. Studio animators Ollie Johnston and Frank Thomas explained the method in twelve principles in their 1981 book, The Illusion of Life."
+  },
+  "estilo-pixar": {
+    "epoca": "since 1995",
+    "definicao": "3D animation with simple, toy-like shapes, movie lighting and characters who say everything with their eyes.",
+    "sinais": [
+      "rounded shapes and toy-like proportions",
+      "soft light that follows the mood of the scene",
+      "realistic texture on a cartoon body"
+    ],
+    "piada": "Making clients cry, but this time on purpose.",
+    "nota": "Toy Story, from 1995, was the first feature made entirely with computer animation. The studio began in 1979 inside Lucasfilm’s computer division and became a company in 1986, with funding from Steve Jobs."
   }
 }
