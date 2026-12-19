@@ -188,6 +188,64 @@
     box-shadow: 0 10px 28px rgb(0 0 0 / 0.4);
   }
 
+  /* Sobre → Quem faz: as duas cabeças selecionadas como camadas, uma de cada lado, com o texto
+     no meio. No hover, a cabeça faz que sim e a etiqueta troca "curadoria" por "sim". */
+  .criadores {
+    --tamanho: 1;
+    --altura: clamp(150px, 50vw, 460px);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 64px 24px;
+  }
+  .criadores-texto { grid-column: 1 / -1; max-width: 60ch; }
+  .criadores-pedido { display: flex; align-items: flex-start; gap: 8px; margin-top: 32px; text-align: left; }
+  .criadores-pedido .balao { transition: transform 0.4s var(--ease-mola); }
+  .criadores-pedido:hover .balao { transform: translateY(-2px) rotate(-1deg); }
+  .criadores-pedido:active .balao { transform: scale(0.96); }
+  .criador { display: flex; flex-direction: column; align-items: flex-start; padding: 7px; }
+  .criador:focus-visible { outline-offset: 10px; }
+  .criador-caixa {
+    position: relative;
+    height: var(--altura);
+    transform: scale(var(--tamanho));
+    transform-origin: left bottom;
+    transition: transform 0.6s var(--ease-mola);
+  }
+  .criador-giro {
+    display: block;
+    height: 100%;
+    transform: perspective(1100px) rotateX(var(--giro-x, 0deg)) rotateY(var(--giro-y, 0deg));
+    transition: transform 0.35s var(--ease-saida);
+  }
+  .criador-cabeca { display: block; width: 100%; height: 100%; transform-origin: 50% 88%; }
+  .criador-nome { margin: 24px -7px 0; font-size: clamp(15px, 4.7vw, 44px); line-height: 0.98; transition: color 0.2s; }
+  .criador-nome > span { display: block; }
+  .criador-behance { display: flex; align-items: center; gap: 6px; margin: 14px -7px 0; font-size: clamp(10.5px, 3.2vw, 12px); color: var(--color-grafite); transition: color 0.2s; }
+  .criador-behance > span { text-decoration: underline; text-decoration-color: var(--color-linha); text-underline-offset: 4px; }
+  .criador:hover .criador-behance { color: var(--color-papel); }
+  .criador:hover .criador-behance > span { text-decoration-color: var(--color-papel); }
+  .criador .etiqueta-selecao > span:last-child { display: none; }
+  .criador:hover .criador-nome { color: var(--color-selecao); }
+  .criador:hover .criador-cabeca, .criador:focus-visible .criador-cabeca { animation: criador-sim 0.9s var(--ease-saida); }
+  .criador:hover .etiqueta-selecao > span:first-child, .criador:focus-visible .etiqueta-selecao > span:first-child { display: none; }
+  .criador:hover .etiqueta-selecao > span:last-child, .criador:focus-visible .etiqueta-selecao > span:last-child { display: inline; }
+  .criador-direita { align-items: flex-end; }
+  .criador-direita .criador-caixa { transform-origin: right bottom; }
+  .criador-direita .criador-nome { text-align: right; }
+  @media (max-width: 559px) { .criador-dominio { display: none; } }
+  @media (min-width: 1024px) {
+    .criadores { --altura: min(32vw, 560px); grid-template-columns: repeat(12, 1fr); column-gap: 0; align-items: center; }
+    .criadores-texto { grid-column: 5 / 9; grid-row: 1; justify-self: center; }
+    .criador { grid-column-end: span 4; grid-row: 1; }
+    .criador-nome { font-size: clamp(30px, 3.1vw, 56px); }
+    .criador-behance { gap: 8px; font-size: 14px; }
+  }
+  @keyframes criador-sim {
+    0%, 100% { transform: none; }
+    22%, 62% { transform: perspective(700px) translateY(2.5%) rotateX(-16deg); }
+    42%, 82% { transform: perspective(700px) translateY(-0.5%) rotateX(5deg); }
+  }
+
   /* Fundo de prancheta: grade de pontos das ferramentas de design. */
   .pontos {
     background-image: radial-gradient(circle at center, var(--color-ponto) 1px, transparent 1.4px);
@@ -269,7 +327,7 @@
 .cursor { display: inline-block; width: 0.09em; height: 0.73em; margin-left: 0.14em; background: var(--color-selecao); animation: piscar 1.06s steps(1, end) infinite; }
 .cursor[hidden] { display: none; }
 @keyframes piscar { 50% { opacity: 0; } }
-@media (min-width: 1280px) {
+@media (min-width: 1440px) {
   .logo[data-logo] { flex-direction: row; align-items: baseline; gap: 0.36em; }
   .logo-para { margin-top: 0; font-size: inherit; }
 }

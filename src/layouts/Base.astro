@@ -36,7 +36,7 @@ const indiceBusca = {
   disciplinas: disciplinas.map((d) => ({ nome: d.nome, outroNome: d.outroNome, familia: familias.find((f) => f.slug === d.familia)?.nome, href: d.href })),
 };
 
-const nav = ['projetos', 'pessoas', 'aprender', 'glossario'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
+const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'sobre'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
 ---
 <!doctype html>
 <html lang={locais[lang].html}>
@@ -86,7 +86,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario'].map((chave) => ({ c
           <span class:list={['logo-para', para && 'digitando']} data-logo-para hidden={!para} style={para ? `--letras:${para.length}` : undefined}><span data-logo-complemento>{para}</span></span>
         </span>
       </a>
-      <nav aria-label={t.base.menu} class="ml-auto hidden items-center gap-1 lg:flex">
+      <nav aria-label={t.base.menu} class="ml-auto hidden items-center gap-1 min-[1140px]:flex">
         {nav.map((item) => (
           <a
             href={item.href}
@@ -95,7 +95,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario'].map((chave) => ({ c
           ><Icone nome={item.chave} class:list={['size-[14px]', atual === item.chave && 'text-selecao']} />{item.rotulo}</a>
         ))}
       </nav>
-      <div class="ml-auto flex items-center gap-2 lg:ml-0">
+      <div class="ml-auto flex items-center gap-2 min-[1140px]:ml-0">
         <button type="button" data-abrir-busca class="flex h-9 items-center gap-2 rounded-full bg-superficie pl-3 pr-2 text-[14px] text-grafite transition-colors hover:bg-linha hover:text-papel">
           <Search size={15} strokeWidth={1.75} aria-hidden="true" />
           <span class="hidden sm:inline">{t.base.buscar}</span>
@@ -112,11 +112,11 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario'].map((chave) => ({ c
         >{t.base.idioma.sigla}</a>
       </div>
       </div>
-      <nav aria-label={t.base.menu} class="margem -mt-1 grid grid-cols-4 gap-1 pb-2 lg:hidden">
+      <nav aria-label={t.base.menu} class="margem -mt-1 grid grid-cols-[repeat(5,auto)] pb-2 min-[1140px]:hidden">
         {nav.map((item) => (
           <a
             href={item.href}
-            class:list={['titulo com-icone flex flex-col items-center gap-1.5 rounded-[10px] py-2 text-[min(10px,2.8vw)] tracking-normal', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite']}
+            class:list={['titulo com-icone flex flex-col items-center gap-1.5 rounded-[10px] px-1 py-2 text-[min(10px,2.4vw)] tracking-normal', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite']}
             aria-current={atual === item.chave ? 'page' : undefined}
           ><Icone nome={item.chave} class:list={['size-[18px]', atual === item.chave && 'text-selecao']} />{item.rotulo}</a>
         ))}
@@ -137,7 +137,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario'].map((chave) => ({ c
           <p class="mt-2 max-w-[46ch] text-[15px] text-grafite">{t.base.rodapePiada}</p>
         </div>
         <nav aria-label={t.base.rodape} class="grid grid-flow-col grid-cols-2 grid-rows-4 gap-x-8 gap-y-2.5 text-[15px] md:col-span-5 md:col-start-8 lg:col-span-4">
-          {nav.map((item) => <a href={item.href} class="titulo self-center text-[14px] tracking-normal text-grafite hover:text-papel">{item.rotulo}</a>)}
+          {nav.slice(0, -1).map((item) => <a href={item.href} class="titulo self-center text-[14px] tracking-normal text-grafite hover:text-papel">{item.rotulo}</a>)}
           <a href={rota(lang, 'sobre')} class="text-grafite hover:text-papel">{t.nav.sobre}</a>
           <a href={enderecoOutro} hreflang={locais[outra].html} lang={locais[outra].html} data-astro-reload class="text-grafite hover:text-papel">{t.base.idioma.nome}</a>
           <button type="button" data-modo-cliente class="text-left text-grafite hover:text-postit">{t.base.naoClique}</button>

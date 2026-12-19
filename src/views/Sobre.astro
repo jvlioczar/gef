@@ -1,9 +1,13 @@
 ---
+import { Image } from 'astro:assets';
+import { siBehance } from 'simple-icons';
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import { dadosDe } from '../lib/dados.js';
 import { autores } from '../data/autores.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import cabecaTaina from '../criadores/taina.webp';
+import cabecaJulio from '../criadores/julio.webp';
 
 const { lang } = Astro.props;
 const { projetos, disciplinas, esteticas } = dadosDe(lang);
@@ -53,10 +57,16 @@ const conteudo = {
     },
     quem: {
       titulo: 'Quem faz',
-      texto: [' e ', ', designers gráficos de longa data. A curadoria é a quatro mãos: cada obra precisa do sim dos dois. Um sim só não vale.'],
+      lead: 'Cada obra precisa do sim dos dois. Um sim só não vale.',
+      texto: 'Tainá e Julio são designers gráficos de longa data e fazem a curadoria a quatro mãos.',
       behance: ' no Behance',
       etiqueta: 'curadoria',
-      balao: 'Dá pra pôr uma foto de vocês?',
+      sim: 'sim',
+      retratos: {
+        taina: 'Cabeça de Tainá em 3D, como personagem de animação: cabelo vermelho curto, olhos verdes, argolas douradas e gargantilha preta.',
+        julio: 'Cabeça de Julio em 3D, como personagem de animação: cabelo castanho bagunçado, barba, olhos azuis e alargador preto.',
+      },
+      baloes: ['Dá pra aumentar as cabeças?', 'Só mais um pouquinho?', 'Ficou grande. Volta pra primeira versão?', 'Perfeito. Era essa.'],
     },
     prints: {
       titulo: 'Os prints',
@@ -113,10 +123,16 @@ const conteudo = {
     },
     quem: {
       titulo: 'Who makes it',
-      texto: [' and ', ', longtime graphic designers. The curation takes four hands: every work needs a yes from both. One yes isn’t enough.'],
+      lead: 'Every work needs a yes from both. One yes isn’t enough.',
+      texto: 'Tainá and Julio are longtime graphic designers, and the curation takes all four hands.',
       behance: ' on Behance',
       etiqueta: 'curator',
-      balao: 'Could we get a photo of you two?',
+      sim: 'yes',
+      retratos: {
+        taina: 'Tainá’s head in 3D, like an animated character: short red hair, green eyes, gold hoops and a black choker.',
+        julio: 'Julio’s head in 3D, like an animated character: tousled brown hair, a beard, blue eyes and a black ear plug.',
+      },
+      baloes: ['Can you make the heads bigger?', 'Just a touch more?', 'Too big. Can we go back to the first version?', 'Perfect. That’s the one.'],
     },
     prints: {
       titulo: 'The screenshots',
@@ -136,6 +152,13 @@ const conteudo = {
 };
 const c = conteudo[lang];
 
+// Tainá à esquerda e Julio à direita: cada cabeça olha para o meio da página.
+const [julio, taina] = autores;
+const criadores = [
+  { ...taina, id: 'taina', linhas: ['Tainá', 'Rodrigues'], cabeca: cabecaTaina, lugar: 'lg:col-start-1' },
+  { ...julio, id: 'julio', linhas: ['Julio Cesar', 'Prava'], cabeca: cabecaJulio, lugar: 'criador-direita lg:col-start-9' },
+];
+
 
 const ld = {
   '@context': 'https://schema.org',
@@ -151,7 +174,7 @@ const ld = {
   },
 };
 ---
-<Base lang={lang} titulo={c.titulo} descricao={c.descricao} alternativa={rota(outroIdioma(lang), 'sobre')}>
+<Base lang={lang} titulo={c.titulo} descricao={c.descricao} atual="sobre" alternativa={rota(outroIdioma(lang), 'sobre')}>
   <script is:inline type="application/ld+json" slot="head" set:html={JSON.stringify(ld)} />
 
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
@@ -199,24 +222,33 @@ const ld = {
         </div>
       </section>
 
-      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-quem">
-        <h2 id="sobre-quem" class="titulo text-[18px] md:col-span-3">{c.quem.titulo}</h2>
-        <div class="md:col-span-9">
-          <p class="max-w-[60ch] text-[17px] leading-relaxed text-papel/90"><a href={autores[0].behance} target="_blank" rel="noopener" class="sublinhado">{autores[0].nome}</a>{c.quem.texto[0]}<a href={autores[1].behance} target="_blank" rel="noopener" class="sublinhado">{autores[1].nome}</a>{c.quem.texto[1]}</p>
-          <ul class="relative mt-16 flex flex-col gap-y-20 sm:flex-row sm:flex-wrap sm:gap-x-20">
-            {autores.map(({ nome, behance }) => (
-              <li class="relative w-fit">
-                <a href={behance} target="_blank" rel="noopener" class="titulo block text-[clamp(30px,4.4vw,64px)] leading-[0.95] transition-colors hover:text-selecao">{nome}<span class="sr-only">{c.quem.behance}</span></a>
-                <span class="selecao" aria-hidden="true"><i /><i /><i /><i /></span>
-                <span class="etiqueta-selecao" aria-hidden="true">{c.quem.etiqueta}</span>
-              </li>
-            ))}
-            <li class="flex items-start gap-2 self-start sm:self-center" aria-hidden="true">
-              <span class="alfinete">C</span>
-              <span class="balao">{c.quem.balao}</span>
-            </li>
-          </ul>
+      <section class="criadores" aria-labelledby="sobre-quem">
+        <div class="criadores-texto">
+          <h2 id="sobre-quem" class="titulo text-[18px]">{c.quem.titulo}</h2>
+          <p class="mt-6 text-balance text-[clamp(22px,2.2vw,32px)] font-semibold leading-[1.15] tracking-[-0.01em]">{c.quem.lead}</p>
+          <p class="mt-5 text-[17px] leading-relaxed text-papel/90">{c.quem.texto}</p>
+          <button type="button" class="criadores-pedido" data-baloes={JSON.stringify(c.quem.baloes)}>
+            <span class="alfinete" aria-hidden="true">C</span>
+            <span class="balao" aria-live="polite">{c.quem.baloes[0]}</span>
+          </button>
         </div>
+        {criadores.map(({ nome, behance, id, linhas, cabeca, lugar }) => (
+          <a href={behance} target="_blank" rel="noopener" class:list={['criador', lugar]}>
+            <span class="criador-caixa" style={`aspect-ratio: ${cabeca.width} / ${cabeca.height}`}>
+              <span class="criador-giro">
+                <Image src={cabeca} alt={c.quem.retratos[id]} widths={[360, 720, cabeca.width]} sizes="(min-width: 1024px) 25vw, 42vw" format="webp" quality={84} class="criador-cabeca" />
+              </span>
+              <span class="selecao" aria-hidden="true"><i /><i /><i /><i /></span>
+              <span class="etiqueta-selecao" aria-hidden="true"><span>{c.quem.etiqueta}</span><span>{c.quem.sim}</span></span>
+            </span>
+            <span class="criador-nome titulo" aria-hidden="true">{linhas.map((l) => <span>{l}</span>)}</span>
+            <span class="criador-behance mono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d={siBehance.path} /></svg>
+              <span><span class="criador-dominio">behance.net/</span>{behance.split('/').pop()}</span>
+            </span>
+            <span class="sr-only">{nome}{c.quem.behance}</span>
+          </a>
+        ))}
       </section>
 
       <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="sobre-prints">
@@ -237,3 +269,41 @@ const ld = {
     </div>
   </section>
 </Base>
+
+<script>
+  // O pedido do balão: aumenta, aumenta mais, volta para a primeira versão.
+  const tamanhos = [1, 1.08, 1.15, 1];
+  function ligarPedido() {
+    const pedido = document.querySelector<HTMLButtonElement>('.criadores-pedido');
+    const palco = pedido?.closest<HTMLElement>('.criadores');
+    const balao = pedido?.querySelector('.balao');
+    if (!pedido || !palco || !balao) return;
+    const falas: string[] = JSON.parse(pedido.dataset.baloes ?? '[]');
+    let passo = 0;
+    pedido.onclick = () => {
+      passo = (passo + 1) % falas.length;
+      balao.textContent = falas[passo];
+      palco.style.setProperty('--tamanho', String(tamanhos[passo]));
+    };
+  }
+  document.addEventListener('astro:page-load', ligarPedido);
+
+  // As cabeças acompanham o mouse. No toque e com movimento reduzido, ficam paradas.
+  if (matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
+    const limitar = (x: number) => Math.min(Math.max(x, -1), 1);
+    let quadro = 0;
+    addEventListener('pointermove', ({ clientX, clientY }) => {
+      cancelAnimationFrame(quadro);
+      quadro = requestAnimationFrame(() => {
+        for (const giro of document.querySelectorAll<HTMLElement>('.criador-giro')) {
+          const r = giro.parentElement!.getBoundingClientRect();
+          if (r.bottom < 0 || r.top > innerHeight) continue;
+          const x = limitar((clientX - r.left - r.width / 2) / (innerWidth / 2));
+          const y = limitar((clientY - r.top - r.height / 2) / (innerHeight / 2));
+          giro.style.setProperty('--giro-x', `${(-y * 10).toFixed(2)}deg`);
+          giro.style.setProperty('--giro-y', `${(x * 16).toFixed(2)}deg`);
+        }
+      });
+    }, { passive: true });
+  }
+</script>
