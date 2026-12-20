@@ -888,3 +888,8 @@ gef/
   - **Origem dos "antes":** Garden Pizza, o logo branco do site de dezembro de 2022 (Wayback) no verde-oliva daquele site; Toundra, o SVG do site de dezembro de 2022 (Wayback), em fundo branco.
   - **Ano da Garden Pizza:** o estudo de caso é de 2025, mas o site arquivado em novembro de 2024 já usava a marca nova. Vale 2024.
   - **Nimph e IA:** o que foi gerado (fundos, nome e slogans) e o que Julia Jay fez (letras, embalagem, 3D e telas) está declarado no próprio projeto, e o texto repete essa divisão.
+- **2026-12-20, dois rebrandings novos:** a pedido do Julio, entram Pfizer (Team Design e Sabri Akın, 2021) e turismo de Taiwan (Bito e Keng-Ming Liu, 2024), os dois em Redesign, com o "antes". O catálogo vai a 204 obras.
+  - **Origem dos "antes":** Pfizer, o oval de 2009 do Wikimedia Commons, em fundo branco; Taiwan, o logo de 2011 do Logos World, conferido com o do site oficial arquivado em março de 2024 (Wayback).
+  - **Crédito da Pfizer:** o link é do Oniki, estúdio de Sabri Akın, mas o projeto foi feito no Team Design, e é assim que a página credita. Por isso o estúdio da ficha é o Team Design.
+  - **Etiqueta azul em inglês:** o nome de arquivo da seleção (`arquivo`, em `src/lib/dados.js`) agora sai do endereço de cada idioma: `taiwan_tourism_for_review` em inglês, `turismo_de_taiwan_for_review` em português. Vale também para os dois filmes com título traduzido.
+  - **Datas que ficaram de fora:** as fontes não concordam sobre quando nasceu o oval da Pfizer, então o texto não dá ano.

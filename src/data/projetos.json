@@ -5730,5 +5730,73 @@
       "https://www.behance.net/gallery/165492923/Nimph-perfume"
     ],
     "porque": "Um perfume que não existe, criado por Julia Jay, designer de Kyiv, em 2023, para testar o que a inteligência artificial podia fazer no trabalho de quem desenha. A divisão está escrita no próprio projeto: as letras derretidas do logo, a embalagem, o frasco em 3D e as telas do aplicativo são de Julia; as florestas de cogumelos do fundo saíram do Midjourney, o nome veio de um gerador e os slogans, do ChatGPT. Julia não apresenta essas imagens como suas, fala em colaboração e avisa que a IA ainda comete erros bobos, que qualquer artista vê a olho nu. Está aqui pelo resultado e pela franqueza. Ganhou prata no W3 Awards de 2023."
+  },
+  {
+    "slug": "pfizer",
+    "titulo": "Marca da Pfizer",
+    "autoria": [
+      "Team Design",
+      "Sabri Akın"
+    ],
+    "cliente": "Pfizer",
+    "ano": 2021,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "corporativo",
+      "minimalismo"
+    ],
+    "selos": [
+      "premiado"
+    ],
+    "link": "https://oniki.co/Pfizer-Identity-Design",
+    "cor": "#0000C9",
+    "fontes": [
+      "https://oniki.co/Pfizer-Identity-Design",
+      "https://www.behance.net/gallery/123853613/Pfizer-Rebrand",
+      "https://www.creativebloq.com/news/pfizer-new-logo",
+      "https://transformmagazine.net/articles/2021/five-minutes-with-john-clark",
+      "https://rgd.ca/hiring-designers/award-winners/2023-branding-winners/integrated-award-winners/pfizer-making-the-impossible-possible",
+      "https://commons.wikimedia.org/wiki/File:Pfizer.svg"
+    ],
+    "porque": "Marca da farmacêutica Pfizer desde janeiro de 2021, criada no estúdio Team Design, de Nova York, com direção de criação de John Clark e Amy Globus e Sabri Akın à frente do design. O logo antigo era um oval azul com cara de comprimido. O novo abre esse comprimido: a borda se solta, gira e vira uma fita em dois azuis, que lembra a hélice do DNA. O nome saiu de dentro do oval com as letras quase iguais, refinadas por Jeremy Mickel, e por isso a marca mudou sem ficar irreconhecível. Em 3D, a mesma fita vira cartaz, capa de manual e animação. O trabalho levou 18 meses e está entre os premiados em rebranding do RGD, do Canadá, em 2023."
+  },
+  {
+    "slug": "turismo-de-taiwan",
+    "titulo": "Marca do turismo de Taiwan",
+    "autoria": [
+      "Bito",
+      "Keng-Ming Liu"
+    ],
+    "cliente": "Administração de Turismo de Taiwan",
+    "ano": 2024,
+    "pais": "Taiwan",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "motion-graphics"
+    ],
+    "esteticas": [
+      "organico",
+      "flat-design"
+    ],
+    "selos": [
+      "atual",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/198158441/TAIWAN-Tourism-Rebranding",
+    "cor": "#FF4200",
+    "fontes": [
+      "https://www.behance.net/gallery/198158441/TAIWAN-Tourism-Rebranding",
+      "https://taipeitimes.com/News/taiwan/archives/2024/05/07/2003817496",
+      "https://www.prnewswire.com/apac/news-releases/new-taiwan-tourism-brand-communicate-globally--taiwan--waves-of-wonder-302137889.html",
+      "https://www.1111.com.tw/news/jobns/168455",
+      "https://www.campaignasia.com/article/taiwan-updates-national-brand-as-it-aims-to-boost-tourism/yvr4qj0v1ynl8myu0221vw7rpw",
+      "https://logos-world.net/taiwan-tourism-unveils-new-logo-and-brand-identity/"
+    ],
+    "porque": "Marca do turismo de Taiwan desde maio de 2024, desenhada pelo estúdio Bito, de Taipei, com direção de criação de Keng-Ming Liu, numa parceria com a Dentsu. A anterior, “The Heart of Asia”, da londrina Winkreative, durou 13 anos e tinha letras serifadas em degradê laranja. A nova escreve TAIWAN em maiúsculas, e o A, o W e o N ondulam como as montanhas, o mar e as estradas de uma volta pela ilha. O laranja ficou, agora liso, lembrando o nascer do sol. As mesmas curvas deram uma fonte própria, a Taiwan Sans, e uma fita colorida que atravessa cartazes, outdoors e vídeos. Em 2026, ganhou o prêmio de melhor design do ano em comunicação no Golden Pin, de Taiwan."
   }
 ]

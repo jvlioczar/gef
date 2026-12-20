@@ -1123,5 +1123,17 @@
     "cliente": "Self-initiated",
     "pais": "Ukraine",
     "porque": "A perfume that does not exist, created by Julia Jay, a designer from Kyiv, in 2023, to test what artificial intelligence could do for a graphic designer. The split is written in the project itself: the melting letters of the logo, the packaging, the 3D bottle and the app screens are Julia’s; the mushroom forests in the background came from Midjourney, the name from a generator and the slogans from ChatGPT. Julia does not present those images as their own, calls it a collaboration and warns that AI still makes silly mistakes any artist would see with the naked eye. It is here for the result and for the candor. It won silver at the 2023 W3 Awards."
+  },
+  "pfizer": {
+    "titulo": "Pfizer identity",
+    "pais": "United States",
+    "porque": "The identity of drugmaker Pfizer since January 2021, created at Team Design, a New York studio, with creative direction by John Clark and Amy Globus and Sabri Akın as design lead. The old logo was a blue oval that looked like a pill. The new one opens the pill: the edge comes loose, turns and becomes a ribbon in two blues that recalls the DNA helix. The name stepped out of the oval with almost the same letters, refined by Jeremy Mickel, so the brand changed and you still know who it is. In 3D, the same ribbon becomes posters, manual covers and animation. The work took 18 months and is among the rebrand winners of Canada’s RGD Branding Awards in 2023."
+  },
+  "turismo-de-taiwan": {
+    "slug": "taiwan-tourism",
+    "titulo": "Taiwan tourism identity",
+    "cliente": "Taiwan Tourism Administration",
+    "pais": "Taiwan",
+    "porque": "The identity of Taiwan’s tourism since May 2024, designed by Bito, a Taipei studio, with creative direction by Keng-Ming Liu, in partnership with Dentsu. The one before, “The Heart of Asia,” by London’s Winkreative, lasted 13 years and had serif letters in an orange gradient. The new one spells TAIWAN in capitals, and the A, the W and the N roll like the mountains, the sea and the roads of a trip around the island. The orange stayed, now flat, as a nod to sunrise. The same curves led to a typeface of its own, Taiwan Sans, and a colored ribbon that runs across posters, billboards and videos. In 2026 it won Best Design of the Year in communication design at Taiwan’s Golden Pin Design Award."
   }
 }

@@ -245,7 +245,7 @@ function montar(lang) {
       url,
       // Projetos não têm número (pedido do Julio em 2026-12-12). A etiqueta azul da seleção
       // mostra um nome de arquivo, como monument_valley_for_review.
-      arquivo: `${p.slug.replace(/-/g, '_')}_for_review`,
+      arquivo: `${url.replace(/-/g, '_')}_for_review`,
       disciplina: principal,
       disciplinasObj: p.disciplinas.map((s) => disciplinaPorSlug[s]),
       familia: familiaPorSlug[principal.familia],
