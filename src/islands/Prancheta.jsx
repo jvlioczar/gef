@@ -49,8 +49,8 @@ function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, comentario, comentari
     <motion.a
       href={obra.href}
       draggable={false}
-      className={`absolute left-0 top-0 block ${ativa ? 'ativo z-20' : 'z-10'}`}
-      style={{ x: px, y: py, width: item.w, height: item.h, viewTransitionName: `print-${obra.slug}` }}
+      className={`absolute left-0 top-0 block ${ativa ? 'ativo' : ''}`}
+      style={{ x: px, y: py, zIndex: ativa ? mesa.itens.length + 1 : mesa.itens.length - ordem, width: item.w, height: item.h, viewTransitionName: `print-${obra.slug}` }}
       initial={{ opacity: 0, scale: 0.92 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ delay: 0.2 + ordem * 0.035, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -134,8 +134,9 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
   const gesto = useRef({ ligado: false });
   const inercia = useRef(0);
 
-  const x = useMotionValue(-140);
-  const y = useMotionValue(-120);
+  // A mesa abre na primeira fileira, a das obras mais novas, que também ficam por cima na pilha.
+  const x = useMotionValue(-20);
+  const y = useMotionValue(150);
   const fundo = useTransform([x, y], ([a, b]) => `${a}px ${b}px`);
   const cx = useSpring(0, { stiffness: 600, damping: 40 });
   const cy = useSpring(0, { stiffness: 600, damping: 40 });
@@ -270,6 +271,7 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
       onPointerLeave={() => setCursorVisivel(false)}
       onKeyDown={teclas}
     >
+      <div className="absolute inset-0 isolate">
       {mesa.itens.map((item, i) => (
         <Obra
           key={item.obra.slug}
@@ -286,6 +288,7 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
           arrastou={arrastou}
         />
       ))}
+      </div>
 
       <div className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-breu/70 to-transparent" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-breu/80 to-transparent" />

@@ -88,7 +88,9 @@ const VerbeteEn = z.object({
   nota: z.string().optional(),
 });
 
-const projetosBase = z.array(Projeto).parse(projetosBrutos);
+// O arquivo vai da mais antiga para a mais nova e o site mostra ao contrário: obra nova entra no fim
+// do arquivo e aparece no topo de todas as listas (pedido do Julio em 2026-12-20).
+const projetosBase = z.array(Projeto).parse(projetosBrutos).reverse();
 const verbetesBase = z.array(Verbete).parse(verbetesBrutos);
 const projetosEn = z.record(z.string(), ProjetoEn).parse(projetosEnBrutos);
 const verbetesEn = z.record(z.string(), VerbeteEn).parse(verbetesEnBrutos);

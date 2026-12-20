@@ -893,3 +893,6 @@ gef/
   - **Crédito da Pfizer:** o link é do Oniki, estúdio de Sabri Akın, mas o projeto foi feito no Team Design, e é assim que a página credita. Por isso o estúdio da ficha é o Team Design.
   - **Etiqueta azul em inglês:** o nome de arquivo da seleção (`arquivo`, em `src/lib/dados.js`) agora sai do endereço de cada idioma: `taiwan_tourism_for_review` em inglês, `turismo_de_taiwan_for_review` em português. Vale também para os dois filmes com título traduzido.
   - **Datas que ficaram de fora:** as fontes não concordam sobre quando nasceu o oval da Pfizer, então o texto não dá ano.
+- **2026-12-20, ordem das obras:** a pedido do Julio, as obras mais novas aparecem no topo de todas as listas (Projetos, páginas do glossário, busca, mesa da home). As 204 que já estavam no site foram ordenadas pelo ano em que foram feitas, da mais recente para a mais antiga; no mesmo ano, vem antes a que entrou por último.
+  - **Como funciona:** `src/data/projetos.json` vai da mais antiga para a mais nova, e `src/lib/dados.js` mostra ao contrário. **Obra nova entra sempre no fim do arquivo**, seja de que ano for, e aparece no topo. Não reordenar por ano de novo.
+  - **Mesa da home:** abre na fileira das obras mais novas, que ficam por cima na pilha. Antes, as últimas a entrar ficavam nas fileiras de baixo.
