@@ -5798,5 +5798,71 @@
       "https://www.behance.net/gallery/258676747/EQUOS"
     ],
     "porque": "Marca inventada por Jurr van Hout, designer de Utrecht, e publicada em 2026. Equōs é \"cavalos\" em latim, e a história é a do cavalo de Troia: o projeto cita o verso da Eneida que manda desconfiar dele. Tudo nasceu de uma letra de que o designer gostou, a GD Optio, da Garde Design, e da Odisseia de Christopher Nolan. O cavalo parece feito do mesmo material do nome: as pernas abrem na base como hastes de letra, e a pata da frente se solta, como o traço em cima do O. Um azul só, entre estátuas em preto e branco, deixa o antigo com cara de novo."
+  },
+  {
+    "slug": "pooch-and-mutt",
+    "titulo": "Marca da Pooch & Mutt",
+    "autoria": [
+      "Robot Food"
+    ],
+    "cliente": "Pooch & Mutt",
+    "ano": 2026,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ludico",
+      "line-art"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.poochandmutt.co.uk/blogs/lifestyle/introducing-the-pooch-and-mutt-rebrand",
+    "origemPrint": "https://www.transformmagazine.net/articles/2026/pooch-mutt-rebrand-barks-up-the-right-tree/",
+    "cor": "#071E4A",
+    "fontes": [
+      "https://www.poochandmutt.co.uk/blogs/lifestyle/introducing-the-pooch-and-mutt-rebrand",
+      "https://www.robot-food.com/work/pooch-mutt",
+      "https://www.transformmagazine.net/articles/2026/pooch-mutt-rebrand-barks-up-the-right-tree/",
+      "https://www.printmag.com/branding-identity-design/for-all-breeds-needs-and-the-modern-dog-brand-playbook/",
+      "https://www.thegrocer.co.uk/news/pooch-and-mutt-revamped-to-push-support-for-all-breeds-and-needs-of-dogs/714109.article",
+      "https://logos-world.net/pooch-mutt-unveils-new-logo-and-brand-identity/"
+    ],
+    "porque": "Nova marca da Pooch & Mutt, empresa britânica de comida e cuidados para cães que existe desde 2007, criada pela Robot Food, de Leeds, e nas lojas desde janeiro de 2026. No logo antigo, o nome vinha escrito à mão e Patch, mascote da casa, era só um rosto: duas orelhas, dois olhos e o focinho no alto do &. Agora Patch tem corpo inteiro e companhia, Penny, com tosa de poodle. A dupla guarda as pontas do nome, em letras serifadas bem gordas, azul-marinho sobre creme. Nos cartazes, as duas figuras puxam uma matilha de várias raças, desenhada à mão em linha solta, com direito a cone de veterinário. Nas embalagens, a base creme é sempre a mesma: a cor diz a linha, e o desenho diz o sabor ou a função."
+  },
+  {
+    "slug": "rove",
+    "titulo": "Site da Rove",
+    "autoria": [
+      "Rove",
+      "STOKT",
+      "Irene Feleo"
+    ],
+    "cliente": "Rove",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "ui-ux-web",
+      "motion-graphics",
+      "branding"
+    ],
+    "esteticas": [
+      "ludico",
+      "maximalismo"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.rovebeyond.com/",
+    "captura": "https://www.rovebeyond.com/",
+    "cor": "#6600FF",
+    "fontes": [
+      "https://www.rovebeyond.com/studio",
+      "https://motionographer.com/news/rove-new-brand-identity-website-ashley-mckim/"
+    ],
+    "porque": "Site novo da Rove, estúdio de animação e filmagem que nasceu em Portland, no Maine, em 2017, e hoje trabalha a distância. Saiu em 2026 com a nova marca: a direção de arte e o movimento são da própria Rove, o site foi feito com o STOKT, e Irene Feleo colaborou no logotipo. A abertura é uma turma roxa jogando videogame no sofá, com um gato no colo, e a frase troca \"work\" por \"play\" quando o mouse passa. Na rolagem, a cena sai de lado para dar lugar aos trabalhos, bichinhos de olhos arregalados espiam na beira da página e os nomes dos clientes seguem numa faixa ondulada. Roxo, amarelo, rosa e creme se revezam em blocos inteiros. Até o erro 404 entra na brincadeira, com um joguinho de skate."
   }
 ]
