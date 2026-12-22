@@ -926,3 +926,6 @@ gef/
   - **Quais:** Born Social, Graza, Boldly, Round and Round, Cotton, Sense, Moral, Peden + Munk, POV Budapest, Wright's Ferry Mansion, Native, backBIPOC, Kerstin Brueller, vitamins.studio, SEATED, Sage, A Unified Whole, CoParadiso, Casa Momo, New Contemporaries, The Find, Emily Durham, amitch.design e Rove.
   - **Graza e Sense** são marcas, mas a imagem delas é a tela do site; ficam em Design de embalagem, e voltam a Branding se a imagem passar a mostrar a marca.
   - **Ficam em Branding** Eat Curious e Sanamekan, que também têm site, porque a imagem mostra a marca na rua.
+- **2026-12-22, três imagens novas em Branding:** a pedido do Julio, Charlie, Amazônia e Purple Garden trocam o print da página do estúdio, com menu, por uma imagem só da marca, tirada da mesma página.
+  - **Charlie:** o outdoor. **Purple Garden:** a mesma arte de antes, no arquivo original. **Amazônia:** o logo, no último quadro do vídeo da FutureBrand, com o fundo verde estendido em cima e embaixo; o print antigo mostrava o título da página, não o logo.
+  - As três perdem o campo `captura`, para `tools/capturar.mjs` não trazer o print da página de volta.
