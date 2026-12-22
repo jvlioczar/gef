@@ -1081,7 +1081,6 @@
     "pais": "Reino Unido",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "redesign"
     ],
     "esteticas": [
@@ -1285,7 +1284,6 @@
     "ano": 2022,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "branding",
       "design-de-embalagem",
       "ui-ux-web"
     ],
@@ -1500,8 +1498,7 @@
     "ano": 2023,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "still-life"
@@ -1529,8 +1526,7 @@
     "ano": 2023,
     "pais": "Austrália",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "doodle",
@@ -1584,8 +1580,7 @@
     "ano": 2023,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "interatividade",
-      "branding"
+      "interatividade"
     ],
     "esteticas": [
       "ludico"
@@ -1611,7 +1606,6 @@
     "ano": 2023,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "branding",
       "design-de-embalagem"
     ],
     "esteticas": [
@@ -1641,7 +1635,6 @@
     "pais": "Reino Unido",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "design-de-embalagem"
     ],
     "esteticas": [
@@ -1772,8 +1765,7 @@
     "ano": 2023,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "documental"
@@ -2336,8 +2328,7 @@
     "ano": 2024,
     "pais": "Hungria",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "flat-design",
@@ -2367,8 +2358,7 @@
     "ano": 2024,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "luxo-editorial",
@@ -2595,8 +2585,7 @@
     "ano": 2024,
     "pais": "Reino Unido",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "flat-design",
@@ -2715,7 +2704,6 @@
     "pais": "Estados Unidos",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "redesign"
     ],
     "esteticas": [
@@ -3565,7 +3553,6 @@
     "pais": "Áustria",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "ilustracao-2d"
     ],
     "esteticas": [
@@ -3835,7 +3822,6 @@
     "pais": "Estados Unidos",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "ilustracao-2d"
     ],
     "esteticas": [
@@ -3864,8 +3850,7 @@
     "ano": 2025,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "sketch-esboco",
@@ -3977,7 +3962,6 @@
     "pais": "Ucrânia",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "ilustracao-3d"
     ],
     "esteticas": [
@@ -4097,8 +4081,7 @@
     "ano": 2025,
     "pais": "Estados Unidos",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "minimalismo",
@@ -4127,8 +4110,7 @@
     "ano": 2025,
     "pais": "Austrália",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "vintage-retro",
@@ -4431,8 +4413,7 @@
     "ano": 2026,
     "pais": "Áustria",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "minimalismo",
@@ -4821,7 +4802,6 @@
     "pais": "Reino Unido",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "redesign"
     ],
     "esteticas": [
@@ -5255,7 +5235,6 @@
     "pais": "Índia",
     "disciplinas": [
       "ui-ux-web",
-      "branding",
       "ilustracao-2d"
     ],
     "esteticas": [
@@ -5378,8 +5357,7 @@
     "ano": 2026,
     "pais": "Canadá",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "vintage-retro",
@@ -5670,8 +5648,7 @@
     "ano": 2026,
     "pais": "Israel",
     "disciplinas": [
-      "ui-ux-web",
-      "branding"
+      "ui-ux-web"
     ],
     "esteticas": [
       "ludico",
@@ -6241,8 +6218,7 @@
     "pais": "Estados Unidos",
     "disciplinas": [
       "ui-ux-web",
-      "motion-graphics",
-      "branding"
+      "motion-graphics"
     ],
     "esteticas": [
       "ludico",

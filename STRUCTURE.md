@@ -133,6 +133,7 @@ PROJETOS  ──feito por──▶  PESSOAS
 **Ajustes propostos:**
 - "ux/ux & webdesign" virou **UI/UX & Web design**.
 - **Redesign** fica na lista, mas funciona como coleção transversal. O projeto continua na disciplina principal dele (por exemplo, Branding), ganha a marca "redesign" e um segundo print, o "antes". Na página Redesign, todos aparecem num comparador antes/depois. **Todo rebranding leva a disciplina Redesign** (regra do Julio, 2026-12-19): redesign vale para qualquer tipo de redesenho, de logo, marca, embalagem ou site. Marca nova, sem uma anterior, fica só em Branding. Como a página mostra o comparador, a disciplina só entra junto com o print do "antes".
+- **Website não entra em Branding** (regra do Julio, 2026-12-22): obra que é um site, ou cuja imagem é a tela do próprio site, fica em UI/UX & Web design e nas outras disciplinas dela. Branding é só para marca: logo, símbolo, identidade e aplicações.
 - **Voz de marca** é a única disciplina cuja obra é texto. O print mostra a voz em uso: notificações, posts, telas do app, embalagem com texto. Ela conversa com Social media (19). E é a disciplina que cobra a voz do próprio site (§11).
 - **Sintografia** e **Vibe coding** formam a família Criação com IA. A régua é a mesma de todo o catálogo: só entra o irretocável, com crédito de quem dirigiu. Storytelling entra em Conteúdo & Social.
 - As marcadas com ⚠ se sobrepõem a outras (Design digital × UI/UX × Interatividade; Design futuro × Impacto social; Storytelling × Vídeo × Criação de conteúdo; Sintografia × Ilustração 2D/3D; Vibe coding × UI/UX). Sem um escopo de uma linha para cada, a curadoria fica inconsistente. As propostas acima são só um ponto de partida.
@@ -921,3 +922,7 @@ gef/
 - **2026-12-22, Guild of Food Writers:** a pedido do Julio, entra o logo da Guild of Food Writers (300million, 2006), em Branding. O catálogo vai a 219 obras.
   - **Imagem:** a inscrita no D&AD. Os vetores do LogoBook e do site da associação são versões redesenhadas, com pequenas falhas na curva, e ficaram de fora.
   - **Créditos:** a equipe vem da ficha do D&AD. O ano é o do prêmio e o do LogoBook; nenhuma fonte dá a data exata em que o logo foi feito.
+- **2026-12-22, websites fora de Branding:** a pedido do Julio, 24 obras perdem a disciplina Branding e continuam no catálogo com as outras que já tinham. Branding fica com 59 obras. A regra está no §4.1.
+  - **Quais:** Born Social, Graza, Boldly, Round and Round, Cotton, Sense, Moral, Peden + Munk, POV Budapest, Wright's Ferry Mansion, Native, backBIPOC, Kerstin Brueller, vitamins.studio, SEATED, Sage, A Unified Whole, CoParadiso, Casa Momo, New Contemporaries, The Find, Emily Durham, amitch.design e Rove.
+  - **Graza e Sense** são marcas, mas a imagem delas é a tela do site; ficam em Design de embalagem, e voltam a Branding se a imagem passar a mostrar a marca.
+  - **Ficam em Branding** Eat Curious e Sanamekan, que também têm site, porque a imagem mostra a marca na rua.
