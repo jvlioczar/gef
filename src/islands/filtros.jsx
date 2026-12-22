@@ -65,8 +65,7 @@ export function useFiltros(familias, esteticas, extras = {}, selos = SEM_SELOS) 
       return novo;
     });
 
-  // Limpar não mexe no modo de ver (grade ou lista), só nos filtros.
-  const limpar = () => setFiltros((atual) => ({ ...padrao, ...('v' in padrao && { v: atual.v }) }));
+  const limpar = () => setFiltros(padrao);
 
   return { filtros, setFiltros, mudar, limpar, familiaDaDisciplina };
 }

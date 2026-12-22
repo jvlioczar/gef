@@ -1,5 +1,6 @@
 ---
 // Card estático de obra (sem JavaScript): usado em fichas e verbetes.
+// O bloco é só a imagem; os dados ficam no painel azul que desce no hover (.painel, em global.css).
 import { versao } from '../lib/imagens.js';
 import { tintaSobre } from '../islands/cor.js';
 import { textos } from '../i18n/textos.js';
@@ -19,11 +20,13 @@ const tinta = tintaSobre(obra.cor);
         </div>
       )}
     </div>
+    <div class="painel">
+      <div class="painel-dados">
+        <p class="painel-topo mono"><span>{obra.disciplina.nome}</span><span>{obra.ano}</span></p>
+        <h3 class="painel-titulo titulo">{obra.titulo}</h3>
+        <p class="painel-autoria">{obra.autoriaTexto}</p>
+      </div>
+    </div>
     <span class="selecao" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
   </div>
-  <p class="mono mt-4 flex gap-4 text-grafite">
-    <span class="text-papel">{obra.disciplina.nome}</span><span class="ml-auto">{obra.ano}</span>
-  </p>
-  <h3 class="titulo mt-2 text-[17px] leading-[1.05]">{obra.titulo}</h3>
-  <p class="mt-1.5 text-[14px] text-grafite">{obra.autoriaTexto}</p>
 </a>

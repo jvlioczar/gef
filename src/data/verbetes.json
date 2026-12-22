@@ -2181,7 +2181,7 @@
     "veja_tambem": [
       "vernacular-popular-brasileiro",
       "cordel-xilogravura-popular",
-      "cubismo"
+      "naive-design"
     ],
     "fontes": [
       "https://en.wikipedia.org/wiki/Na%C3%AFve_art",
@@ -2189,6 +2189,31 @@
       "https://en.wikipedia.org/wiki/Henri_Rousseau"
     ],
     "verificado_em": "2026-12-12"
+  },
+  {
+    "slug": "naive-design",
+    "epoca": "em alta em meados dos anos 2020",
+    "definicao": "Design que desenha como criança de propósito: traço tremido, letra torta e cor chapada, na mão de quem conhece as regras e resolve deixar de lado.",
+    "sinais": [
+      "traço tremido e formas irregulares",
+      "letras à mão, tortas, cada uma de um tamanho",
+      "cor chapada, cena sem perspectiva e muita carinha sorrindo"
+    ],
+    "piada": "“Isso aí até uma criança faz.” Em Londres, fez.",
+    "nota": "A raiz é a arte naïf, mas aqui o jeito de criança é decisão de projeto. O logo da Jolene, restaurante e padaria que abriu em Londres em 2018, foi escrito à mão pelo filho de seis anos de Frith Kerr, do Studio Frith. O estilo abriu listas de tendências para 2026, lido como resposta às imagens perfeitas demais da IA.",
+    "veja_tambem": [
+      "naif",
+      "doodle",
+      "anti-design-new-ugly"
+    ],
+    "fontes": [
+      "https://www.dezeen.com/2019/03/16/jolene-restaurant-logo-studio-frith-london/",
+      "https://www.creativebloq.com/art/illustration/messy-meaningful-and-made-by-humans-the-biggest-illustration-trends-for-2026",
+      "https://www.adobe.com/express/learn/blog/microtrend-naive-design",
+      "https://www.kittl.com/blogs/graphic-design-trends-2026/",
+      "https://www.kittl.com/blogs/naive-design-trend-stl/"
+    ],
+    "verificado_em": "2026-12-22"
   },
   {
     "slug": "ilustracao-botanica-e-cientifica",

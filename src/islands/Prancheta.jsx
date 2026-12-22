@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { animate, AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react';
 import { LayoutGrid, Shuffle } from 'lucide-react';
 import Print from './Print.jsx';
+import Painel from './Painel.jsx';
 import { tingir } from './cor.js';
 import { textos } from '../i18n/textos.js';
 
@@ -65,30 +66,8 @@ function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, comentario, comentari
         <div className="size-full overflow-hidden rounded-[3px] shadow-[0_18px_50px_rgb(0_0_0/0.45)]">
           <Print obra={obra} />
         </div>
-        {ativa && (
-          <>
-            <span className="selecao" aria-hidden="true"><i /><i /><i /><i /></span>
-            <motion.span
-              className="etiqueta-selecao"
-              initial={{ opacity: 0, y: 6 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.2 }}
-              aria-hidden="true"
-            >
-              {obra.arquivo}
-            </motion.span>
-            <motion.span
-              className="absolute left-0 top-[calc(100%+14px)] w-[max(100%,260px)]"
-              initial={{ opacity: 0, y: -4 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.05 }}
-              aria-hidden="true"
-            >
-              <span className="titulo block text-[15px] leading-[1.05]">{obra.titulo}</span>
-              <span className="mt-1 block text-[14px] text-grafite">{obra.autoria}</span>
-            </motion.span>
-          </>
-        )}
+        <Painel obra={obra} titulo="p" aria-hidden="true" />
+        {ativa && <span className="selecao" aria-hidden="true"><i /><i /><i /><i /></span>}
         {comentario && comentarios && (
           <span className="absolute -right-3 -top-3 z-30 flex items-start gap-2" aria-hidden="true">
             <motion.span
@@ -317,7 +296,7 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
           className="flex h-9 items-center gap-2 rounded-full bg-superficie/85 px-3 text-[13px] text-papel backdrop-blur transition-colors hover:bg-linha"
         >
           <LayoutGrid size={14} strokeWidth={1.75} aria-hidden="true" />
-          {t.verLista}
+          {t.verGrade}
         </a>
       </div>
 

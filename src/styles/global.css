@@ -164,6 +164,24 @@
   .card:hover .selecao, .card:focus-visible .selecao { opacity: 1; }
   .card:focus-visible { outline: none; }
 
+  /* Os dados da obra: um painel azul que desce do topo do bloco no hover ou no foco.
+     As medidas seguem a largura do bloco (cqi), para o painel não cobrir as obras pequenas da mesa.
+     Fora do bloco não vai texto nenhum. No toque, o bloco abre a ficha direto. */
+  .painel { position: absolute; inset: 0; overflow: hidden; border-radius: 3px; pointer-events: none; container-type: inline-size; }
+  .painel-dados {
+    position: absolute;
+    inset: 0 0 auto;
+    padding: clamp(8px, 3.2cqi, 14px) clamp(10px, 3.7cqi, 16px) clamp(10px, 3.6cqi, 16px);
+    background: var(--color-selecao);
+    color: white;
+    transform: translateY(-101%);
+    transition: transform 0.42s var(--ease-saida);
+  }
+  .card:hover .painel-dados, .card:focus-visible .painel-dados, .ativo .painel-dados { transform: none; }
+  .painel-topo { display: flex; justify-content: space-between; gap: 12px; }
+  .painel-titulo { margin-top: clamp(5px, 2.2cqi, 10px); font-size: clamp(12px, 4.2cqi, 18px); line-height: 1.04; text-wrap: balance; }
+  .painel-autoria { margin-top: clamp(3px, 1.3cqi, 6px); font-size: clamp(12px, 3.7cqi, 14px); font-weight: 500; line-height: 1.3; }
+
   /* Comentário do cliente: o amarelo só aparece no humor. */
   .alfinete {
     display: grid;

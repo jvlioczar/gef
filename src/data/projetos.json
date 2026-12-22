@@ -1143,7 +1143,8 @@
     ],
     "esteticas": [
       "doodle",
-      "ludico"
+      "ludico",
+      "naive-design"
     ],
     "selos": [
       "premiado",
@@ -2268,7 +2269,8 @@
     ],
     "esteticas": [
       "doodle",
-      "ludico"
+      "ludico",
+      "naive-design"
     ],
     "selos": [
       "atual",
@@ -3885,7 +3887,8 @@
     ],
     "esteticas": [
       "doodle",
-      "ludico"
+      "ludico",
+      "naive-design"
     ],
     "selos": [
       "atual",
@@ -4866,7 +4869,8 @@
     ],
     "esteticas": [
       "artesanal-handmade",
-      "doodle"
+      "doodle",
+      "naive-design"
     ],
     "selos": [
       "atual"

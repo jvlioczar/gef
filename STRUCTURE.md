@@ -152,7 +152,7 @@ Candidatos para depois do lançamento: podcasts, newsletters, museus e acervos, 
 
 Cada projeto leva de **1 a 3 estéticas**, a principal primeiro. As pessoas herdam as estéticas recorrentes dos projetos delas (cálculo automático). Cada estética tem um verbete no glossário, e o verbete mostra sozinho todas as obras do catálogo que a usam.
 
-São 161 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
+São 162 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
 
 **1. Antes de 1900:** Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts
 
@@ -538,7 +538,7 @@ Histórico:
 
 ### Componentes
 
-- **Card:** print em cima e, embaixo, a etiqueta mono (disciplina · ano), o nome da obra e a autoria.
+- **Card:** só o print, numa grade sem texto. No hover ou no foco, um painel azul (`#1F7AE0`) desce do topo do bloco com a disciplina, o ano, o nome da obra e a autoria. **Fora do bloco não vai texto nenhum** (pedido do Julio em 2026-12-22). No toque não há hover: o bloco abre a ficha direto. O painel é `.painel`, em `global.css`, usado por `Painel.jsx` e `Cartao.astro`.
 - **Ficha (etiqueta de museu):** título, autoria, cliente, ano, país, disciplina, estéticas (cada uma linka para o verbete), selos, "por quê", fontes e "Ver projeto ↗" (sai do site).
 - **Ícones Lucide** em traço fino (1,5), sempre com rótulo nas ações principais.
 - **Topo:** o logo fica à esquerda. O menu das seções e a busca ficam à direita. No celular, o menu é a barra de quatro colunas embaixo do logo.
@@ -583,7 +583,7 @@ O rigor está na seleção; a graça está no jeito de falar. A diagramação im
 |---|---|---|
 | Entrada (1× por sessão) | A caixa de seleção é traçada com a pen tool em volta do logo (pontos, alças de bézier, lados que endireitam com mola); as letras sobem por trás de uma máscara; a prancheta aparece em cascata | Motion: stagger + pathLength |
 | Prancheta | Arrastar com inércia; roda ou pinça = zoom; paralaxe leve; prints entram a partir da cor dominante | Motion: drag + valores de movimento; só desenha o que está na tela |
-| Seleção (hover em qualquer card) | Contorno e alças se desenham; a etiqueta desliza; o fundo assume a cor da obra | Motion + variável CSS com transição |
+| Seleção (hover em qualquer card) | Contorno e alças aparecem; o painel azul com os dados desce do topo do bloco; na mesa da home, o fundo assume a cor da obra | Motion + variável CSS com transição |
 | Cursor contextual | Vira "Abrir ↗" e "Arrastar" | Só em mouse; some no toque |
 | Comentários do cliente | Alfinetes amarelos estalam na tela com mola; ao passar o mouse, abre o balão | Motion: spring + AnimatePresence |
 | Filtros | Os cards se reorganizam sem pular; o contador anima | Motion: layout + AnimatePresence (popLayout) |
@@ -901,3 +901,9 @@ gef/
   - **O que ficou de fora:** só o Logos World credita as letras a Dan Foster, e nem o estúdio nem a marca confirmam. A data do logo antigo também não foi encontrada. The Grocer diz que Penny substitui Patch, mas a marca e o estúdio mostram as duas figuras no logo.
 - **2026-12-21, Rove:** a pedido do Julio, entra o site da Rove (Rove, STOKT e Irene Feleo, 2026), em UI/UX & web design. O catálogo vai a 206 obras.
   - **Créditos:** vêm do Motionographer. A Rove fez a direção de arte do site e o movimento, o STOKT foi parceiro do site, e Irene Feleo colaborou no logotipo e no carimbo. Connor Linde contribuiu em partes da identidade, sem detalhe de quais, e por isso ficou fora da ficha.
+- **2026-12-22, blocos sem texto:** a pedido do Julio, as grades de obras (Projetos, verbetes, disciplinas, "Na mesma prateleira") e a mesa da home mostram só a imagem. Disciplina, ano, nome e autoria descem num painel azul, do topo do bloco, no hover ou no foco.
+  - **Saiu o modo lista de Projetos:** agora é tudo em grade. Um link antigo com `?v=lista` abre a grade. Na mesa da home, o botão "Ver em lista" virou "Ver em grade", e a etiqueta azul com o nome do arquivo ficou só na ficha da obra.
+- **2026-12-22, Naive design:** a pedido do Julio, entra a estética Naive design, em Ilustração e traço, ao lado do Naïf. São 162. O verbete Naïf trata da arte dos pintores autodidatas; o Naive design, do desenho gráfico que imita a mão de criança por escolha.
+  - **O que ficou de fora:** nenhuma fonte diz quando o estilo começou, então o verbete só diz que está em alta em meados dos anos 2020. As páginas da Adobe e da Kittl são de empresas que vendem ferramentas de design; servem para os sinais do estilo, não para números.
+  - **Jolene:** a Creative Review fala em filha; Dezeen, Creative Bloq e Muse by Clios falam em filho de seis anos. O verbete segue a maioria e a Dezeen, que ouviu o dono do restaurante.
+  - **Obras com a estética:** Sol, Clara Kirkpatrick, Round and Round e The Find.
