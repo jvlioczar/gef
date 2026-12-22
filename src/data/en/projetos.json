@@ -1145,5 +1145,50 @@
     "titulo": "Rove website",
     "pais": "United States",
     "porque": "The new website of Rove, an animation and live-action studio that started in Portland, Maine, in 2017 and now works remotely. It came out in 2026 along with a new identity: the art direction and the motion are by Rove itself, the site was built with STOKT, and Irene Feleo collaborated on the wordmark. It opens on a purple crew playing video games on the couch, with a cat on someone’s lap, and a line that swaps \"work\" for \"play\" when the mouse passes over. As you scroll, the scene slides sideways to make room for the work, wide-eyed little creatures peek in from the edges and the client names follow a wavy band. Purple, yellow, pink and cream take turns filling whole sections. Even the 404 page joins in, with a small skateboarding game."
+  },
+  "coca-cola": {
+    "titulo": "Coca-Cola logo",
+    "pais": "United States",
+    "porque": "The Coca-Cola signature, written by Frank Mason Robinson, bookkeeper and partner of John Pemberton, who also named the drink. In the first ad, from May 1886, the name ran in ordinary newspaper type, with serifs and a period. Robinson thought the two Cs would look well in advertising and adapted Spencerian script, the handwriting of business letters at the time. The company tells this story from 1886; the US trademark registration claims use since June 1887. The script has been adjusted since, and you can still spot it from across the street."
+  },
+  "cbs": {
+    "titulo": "CBS Eye",
+    "pais": "United States",
+    "porque": "The CBS Eye, by William Golden, the network’s creative director, made with designer Kurt Weihs. It went on air on October 20, 1951, over a background of clouds, in place of the letters CBS lit by a spotlight. The starting point was a Shaker symbol Golden saw in an article in Portfolio magazine. The next season he set out to design a new one, and president Frank Stanton said no: just when you start to get bored with what you’ve done, he argued, is when the audience starts to notice it. The Eye is still the same."
+  },
+  "barbie": {
+    "titulo": "Barbie logo",
+    "pais": "United States",
+    "porque": "Barbie’s pink signature, from 1959, the year of the doll. The name looks handwritten, with a capital B that sits lower than the rest of the word. It lasted until 1975. Then came letters with a drop shadow, slanted versions and even a flower as the dot on the i, and in 2009 Mattel went back to the original drawing, still in use today in a slightly different pink. The logo of the 2023 movie takes after the second one, from 1975. Sources disagree on who drew the first, so the credit stays with Mattel."
+  },
+  "nike": {
+    "titulo": "Nike logo",
+    "pais": "United States",
+    "porque": "The first Nike logo, from 1971, designed by Carolyn Davidson while she was a design student at Portland State. Blue Ribbon Sports, which sold Japanese running shoes, was about to launch a shoe of its own, a soccer cleat, and Phil Knight needed a stripe for the side. Davidson sent an invoice for $35. Knight picked it without much enthusiasm: he didn’t love it, but it would grow on him. The Swoosh was born as an outline, with the name in lowercase script on top. The letters changed and later mostly left the stage; the curve stayed, with few adjustments."
+  },
+  "wwf": {
+    "titulo": "WWF panda",
+    "pais": "Switzerland",
+    "porque": "The WWF panda in its 1986 version, by Landor’s San Francisco office: Jenny Leibundgut as primary designer, Jerry Kuyper as design director and Tom Suiter as creative director. The symbol dates from 1961, from a sketch by Gerald Watterson, refined by Peter Scott and inspired by Chi-Chi, a panda who lived at London Zoo. Landor changed the angle, erased the line between the ears and took out the eyes: the black patches are enough, and the viewer fills in the rest. The panda from 2000 still builds on this drawing."
+  },
+  "nbc": {
+    "titulo": "NBC Peacock",
+    "pais": "United States",
+    "porque": "The NBC Peacock, designed by Steff Geissbühler, of Chermayeff & Geismar, and unveiled in May 1986, at the network’s 60th anniversary celebration. It has six feathers, one for each division of the company at the time, and no body: a notch in the purple feather makes the beak. The peacock had been around since 1956, to announce shows in color, and from 1979 to 1986 it sat inside an N. Geissbühler cut eleven feathers down to six and turned the bird to the right, to look ahead. The 2022 adjustments kept the drawing."
+  },
+  "playstation": {
+    "titulo": "PlayStation logo",
+    "pais": "Japan",
+    "porque": "The PlayStation symbol, by Manabu Sakamoto, created in 1994 for Sony’s first console. The P stands up and the S lies on the floor, like a shadow: two flat letters that gain depth together. The console’s big news was 3D graphics, and Sakamoto wanted to convey that without adding thickness to the letters, with just a subtle optical illusion. The colors are four that everyone can name: red, yellow, green and blue. He drew many other versions before this one."
+  },
+  "vaio": {
+    "titulo": "VAIO logo",
+    "pais": "Japan",
+    "porque": "The logo of VAIO, the line of computers Sony launched in 1996, designed by Teiyu Goto, of the company’s Creative Center, who also worked on the name and the first machines. The V and the A form a wave, the analog signal; the I and the O are the 1 and 0 of digital. Read from left to right, the word tells the passage from one to the other, and it still works as a name. In 2014 Sony let VAIO go, and the new company kept the same logo."
+  },
+  "formula-1": {
+    "titulo": "Formula 1 logo",
+    "pais": "United Kingdom",
+    "porque": "The Formula 1 logo revealed at the end of the Abu Dhabi Grand Prix, in November 2017, by Richard Turley’s team at Wieden+Kennedy London. Two red bands make the F and a slash makes the 1, in a flat shape, low to the ground like the car. It replaced the logo by Carter Wong, used for more than twenty years and famous for the 1 hidden in the gap between the F and the stripes. The new brand came with three typefaces by French designer Marc Rouault."
   }
 }

@@ -1,5 +1,68 @@
 [
   {
+    "slug": "coca-cola",
+    "titulo": "Logo da Coca-Cola",
+    "autoria": [
+      "Frank Mason Robinson"
+    ],
+    "cliente": "Coca-Cola",
+    "ano": 1887,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "vitoriano",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.coca-colacompany.com/about-us/history/coke-lore-trademark-chronology",
+    "origemPrint": "https://logos-world.net/coca-cola-logo/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.coca-colacompany.com/about-us/history/coke-lore-trademark-chronology",
+      "https://tsdr.uspto.gov/statusview/rn0022406",
+      "https://www.logodesignlove.com/coca-cola-logo",
+      "https://www.creativebloq.com/news/coca-cola-logo-history"
+    ],
+    "porque": "A assinatura da Coca-Cola, escrita por Frank Mason Robinson, contador e sócio de John Pemberton, que também deu o nome à bebida. No primeiro anúncio, de maio de 1886, o nome saiu em letra comum de jornal, com serifa e ponto final. Robinson achava que os dois C ficariam bem na propaganda e adaptou a caligrafia spenceriana, usada na correspondência comercial da época. A empresa conta essa história a partir de 1886; o registro da marca nos Estados Unidos declara o uso desde junho de 1887. O desenho passou por ajustes, e continua reconhecível de longe."
+  },
+  {
+    "slug": "cbs",
+    "titulo": "Olho da CBS",
+    "autoria": [
+      "William Golden",
+      "Kurt Weihs"
+    ],
+    "cliente": "CBS",
+    "ano": 1951,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.cbsnews.com/news/the-cbs-eye-turns-60",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:CBS_Eyemark.svg",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.cbsnews.com/news/the-cbs-eye-turns-60",
+      "https://revolutionoftheeye.umbc.edu/the-cbs-eye-2/",
+      "https://en.wikipedia.org/wiki/William_Golden_(graphic_designer)",
+      "http://www.pharis-video.com/cbs-1949.jpg"
+    ],
+    "porque": "O olho da CBS, de William Golden, diretor de criação da emissora, feito com o designer Kurt Weihs. Estreou no ar em 20 de outubro de 1951, sobre um fundo de nuvens, no lugar das letras CBS iluminadas por um holofote. O ponto de partida foi um símbolo shaker que Golden viu num artigo da revista Portfolio. Na temporada seguinte ele quis desenhar outro, e o presidente Frank Stanton não deixou: quando você começa a se cansar do que fez, dizia, é que o público começa a notar. O olho continua igual."
+  },
+  {
     "slug": "anatomia-de-um-crime",
     "titulo": "Abertura de Anatomia de um Crime",
     "autoria": [
@@ -22,6 +85,34 @@
     "captura": "https://www.artofthetitle.com/title/anatomy-of-a-murder/",
     "cor": "#B7AFA0",
     "porque": "Um corpo em pedaços de papel recortado, no compasso do jazz de Duke Ellington. Bass resumiu o filme inteiro em silhuetas antes da primeira cena."
+  },
+  {
+    "slug": "barbie",
+    "titulo": "Logo da Barbie",
+    "autoria": [
+      "Mattel"
+    ],
+    "cliente": "Mattel",
+    "ano": 1959,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "ludico"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.wipo.int/pressroom/en/stories/barbie-2023.html",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Barbie_Logo.svg",
+    "cor": "#EE4399",
+    "fontes": [
+      "https://www.wipo.int/pressroom/en/stories/barbie-2023.html",
+      "https://www.creativebloq.com/news/barbie-logo-history"
+    ],
+    "porque": "A assinatura cor-de-rosa da Barbie, de 1959, o ano da boneca. O nome parece escrito à mão, com o B maiúsculo mais baixo que o resto da palavra. Ficou até 1975. Depois vieram letras com sombra, versões inclinadas e até uma flor no lugar do pingo do i, e em 2009 a Mattel voltou ao desenho original, usado até hoje num rosa um pouco diferente. O logo do filme de 2023 se inspira no segundo, de 1975. As fontes não concordam sobre quem desenhou o primeiro, por isso o crédito fica com a Mattel."
   },
   {
     "slug": "kodak",
@@ -50,6 +141,99 @@
       "https://www.logodesignlove.com/kodak-logo"
     ],
     "porque": "O K da Kodak, desenhado por Peter J. Oestreich em 1971: um quadrado amarelo com um K vermelho cuja ponta forma uma seta, e o nome Kodak dentro dele. Substituiu o logo de 1960, um triângulo amarelo com o canto virado, e ficou em uso até 2006, com o nome redesenhado em 1987. Em 2016 voltou à marca, redesenhado pela Work-Order."
+  },
+  {
+    "slug": "nike",
+    "titulo": "Logo da Nike",
+    "autoria": [
+      "Carolyn Davidson"
+    ],
+    "cliente": "Nike",
+    "ano": 1971,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "line-art",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://about.nike.com/en/magazine/nike-swoosh-logo-history",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Nike_swoosh_logo71.png",
+    "cor": "#111111",
+    "fontes": [
+      "https://about.nike.com/en/magazine/nike-swoosh-logo-history",
+      "https://en.wikipedia.org/wiki/Swoosh",
+      "https://en.wikipedia.org/wiki/File:Blue_ribbon_sports_logo.png"
+    ],
+    "porque": "O primeiro logo da Nike, de 1971, desenhado por Carolyn Davidson quando estudava design na Portland State. A Blue Ribbon Sports, que revendia tênis japoneses, ia lançar um calçado próprio, uma chuteira, e Phil Knight precisava de uma faixa para a lateral. Davidson mandou uma nota de 35 dólares. Knight escolheu sem entusiasmo: não amava, mas ia acabar gostando. O Swoosh nasceu em contorno, com o nome em minúsculas cursivas por cima. As letras mudaram e depois quase sempre saíram de cena; a curva ficou, com poucos ajustes."
+  },
+  {
+    "slug": "wwf",
+    "titulo": "Panda do WWF",
+    "autoria": [
+      "Landor",
+      "Jenny Leibundgut",
+      "Jerry Kuyper",
+      "Tom Suiter"
+    ],
+    "cliente": "WWF",
+    "ano": 1986,
+    "pais": "Suíça",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "minimalismo"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.logodesignlove.com/world-wildlife-fund",
+    "origemPrint": "https://logos-world.net/wwf-logo/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.logodesignlove.com/world-wildlife-fund",
+      "https://www.pentagram.com/news/angus-hyland-writes-about-the-wwf-logo-for-computer-arts",
+      "https://logos-world.net/wwf-logo/"
+    ],
+    "porque": "O panda do WWF na versão de 1986, do escritório da Landor em San Francisco: Jenny Leibundgut no desenho, Jerry Kuyper na direção de design e Tom Suiter na direção de criação. O símbolo nasceu em 1961, de um esboço de Gerald Watterson refinado por Peter Scott e inspirado em Chi-Chi, panda que vivia no zoológico de Londres. A Landor mudou o ângulo, apagou a linha entre as orelhas e tirou os olhos: as manchas pretas bastam, e quem olha completa o resto. O panda de 2000 ainda parte deste desenho."
+  },
+  {
+    "slug": "nbc",
+    "titulo": "Pavão da NBC",
+    "autoria": [
+      "Steff Geissbühler",
+      "Chermayeff & Geismar"
+    ],
+    "cliente": "NBC",
+    "ano": 1986,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "vetorial"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.nbcuniversal.com/article/inside-100-years-nbc-logo",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:NBC_Peacock_1986.svg",
+    "cor": "#6460AA",
+    "fontes": [
+      "https://www.nbcuniversal.com/article/inside-100-years-nbc-logo",
+      "https://en.wikipedia.org/wiki/NBC_logo"
+    ],
+    "porque": "O pavão da NBC, desenhado por Steff Geissbühler, do escritório Chermayeff & Geismar, e apresentado em maio de 1986, na festa de 60 anos da rede. São seis penas, uma para cada divisão da empresa na época, e nenhum corpo: um corte na pena roxa faz o bico. O pavão existia desde 1956, para avisar que o programa era em cores, e de 1979 a 1986 apareceu dentro de um N. Geissbühler cortou onze penas para seis e virou a ave para a direita, para olhar para a frente. Os ajustes de 2022 mantiveram o desenho."
   },
   {
     "slug": "starbucks",
@@ -109,6 +293,64 @@
       "https://en.wikipedia.org/wiki/Wired_(magazine)"
     ],
     "porque": "Primeira edição da WIRED, de março de 1993, com projeto de John Plunkett e Barbara Kuhr, que cuidaram do design da revista até 1998. O logo alterna letras com e sem serifa, para mostrar a tensão entre o impresso e o eletrônico. Coral, verde e azul-petróleo se chocam na capa, com foto de Neil Selkirk, e no sumário os títulos descem em degraus por cima da imagem. Plunkett dizia que era mais importante a revista ser viva do que sutil. O exemplar está no acervo do LACMA, o museu de arte de Los Angeles."
+  },
+  {
+    "slug": "playstation",
+    "titulo": "Logo do PlayStation",
+    "autoria": [
+      "Manabu Sakamoto"
+    ],
+    "cliente": "Sony",
+    "ano": 1994,
+    "pais": "Japão",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "ludico",
+      "vetorial"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.denofgeek.com/games/the-playstation-almost-had-a-very-different-logo/",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:PlayStation_logo_colour_3.svg",
+    "cor": "#EF1C24",
+    "fontes": [
+      "https://www.denofgeek.com/games/the-playstation-almost-had-a-very-different-logo/",
+      "https://www.typeroom.eu/playstation-turns-25-the-good,-the-bad-and-the-glorious-logos-revealed",
+      "https://en.wikipedia.org/wiki/PlayStation"
+    ],
+    "porque": "O símbolo do PlayStation, de Manabu Sakamoto, criado em 1994 para o primeiro console da Sony. O P fica de pé e o S se deita no chão, como uma sombra: duas letras planas que juntas ganham profundidade. A novidade do aparelho eram os gráficos em 3D, e Sakamoto quis passar essa ideia sem dar espessura às letras, só com uma ilusão de ótica discreta. As cores são quatro que todo mundo sabe nomear: vermelho, amarelo, verde e azul. Antes desta, ele desenhou muitas outras versões."
+  },
+  {
+    "slug": "vaio",
+    "titulo": "Logo da Vaio",
+    "autoria": [
+      "Teiyu Goto"
+    ],
+    "cliente": "Sony",
+    "ano": 1996,
+    "pais": "Japão",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "monoline",
+      "minimalismo"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://peoplesgdarchive.org/item/22982/sony-vaio-logo",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Vaio.svg",
+    "cor": "#111111",
+    "fontes": [
+      "https://peoplesgdarchive.org/item/22982/sony-vaio-logo",
+      "https://en.wikipedia.org/wiki/Vaio",
+      "https://www.gizmodo.jp/article/sony_vaio_10_1/"
+    ],
+    "porque": "O logo da Vaio, a linha de computadores que a Sony lançou em 1996, desenhado por Teiyu Goto, do Creative Center da empresa, que também cuidou do nome e dos primeiros aparelhos. O V e o A formam uma onda, o sinal analógico; o I e o O são o 1 e o 0 do digital. A palavra conta, da esquerda para a direita, a passagem de um para o outro, e ainda se lê como nome. Em 2014 a Sony passou a Vaio adiante, e a empresa nova seguiu com o mesmo logo."
   },
   {
     "slug": "prenda-me-se-for-capaz",
@@ -353,6 +595,35 @@
       "https://pt.wikipedia.org/wiki/Superinteressante"
     ],
     "porque": "Revista brasileira de ciência e curiosidades da Editora Abril, nas bancas desde 1987 e conhecida pelos infográficos. A página aqui é o Mapa Literário do Brasil, de julho de 2017, com design de Thales Molina e ilustração de Ricardo Davino: o país surge recortado em camadas de papel roxo, vinho e laranja, e cada estado vira o retrato de um nome da literatura, como Guimarães Rosa em Minas e Clarice Lispector no Rio. A revista conta que, em 2002, o prêmio Malofiej, da Espanha, a elegeu a que melhor usa infográficos no mundo."
+  },
+  {
+    "slug": "formula-1",
+    "titulo": "Logo da Fórmula 1",
+    "autoria": [
+      "Wieden+Kennedy London",
+      "Richard Turley"
+    ],
+    "cliente": "Formula 1",
+    "ano": 2017,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "vetorial"
+    ],
+    "selos": [],
+    "link": "https://www.itsnicethat.com/news/wieden-and-kennedy-formula-1-graphic-design-271117",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:F1.svg",
+    "cor": "#EE0000",
+    "fontes": [
+      "https://www.itsnicethat.com/news/wieden-and-kennedy-formula-1-graphic-design-271117",
+      "https://www.creativebloq.com/news/formula-1-ditches-its-negative-space-logo",
+      "https://www.transformmagazine.net/articles/2017/f1-introduces-first-new-visual-identity-since-1993/"
+    ],
+    "porque": "O logo da Fórmula 1 mostrado no fim do GP de Abu Dhabi, em novembro de 2017, feito pela equipe de Richard Turley na Wieden+Kennedy London. Duas faixas vermelhas fazem o F e uma diagonal faz o 1, num desenho achatado e rente ao chão, como o carro. Saiu o logo do estúdio Carter Wong, usado por mais de vinte anos e famoso pelo 1 escondido no vazio entre o F e as listras. Com a marca nova vieram três fontes do designer francês Marc Rouault."
   },
   {
     "slug": "xbox-adaptive-controller",

@@ -259,5 +259,31 @@
   },
   "Irene Feleo": {
     "site": "https://www.irenefeleo.com/"
+  },
+  "Carolyn Davidson": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Carolyn_Davidson_(graphic_designer)",
+      "pt": "https://pt.wikipedia.org/wiki/Carolyn_Davidson"
+    }
+  },
+  "Frank Mason Robinson": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Frank_Mason_Robinson"
+    }
+  },
+  "William Golden": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/William_Golden_(graphic_designer)"
+    }
+  },
+  "Steff Geissbühler": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Steff_Geissb%C3%BChler"
+    }
+  },
+  "Teiyu Goto": {
+    "wikipedia": {
+      "outra": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E7%A6%8E%E7%A5%90"
+    }
   }
 }
