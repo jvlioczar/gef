@@ -5707,6 +5707,33 @@
     "porque": "É um R com três quadrados em cima. Olhe de novo e ele vira um punho fechado. É assim que Manu Lopes, de São Paulo, resolve a marca da Resystance, apresentada no projeto como um coletivo de desenvolvedores de Lagos, na Nigéria, que busca parcerias com empresas de tecnologia para abrir cargos de liderança a profissionais negros. O símbolo soma três ideias: a inicial do nome, as reticências de uma luta que continua e o punho erguido. O nome também foi montado em partes, com revolução e resistência no começo, sistema no meio e postura no fim, e é o Y que deixa o sistema à vista. A paleta tem só três cores, e os nomes explicam a escolha: Black Skin, Moon Light e Our Smile, ou pele negra, luz da lua e nosso sorriso. As letras de canto cortado lembram tela e código, e o conjunto funciona igual no crachá, na fita, no moletom e na bandeira. É uma marca que mostra de que lado está antes de a gente terminar de ler."
   },
   {
+    "slug": "anthropic-claude",
+    "titulo": "Anthropic e Claude",
+    "autoria": [
+      "Geist"
+    ],
+    "cliente": "Anthropic",
+    "ano": 2023,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "naive-design",
+      "line-art"
+    ],
+    "selos": [],
+    "link": "https://geist.co/work/anthropic",
+    "origemPrint": "https://geist.co/work/anthropic",
+    "cor": "#D79782",
+    "fontes": [
+      "https://geist.co/work/anthropic",
+      "https://www.anthropic.com/news/introducing-claude"
+    ],
+    "porque": "Duas mãos de traço solto seguram uma rede de pontinhos, e no meio está o convite: Meet Claude. Foi assim que a Anthropic apresentou seu assistente em 2023, num site desenhado pela Geist, de Portland. O estúdio acompanhou a empresa por dois anos e meio, desde a época em que ela ainda trabalhava em segredo. Primeiro veio o nome, só em letras, com uma barra inclinada no lugar do I, lembrança do código que existe por baixo. As fontes são a Styrene, de Berton Hasebe, e a Tiempos, da Klim. Depois vieram os desenhos: mãos, cabeças, redes e peças de quebra-cabeça, em linha preta e irregular sobre terracota, areia e cinza, para a conversa sobre máquinas não perder as pessoas de vista. Mão é aquilo que todo mundo que desenha esconde no bolso do personagem. Aqui ela ficou com o papel principal."
+  },
+  {
     "slug": "change-the-game",
     "titulo": "Site da Change The Game",
     "autoria": [
@@ -8958,6 +8985,71 @@
     "porque": "O abacaxi faz um avanço, de tênis, e ainda manda beijo para a hortelã. Na lata ao lado, a manga segura uma ponte de ioga com o maracujá equilibrado no joelho, e na outra o limão surfa em cima da melancia. É assim que a Real Company, energético com cafeína de guaraná criado para o mercado brasileiro, apresenta os seus sabores: sempre em dupla, sempre em movimento. A identidade é de 2025, do estúdio The Brand Side, de Buenos Aires e Lima, com direção de arte de Alex Valcarcel e personagens ilustrados com Patricia Peña. A ideia era fugir do saudável com cara de sério. As latas seguem todas a mesma planta, com nome no alto, cena no meio e uma faixa para o sabor, e só trocam as cores e o elenco. O rótulo também fala em energia, concentração e sistema imune, mas isso é assunto para outro departamento. Aqui, dá para atestar que o abacaxi treina mais do que a gente."
   },
   {
+    "slug": "grok",
+    "titulo": "Redesign do Grok",
+    "autoria": [
+      "Jon Vio",
+      "Ari Sawyers"
+    ],
+    "cliente": "xAI",
+    "ano": 2025,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "futurista"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://x.com/jondotvio/status/1892403674783404185",
+    "origemPrint": "https://x.com/jondotvio/status/1892403674783404185",
+    "cor": "#1A1A1A",
+    "fontes": [
+      "https://x.com/jondotvio/status/1892403674783404185",
+      "https://designcompass.org/en/2025/02/25/grok-new-logo/",
+      "https://www.christianpost.com/news/elon-musks-grok-ai-drops-logo-that-resembled-broken-cross.html",
+      "https://commons.wikimedia.org/wiki/File:Grok-2025-logo.svg"
+    ],
+    "porque": "Um buraco negro cabe num favicon? Jon Vio apostou que sim. O símbolo que Vio desenhou para o Grok, da xAI, parte da ideia de singularidade: um anel aberto, atravessado por um risco que afina nas duas pontas. Uma das referências veio da própria equipe da xAI, Gargantua, o buraco negro de Interestelar. Duna e 2001: Uma Odisseia no Espaço também estavam na conversa. O logo que saiu era um monograma num quadrado preto e durou menos de três meses. Arraste a barra e repare na palavra: as letras não se mexem, porque são as mesmas. Só o símbolo mudou. Vio também dá crédito a Ari Sawyers, que dirigiu o design de produto da xAI. Dizem que nada escapa de um buraco negro. Quem já entrou numa reunião para aprovar logo conhece a sensação."
+  },
+  {
+    "slug": "qodo",
+    "titulo": "Redesign da Qodo",
+    "autoria": [
+      "Qodo"
+    ],
+    "cliente": "Qodo",
+    "ano": 2025,
+    "pais": "Israel",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-logotipo",
+      "design-de-mascotes"
+    ],
+    "esteticas": [
+      "ludico",
+      "flat-design"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.qodo.ai/blog/introducing-qodo-a-new-name-the-same-commitment-to-quality/",
+    "origemPrint": "https://www.qodo.ai/blog/introducing-qodo-a-new-name-the-same-commitment-to-quality/",
+    "cor": "#7968FA",
+    "fontes": [
+      "https://www.qodo.ai/blog/introducing-qodo-a-new-name-the-same-commitment-to-quality/",
+      "https://github.com/qodo-ai/qodo-cover/discussions/288",
+      "https://en.wikipedia.org/wiki/Qodo"
+    ],
+    "porque": "Tamanduá come inseto, e em inglês inseto e erro de programa têm o mesmo nome: bug. A Qodo, de Tel Aviv, revisa código com inteligência artificial e pôs um tamanduá no logo. Antes a empresa se chamava CodiumAI, e o símbolo eram formas verdes sobrepostas. Em setembro de 2024 virou Qodo, mistura de quality e code, e o vídeo do anúncio guarda o “od” do nome antigo e troca o que está em volta. O bicho chegou em fevereiro de 2025: corpo branco, contorno preto e grosso, focinho escapando de um círculo roxo. Na apresentação, a equipe conta que esses animais comem até 30 mil insetos por dia. A empresa não diz quem desenhou. Já os óculos escuros dentro do escritório dispensam explicação: todo estúdio tem alguém assim."
+  },
+  {
     "slug": "brisbane-vegan-guide",
     "titulo": "Brisbane Vegan Guide",
     "autoria": [
@@ -11739,5 +11831,70 @@
       "https://www.figma.com/blog/code-craft-and-the-making-of-nested-folders/"
     ],
     "porque": "This Is Random é a série em que Sebastian Cestaro, de Buenos Aires, junta tudo o que ilustrou nos últimos meses. A edição #18 vai de agosto a novembro de 2026 e tem trabalhos para o blog do Figma, The Guardian, Bloomberg Businessweek e The New York Times, além de peças pessoais. À esquerda, a ilustração para o The Washington Sun conta um caso real: cerca de mil pessoas foram a um parque de Washington só para comer maçã juntas. À direita, a livraria Readings, de Melbourne, cabe na palma da mão numa campanha de Dia dos Pais, que na Austrália cai em setembro. Os assuntos não têm nada a ver um com o outro. O que dá unidade é o jeito de pintar: degradê com grão, contorno fino e uma brincadeira constante com a escala, com gente miúda ao lado de coisa enorme, ou o contrário. O convite do parque pedia duas maçãs por pessoa. Cestaro levou três, e nenhuma passa na catraca do metrô."
+  },
+  {
+    "slug": "artificial-analysis",
+    "titulo": "Redesign da Artificial Analysis",
+    "autoria": [
+      "Artificial Analysis"
+    ],
+    "cliente": "Artificial Analysis",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "flat-design",
+      "corporativo"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://artificialanalysis.ai/articles/a-new-look-for-artificial-analysis",
+    "origemPrint": "https://artificialanalysis.ai/articles/a-new-look-for-artificial-analysis",
+    "cor": "#8842FD",
+    "fontes": [
+      "https://artificialanalysis.ai/articles/a-new-look-for-artificial-analysis",
+      "https://artificialanalysis.ai/brand-kit",
+      "https://artificialanalysis.ai/about"
+    ],
+    "porque": "A Artificial Analysis mede modelos de inteligência artificial e vive de gráfico. Em abril de 2026, a empresa de São Francisco aposentou o triângulo em forma de A e pôs no lugar dois traços que sobem em rampa, cada um com um quadradinho ao lado. A animação do anúncio mostra o caminho inteiro: o triângulo vira um quadrado, o quadrado se parte em duas barras iguais, as barras sobem e está pronto o símbolo. As letras sem serifa deram lugar a letras com serifa, e o preto e branco ganhou a companhia de um roxo vivo. A empresa não diz quem desenhou nem explica o que o símbolo quer dizer. A gente viu um gráfico subindo. Em apresentação de empresa, ele só conhece esse caminho."
+  },
+  {
+    "slug": "openrouter",
+    "titulo": "Redesign da OpenRouter",
+    "autoria": [
+      "Chris Toffoli",
+      "Julian Thayn"
+    ],
+    "cliente": "OpenRouter",
+    "ano": 2026,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "bauhaus",
+      "flat-design",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://christoffoli.squarespace.com/openrouter",
+    "origemPrint": "https://christoffoli.squarespace.com/openrouter",
+    "cor": "#C7FE02",
+    "fontes": [
+      "https://openrouter.ai/blog/announcements/brand-refresh/",
+      "https://christoffoli.squarespace.com/openrouter",
+      "https://openrouter.ai/brand",
+      "https://rebrandlog.com/rebrand/openrouter-2026/"
+    ],
+    "porque": "Um quadrado, três círculos e um triângulo. Some tudo e aparece um O agarrado num R. É com essa conta que a OpenRouter explica o símbolo de julho de 2026, e a empresa cita a Bauhaus como raiz do desenho. O serviço distribui pedidos entre centenas de modelos de inteligência artificial, e o logo antigo mostrava isso ao pé da letra, com uma seta que se divide em duas. Chris Toffoli, ao lado de Julian Thayn, que dirige o design da empresa, trocou a explicação por uma assinatura. O nome foi para a minúscula, e a fonte da marca é a Gordita. As cores têm apelido: o verde-limão se chama Volt e fica com os fundos escuros, o roxo se chama Grape e fica com os claros. Quem perguntou na escola para que serve um triângulo retângulo já tem resposta."
   }
 ]
