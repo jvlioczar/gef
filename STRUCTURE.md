@@ -91,19 +91,20 @@ PROJETOS  ──feito por──▶  PESSOAS
 
 ## 4. Taxonomia
 
-### 4.1 As 30 disciplinas (as mesmas para Projetos e Pessoas)
+### 4.1 As 32 disciplinas (as mesmas para Projetos e Pessoas)
 
-É uma lista só, compartilhada pelos dois eixos. Para a navegação não virar uma parede de 29 botões, as disciplinas ficam agrupadas em 8 famílias. O número de cada uma é fixo e entra no código de catálogo (§5): disciplina nova ganha o próximo número livre, mesmo que entre numa família antiga (é o caso de Storytelling, 26).
+É uma lista só, compartilhada pelos dois eixos. Para a navegação não virar uma parede de botões, as disciplinas ficam agrupadas em 9 famílias. O número de cada uma é fixo e entra no código de catálogo (§5): disciplina nova ganha o próximo número livre, mesmo que entre numa família antiga (é o caso de Storytelling, 26).
 
-**Ordem e números (2026-12-12):** no site, as famílias e as disciplinas seguem uma ordem de leitura, não a numeração: do plano ao tempo, ao objeto, à tela, ao público, aos sistemas e à IA (Marca & Gráfico → Imagem → Movimento → Objeto & Ofício → Digital & Interação → Conteúdo & Social → Sistemas & Futuro → Criação com IA; dentro de cada família, do fundamento ao derivado, por exemplo Design gráfico → Design editorial → Branding → Redesign → Voz de marca). A ordem vive em `src/data/taxonomia.js`. Os números não aparecem nas listas, só no código das obras. A definição de uma frase de cada disciplina, que aparece no glossário, fica em `src/data/disciplinas.json` e `src/data/en/disciplinas.json`.
+**Ordem e números (2026-12-12):** no site, as famílias e as disciplinas seguem uma ordem de leitura, não a numeração: do plano ao tempo, ao objeto, à tela, ao público, aos sistemas e à IA (Gráfico & Tipografia → Marca & Identidade visual → Imagem → Movimento → Objeto & Ofício → Digital & Interação → Conteúdo & Social → Sistemas & Futuro → Criação com IA; dentro de cada família, do fundamento ao derivado, por exemplo Branding → Redesign → Voz de marca). A ordem vive em `src/data/taxonomia.js`. Os números não aparecem nas listas, só no código das obras. A definição de uma frase de cada disciplina, que aparece no glossário, fica em `src/data/disciplinas.json` e `src/data/en/disciplinas.json`.
 
 | Nº | Família | Disciplina | Escopo (o que entra) |
 |---|---|---|---|
-| 01 | **Marca & Gráfico** | Branding | sistemas de identidade: símbolo, tipografia, cor, aplicações |
+| 01 | **Marca & Identidade visual** | Branding | sistemas de identidade: símbolo, tipografia, cor, aplicações |
 | 02 | | Redesign | a mudança de uma marca, produto ou interface, sempre com antes e depois |
 | 03 | | Voz de marca | como a marca fala: tom, microcopy, notificações, naming, manifesto, redes. Exemplo-padrão: Duolingo |
-| 04 | | Design gráfico | cartazes, sinalização, tipografia, peças avulsas |
+| 04 | **Gráfico & Tipografia** | Design gráfico | cartazes, sinalização, peças avulsas |
 | 05 | | Design editorial | livros, revistas, jornais, publicações digitais |
+| 32 | | Tipografia | desenho de letras: fontes, famílias tipográficas e letreiros |
 | 06 | **Objeto & Ofício** | Design de produto | objetos, mobiliário, eletrônicos |
 | 07 | | Design de embalagem | embalagens, rótulos, unboxing |
 | 08 | | Artesanato | ofício feito à mão: cerâmica, tecelagem e bordado à mão, marcenaria, encadernação |
@@ -123,6 +124,7 @@ PROJETOS  ──feito por──▶  PESSOAS
 | 19 | **Conteúdo & Social** | Social media design | sistemas visuais para redes, campanhas, templates |
 | 20 | | Criação de conteúdo | séries, canais e perfis que são referência de formato |
 | 26 | | Storytelling | ⚠ definir. Proposta: a narrativa como obra: campanhas, manifestos, cases e séries cuja força está em como a história é contada |
+| 31 | | Publicidade | campanhas que vendem um produto, uma causa ou uma ideia: cartaz, anúncio, outdoor e filme |
 | 21 | **Sistemas & Futuro** | Design de serviço | jornadas, atendimento, serviços públicos |
 | 30 | | Design inclusivo | produtos, serviços e telas que pessoas com deficiência usam como todo mundo: acessibilidade como projeto, não como remendo |
 | 22 | | Design de impacto social | projetos que resolvem problemas sociais ou ambientais |
@@ -179,7 +181,7 @@ Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e o
 
 ### 4.4 Glossário (em Aprender → Entender)
 
-O glossário reúne **as estéticas, os termos do ofício e as 30 disciplinas**, nessa ordem, com atalhos para as três partes no alto da página. É rápido e direto: uma frase que explica e, nas estéticas e nos termos, uma piada.
+O glossário reúne **as estéticas, os termos do ofício e as 32 disciplinas**, nessa ordem, com atalhos para as três partes no alto da página. É rápido e direto: uma frase que explica e, nas estéticas e nos termos, uma piada.
 
 **Formato do verbete:**
 1. Nome + época, numa linha
@@ -345,7 +347,7 @@ Vetos automáticos:
 - sistema inconsistente entre as peças;
 - mockup genérico no lugar da peça real;
 - imagem de baixa qualidade;
-- autoria que não dá para confirmar.
+- autoria que não dá para confirmar. Exceção (2026-12-23): marca pedida pelo Julio cuja autoria nenhuma fonte registra entra com o crédito "Autoria não identificada" / "Designer not identified", e o texto diz que não há registro.
 
 **Além disso, pelo menos um destes critérios** (declarado na ficha):
 1. **Reconhecimento:** prêmio de peso na área, verificável e com link
@@ -420,10 +422,12 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Glossário | `/learn/glossary/` | `/pt/aprender/glossario/` |
 | Verbete | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Termo (73) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
-| Disciplina (30) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
+| Disciplina (32) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
+| Blog | `/blog/` | `/pt/blog/` |
+| Post do blog | `/blog/<slug-en>/` | `/pt/blog/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
 
-- Os livros têm uma página por estante (design e arte, desde 2026-12-12); cada livro abre o link direto, com o "por quê" no próprio card. As redes sociais também têm uma página só, em três grupos (portfólio e comunidade, fotografia, vídeo). Os outros tipos de Aprender (cursos, sites) seguem sem página no lançamento.
+- Os livros têm uma página por estante (design e arte, desde 2026-12-12), em ordem de ano, do mais novo ao mais antigo (2026-12-23; vale o ano da primeira edição); cada livro abre o link direto, com o "por quê" no próprio card. As redes sociais também têm uma página só, em três grupos (portfólio e comunidade, fotografia, vídeo). Os outros tipos de Aprender (cursos, sites) seguem sem página no lançamento.
 - O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
 - Cada idioma tem os seus endereços. Em inglês, o verbete sai do nome em inglês (`/learn/glossary/cave-art/`), e a ficha de projeto usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design` em inglês, `?d=design-grafico` em português). Cada página aponta para a sua versão no outro idioma (botão PT/EN no topo, link no rodapé e `hreflang`).
 - As rotas são arquivos curtos em `src/pages/` (EN) e `src/pages/pt/` (PT). Todos chamam a mesma view, em `src/views/`, com `lang`.
@@ -438,7 +442,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 - Prancheta infinita na home (§10)
 - Listagens com filtros por família, disciplina, estética, selo, década e país. Os filtros ficam no endereço, então qualquer recorte vira link.
 - Ficha de projeto em formato de etiqueta de museu, com obras relacionadas (mesma autoria, mesma estética)
-- Pessoas filtráveis pelas mesmas áreas do catálogo: as 8 famílias, as 29 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
+- Pessoas filtráveis pelas mesmas áreas do catálogo: as 9 famílias, as 32 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
   - Não há página por pessoa (decisão de 2026-12-12). A lista sai da autoria das obras e só tem gente: marcas, estúdios, empresas, órgãos e equipes internas ficam fora (`src/data/autoria.json`, que também desfaz duplas como Kuntzel + Deygas em duas pessoas). Cada nome herda as disciplinas e as estéticas das obras que assina e ganha um código interno `P-001`, em ordem alfabética, que não aparece na página.
   - A página é separada por área, na ordem do site. Quem tem obra em mais de uma área aparece em cada uma, com as obras daquela área.
   - Cada pessoa tem uma fileira de ícones com os links que existem: Wikipedia (no idioma da página quando houver), site, Behance, Dribbble, Flickr, 500px, DeviantArt, ArtStation, Instagram, Vimeo, GitHub. Os links ficam em `src/data/pessoas.json`; os ícones das marcas vêm do Simple Icons (CC0) e o do site é um globo. Só entra link conferido.
@@ -521,6 +525,7 @@ Um ícone para cada seção, na linha das marcas modernistas (referência: logob
 | Pessoas | duas figuras (círculo + meio círculo) lado a lado | a lente entre as cabeças e entre os ombros | elas se aproximam |
 | Aprender | capelo de formatura: placa em losango por cima do corpo, com a borla pendurada na ponta | a fresta em V onde a placa cobre o corpo (e o trecho do cordão sobre a placa) | o chapéu sobe, como no lançamento da formatura, e a borla balança para dentro |
 | Glossário | livro aberto (dois quadrados inclinados) com uma página no meio da virada | o trecho onde a página cobre a outra | a página termina de virar |
+| Blog | folha com um lápis atravessado | o trecho em que o lápis cruza a folha | o lápis anda na linha, como quem escreve |
 | Sobre | o olho do favicon: lente de dois arcos com a pupila | a pupila, vazada na lente | o olho aperta a vista, e a pupila encolhe |
 
 O hover é um desenho só, com outros parâmetros. Cada ícone é uma função em `icones.js`, e o repouso e o hover saem dela com parâmetros diferentes. Por isso os dois caminhos têm os mesmos comandos, e o CSS anima a propriedade `d`. A forma se transforma sem perder a inversão no meio do movimento. Onde o navegador não anima `d`, o ícone fica parado.
@@ -937,3 +942,18 @@ gef/
   - **Impossible:** no logo normal não há garfo entre os dois S; ele só aparece na peça em que a JKR espelha o primeiro S. O texto diz isso.
   - **Prêmio:** só a RSPCA leva o selo, com o ouro e o prêmio principal de identidade do Brand Impact Awards de 2024. O iF da heybee não foi conferido.
   - **Imagens pequenas:** os "antes" de MIT e Rotten Tomatoes vêm da comparação da Brand New, de 1000 px de largura, e ficam um pouco macios. Os logos sem fundo próprio entram centrados em #F2F1EE ou em branco, igual ao par deles.
+- **2026-12-23, catorze trabalhos do Behance:** a pedido do Julio, entram Good Grain (2017) e Condomz (2026), em Redesign, com o "antes"; Stop One. Stop Them All. (2014) e Destroying Nature Is Destroying Life (2016), em Publicidade; Systems / Layers II (2015) e South Beach IV (2018), em Fotografia; Milenaria Serpiente, L'ADN nº 7 e Welcome to the Jungle (2016) e L'ADN: The Brain (2019), em Design editorial; Vibe Pura, CHAT Café, Ubenuki e Vegna (2026), em Embalagem, Branding e Tipografia. O catálogo vai a 247 obras.
+  - **Direitos:** o site do Matthias Heiderich pede autorização para usar as imagens; a obra está com crédito e link, e sai se ele pedir. As obras com licença CC BY-NC-ND aparecem inteiras, sem recorte.
+  - **Vibe Pura:** a página não diz o ano do projeto; 2026 é o da publicação.
+- **2026-12-23, duas disciplinas novas:** Publicidade (31), em Conteúdo & Social, e Tipografia (32), em Gráfico & Tipografia. São 32.
+- **2026-12-23, a família Marca & Gráfico vira duas:** o Julio perguntou se não deveria ser só identidade visual ou branding. Como a família também guardava design gráfico e editorial, ela se divide em **Gráfico & Tipografia** (Graphics & type) e **Marca & Identidade visual** (Brand & visual identity). São 9 famílias.
+- **2026-12-23, Blog:** nova seção no menu, com um post de boas-vindas (`src/blog/boas-vindas.pt.md` e `.en.md`). Os posts são arquivos Markdown em `src/blog/`, um por idioma, lidos por `src/lib/blog.js`. O primeiro post apresenta o site, quem faz e o nome: *good eye for* (ter olho para) e *eyeing* (estar de olho em), a ideia de o logo terminar a frase com a disciplina, e o uso irônico nas redes.
+- **2026-12-23, bios:** as descrições de Julio e Tainá na página Sobre foram refeitas com os textos que o Julio mandou.
+- **2026-12-23, treze times:** a pedido do Julio, entram os redesigns do Botafogo (1942), da Virtus.pro (2012), do Toronto Raptors e da G2 Esports (2015), da U.S. Soccer (2016), da Tailândia e da AVANGAR (2018) e do FC Nordsjælland (2019), com o "antes", e as marcas Renegades (2015), Team Liquid (2016), FURIA (2017), Austin FC e Inter Miami (2018). O catálogo vai a 260 obras.
+  - **Sem autoria identificada:** Botafogo, Virtus.pro e AVANGAR. O crédito diz isso, e o nome fica em `organizacoes`, de `src/data/autoria.json`, para não virar uma pessoa. O veto da página Sobre passou a dizer: crédito duvidoso fica de fora e, quando ninguém registrou quem fez, a ficha avisa.
+  - **Botafogo:** o "antes" é o escudo do Botafogo Football Club, de 1904 a 1942. O arquivo "Botafogo Futebol Clube" do Wikimedia Commons é de outro clube, de Ribeirão Preto.
+  - **Toronto Raptors:** o "antes" é o dinossauro na versão de 2008, sem o roxo.
+  - **Team Liquid:** a versão adotada em 2016 é um refino do logo de 2010; entra só em Branding, como o Julio pediu.
+  - **Renegades:** o crédito vem do portfólio da dinoDESIGNS no Logopond. O ano é o do registro mais antigo que encontramos.
+  - **AVANGAR:** o logo de 2017 foi recortado de uma arte de partida, porque não há arquivo limpo.
+- **2026-12-23, livros:** a pedido do Julio, entram *Logo Design Love* (David Airey, 2009; no Brasil, *Design de logotipos que todos amam*, Alta Books), *The Shape of Things* (Vilém Flusser, 1999) e *Design for the Real World* (Victor Papanek, 1971). *Designing Brand Identity*, que também estava no pedido, já fazia parte. As duas estantes passam a ir do ano mais novo ao mais antigo. Não achamos edição brasileira do Papanek; a do Flusser não existe com esse recorte, mas parte dos ensaios está em *O mundo codificado*.

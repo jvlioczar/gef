@@ -25,8 +25,10 @@ for (const l of livros) {
   vistos.add(l.slug);
 }
 
-// Primeiro os de design, depois os de arte, na ordem do arquivo. Livros não têm número (pedido do Julio em 2026-12-12).
-const ordenados = [...livros.filter((l) => l.tipo === 'design'), ...livros.filter((l) => l.tipo === 'arte')];
+// Primeiro os de design, depois os de arte; em cada estante, do ano mais novo ao mais antigo
+// (pedido do Julio em 2026-12-23). O ano é o da primeira edição. Livros não têm número (2026-12-12).
+const porAno = (tipo) => livros.filter((l) => l.tipo === tipo).sort((a, b) => b.ano - a.ano);
+const ordenados = [...porAno('design'), ...porAno('arte')];
 
 export function livrosDe(lang) {
   return ordenados.map((l) => ({

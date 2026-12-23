@@ -1,0 +1,11 @@
+---
+import Post from '../../../views/Post.astro';
+import { postsDe } from '../../../lib/blog.js';
+
+export function getStaticPaths() {
+  return postsDe('pt').map((post) => ({ params: { slug: post.endereco }, props: { post } }));
+}
+
+const { post } = Astro.props;
+---
+<Post lang="pt" post={post} />

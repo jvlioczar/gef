@@ -5,7 +5,8 @@
 // com a categoria aberta ("Good Eye for Illustration"); quando falta, o logo usa `en`.
 
 export const familias = [
-  { slug: 'marca-grafico', nome: 'Marca & Gráfico', en: 'Brand & graphics' },
+  { slug: 'grafico-tipografia', nome: 'Gráfico & Tipografia', en: 'Graphics & type' },
+  { slug: 'marca-identidade', nome: 'Marca & Identidade visual', en: 'Brand & visual identity', para: 'Brand identity' },
   { slug: 'imagem', nome: 'Imagem', en: 'Image', para: 'Images' },
   { slug: 'movimento', nome: 'Movimento', en: 'Motion' },
   { slug: 'objeto-oficio', nome: 'Objeto & Ofício', en: 'Objects & craft' },
@@ -16,11 +17,12 @@ export const familias = [
 ];
 
 export const disciplinas = [
-  { n: '04', slug: 'design-grafico', nome: 'Design gráfico', familia: 'marca-grafico', en: 'Graphic design' },
-  { n: '05', slug: 'design-editorial', nome: 'Design editorial', familia: 'marca-grafico', en: 'Editorial design' },
-  { n: '01', slug: 'branding', nome: 'Branding', familia: 'marca-grafico', en: 'Branding' },
-  { n: '02', slug: 'redesign', nome: 'Redesign', familia: 'marca-grafico', en: 'Redesign' },
-  { n: '03', slug: 'voz-de-marca', nome: 'Voz de marca', familia: 'marca-grafico', en: 'Brand voice' },
+  { n: '04', slug: 'design-grafico', nome: 'Design gráfico', familia: 'grafico-tipografia', en: 'Graphic design' },
+  { n: '05', slug: 'design-editorial', nome: 'Design editorial', familia: 'grafico-tipografia', en: 'Editorial design' },
+  { n: '32', slug: 'tipografia', nome: 'Tipografia', familia: 'grafico-tipografia', en: 'Typography' },
+  { n: '01', slug: 'branding', nome: 'Branding', familia: 'marca-identidade', en: 'Branding' },
+  { n: '02', slug: 'redesign', nome: 'Redesign', familia: 'marca-identidade', en: 'Redesign' },
+  { n: '03', slug: 'voz-de-marca', nome: 'Voz de marca', familia: 'marca-identidade', en: 'Brand voice' },
   { n: '15', slug: 'fotografia', nome: 'Fotografia', familia: 'imagem', en: 'Photography' },
   { n: '13', slug: 'ilustracao-2d', nome: 'Ilustração e design 2D', familia: 'imagem', en: 'Illustration & 2D design', para: 'Illustration' },
   { n: '14', slug: 'ilustracao-3d', nome: 'Ilustração e design 3D', familia: 'imagem', en: 'Illustration & 3D design', para: '3D' },
@@ -37,6 +39,7 @@ export const disciplinas = [
   { n: '09', slug: 'ui-ux-web', nome: 'UI/UX & Web design', familia: 'digital-interacao', en: 'UI/UX & web design', para: 'UI/UX & web' },
   { n: '11', slug: 'interatividade', nome: 'Interatividade', familia: 'digital-interacao', en: 'Interactivity' },
   { n: '12', slug: 'design-de-jogos', nome: 'Design de jogos', familia: 'digital-interacao', en: 'Game design' },
+  { n: '31', slug: 'publicidade', nome: 'Publicidade', familia: 'conteudo-social', en: 'Advertising' },
   { n: '26', slug: 'storytelling', nome: 'Storytelling', familia: 'conteudo-social', en: 'Storytelling' },
   { n: '20', slug: 'criacao-de-conteudo', nome: 'Criação de conteúdo', familia: 'conteudo-social', en: 'Content creation', para: 'Content' },
   { n: '19', slug: 'social-media', nome: 'Social media design', familia: 'conteudo-social', en: 'Social media design', para: 'Social media' },

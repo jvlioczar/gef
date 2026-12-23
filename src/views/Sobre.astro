@@ -46,7 +46,7 @@ const conteudo = {
         'sistema inconsistente entre as peças',
         'mockup genérico no lugar da peça real',
         'imagem de baixa qualidade',
-        'autoria que não dá para confirmar',
+        'crédito duvidoso (quando ninguém registrou quem fez, a ficha avisa)',
       ],
       alem: 'Além de impecável, a obra precisa de pelo menos uma destas três coisas:',
       criterios: [
@@ -59,7 +59,7 @@ const conteudo = {
     quem: {
       titulo: 'Quem faz',
       lead: 'Cada obra precisa do sim dos dois. Um sim só não vale.',
-      texto: 'Tainá e Julio são designers gráficos de longa data e fazem a curadoria a quatro mãos.',
+      texto: 'A curadoria é feita a quatro mãos, com pelo menos um oceano no meio: Tainá no Brasil, Julio na Austrália.',
       behance: ' no Behance',
       etiqueta: 'curadoria',
       retratos: {
@@ -111,7 +111,7 @@ const conteudo = {
         'a system that’s inconsistent across pieces',
         'a generic mockup instead of the real piece',
         'low-quality images',
-        'authorship that can’t be confirmed',
+        'doubtful credits (when nobody recorded who made it, the page says so)',
       ],
       alem: 'Besides being impeccable, the work needs at least one of these three things:',
       criterios: [
@@ -124,7 +124,7 @@ const conteudo = {
     quem: {
       titulo: 'Who makes it',
       lead: 'Every work needs a yes from both. One yes isn’t enough.',
-      texto: 'Tainá and Julio are longtime graphic designers, and the curation takes all four hands.',
+      texto: 'The curation takes four hands, with at least one ocean in between: Tainá in Brazil, Julio in Australia.',
       behance: ' on Behance',
       etiqueta: 'curator',
       retratos: {
@@ -154,8 +154,8 @@ const c = conteudo[lang];
 // Tainá à esquerda e Julio à direita: cada cabeça olha para o meio da página.
 const [julio, taina] = autores;
 const criadores = [
-  { ...taina, id: 'taina', linhas: ['Tainá', 'Rodrigues'], cabeca: cabecaTaina, lugar: 'lg:col-start-1' },
-  { ...julio, id: 'julio', linhas: ['Julio Cesar', 'Prava'], cabeca: cabecaJulio, lugar: 'criador-direita lg:col-start-9' },
+  { ...taina, linhas: ['Tainá', 'Rodrigues'], cabeca: cabecaTaina, lugar: 'lg:col-start-1' },
+  { ...julio, linhas: ['Julio Cesar', 'Prava'], cabeca: cabecaJulio, lugar: 'criador-direita lg:col-start-9' },
 ];
 
 
@@ -247,6 +247,12 @@ const ld = {
             </span>
             <span class="sr-only">{nome}{c.quem.behance}</span>
           </a>
+        ))}
+        {criadores.map(({ nome, bio, lugar }) => (
+          <div class:list={['criador-bio', lugar]}>
+            <p class="titulo text-[15px] lg:hidden">{nome}</p>
+            <p>{bio[lang]}</p>
+          </div>
         ))}
       </section>
 

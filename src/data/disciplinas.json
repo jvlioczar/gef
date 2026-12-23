@@ -1,6 +1,7 @@
 {
   "design-grafico": "Comunicação visual com tipografia, imagem e composição, do cartaz à sinalização.",
   "design-editorial": "Projeto de publicações como livros, revistas e jornais, com grid, hierarquia e ritmo de leitura.",
+  "tipografia": "Desenho de letras: fontes, famílias tipográficas e letreiros feitos para um uso, do texto miúdo ao título gigante.",
   "branding": "Construção da identidade de uma marca: nome, logo, cores, tipografia e o jeito como tudo aparece junto.",
   "redesign": "Revisão de uma identidade ou peça que já existe, para atualizar sem perder o que o público reconhece.",
   "voz-de-marca": "O jeito de escrever e de falar de uma marca, do tom das frases à escolha das palavras.",
@@ -20,6 +21,7 @@
   "ui-ux-web": "Telas de sites e aplicativos: o que se vê (UI), como se usa (UX) e como tudo funciona na web.",
   "interatividade": "Experiências que respondem a quem usa: instalações, sites experimentais, WebGL e realidade aumentada ou virtual.",
   "design-de-jogos": "Criação de jogos: regras, fases, personagens, interface e o visual que amarra tudo.",
+  "publicidade": "Campanhas que vendem um produto, uma causa ou uma ideia: cartaz, anúncio, outdoor e filme.",
   "storytelling": "A narrativa como obra: campanhas, manifestos e séries cuja força está em como a história é contada.",
   "criacao-de-conteudo": "Produção contínua de posts, vídeos e textos para um público que acompanha.",
   "social-media": "Peças para redes sociais, pensadas para o formato, o ritmo e a rolagem de cada plataforma.",

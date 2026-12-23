@@ -1,4 +1,4 @@
-// Ícones das seções (as quatro do menu e o Sobre). Fonte única: o site (Icone.astro) e tools/icones.mjs leem daqui.
+// Ícones das seções do menu. Fonte única: o site (Icone.astro) e tools/icones.mjs leem daqui.
 //
 // A regra da família: duas formas primitivas se sobrepõem e, onde se cruzam, a cor inverte
 // (fill-rule evenodd). É da inversão que sai a segunda leitura de cada marca.
@@ -60,6 +60,11 @@ const desenhos = {
   glossario: ({ borda }) => [
     paginaEsquerda(4), paginaDireita(4), poligono(12, 6, borda, 1, borda, 15, 12, 20),
   ].join(''),
+  // Folha com um lápis atravessado; onde os dois se cruzam, a cor inverte. `dx` anda com o lápis na linha.
+  blog: ({ dx }) => [
+    retangulo(1, 5, 16, 18),
+    poligono(6 + dx, 18, 7.77 + dx, 12.69, 17.23 + dx, 3.23, 20.77 + dx, 6.77, 11.31 + dx, 16.23),
+  ].join(''),
   // O olho do favicon: a lente com a pupila vazada.
   sobre: ({ abertura, pupila }) => lente(abertura) + circulo(12, 12, pupila),
 };
@@ -70,6 +75,7 @@ const parametros = {
   pessoas: { repouso: { dx: 4 }, hover: { dx: 2.6 } },
   aprender: { repouso: { alto: 0, giro: 0 }, hover: { alto: 1.6, giro: 12 } },
   glossario: { repouso: { borda: 19 }, hover: { borda: 5 } },
+  blog: { repouso: { dx: 2 }, hover: { dx: -2 } },
   sobre: { repouso: { abertura: 7.5, pupila: 3.5 }, hover: { abertura: 4, pupila: 2.4 } },
 };
 
@@ -78,10 +84,11 @@ const textos = {
   pessoas: ['Pessoas', 'Duas pessoas lado a lado. Onde se encontram, a cor inverte e sobra uma lente entre as cabeças. No hover, elas se aproximam.'],
   aprender: ['Aprender', 'Um capelo de formatura: a placa em losango por cima do corpo; onde se cruzam, a cor inverte e sobra uma fresta em V. No hover, o chapéu sobe, como no lançamento da formatura, e a borla balança.'],
   glossario: ['Glossário', 'Um livro aberto com uma página no meio da virada; onde ela cobre a outra, a cor inverte. No hover, a página termina de virar.'],
+  blog: ['Blog', 'Uma folha com um lápis atravessado; onde o lápis passa por cima, a cor inverte. No hover, ele volta para o começo da linha, pronto para escrever a próxima.'],
   sobre: ['Sobre', 'O olho do favicon: uma lente de dois arcos com a pupila vazada. No hover, ele aperta a vista, como quem confere o kerning.'],
 };
 
-export const ordemIcones = ['projetos', 'pessoas', 'aprender', 'glossario', 'sobre'];
+export const ordemIcones = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'];
 
 export const icones = Object.fromEntries(ordemIcones.map((chave) => [chave, {
   nome: textos[chave][0],

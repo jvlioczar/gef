@@ -7,10 +7,13 @@ const FOLGA = 1.04; // kerning e arredondamento
 const ICONE = 0.95; // ícone de 0,79em + vão de 0,16em antes do texto
 
 // Palavras ligadas por espaço fixo (\u00a0) não quebram: contam como uma só.
-const largura = (palavra) => [...palavra.toLocaleUpperCase()].reduce((soma, c) => soma + (medidas[c === '\u00a0' ? ' ' : c] ?? 1), 0);
+const largura = (palavra) => [...palavra.toLocaleUpperCase()].reduce((soma, c) => soma + (c === '\u2060' ? 0 : medidas[c === '\u00a0' ? ' ' : c] ?? 1), 0);
 
 // "Pintura a óleo" quebra antes do "a", não depois: palavrinha de ligação fica com a palavra curta que vem a seguir.
 export const semPonta = (texto) => texto.replace(/ (a|e|de|do|da|&) (?=\S{1,5}(\s|$))/gi, ' $1\u00a0');
+
+// Título de post do Blog: palavra com hífen fica inteira (o \u2060 proíbe a quebra depois do hífen) e o nome do site não larga o For sozinho.
+export const tituloPost = (texto) => semPonta(texto).replace(/-(?=\p{L})/gu, '-\u2060').replace('Good Eye For', 'Good Eye\u00a0For');
 
 // A entrelinha dos títulos é fechada (0,86). Acento numa palavra que pode cair na linha de baixo, ou cedilha
 // e vírgula na de cima, encostariam na outra linha: nesses títulos ela abre só o necessário.
@@ -25,7 +28,7 @@ function entrelinha(texto) {
 }
 
 export function caber(texto, tamanho, { icone = false } = {}) {
-  const maior = Math.max(...String(texto).split(/ +|(?<=-)/).map(largura));
+  const maior = Math.max(...String(texto).split(/ +|(?<=-)(?!\u2060)/).map(largura));
   const em = (maior + (icone ? ICONE : 0)) * FOLGA;
   const linha = entrelinha(String(texto));
   return `font-size:min(${tamanho}, 100cqi / ${em.toFixed(3)})${linha ? `;line-height:${linha.toFixed(2)}` : ''}`;

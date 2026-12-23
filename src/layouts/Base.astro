@@ -9,13 +9,15 @@ import Marca from '../components/Marca.astro';
 import { cssCursores } from '../data/icones.js';
 import { autores } from '../data/autores.js';
 import { dadosDe } from '../lib/dados.js';
+import { postsDe } from '../lib/blog.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 
 // `para`: o que completa o logo ("Good Eye For …") quando a página é de uma categoria.
 // `alternativa`: o endereço desta mesma página no outro idioma.
 // `imagem`: a imagem de compartilhamento (1200 × 630); sem ela vale a do site, gerada por tools/og.mjs.
-const { lang, titulo, descricao, atual = '', para = '', alternativa, imagem, imagemAlt } = Astro.props;
+// `artigo`: a data (AAAA-MM-DD) quando a página é um post do Blog.
+const { lang, titulo, descricao, atual = '', para = '', alternativa, imagem, imagemAlt, artigo } = Astro.props;
 const t = textos[lang];
 const outra = outroIdioma(lang);
 const { projetos, familias, disciplinas, esteticas, termos, gruposTermos, obrasComEstetica, hrefEstetica } = dadosDe(lang);
@@ -34,10 +36,11 @@ const indiceBusca = {
   // Todas as estéticas entram, procuradas pelo nome nos dois idiomas; cada uma leva ao seu verbete.
   esteticas: esteticas.map((e) => ({ nome: e.nome, outroNome: e.outroNome, obras: obrasComEstetica(e.slug).length, href: hrefEstetica(e.slug) })),
   termos: termos.map((x) => ({ nome: x.nome, outroNome: x.outroNome, grupo: gruposTermos.find((g) => g.slug === x.grupo).nome, href: x.href })),
+  posts: postsDe(lang).map((p) => ({ titulo: p.titulo, descricao: p.descricao, href: p.href })),
   disciplinas: disciplinas.map((d) => ({ nome: d.nome, outroNome: d.outroNome, familia: familias.find((f) => f.slug === d.familia)?.nome, href: d.href })),
 };
 
-const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'sobre'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
+const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
 ---
 <!doctype html>
 <html lang={locais[lang].html}>
@@ -54,7 +57,8 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'sobre'].map((chave
         <link rel="alternate" hreflang="x-default" href={versoes.en} />
       </>
     )}
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={artigo ? 'article' : 'website'} />
+    {artigo && <meta property="article:published_time" content={artigo} />}
     <meta property="og:site_name" content="Good Eye For" />
     <meta property="og:locale" content={locais[lang].og} />
     <meta property="og:locale:alternate" content={locais[outra].og} />
@@ -113,11 +117,11 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'sobre'].map((chave
         >{t.base.idioma.sigla}</a>
       </div>
       </div>
-      <nav aria-label={t.base.menu} class="margem -mt-1 grid grid-cols-[repeat(5,auto)] pb-2 min-[1140px]:hidden">
+      <nav aria-label={t.base.menu} class="margem -mt-1 grid grid-cols-[repeat(6,auto)] pb-2 max-sm:px-1.5 min-[1140px]:hidden">
         {nav.map((item) => (
           <a
             href={item.href}
-            class:list={['titulo com-icone flex flex-col items-center gap-1.5 rounded-[10px] px-1 py-2 text-[min(10px,2.4vw)] tracking-normal', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite']}
+            class:list={['titulo com-icone flex flex-col items-center gap-1.5 rounded-[10px] px-[2px] py-2 text-[min(10px,2.4vw)] sm:px-1 tracking-normal', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite']}
             aria-current={atual === item.chave ? 'page' : undefined}
           ><Icone nome={item.chave} class:list={['size-[18px]', atual === item.chave && 'text-selecao']} />{item.rotulo}</a>
         ))}
@@ -137,7 +141,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'sobre'].map((chave
           </p>
           <p class="mt-2 max-w-[46ch] text-[15px] text-grafite">{t.base.rodapePiada}</p>
         </div>
-        <nav aria-label={t.base.rodape} class="grid grid-flow-col grid-cols-2 grid-rows-4 gap-x-8 gap-y-2.5 text-[15px] md:col-span-5 md:col-start-8 lg:col-span-4">
+        <nav aria-label={t.base.rodape} class="grid grid-flow-col grid-cols-2 grid-rows-4 items-center gap-x-8 gap-y-2.5 text-[15px] md:col-span-5 md:col-start-8 lg:col-span-4">
           {nav.slice(0, -1).map((item) => <a href={item.href} class="titulo self-center text-[14px] tracking-normal text-grafite hover:text-papel">{item.rotulo}</a>)}
           <a href={rota(lang, 'sobre')} class="text-grafite hover:text-papel">{t.nav.sobre}</a>
           <a href={enderecoOutro} hreflang={locais[outra].html} lang={locais[outra].html} data-astro-reload class="text-grafite hover:text-papel">{t.base.idioma.nome}</a>

@@ -9,6 +9,7 @@ const caminhos = {
   livrosDesign: { en: '/learn/design-books/', pt: '/pt/aprender/livros-de-design/' },
   livrosArte: { en: '/learn/art-books/', pt: '/pt/aprender/livros-de-arte/' },
   redes: { en: '/learn/networks/', pt: '/pt/aprender/redes/' },
+  blog: { en: '/blog/', pt: '/pt/blog/' },
   sobre: { en: '/about/', pt: '/pt/sobre/' },
 };
 

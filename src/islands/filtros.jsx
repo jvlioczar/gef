@@ -70,7 +70,7 @@ export function useFiltros(familias, esteticas, extras = {}, selos = SEM_SELOS) 
   return { filtros, setFiltros, mudar, limpar, familiaDaDisciplina };
 }
 
-// As 8 famílias sempre à vista; a família aberta mostra as suas disciplinas.
+// As famílias sempre à vista; a família aberta mostra as suas disciplinas.
 export function FiltroArea({ lang, familias, filtros, setFiltros, mudar, contarFamilia, contarDisciplina }) {
   const t = textos[lang];
   const familiaAtual = familias.find((f) => f.slug === filtros.f);

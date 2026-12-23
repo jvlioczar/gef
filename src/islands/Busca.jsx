@@ -7,7 +7,7 @@ import { textos } from '../i18n/textos.js';
 
 const normalizar = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
-// Paleta de comandos (⌘K): busca obras, estéticas, termos e disciplinas.
+// Paleta de comandos (⌘K): busca obras, estéticas, termos, posts do Blog e disciplinas.
 function Busca({ lang, indice }) {
   const t = textos[lang].busca;
   const [aberta, setAberta] = useState(false);
@@ -53,9 +53,11 @@ function Busca({ lang, indice }) {
       .map((e) => ({ tipo: t.esteticas, rotulo: e.nome, detalhe: e.obras > 0 ? t.comObras(e.obras) : t.soVerbete, href: e.href }));
     const termos = indice.termos.filter((x) => bate(x.nome, x.outroNome)).slice(0, q ? 6 : 3)
       .map((x) => ({ tipo: t.termos, rotulo: x.nome, detalhe: x.grupo, href: x.href }));
+    const posts = indice.posts.filter((p) => q && bate(p.titulo, p.descricao, 'blog')).slice(0, 4)
+      .map((p) => ({ tipo: t.posts, rotulo: p.titulo, detalhe: '', href: p.href }));
     const disciplinas = indice.disciplinas.filter((d) => bate(d.nome, d.outroNome)).slice(0, q ? 6 : 3)
       .map((d) => ({ tipo: t.disciplinas, rotulo: d.nome, detalhe: d.familia, href: d.href }));
-    return [...obras, ...esteticas, ...termos, ...disciplinas];
+    return [...obras, ...esteticas, ...termos, ...posts, ...disciplinas];
   }, [termo, indice, t]);
 
   async function ir(item) {

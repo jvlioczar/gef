@@ -213,6 +213,58 @@
     }
   },
   {
+    "slug": "logo-design-love",
+    "tipo": "design",
+    "titulo": "Logo Design Love",
+    "autoria": [
+      "David Airey"
+    ],
+    "ano": 2009,
+    "link": "https://www.logodesignlove.com/book",
+    "cor": "#E23D5B",
+    "porque": {
+      "pt": "O processo inteiro de um logo, da primeira conversa com o cliente à apresentação final, com casos reais e conselhos sobre preço e feedback. A terceira edição, de 2026, tem cerca de 40% de material novo.",
+      "en": "The whole logo process, from the first conversation with a client to the final presentation, with real cases and advice on pricing and feedback. The third edition, from 2026, is around 40 percent new."
+    },
+    "em_portugues": {
+      "titulo": "Design de logotipos que todos amam",
+      "editora": "Alta Books",
+      "ano": 2010
+    }
+  },
+  {
+    "slug": "the-shape-of-things",
+    "tipo": "design",
+    "titulo": "The Shape of Things",
+    "autoria": [
+      "Vilém Flusser"
+    ],
+    "ano": 1999,
+    "link": "https://reaktionbooks.co.uk/work/the-shape-of-things",
+    "cor": "#F28C28",
+    "porque": {
+      "pt": "Ensaios curtos sobre coisas comuns, como rodas, tapetes, potes, guarda-chuvas e tendas, para defender que o futuro depende do design. No Brasil, onde Flusser viveu por três décadas, vários deles saíram na coletânea O mundo codificado.",
+      "en": "Short essays on ordinary things, such as wheels, carpets, pots, umbrellas and tents, that make the case that our future depends on design. It was the first time Flusser’s writing on the subject was gathered in English."
+    },
+    "em_portugues": null
+  },
+  {
+    "slug": "design-for-the-real-world",
+    "tipo": "design",
+    "titulo": "Design for the Real World",
+    "autoria": [
+      "Victor Papanek"
+    ],
+    "ano": 1971,
+    "link": "https://www.thamesandhudson.com/products/design-for-the-real-world",
+    "cor": "#3B4CCA",
+    "porque": {
+      "pt": "Papanek cobra responsabilidade de quem projeta: menos produto inútil e inseguro, mais design contra a poluição, a obsolescência e a falta do básico. Traduzido para mais de vinte línguas.",
+      "en": "Papanek holds designers responsible for what they make: fewer useless, unsafe products and more design against pollution, obsolescence and want. Translated into more than twenty languages."
+    },
+    "em_portugues": null
+  },
+  {
     "slug": "the-story-of-art",
     "tipo": "arte",
     "titulo": "The Story of Art",

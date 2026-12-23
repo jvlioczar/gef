@@ -31,6 +31,38 @@
     "porque": "A assinatura da Coca-Cola, escrita por Frank Mason Robinson, contador e sócio de John Pemberton, que também deu o nome à bebida. No primeiro anúncio, de maio de 1886, o nome saiu em letra comum de jornal, com serifa e ponto final. Robinson achava que os dois C ficariam bem na propaganda e adaptou a caligrafia spenceriana, usada na correspondência comercial da época. A empresa conta essa história a partir de 1886; o registro da marca nos Estados Unidos declara o uso desde junho de 1887. O desenho passou por ajustes, e continua reconhecível de longe."
   },
   {
+    "slug": "botafogo",
+    "titulo": "Escudo do Botafogo",
+    "autoria": [
+      "Autoria não identificada"
+    ],
+    "cliente": "Botafogo de Futebol e Regatas",
+    "ano": 1942,
+    "pais": "Brasil",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico",
+      "brasil"
+    ],
+    "link": "https://museubotafogo.org/historia-museu-digital/simbolos/",
+    "origemPrint": "https://www.worldsoccerpins.com/historical-crests-brazil-botafogo",
+    "cor": "#111111",
+    "fontes": [
+      "https://museubotafogo.org/historia-museu-digital/simbolos/",
+      "https://www.lance.com.br/botafogo/escudo-do-botafogo-como-surgiu-e-historia-do-simbolo.html",
+      "https://www.worldsoccerpins.com/historical-crests-brazil-botafogo",
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas"
+    ],
+    "porque": "Em 1942, dois clubes do Rio que dividiam o nome Botafogo, um de remo e um de futebol, viraram um só, e o escudo contou a fusão sem escrever nada. Do futebol ficou a forma, de inspiração suíça, que Basílio Viana Júnior desenhou a nanquim em 1904. O monograma BFC saiu, e no lugar dele entrou a estrela do clube de remo, branca sobre preto. Sem nome, sem data e sem bola. O contorno foi ajustado várias vezes desde então, mas a ideia continua a mesma. Em 1998, o escudo esteve entre os cinquenta projetos brasileiros escolhidos para a Bienal de Design Gráfico. Não encontramos registro de quem desenhou a versão de 1942."
+  },
+  {
     "slug": "cbs",
     "titulo": "Olho da CBS",
     "autoria": [
@@ -496,6 +528,35 @@
     "porque": "O logo da Guild of Food Writers, a associação britânica de quem escreve sobre comida, fundada em 1984. É o bico de uma caneta-tinteiro, e o furo e a fenda do bico formam uma colher. A escrita e a comida cabem no mesmo desenho, sem um traço a mais. Do estúdio 300million, com Matt Baxter e Martin Lawless na direção de design e Katie Morgan e Natalie Turner no design. Ganhou um Wood Pencil do D&AD em 2006, e a associação ainda usa o desenho no topo do site."
   },
   {
+    "slug": "virtus-pro",
+    "titulo": "Redesign da Virtus.pro",
+    "autoria": [
+      "Autoria não identificada"
+    ],
+    "cliente": "Virtus.pro",
+    "ano": 2012,
+    "pais": "Rússia",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "vetorial",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://www.cybersport.ru/tags/other/kogda-my-obsuzhdali-cvet-ya-vsemi-silami-zashishalsya-ot-oranzhevogo-kak-pridumyvali-logotipy-virtus-pro",
+    "origemPrint": "https://quberten.com/content/virtuspro-logo",
+    "cor": "#F2661B",
+    "fontes": [
+      "https://www.cybersport.ru/tags/other/kogda-my-obsuzhdali-cvet-ya-vsemi-silami-zashishalsya-ot-oranzhevogo-kak-pridumyvali-logotipy-virtus-pro",
+      "https://www.cybersport.ru/tags/other/Novyy-logotip-i-forma-Virtuspro",
+      "https://quberten.com/content/virtuspro-logo",
+      "https://en.wikipedia.org/wiki/Virtus.pro"
+    ],
+    "porque": "O clube russo de esports existe desde 2003 e já tinha um urso, só que de metal, cheio de reflexos que sumiam em tamanho pequeno e na camisa. Em 2012, a encomenda foi um logo que funcionasse em produto, site e vídeo, e a referência foram os times da NBA e da NHL que usam bichos. O urso novo aparece de perfil, em poucas formas chapadas, com contorno grosso e uma faixa laranja atrás. Aleksey “LeX” Kolesnikov, nome histórico do time, resistiu ao laranja por uma semana, até perder a discussão. A cor sobreviveu ao restyling de 2018. As reportagens falam dos designers sem dizer quem eram."
+  },
+  {
     "slug": "kurzgesagt",
     "titulo": "Kurzgesagt",
     "autoria": [
@@ -671,6 +732,37 @@
     "porque": "A identidade do MIT Media Lab, de Michael Bierut e Aron Fay, da Pentagram, lançada em outubro de 2014. As letras M e L são desenhadas numa grade de sete por sete quadrados, a mesma do logo anterior, que gerava uma versão colorida diferente para cada pessoa do laboratório. Com a mesma grade, cada um dos 23 grupos de pesquisa ganhou o seu próprio sinal. Assim a família varia sem deixar de parecer família. A solução lembra as sete barras que Muriel Cooper desenhou para a MIT Press nos anos 1960. Foi indicada ao Designs of the Year, do Design Museum, em 2015."
   },
   {
+    "slug": "wwf-poachers",
+    "titulo": "Stop One. Stop Them All.",
+    "autoria": [
+      "Leo Burnett Sydney",
+      "Illusion CGI Studio"
+    ],
+    "cliente": "WWF Austrália",
+    "ano": 2014,
+    "pais": "Austrália",
+    "disciplinas": [
+      "publicidade",
+      "ilustracao-3d",
+      "impacto-social"
+    ],
+    "esteticas": [
+      "hiper-realismo",
+      "cinematografico"
+    ],
+    "selos": [
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/26745377/WWF-Poachers-Campaign",
+    "cor": "#A9B7BF",
+    "fontes": [
+      "https://www.behance.net/gallery/26745377/WWF-Poachers-Campaign",
+      "https://www.illusion.co.th/stop-them-all",
+      "https://www.oneclub.org/press/-the-one-show-announces-2015-winners"
+    ],
+    "porque": "Três cartazes da WWF Austrália contra o tráfico de animais, criados em 2014 pela Leo Burnett Sydney, com imagem do Illusion CGI Studio, da Tailândia. Cada um é uma pirâmide humana. Embaixo, quem mata; no meio, quem transporta e vende; no topo, quem compra, de peça entalhada na mão, vestido de tigre ou com a tigela de sopa de barbatana. O desenho explica de uma vez uma cadeia que pediria parágrafos, e a frase fecha a conta: se uma pessoa sai do lugar, todas caem. A cena é dura, com sangue à vista, porque o assunto é. Levou o prêmio principal de mídia impressa e exterior do One Show de 2015."
+  },
+  {
     "slug": "logitech",
     "titulo": "Logo da Logitech",
     "autoria": [
@@ -730,6 +822,115 @@
     "porque": "A marca da Mister Cooper, empresa britânica de sorvetes alcoólicos e gourmet, só para adultos. O nome inteiro cabe numa marca de batom: Mister no lábio de cima, Cooper no de baixo e, no vão entre os dois, ice cream em espaço negativo. O desenho da Johnson Banks começou no papel, traçado à mão, e o especialista em lettering Rob Clarke ajudou a acertar as curvas. O logo também funciona como carimbo: vai direto no copo e no guardanapo brancos, o que deixou o lançamento mais barato. Venceu a categoria Artisan do Brand Impact Awards de 2015."
   },
   {
+    "slug": "systems-layers-ii",
+    "titulo": "Systems / Layers II",
+    "autoria": [
+      "Matthias Heiderich"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2015,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "fotografia"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "brutalismo",
+      "pastel-dreamy"
+    ],
+    "selos": [
+      "autoral"
+    ],
+    "link": "https://www.behance.net/gallery/24761522/Systems-Layers-II",
+    "cor": "#9CC4C4",
+    "fontes": [
+      "https://www.behance.net/gallery/24761522/Systems-Layers-II",
+      "https://www.matthias-heiderich.de/systems-layers-ii"
+    ],
+    "porque": "Série de 2015 em que Matthias Heiderich, de Berlim, fotografa arquitetura como quem recorta papel. São fachadas, escadas, torres e postes de Leipzig, Zurique, Berlim, Hamburgo, Essen, Dortmund, Bochum e da região da Lusácia, quase sempre isolados contra um céu liso, entre o verde e o azul. Sem rua e sem gente por perto, o concreto perde o peso e vira plano, linha e cor. Há brutalismo aqui, e a paleta é de sorveteria: rosa, menta, laranja e creme. O enquadramento faz metade do trabalho: corta o vizinho, o chão e a função do prédio, e deixa só a forma."
+  },
+  {
+    "slug": "g2-esports",
+    "titulo": "Redesign da G2 Esports",
+    "autoria": [
+      "Level99"
+    ],
+    "cliente": "G2 Esports",
+    "ano": 2015,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "vetorial"
+    ],
+    "selos": [],
+    "link": "https://l99.agency/portfolios/rebrand-g2-esports/",
+    "origemPrint": "https://tier-s.com/case-studies/g2-esports.html",
+    "cor": "#3D3D3D",
+    "fontes": [
+      "https://l99.agency/portfolios/rebrand-g2-esports/",
+      "https://tier-s.com/case-studies/g2-esports.html",
+      "https://en.wikipedia.org/wiki/G2_Esports"
+    ],
+    "porque": "A G2 nasceu com o nome Gamers2, e o logo era um G preto e um 2 vermelho, os dois inclinados. Em 2015, a Level99 trabalhou com Carlos “ocelote” Rodríguez, que fundou o time, e trocou as letras por um samurai veterano. Quer dizer, trocou em parte: o rosto é feito de um G e de um 2, desenhados para ficarem simétricos. O corte sobre um dos olhos lembra o risco que atravessava o logo antigo, e o kabuto, o capacete de guerra, fecha a silhueta. O resultado serve de escudo e de personagem ao mesmo tempo, e continua claro numa cor só."
+  },
+  {
+    "slug": "toronto-raptors",
+    "titulo": "Redesign do Toronto Raptors",
+    "autoria": [
+      "Sid Lee"
+    ],
+    "cliente": "Toronto Raptors",
+    "ano": 2015,
+    "pais": "Canadá",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://www.nba.com/raptors/press-releases/logo_121914",
+    "origemPrint": "https://en.wikipedia.org/wiki/Toronto_Raptors",
+    "cor": "#CE1141",
+    "fontes": [
+      "https://www.nba.com/raptors/press-releases/logo_121914",
+      "https://www.transformmagazine.net/articles/2015/toronto-raptors-to-spark-brand-crusade-through-rebrand/",
+      "https://en.wikipedia.org/wiki/Toronto_Raptors"
+    ],
+    "porque": "Por vinte anos, o logo do time foi um dinossauro de tênis quicando a bola. No novo, da Sid Lee, o dinossauro foi embora e deixou só o estrago: uma bola de basquete rasgada por garras, dentro de um escudo redondo. O logo foi apresentado em dezembro de 2014, no ano da campanha We The North, e estreou na temporada seguinte. O achado é tirar o personagem e manter a mordida, com três rasgos fazendo o trabalho de uma ilustração inteira. A recepção foi dividida, e muita gente lembrou do escudo do Brooklyn Nets, também redondo. A versão atual parte deste desenho."
+  },
+  {
+    "slug": "renegades",
+    "titulo": "Logo da Renegades",
+    "autoria": [
+      "dinoDESIGNS"
+    ],
+    "cliente": "Renegades",
+    "ano": 2015,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "vetorial"
+    ],
+    "selos": [],
+    "link": "https://logopond.com/dinoDESIGNS/showcase/detail/281748",
+    "origemPrint": "https://en.wikipedia.org/wiki/Renegades_(esports)",
+    "cor": "#7A1418",
+    "fontes": [
+      "https://logopond.com/dinoDESIGNS/showcase/detail/281748",
+      "https://www.behance.net/gallery/70205021/Renegades",
+      "https://en.wikipedia.org/wiki/Renegades_(esports)"
+    ],
+    "porque": "Um fora da lei resolvido com muito pouco: chapéu de caubói, bandana no rosto e dois olhos brancos no meio. O logo da Renegades, organização americana de esports, é da dinoDESIGNS e já circulava em 2015, ainda com as letras LA no alto. A ponta da bandana fecha a figura como a base de um escudo, e o nome, em letras altas e curvadas, faz as vezes da placa do saloon. Vinho, dourado e preto dão conta de tudo. A cabeça sozinha, sem o nome, também segura a marca, que é a prova final de um mascote. A organização parou em 2022. O bandido continua foragido."
+  },
+  {
     "slug": "spotify-wrapped",
     "titulo": "Spotify Wrapped",
     "autoria": [
@@ -780,6 +981,176 @@
       "https://www.logolounge.com/news/qantas-nearly-jumps-ship-on-roo"
     ],
     "porque": "O canguru da companhia aérea australiana, redesenhado pelo Houston Group com o designer Marc Newson e mostrado em outubro de 2016, para a chegada dos Boeing 787. O contorno ficou mais limpo: sumiram as patas da frente, e o corpo virou uma curva só, da cabeça à ponta da cauda. O vermelho ganhou uma sombra leve, e o triângulo assumiu a forma da cauda do avião, que é onde o canguru voa. As letras perderam a inclinação e ficaram mais finas. O canguru está na Qantas desde 1944, veio da moeda de um pêni e já teve asas, que perdeu em 1984."
+  },
+  {
+    "slug": "robin-wood",
+    "titulo": "Destroying Nature Is Destroying Life",
+    "autoria": [
+      "Grabarz & Partner",
+      "Illusion CGI Studio"
+    ],
+    "cliente": "Robin Wood",
+    "ano": 2016,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "publicidade",
+      "ilustracao-3d",
+      "impacto-social"
+    ],
+    "esteticas": [
+      "surrealismo",
+      "hiper-realismo"
+    ],
+    "selos": [
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/34853303/Destroying-nature-is-destroying-life",
+    "cor": "#C9CAB8",
+    "fontes": [
+      "https://www.behance.net/gallery/34853303/Destroying-nature-is-destroying-life",
+      "https://www.robinwood.de/blog/mensch-versus-natur",
+      "https://www.illusion.co.th/robin-wood",
+      "https://clios.com/winners-gallery/explore?vertical=Clio%20Awards&season=2016&award=Gold&keywords=&page_number=4"
+    ],
+    "porque": "Campanha de 2016 da organização ambiental alemã Robin Wood, criada pela Grabarz & Partner, com imagem do Illusion CGI Studio. Um macaco, um cervo e um urso-polar atravessam um fundo vazio, e o corpo de cada um é o lugar onde vivia: a mata em chamas, a floresta cortada, o gelo perfurado atrás de petróleo. Só as patas ainda têm pelo. No macaco, tratores trabalham onde ficaria a cabeça, e o fogo corre pelas costas até a ponta da cauda enrolada. Não é uma foto do animal ao lado da floresta: é uma coisa só, e é esse o argumento. Levou ouro no Clio de 2016, pela ilustração."
+  },
+  {
+    "slug": "milenaria-serpiente",
+    "titulo": "Milenaria Serpiente",
+    "autoria": [
+      "Angello Torres"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2016,
+    "pais": "Argentina",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "ilustracao-botanica-e-cientifica",
+      "alto-contraste",
+      "colagem"
+    ],
+    "selos": [
+      "autoral"
+    ],
+    "link": "https://www.behance.net/gallery/31934519/Milenaria-Serpiente",
+    "cor": "#0B0B0B",
+    "fontes": [
+      "https://www.behance.net/gallery/31934519/Milenaria-Serpiente",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US"
+    ],
+    "porque": "Uma enciclopédia sobre a serpente como animal mitológico, feita por Angello Torres em 2016 na matéria de Tipografia 2, cátedra Longinotti, da Universidade de Buenos Aires. Gravuras antigas de cobras, ossos e plantas voltam em retícula, quase sempre em azul e ocre. Quando o assunto é veneno, a página fica preta, e a palavra VENENO se parte em três linhas de letras verdes, com o corpo da cobra passando por trás e pela frente delas. O mesmo verde reaparece na página ao lado como marca-texto, em cima do nome das espécies: a cor avisa antes de a leitura começar. É um trabalho de faculdade com cara de livro raro."
+  },
+  {
+    "slug": "ladn-7",
+    "titulo": "L’ADN nº 7",
+    "autoria": [
+      "Violaine & Jérémy"
+    ],
+    "cliente": "L’ADN",
+    "ano": 2016,
+    "pais": "França",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "brega-kitsch",
+      "cinematografico"
+    ],
+    "selos": [],
+    "link": "https://www.behance.net/gallery/37151145/LADN-n7",
+    "cor": "#FFA400",
+    "fontes": [
+      "https://www.behance.net/gallery/37151145/LADN-n7",
+      "https://www.violaineetjeremy.fr/",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US"
+    ],
+    "porque": "O número de 2016 da L’ADN, revista francesa de inovação e tendências, com design do estúdio parisiense Violaine & Jérémy. Uma tinta azul cuida quase sozinha de títulos, textos e ícones, e deixa a cor para as fotos, como as de Nadia Lee Cohen na capa e nas aberturas: numa delas, touca de babado, pirulito e um dinossauro gigante posam juntos, muito sérios. Os títulos brincam com o papel. Em “Data et créa”, a frase escapa pela margem direita e volta pela esquerda; em “Fresh Connection”, letras bem gordas encaram um David Bowie de macacão listrado. É tecnologia sem nenhum robô prateado."
+  },
+  {
+    "slug": "welcome-to-the-jungle",
+    "titulo": "Welcome to the Jungle: Guide de l’emploi",
+    "autoria": [
+      "Violaine & Jérémy"
+    ],
+    "cliente": "Welcome to the Jungle",
+    "ano": 2016,
+    "pais": "França",
+    "disciplinas": [
+      "design-editorial",
+      "tipografia"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "ludico"
+    ],
+    "selos": [],
+    "link": "https://www.behance.net/gallery/45573383/Welcome-to-the-jungle",
+    "cor": "#FAD8BF",
+    "fontes": [
+      "https://www.behance.net/gallery/45573383/Welcome-to-the-jungle",
+      "https://vj-type.com/collections/canopee",
+      "https://www.violaineetjeremy.fr/",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US"
+    ],
+    "porque": "O guia de emprego de 2016 e 2017 do site francês de vagas Welcome to the Jungle, desenhado pelo Violaine & Jérémy. Guia de emprego costuma ter foto de aperto de mão. Este tem selva: a copa das árvores, canopée, dá nome a um capítulo e à fonte de títulos que Jérémy Schneider desenhou para o guia, inspirada em letreiros antigos de loja. Cada reportagem vai para um ilustrador, e um elefante vermelho de terno dirige um carro amarelo na de Aurore Petit. O que segura tanta mão diferente é a paleta de salmão, menta e verde-escuro, e um grid que deixa cada desenho mandar na sua página."
+  },
+  {
+    "slug": "us-soccer",
+    "titulo": "Redesign do escudo da U.S. Soccer",
+    "autoria": [
+      "Nike"
+    ],
+    "cliente": "U.S. Soccer",
+    "ano": 2016,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://www.mlssoccer.com/news/us-soccer-unveils-new-crest-fan-centric-campaign-featuring-virtual-reality",
+    "origemPrint": "https://en.wikipedia.org/wiki/United_States_Soccer_Federation",
+    "cor": "#1F2742",
+    "fontes": [
+      "https://www.mlssoccer.com/news/us-soccer-unveils-new-crest-fan-centric-campaign-featuring-virtual-reality",
+      "https://www.itsnicethat.com/news/us-soccer-crest-relaunch-nike-020316",
+      "https://news.sportslogos.net/2016/02/29",
+      "https://typesupply.com/portfolio/90-minutes"
+    ],
+    "porque": "O escudo de 1995 das seleções americanas tinha bola voando, três estrelas, listras azuis e campo vermelho, as cores da bandeira ao contrário. Envelheceu junto com a década dele. A Nike trabalhou cerca de dois anos com a federação e, em fevereiro de 2016, mostrou o oposto: três letras em cima de treze listras, sete vermelhas e seis brancas, como na bandeira. Nem a bola ficou. A apresentação foi em realidade virtual, com óculos de papelão enviados a dez mil pessoas, entre sócios, atletas e amigos da federação. A fonte 90 Minutes, de Tal Leming, completa a identidade."
+  },
+  {
+    "slug": "team-liquid",
+    "titulo": "Logo da Team Liquid",
+    "autoria": [
+      "Nik Jeleniauskas",
+      "Suffeli"
+    ],
+    "cliente": "Team Liquid",
+    "ano": 2016,
+    "pais": "Países Baixos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://jeleniauskas.com/design/team-liquid-brand-update",
+    "cor": "#7DBAE8",
+    "fontes": [
+      "https://jeleniauskas.com/design/team-liquid-brand-update",
+      "https://teamliquid.com/news/2019/07/22/the-history-of-the-team-liquid-logo",
+      "https://en.wikipedia.org/wiki/Team_Liquid"
+    ],
+    "porque": "O cavalo da Team Liquid vem de um banner de fórum de 2001, inspirado numa pintura de Jim Warren com cavalos brancos. Em 2010, Suffeli, da equipe do site, desenhou a cabeça dentro de um escudo, com a crina partida em raios. A versão que ficou é de Nik Jeleniauskas, adotada em 2016: o escudo passou a ser simétrico, as sete mechas viraram seis e as curvas foram limpas uma a uma. O cavalo é feito do que não está lá. O fundo desenha o pescoço, o focinho e a orelha, e o azul só mostra onde bate a luz. É um refino, não uma revolução, e por isso entra aqui como marca."
   },
   {
     "slug": "cuphead",
@@ -862,6 +1233,63 @@
       "https://www.transformmagazine.net/articles/2017/f1-introduces-first-new-visual-identity-since-1993/"
     ],
     "porque": "O logo da Fórmula 1 mostrado no fim do GP de Abu Dhabi, em novembro de 2017, feito pela equipe de Richard Turley na Wieden+Kennedy London. Duas faixas vermelhas fazem o F e uma diagonal faz o 1, num desenho achatado e rente ao chão, como o carro. Saiu o logo do estúdio Carter Wong, usado por mais de vinte anos e famoso pelo 1 escondido no vazio entre o F e as listras. Com a marca nova vieram três fontes do designer francês Marc Rouault."
+  },
+  {
+    "slug": "good-grain",
+    "titulo": "Redesign da Good Grain",
+    "autoria": [
+      "Robot Food"
+    ],
+    "cliente": "Good Grain (Brecks)",
+    "ano": 2017,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "design-de-embalagem",
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "ludico",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://www.behance.net/gallery/50585389/Good-Grain",
+    "cor": "#A06CC4",
+    "fontes": [
+      "https://www.behance.net/gallery/50585389/Good-Grain",
+      "https://packagingoftheworld.com/2017/03/good-grain-cereal-rebrand.html"
+    ],
+    "porque": "A Brecks comprou uma marca inglesa de cereais e pediu à Robot Food, de Leeds, que começasse de novo. A caixa antiga era bege, com espigas de trigo e jeito de prateleira de produto natural. A nova, de março de 2017, é roxa, amarela ou vinho, e o nome mora dentro de um sol de raios feitos à mão. Alguns desses raios têm um pingo e viram letras i, como a única minúscula de GRAiN. A tigela da foto também trabalha: a informação do produto está escrita nela. E um selo preto manda virar a caixa, onde há cinco ideias de café da manhã para cinco dias. O nome do cereal aparece embaixo, sem gritar."
+  },
+  {
+    "slug": "furia",
+    "titulo": "Pantera da FURIA",
+    "autoria": [
+      "Brynner Caldas"
+    ],
+    "cliente": "FURIA",
+    "ano": 2017,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "vetorial"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://us.furia.gg/about/",
+    "origemPrint": "https://en.wikipedia.org/wiki/Furia_Esports",
+    "cor": "#111111",
+    "fontes": [
+      "https://us.furia.gg/about/",
+      "https://esportsawards.com/brynner-caldas/",
+      "https://esportsinsider.com/2023/10/furia-new-visual-identity-and-ethos",
+      "https://en.wikipedia.org/wiki/Furia_Esports"
+    ],
+    "porque": "A pantera é de Brynner Caldas e acompanha a organização brasileira de esports desde a fundação, em 2017. É uma cabeça de perfil, de boca aberta, quase toda preta: um olho, os dentes e poucos cortes brancos dão o recado, e o pescoço termina numa curva que parece garra. Não tem escudo, não tem letra e não tem brilho metálico, três coisas que o meio adora. Por isso ela cabe do canto da transmissão ao peito da camisa sem perder nada. Em 2023, a identidade foi renovada em volta da cor preta, com o lema Future is Black, e a pantera ficou."
   },
   {
     "slug": "xbox-adaptive-controller",
@@ -973,6 +1401,144 @@
       "https://www.underconsideration.com/brandnew/archives/new_logo_for_rotten_tomatoes_by_pentagram.php"
     ],
     "porque": "O redesign do site de críticas de cinema e TV, feito por Emily Oberman e equipe, da Pentagram, e lançado em 2018. Era a primeira mudança importante desde 2001. O contorno preto, a sombra e as letras dançando saíram; as palavras agora sentam na mesma linha, menos o “e” de Rotten, que continua pulando. Os dois símbolos do site viraram letra: a mancha das críticas ruins está no “o” de Rotten, e o tomate das boas, no segundo “o” de Tomatoes. Quem lê o nome já aprende como o site dá nota. A letra é uma versão modificada da Maax."
+  },
+  {
+    "slug": "south-beach-iv",
+    "titulo": "South Beach IV",
+    "autoria": [
+      "David Behar"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2018,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "fotografia"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "pastel-dreamy"
+    ],
+    "selos": [
+      "autoral"
+    ],
+    "link": "https://www.behance.net/gallery/65281097/South-Beach-IV",
+    "cor": "#9FE0E4",
+    "fontes": [
+      "https://www.behance.net/gallery/65281097/South-Beach-IV",
+      "https://davidsbehar.com/",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US"
+    ],
+    "porque": "A quarta parte de uma série que David Behar, de Los Angeles, faz na praia de Miami, publicada em 2018. É direção de arte com o que a praia oferece: areia clara, mar turquesa e um céu que quase não muda de cor, em faixas horizontais. As pessoas ficam pequenas e embaixo no quadro, com um guarda-sol, uma cadeira ou só a cabeça para fora da água. O vazio é o assunto, e cada pontinho de cor vira acontecimento. O posto de salva-vidas verde-limão, com gente trabalhando nele, é o mais perto que a série chega de uma multidão. A lição é de composição: quem tira quase tudo precisa acertar o lugar do que fica."
+  },
+  {
+    "slug": "tailandia",
+    "titulo": "Redesign do escudo da Tailândia",
+    "autoria": [
+      "Torpong Buranapichet",
+      "Interbrand"
+    ],
+    "cliente": "Associação de Futebol da Tailândia",
+    "ano": 2018,
+    "pais": "Tailândia",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://art4d.com/2018/02/football-association-thailand-new-logo-fa-thailand",
+    "origemPrint": "https://www.behance.net/gallery/74039915",
+    "cor": "#0A1F44",
+    "fontes": [
+      "https://art4d.com/2018/02/football-association-thailand-new-logo-fa-thailand",
+      "https://www.behance.net/gallery/74039915"
+    ],
+    "porque": "A seleção é conhecida como Changsuek, os elefantes de guerra, mas o escudo antigo mostrava um elefante pequeno brincando com a bola, na frente das listras da bandeira. Em 2017, a associação abriu um concurso, vencido por Torpong Buranapichet, e a proposta foi refinada com a Interbrand. No escudo novo, o elefante chegou bem perto: a cara ocupa tudo, e é o espaço em branco que desenha as presas e a tromba. As cores da bandeira continuam lá, só que agora fazem parte do animal. Uma aula de espaço negativo, com direito a olhar sério."
+  },
+  {
+    "slug": "avangar",
+    "titulo": "Redesign da AVANGAR",
+    "autoria": [
+      "Autoria não identificada"
+    ],
+    "cliente": "AVANGAR",
+    "ano": 2018,
+    "pais": "Cazaquistão",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "vetorial",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://cyber.sports.ru/cs/1063615359.html",
+    "origemPrint": "https://www.cybersport.ru/organizations/avangar",
+    "cor": "#C4161C",
+    "fontes": [
+      "https://cyber.sports.ru/cs/1063615359.html",
+      "https://www.cybersport.ru/organizations/avangar",
+      "https://en.wikipedia.org/wiki/StarLadder_Major:_Berlin_2019"
+    ],
+    "porque": "O time de esports do Cazaquistão começou em 2017 com um hexágono de contorno vermelho, cheio de faixas dobradas e de brilho, difícil de ler e mais ainda de lembrar. Em maio de 2018, trocou tudo por um A vermelho com jeito de ponta de lança. São três lâminas apontadas para cima, em poucos tons, com uma dobra no meio que dá volume sem pedir reflexo. A inicial do nome virou a arma, e o desenho passou a caber no canto da transmissão, onde logo de esports mora de verdade. Em 2019, a equipe foi vice no Major de Berlim com ele. O clube encerrou as atividades em 2020. Não encontramos registro de quem assina."
+  },
+  {
+    "slug": "austin-fc",
+    "titulo": "Escudo do Austin FC",
+    "autoria": [
+      "The Butler Bros"
+    ],
+    "cliente": "Austin FC",
+    "ano": 2018,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "monoline",
+      "organico"
+    ],
+    "selos": [],
+    "link": "https://withbutler.com/work/austin-fc",
+    "origemPrint": "https://en.wikipedia.org/wiki/Austin_FC",
+    "cor": "#00B140",
+    "fontes": [
+      "https://withbutler.com/work/austin-fc",
+      "https://en.wikipedia.org/wiki/Austin_FC",
+      "https://en.wikipedia.org/wiki/Treaty_Oak_(Austin,_Texas)"
+    ],
+    "porque": "A árvore do escudo tem história. O Treaty Oak, um carvalho famoso de Austin, foi envenenado em 1989, e uma segunda árvore foi plantada ao lado para dividir recursos com ele pelas raízes. A The Butler Bros, estúdio da cidade, levou essa ideia para o clube: o que parece uma árvore são duas, trançadas, uma para o time e outra para a cidade. Tem onze folhas, como os onze em campo, e quatro raízes, para norte, sul, leste e oeste. O resto é economia: um verde muito vivo, preto e letras simples. O escudo saiu em agosto de 2018, quase três anos antes do primeiro jogo."
+  },
+  {
+    "slug": "inter-miami",
+    "titulo": "Escudo do Inter Miami",
+    "autoria": [
+      "Doubleday & Cartwright"
+    ],
+    "cliente": "Inter Miami CF",
+    "ano": 2018,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "monoline",
+      "tropical"
+    ],
+    "selos": [],
+    "link": "https://doubledayandcartwright.com/work/inter-miami-cf",
+    "origemPrint": "https://en.wikipedia.org/wiki/Inter_Miami_CF",
+    "cor": "#F7B5CD",
+    "fontes": [
+      "https://doubledayandcartwright.com/work/inter-miami-cf",
+      "https://www.espn.com/sports/soccer/story/_/id/24734368",
+      "https://en.wikipedia.org/wiki/Inter_Miami_CF"
+    ],
+    "porque": "Não são flamingos. São duas garças-brancas, de costas uma para a outra, como sentinelas, e as pernas delas formam um M. No meio há um eclipse com sete raios, o número da camisa de David Beckham, um dos donos do clube. A Doubleday & Cartwright fez perto de mil esboços até chegar aqui, com Max Amato à frente do desenho. A fonte, Euclid, foi ajustada com a Swiss Typefaces para puxar o art déco da cidade, e o MMXX marca a estreia, em 2020. O rosa é discreto e o preto segura tudo. Parece mais um hotel de Miami Beach que um time de futebol, e isso é elogio."
   },
   {
     "slug": "duolingo",
@@ -1096,6 +1662,60 @@
       "https://www.behance.net/gallery/80652511/Elefante"
     ],
     "porque": "O redesign de uma das latas mais conhecidas da cozinha brasileira, feito pela Interbrand São Paulo em 2019. As letras com serifa deram lugar a um desenho grosso e arredondado, meio desajeitado de propósito, que lembra o corpo de um elefante. O Jotalhão, na marca desde 1979, foi redesenhado pela Mauricio de Sousa Produções: ganhou um verde mais vivo, contorno vermelho e uma mão levantada para quem passa pela prateleira. A cesta de tomates saiu, e o nome ficou mais encorpado. Direção de criação de Sergio Cury, identidade e embalagem de Carlos Teles e Camila Kodaira, com consultoria tipográfica de Fabio Haag."
+  },
+  {
+    "slug": "ladn-the-brain",
+    "titulo": "L’ADN: The Brain",
+    "autoria": [
+      "Violaine & Jérémy"
+    ],
+    "cliente": "L’ADN",
+    "ano": 2019,
+    "pais": "França",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "maximalismo",
+      "ludico"
+    ],
+    "selos": [],
+    "link": "https://www.behance.net/gallery/83096325/LADN-The-Brain",
+    "cor": "#FF7202",
+    "fontes": [
+      "https://www.behance.net/gallery/83096325/LADN-The-Brain",
+      "https://www.violaineetjeremy.fr/",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US"
+    ],
+    "porque": "A edição da L’ADN sobre o cérebro, do verão francês de 2019, com projeto editorial e direção de arte do Violaine & Jérémy. A foto de Arnaud Deroudilhe já explica o tema: um homem tem a cabeça cheia de lã amarela, e duas mãos puxam o fio e fazem tricô com ele. Por dentro, cada seção fala com uma letra diferente. “Close up” enche a página dupla com um O imenso entre letras espremidas; “Petite histoire des neurosciences” flutua em serifas finas, cercada por uma linha do tempo que dá a volta no papel. Parece bagunça, e é método: a cor forte e o corpo grande avisam sempre que um assunto novo começou."
+  },
+  {
+    "slug": "fc-nordsjaelland",
+    "titulo": "Redesign do FC Nordsjælland",
+    "autoria": [
+      "Pupila"
+    ],
+    "cliente": "FC Nordsjælland",
+    "ano": 2019,
+    "pais": "Dinamarca",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "monoline"
+    ],
+    "selos": [],
+    "link": "https://pupila.co/football-branding-projects",
+    "origemPrint": "https://en.wikipedia.org/wiki/FC_Nordsj%C3%A6lland",
+    "cor": "#E4252A",
+    "fontes": [
+      "https://pupila.co/football-branding-projects",
+      "https://www.designyourway.net/blog/fc-nordsjaelland-logo/",
+      "https://en.wikipedia.org/wiki/FC_Nordsj%C3%A6lland"
+    ],
+    "porque": "O apelido do clube dinamarquês é Tigrene, os tigres, e o escudo antigo mostrava um tigre de corpo inteiro, com a pata na bola, em cima de uma tarja preta. Em 2019, a Pupila, da Costa Rica, trocou tudo por uma cabeça de tigre feita de linhas retas, só em vermelho e amarelo. O desenho cruza geometria escandinava e padrões africanos, porque o clube é ligado à Right to Dream, academia de futebol que nasceu em Gana, e a pesquisa passou semanas nos dois países. A pessoa em forma de estrela, no alto, é o símbolo da academia. Parte da torcida reclamou no lançamento."
   },
   {
     "slug": "stripe",
@@ -6639,5 +7259,150 @@
       "https://pt.wikipedia.org/wiki/Caixa_Econ%C3%B4mica_Federal"
     ],
     "porque": "O banco público de 165 anos passou quase três décadas com a mesma marca, até a Tátil Design apresentar esta, em novembro de 2026. O X, que todo mundo já conhecia, ficou e foi redesenhado: duas faixas saem de um eixo central e se abrem nas pontas, uma azul e outra laranja, e um traço chapado ganha quase três dimensões. Os dois A viraram minúsculos, com curvas que amaciam o nome, e o conjunto deixou de ser inclinado. O estúdio foi buscar no Museu da Caixa o costume antigo de encomendar arte a brasileiros, e voltou a chamar ilustradores de todo o país."
+  },
+  {
+    "slug": "vibe-pura",
+    "titulo": "Vibe Pura",
+    "autoria": [
+      "Érico Amorim",
+      "Boé Design"
+    ],
+    "cliente": "Vibe Pura",
+    "ano": 2026,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem",
+      "branding"
+    ],
+    "esteticas": [
+      "ludico",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual",
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/255587561/VIBEPURA",
+    "cor": "#FF4FA3",
+    "fontes": [
+      "https://www.behance.net/gallery/255587561/VIBEPURA",
+      "https://www.youtube.com/@vibepura"
+    ],
+    "porque": "A embalagem de uma marca brasileira com dois produtos em pó: um shot para a manhã e um chocolate quente para a noite. Érico Amorim e a Boé Design deram uma flor a cada hora do dia. A da manhã é amarela, de pétalas abertas, sobre turquesa; a da noite é roxa, redonda e meio fechada, sobre rosa. O nome é tão grande que dá a volta na lata: de frente só se lê um pedaço, e a pessoa gira para achar o resto. No meio dele, um rosto sorri com duas flores no lugar dos olhos. A frase em volta da tampa muda também, de “transforme seu dia” para “transforme sua noite”."
+  },
+  {
+    "slug": "vegna",
+    "titulo": "Vegna",
+    "autoria": [
+      "Limitype"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Indonésia",
+    "disciplinas": [
+      "tipografia"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "tropical"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.behance.net/gallery/259279695/Vegna-Bold-Display-Font",
+    "cor": "#3153C7",
+    "fontes": [
+      "https://www.behance.net/gallery/259279695/Vegna-Bold-Display-Font",
+      "https://limitype.com/b/vegna-bold-display-font",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US"
+    ],
+    "porque": "Uma fonte de título, só no peso bold, da indonésia Limitype. As letras são largas e pesadas, com jeito de cartaz dos anos 1970, e têm cortes fundos nos encontros das hastes, como no vértice do V e nos ombros do n. O recurso se chama ink trap: nasceu para a tinta não entupir a letra pequena, e aqui, em tamanho gigante, vira sotaque. A apresentação ajuda: em vez de amostras soltas, um mundo tropical em azul, laranja, verde e creme, com um tucano pousado embaixo do g. Tem maiúsculas, minúsculas, números e acentos. Uma fonte dessas pede pouco texto e muito tamanho."
+  },
+  {
+    "slug": "condomz",
+    "titulo": "Redesign da Condomz",
+    "autoria": [
+      "Brand Brothers"
+    ],
+    "cliente": "Condomz",
+    "ano": 2026,
+    "pais": "França",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ludico",
+      "alto-contraste"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/260202707/Condomz-Brand-identity",
+    "cor": "#EE4B3E",
+    "fontes": [
+      "https://www.behance.net/gallery/260202707/Condomz-Brand-identity",
+      "https://www.condomz.com/",
+      "https://procondom.fr/products/condomz-seconde-peau"
+    ],
+    "porque": "A Condomz vende camisinha pela internet na França desde 2003 e trocou de marca em 2026, com o estúdio parisiense Brand Brothers. O logo antigo tinha o desenho de uma camisinha ao lado do nome. O novo não mostra nada: estica o C até ele lembrar o produto, e quem viu, viu. Esse C vira padrão, gira e muda de comprimento numa grade, com um par de cores para cada linha. Nos cartazes, a piada é a mesma: um microfone, uma pimenta e um câmbio de carro em pé, sem uma pessoa em cena. Assim a marca fala de proteção e consentimento sem constranger ninguém na fila do caixa. No comparador, a caixa da linha Seconde Peau."
+  },
+  {
+    "slug": "ubenuki",
+    "titulo": "Ubenuki",
+    "autoria": [
+      "Keitoto Studio"
+    ],
+    "cliente": "Ubenuki",
+    "ano": 2026,
+    "pais": "Indonésia",
+    "disciplinas": [
+      "branding",
+      "design-grafico"
+    ],
+    "esteticas": [
+      "kawaii",
+      "ludico"
+    ],
+    "selos": [
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/260260025/UBENUKI-Ube-Meets-Matcha-Caf-Branding",
+    "cor": "#1E4A2C",
+    "fontes": [
+      "https://www.behance.net/gallery/260260025/UBENUKI-Ube-Meets-Matcha-Caf-Branding",
+      "https://keitoto.com/"
+    ],
+    "porque": "Marca de um café que junta o matcha do Japão ao ube, um inhame roxo do Sudeste Asiático. O nome faz a mesma mistura: ube com tanuki, o bicho que muda de forma no folclore japonês. O mascote Nuki põe uma folha de chá na cabeça para se transformar, e o matcha fica roxo. A cara dele é o pingo do i no logo. A paleta saiu da bebida, com dois verdes e dois roxos que podiam brigar e se entendem, porque o lilás faz as pazes. O Keitoto Studio levou o sistema a caixas, cardápio, cartão de fidelidade e quiosque, sempre com as letras gordinhas empilhadas do mesmo jeito."
+  },
+  {
+    "slug": "chat-cafe",
+    "titulo": "CHAT Café",
+    "autoria": [
+      "Armine Davtyan"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2026,
+    "pais": "Armênia",
+    "disciplinas": [
+      "design-de-embalagem",
+      "branding"
+    ],
+    "esteticas": [
+      "naive-design",
+      "ludico"
+    ],
+    "selos": [
+      "atual",
+      "autoral"
+    ],
+    "link": "https://www.behance.net/gallery/260263491/CHAT-Caf-Branding-Packaging",
+    "cor": "#7F7BE0",
+    "fontes": [
+      "https://www.behance.net/gallery/260263491/CHAT-Caf-Branding-Packaging"
+    ],
+    "porque": "Conceito de cafeteria de Armine Davtyan, de Ierevan, feito em aula e publicado em dezembro de 2026. A ideia é a conversa entre três amigos, e eles estão no pacote: três rostos de traço torto, riscados sobre manchas de cor, um deles espiando entre os dedos. Em volta, jatos de spray em verde e roxo. O logo faz o contrário, com letras pesadas e retas, e guarda uma surpresa: a mesma forma de amêndoa abre o vão do H e do A, e tanto pode ser olho quanto boca. No copo, a pergunta que começa qualquer fofoca em inglês: “What’s the tea???”. O desenho parece solto, e o sistema por baixo é bem firme."
   }
 ]

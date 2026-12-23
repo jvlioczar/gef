@@ -250,14 +250,37 @@
   .criador-direita { align-items: flex-end; }
   .criador-direita .criador-caixa { transform-origin: right bottom; }
   .criador-direita .criador-nome { text-align: right; }
+  .criador-bio { grid-column: 1 / -1; max-width: 60ch; font-size: 16px; line-height: 1.6; color: color-mix(in srgb, var(--color-papel) 88%, transparent); }
+  .criador-bio .titulo { margin-bottom: 12px; }
   @media (max-width: 559px) { .criador-dominio { display: none; } }
   @media (min-width: 1024px) {
     .criadores { --altura: min(32vw, 560px); grid-template-columns: repeat(12, 1fr); column-gap: 0; align-items: center; }
     .criadores-texto { grid-column: 5 / 9; grid-row: 1; justify-self: center; }
     .criador { grid-column-end: span 4; grid-row: 1; }
+    .criador-bio { grid-column-end: span 4; grid-row: 2; align-self: start; max-width: clamp(290px, 25.3vw, 440px); margin-top: -28px; font-size: 15px; }
+    .criador-bio.criador-direita { justify-self: end; }
     .criador-nome { font-size: clamp(30px, 3.1vw, 56px); }
     .criador-behance { gap: 8px; font-size: 14px; }
   }
+
+  /* Texto de um post do Blog (markdown de src/blog/). */
+  .prosa { max-width: 62ch; font-size: 18px; line-height: 1.65; color: color-mix(in srgb, var(--color-papel) 92%, transparent); }
+  .prosa :is(p, li) { text-wrap: pretty; }
+  .prosa > * + * { margin-top: 1.15em; }
+  .prosa h2 { margin-top: 2.6em; font-family: var(--font-display); font-weight: 800; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.02; letter-spacing: -0.015em; text-transform: uppercase; text-wrap: balance; color: var(--color-papel); }
+  .prosa h2 + * { margin-top: 0.9em; }
+  .prosa a { text-decoration: underline; text-decoration-color: var(--color-selecao); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .prosa a:hover { color: var(--color-selecao); }
+  .prosa code { font-family: var(--font-mono); font-size: 0.86em; padding: 0.15em 0.4em; border-radius: 6px; background: var(--color-superficie); }
+  .prosa ul { display: grid; gap: 0.7em; }
+  .prosa li { padding-left: 1.3em; position: relative; }
+  .prosa li::before { content: ''; position: absolute; left: 0; top: 0.58em; width: 8px; height: 8px; border: 1.5px solid var(--color-selecao); }
+  .prosa strong { font-weight: 600; color: var(--color-papel); }
+
+  /* Capa do post com as duas cabeças: camadas selecionadas sobre a prancheta. */
+  .capa-criadores { display: flex; align-items: flex-end; justify-content: center; gap: clamp(28px, 9%, 130px); padding: 0 6%; }
+  .capa-criadores > span { position: relative; display: block; height: 72%; margin-bottom: 5%; }
+  .capa-criadores img { display: block; height: 100%; width: auto; }
 
   /* Fundo de prancheta: grade de pontos das ferramentas de design. */
   .pontos {

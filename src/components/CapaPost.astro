@@ -1,0 +1,27 @@
+---
+// Capa de um post do Blog: as duas cabeças de quem faz o site, sobre a prancheta, ou o print de uma obra.
+import { Image } from 'astro:assets';
+import { dadosDe } from '../lib/dados.js';
+import { versao } from '../lib/imagens.js';
+import cabecaTaina from '../criadores/taina.webp';
+import cabecaJulio from '../criadores/julio.webp';
+
+const { capa, lang, class: classe = '' } = Astro.props;
+const obra = capa === 'criadores' ? null : dadosDe(lang).projetos.find((p) => p.slug === capa);
+if (capa !== 'criadores' && !obra?.print) throw new Error(`Capa de post desconhecida: ${capa}`);
+const src = obra && (await versao(obra.print, 1600));
+const cabecas = [['Tainá', cabecaTaina], ['Julio', cabecaJulio]];
+---
+{obra
+  ? <img src={src} alt="" class:list={['block w-full rounded-[14px] object-cover', classe]} style={`object-position:${obra.foco}`} />
+  : (
+    <div class:list={['capa-criadores pontos overflow-hidden rounded-[14px] bg-prancheta', classe]} aria-hidden="true">
+      {cabecas.map(([nome, imagem]) => (
+        <span>
+          <Image src={imagem} alt="" widths={[360, 720]} sizes="(min-width: 1024px) 22vw, 36vw" format="webp" quality={84} loading="eager" />
+          <span class="selecao"><i /><i /><i /><i /></span>
+          <span class="etiqueta-selecao">{nome}</span>
+        </span>
+      ))}
+    </div>
+  )}
