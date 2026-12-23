@@ -49,7 +49,7 @@ const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostn
               <div class="print @container flex aspect-[4/3] flex-col justify-end p-6" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={tt.print.pendenteRotulo(obra.titulo)}>
                 <span>
                   <span class="titulo block leading-[0.95]" style={caber(obra.titulo, 'clamp(28px,3.4vw,52px)')}>{obra.titulo}</span>
-                  <span class="mt-4 block max-w-[40ch] text-[15px] opacity-80">{t.pendente[0]}<span class="mono">{obra.slug}.jpg</span>{t.pendente[1]}</span>
+                  <span class="mt-4 block max-w-[40ch] text-balance text-[15px] opacity-80">{t.pendente}</span>
                 </span>
               </div>
             )}
@@ -57,7 +57,7 @@ const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostn
           <span class="selecao" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="etiqueta-selecao" aria-hidden="true">{obra.arquivo}</span>
         </div>
-        <p class="mono mt-4 text-grafite">{t.printDe(origem)}</p>
+        {grande && <p class="mono mt-4 text-grafite">{t.printDe(origem)}</p>}
       </div>
 
       <div class="@container lg:col-span-5">

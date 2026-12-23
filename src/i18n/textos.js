@@ -28,8 +28,8 @@ export const textos = {
     emCuradoria: 'em curadoria',
     print: {
       alt: (titulo, autoria) => `Print de ${titulo}, de ${autoria}`,
-      pendente: 'print pendente',
-      pendenteRotulo: (titulo) => `${titulo}: print pendente`,
+      pendente: 'imagem em breve',
+      pendenteRotulo: (titulo) => `${titulo}: imagem em breve`,
     },
     inicio: {
       lema: 'O catálogo visual perfeito.',
@@ -101,7 +101,7 @@ export const textos = {
       antes: 'antes',
       depois: 'depois',
       rotulo: 'Comparar antes e depois',
-      pendente: ['Print do “antes” pendente. Salve como ', ' em src/prints.'],
+      pendente: 'A versão anterior entra em breve.',
     },
     paginas: {
       projetos: {
@@ -112,7 +112,7 @@ export const textos = {
       projeto: {
         caminho: 'Caminho',
         printDe: (dominio) => `Print de ${dominio}. A obra pertence a quem fez.`,
-        pendente: ['Print pendente. Salve o arquivo como ', ' em src/prints.'],
+        pendente: 'A imagem entra em breve. Enquanto isso, dá para ver no original.',
         porque: 'Por que está aqui',
         cliente: 'Cliente',
         ano: 'Ano',
@@ -257,8 +257,8 @@ export const textos = {
     emCuradoria: 'in curation',
     print: {
       alt: (titulo, autoria) => `Screenshot of ${titulo}, by ${autoria}`,
-      pendente: 'screenshot pending',
-      pendenteRotulo: (titulo) => `${titulo}: screenshot pending`,
+      pendente: 'image coming soon',
+      pendenteRotulo: (titulo) => `${titulo}: image coming soon`,
     },
     inicio: {
       lema: 'The perfect visual catalog.',
@@ -330,7 +330,7 @@ export const textos = {
       antes: 'before',
       depois: 'after',
       rotulo: 'Compare before and after',
-      pendente: ['“Before” screenshot pending. Save it as ', ' in src/prints.'],
+      pendente: 'The “before” is coming soon.',
     },
     paginas: {
       projetos: {
@@ -341,7 +341,7 @@ export const textos = {
       projeto: {
         caminho: 'Breadcrumb',
         printDe: (dominio) => `Screenshot from ${dominio}. The work belongs to whoever made it.`,
-        pendente: ['Screenshot pending. Save the file as ', ' in src/prints.'],
+        pendente: 'Image coming soon. Until then, you can see it at the original.',
         porque: 'Why it’s here',
         cliente: 'Client',
         ano: 'Year',

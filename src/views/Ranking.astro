@@ -7,6 +7,7 @@ import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import Cartao from '../components/Cartao.astro';
 import { dadosDe } from '../lib/dados.js';
 import { iconesDaPessoa } from '../lib/iconesPessoa.js';
+import { caber } from '../lib/titulos.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 
@@ -31,12 +32,12 @@ const secoes = [
       <section id={s.id} aria-labelledby={`titulo-${s.id}`} class="mt-16 scroll-mt-36">
         <h2 id={`titulo-${s.id}`} class="titulo text-[clamp(28px,4vw,56px)] leading-none">{s.nome}</h2>
         <ol class="mt-8">
-          {s.linhas.map((l, i) => (
+          {s.linhas.map((l) => (
             <li class="grid gap-x-8 gap-y-5 border-t border-linha py-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)]">
               <div class="flex items-start gap-5">
                 <span class="titulo w-[1.6em] shrink-0 text-[clamp(28px,3.4vw,48px)] leading-none text-grafite">{l.posicao}</span>
-                <div class="min-w-0">
-                  <h3 class="titulo text-[clamp(22px,2.6vw,36px)] leading-[1.02]">{l.nome}</h3>
+                <div class="@container min-w-0 flex-1">
+                  <h3 class="titulo leading-[1.02]" style={caber(l.nome, 'clamp(22px,2.6vw,36px)')}>{l.nome}</h3>
                   <p class="mono mt-2 text-grafite">{tt.obras(l.obras.length)}</p>
                   {l.links.length > 0 && (
                     <ul class="-ml-2 mt-2 flex flex-wrap gap-1">
@@ -54,7 +55,7 @@ const secoes = [
                 </div>
               </div>
               <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
-                {l.obras.map((o) => <Cartao lang={lang} obra={o} transicao={`ranking-${s.id}-${i}-${o.slug}`} />)}
+                {l.obras.map((o) => <Cartao lang={lang} obra={o} />)}
               </div>
             </li>
           ))}

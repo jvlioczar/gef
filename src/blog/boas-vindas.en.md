@@ -41,7 +41,7 @@ It measures presence around here, not talent. Everyone with a single work cleare
 
 ## Where to start
 
-- [Projects](/projects/): the work, with filters by discipline, aesthetic and seal.
+- [Projects](/projects/): the work, with filters by discipline, aesthetic and badge.
 - [People](/people/): who made it, and where to see more from each of them.
 - [Ranking](/people/ranking/): who has the most work in the catalog, by studio and by designer.
 - [Learn](/learn/): books and networks that deserve your time.

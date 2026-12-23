@@ -131,7 +131,8 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
         <button type="button" data-abrir-busca class="flex h-9 items-center gap-2 rounded-full bg-superficie pl-3 pr-2 text-[14px] text-grafite transition-colors hover:bg-linha hover:text-papel">
           <Search size={15} strokeWidth={1.75} aria-hidden="true" />
           <span class="hidden sm:inline">{t.base.buscar}</span>
-          <kbd class="mono hidden rounded-md bg-breu/60 px-1.5 py-0.5 text-[11px] sm:inline">⌘K</kbd>
+          <kbd class="mono hidden whitespace-nowrap rounded-md bg-breu/60 px-1.5 py-0.5 text-[11px] sm:max-[1259px]:inline min-[1340px]:inline" data-atalho>Ctrl K</kbd>
+          <script is:inline data-astro-rerun>if (/Mac|iPhone|iPad/.test(navigator.platform)) document.querySelector('[data-atalho]').textContent = '⌘K';</script>
         </button>
         <a
           href={enderecoOutro}
@@ -185,6 +186,34 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
 
     <Busca client:idle lang={lang} indice={indiceBusca} transition:persist={`busca-${lang}`} />
     <ModoCliente client:idle lang={lang} transition:persist={`modo-cliente-${lang}`} />
+    <script>
+      // O print voa do card para a ficha e, na volta, da ficha para o card. Só ele ganha nome de transição:
+      // com um nome em cada card, o navegador fotografava centenas deles e a troca de página travava.
+      const nomeados = new Set<HTMLElement>();
+      const nomear = (el?: HTMLElement | null) => {
+        if (!el) return;
+        el.style.viewTransitionName = `print-${el.dataset.print}`;
+        nomeados.add(el);
+      };
+      const limpar = () => {
+        nomeados.forEach((el) => (el.style.viewTransitionName = ''));
+        nomeados.clear();
+      };
+      const naTela = (el: HTMLElement) => {
+        const r = el.getBoundingClientRect();
+        return r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
+      };
+      const prints = (doc: Document, caminho: string) => [...doc.querySelectorAll<HTMLElement>(`a[href="${caminho}"] [data-print]`)];
+      document.addEventListener('astro:before-preparation', (e) => {
+        limpar();
+        const daObra = prints(document, e.to.pathname);
+        nomear(daObra.find((el) => e.sourceElement?.contains(el)) ?? daObra.find(naTela));
+      });
+      document.addEventListener('astro:before-swap', (e) => {
+        nomear(prints(e.newDocument, e.from.pathname)[0]);
+        e.viewTransition.finished.finally(limpar);
+      });
+    </script>
     <script>
       // O idioma escolhido no botão EN/PT (topo ou rodapé) fica guardado para a próxima visita à home.
       document.addEventListener('click', (e) => {

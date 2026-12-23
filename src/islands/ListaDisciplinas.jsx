@@ -26,7 +26,7 @@ function ListaDisciplinas({ lang, familias }) {
                   <a
                     href={d.href}
                     onPointerEnter={() => setAtiva(d.slug)}
-                    onFocus={() => setAtiva(d.slug)}
+                    onFocus={(e) => { setAtiva(d.slug); posicao.noFoco(e.currentTarget); }}
                     onBlur={() => setAtiva(null)}
                     className={`flex items-baseline gap-3 py-3 transition-opacity sm:gap-5 duration-300 ${apagada ? 'opacity-30' : 'opacity-100'}`}
                   >

@@ -84,7 +84,7 @@ export function FiltroArea({ lang, familias, filtros, setFiltros, mudar, contarF
           const total = contarFamilia(f.slug);
           return (
             <button key={f.slug} type="button" className="chip disabled:opacity-35" aria-pressed={filtros.f === f.slug} disabled={total === 0} onClick={() => mudar('f', f.slug)}>
-              {f.nome} <span className="mono ml-1 opacity-60">{total}</span>
+              {f.nome} <span className="mono ml-1">{total}</span>
             </button>
           );
         })}
@@ -106,7 +106,7 @@ export function FiltroArea({ lang, familias, filtros, setFiltros, mudar, contarF
                 return (
                   <button key={d.slug} type="button" className="chip" aria-pressed={filtros.d === d.slug} onClick={() => mudar('d', d.slug)}>
                     {d.nome}
-                    <span className="mono ml-1.5 opacity-60">{total || t.emCuradoria}</span>
+                    <span className="mono ml-1.5">{total || t.emCuradoria}</span>
                   </button>
                 );
               })}

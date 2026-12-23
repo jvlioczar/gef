@@ -16,6 +16,7 @@
   --color-grafite: #8e8b84;
   --color-papel: #f0eee8;
   --color-selecao: #1f7ae0;
+  --color-selecao-clara: #3b8def; /* hover dos botões azuis */
   --color-postit: #ffd84d;
   --color-postit-tinta: #1d1a0e;
 
@@ -301,7 +302,7 @@
   }
   .botao:active { transform: scale(0.97); }
   .botao-primario { background: var(--color-selecao); color: white; }
-  .botao-primario:hover { background: #6483ff; }
+  .botao-primario:hover { background: var(--color-selecao-clara); }
   /* Sem contornos: controles são superfícies um tom acima do fundo. */
 
   /* A barra de ferramentas da mesa da home: três botões cheios, cada um com a sua cor.
@@ -334,7 +335,7 @@
   .botao-mesa-papel { background: var(--color-papel); color: var(--color-breu); }
   .botao-mesa-papel:hover { background: white; }
   .botao-mesa-azul { background: var(--color-selecao); color: white; }
-  .botao-mesa-azul:hover { background: #6483ff; }
+  .botao-mesa-azul:hover { background: var(--color-selecao-clara); }
   .botao-mesa-seta { transition: transform 0.3s var(--ease-mola); }
   .botao-mesa-azul:hover .botao-mesa-seta { transform: translateX(4px); }
   @media (min-width: 640px) {
@@ -444,7 +445,7 @@
 .icone { flex-shrink: 0; overflow: visible; }
 .icone path { transition: d 0.6s var(--ease-mola); }
 .com-icone:hover .icone path,
-.com-icone:focus-visible .icone path,
+.com-icone:focus-visible .icone path { d: var(--icone-d-hover); }
 /* arte de 22/24 = altura das maiúsculas da Zalando Sans Expanded (0,727 em) */
 .titulo-icone { width: 0.79em; height: 0.79em; }
 

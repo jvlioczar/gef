@@ -14,6 +14,8 @@ function Busca({ lang, indice }) {
   const [termo, setTermo] = useState('');
   const [indiceAtivo, setIndiceAtivo] = useState(0);
   const campo = useRef(null);
+  const lista = useRef(null);
+  const saindo = useRef(false); // escolheu um resultado: o foco vai com a página nova
 
   useEffect(() => {
     const teclado = (e) => {
@@ -36,11 +38,15 @@ function Busca({ lang, indice }) {
   }, []);
 
   useEffect(() => {
-    if (aberta) {
-      setTermo('');
-      setIndiceAtivo(0);
-      setTimeout(() => campo.current?.focus(), 20);
-    }
+    if (!aberta) return;
+    const deOndeVeio = document.activeElement;
+    saindo.current = false;
+    setTermo('');
+    setIndiceAtivo(0);
+    setTimeout(() => campo.current?.focus(), 20);
+    return () => {
+      if (!saindo.current) deOndeVeio?.focus?.({ preventScroll: true });
+    };
   }, [aberta]);
 
   const resultados = useMemo(() => {
@@ -62,15 +68,25 @@ function Busca({ lang, indice }) {
 
   async function ir(item) {
     if (!item) return;
+    saindo.current = true;
     setAberta(false);
     await navigate(item.href);
     // Trocar só o #âncora não recarrega a página: avisa o glossário para marcar a estética.
     window.dispatchEvent(new Event('marcar-alvo'));
   }
 
+  function selecionar(e, i) {
+    e.preventDefault();
+    const novo = Math.max(0, Math.min(i, resultados.length - 1));
+    setIndiceAtivo(novo);
+    lista.current?.querySelector(`#resultado-${novo}`)?.scrollIntoView({ block: 'nearest' });
+  }
+
   function teclas(e) {
-    if (e.key === 'ArrowDown') { e.preventDefault(); setIndiceAtivo((i) => Math.min(i + 1, resultados.length - 1)); }
-    if (e.key === 'ArrowUp') { e.preventDefault(); setIndiceAtivo((i) => Math.max(i - 1, 0)); }
+    if (e.key === 'ArrowDown') selecionar(e, indiceAtivo + 1);
+    if (e.key === 'ArrowUp') selecionar(e, indiceAtivo - 1);
+    // O foco fica no campo enquanto a busca está aberta: os resultados se escolhem com as setas.
+    if (e.key === 'Tab') e.preventDefault();
     if (e.key === 'Enter') { e.preventDefault(); ir(resultados[indiceAtivo]); }
   }
 
@@ -109,10 +125,12 @@ function Busca({ lang, indice }) {
                 role="combobox"
                 aria-expanded="true"
                 aria-controls="resultados-busca"
+                aria-autocomplete="list"
+                aria-activedescendant={resultados.length ? `resultado-${indiceAtivo}` : undefined}
               />
               <kbd className="mono rounded-md bg-breu/60 px-1.5 py-0.5 text-[11px] text-grafite">esc</kbd>
             </div>
-            <ul id="resultados-busca" role="listbox" className="max-h-[52vh] overflow-y-auto p-2">
+            <ul ref={lista} id="resultados-busca" role="listbox" aria-label={t.rotulo} className="max-h-[52vh] overflow-y-auto p-2">
               {resultados.length === 0 && (
                 <li className="px-3 py-8 text-center text-[15px] text-grafite">
                   {t.vazio}
@@ -126,15 +144,20 @@ function Busca({ lang, indice }) {
                     {cabecalho && <p className="mono px-3 pb-1 pt-3 text-grafite">{cabecalho}</p>}
                     <button
                       type="button"
+                      id={`resultado-${i}`}
+                      tabIndex={-1}
                       role="option"
                       aria-selected={i === indiceAtivo}
-                      onMouseEnter={() => setIndiceAtivo(i)}
+                      onMouseMove={() => setIndiceAtivo(i)}
                       onClick={() => ir(r)}
                       className={`flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left transition-colors ${i === indiceAtivo ? 'bg-selecao text-white' : 'text-papel'}`}
                     >
-                      <span className="flex-1 truncate text-[15px]">{r.rotulo}</span>
-                      <span className={`mono truncate ${i === indiceAtivo ? 'text-white/75' : 'text-grafite'}`}>{r.detalhe}</span>
-                      {i === indiceAtivo && <CornerDownLeft size={14} aria-hidden="true" />}
+                      {/* O título vem primeiro: a autoria só ocupa o que sobra dele. No celular, vai para baixo. */}
+                      <span className="flex min-w-0 flex-1 flex-col gap-x-4 sm:flex-row sm:items-baseline">
+                        <span className="min-w-0 text-[15px] leading-snug sm:truncate">{r.rotulo}</span>
+                        {r.detalhe && <span className={`mono truncate sm:min-w-[30%] sm:flex-[1_1_0] sm:text-right ${i === indiceAtivo ? 'text-white' : 'text-grafite'}`}>{r.detalhe}</span>}
+                      </span>
+                      {i === indiceAtivo && <CornerDownLeft size={14} className="shrink-0" aria-hidden="true" />}
                     </button>
                   </li>
                 );

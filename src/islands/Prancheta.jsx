@@ -42,7 +42,7 @@ function montar(obras, larguraTela, alturaTela) {
   return { larguraMesa, alturaMesa, margemX, margemY, itens };
 }
 
-function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, arrastou, ordem }) {
+function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, aoFocar, aoDesfocar, arrastou, ordem }) {
   const px = useTransform(x, (v) => mod(item.x + v + mesa.margemX, mesa.larguraMesa) - mesa.margemX);
   const py = useTransform(y, (v) => mod(item.y + v + mesa.margemY, mesa.alturaMesa) - mesa.margemY);
   const { obra } = item;
@@ -51,19 +51,19 @@ function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, arrastou, ordem }) {
       href={obra.href}
       draggable={false}
       className={`absolute left-0 top-0 block ${ativa ? 'ativo' : ''}`}
-      style={{ x: px, y: py, zIndex: ativa ? mesa.itens.length + 1 : mesa.itens.length - ordem, width: item.w, height: item.h, viewTransitionName: `print-${obra.slug}` }}
+      style={{ x: px, y: py, zIndex: ativa ? mesa.itens.length + 1 : mesa.itens.length - ordem, width: item.w, height: item.h }}
       initial={{ opacity: 0, scale: 0.92 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ delay: 0.2 + ordem * 0.035, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
       onPointerEnter={() => aoAtivar(obra.slug)}
       onPointerLeave={aoSair}
-      onFocus={() => aoAtivar(obra.slug)}
-      onBlur={aoSair}
+      onFocus={(e) => (e.currentTarget.matches(':focus-visible') ? aoFocar : aoAtivar)(obra.slug)}
+      onBlur={aoDesfocar}
       onClick={(e) => arrastou.current && e.preventDefault()}
       aria-label={`${obra.titulo}, ${obra.autoria}, ${obra.ano}`}
     >
       <div className="relative size-full">
-        <div className="size-full overflow-hidden rounded-[3px] shadow-[0_18px_50px_rgb(0_0_0/0.45)]">
+        <div className="size-full overflow-hidden rounded-[3px] shadow-[0_18px_50px_rgb(0_0_0/0.45)]" data-print={obra.slug}>
           <Print obra={obra} />
         </div>
         <Painel obra={obra} titulo="p" aria-hidden="true" />
@@ -269,6 +269,17 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
     chegada.current = setTimeout(() => setAtiva(slug), reduzir ? 0 : 650);
   }, [mesa, tela, x, y, reduzir]);
 
+  // Foco pelo teclado: a mesa vai até a obra. O navegador ainda tenta rolar a seção por dentro para mostrá-la,
+  // o que tiraria a barra do lugar; o onScroll da seção desfaz.
+  const aoFocar = (slug) => {
+    setAtiva(slug);
+    centralizar(slug);
+  };
+  const aoDesfocar = () => {
+    clearTimeout(chegada.current);
+    setAtiva(null);
+  };
+
   // "Me surpreenda" nunca cai duas vezes seguidas na mesma obra.
   function surpreender() {
     const outras = obras.filter((o) => o.slug !== sorteada.current);
@@ -313,6 +324,7 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
       onPointerEnter={(e) => e.pointerType === 'mouse' && setCursorVisivel(true)}
       onPointerLeave={() => setCursorVisivel(false)}
       onKeyDown={teclas}
+      onScroll={(e) => e.currentTarget.scrollTo(0, 0)}
     >
       <div className="absolute inset-0 isolate">
       {mesa.itens.map((item, i) => (
@@ -326,6 +338,8 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
           ativa={ativa === item.obra.slug}
           aoAtivar={(slug) => !gesto.current.ligado && setAtiva(slug)}
           aoSair={() => setAtiva(null)}
+          aoFocar={aoFocar}
+          aoDesfocar={aoDesfocar}
           arrastou={arrastou}
         />
       ))}

@@ -76,13 +76,13 @@ function Pessoas({ lang, pessoas, familias, esteticas }) {
       <div onPointerLeave={() => setAtiva(null)}>
         {secoes.map((s) => (
         <section key={s.slug} aria-labelledby={`area-${s.slug}`} className="mt-10 border-t border-linha pt-6">
-        <h2 id={`area-${s.slug}`} className="mono flex gap-3 text-grafite">{s.nome}{' '}<span className="opacity-60">{s.linhas.length}<span className="sr-only"> {t.pessoas.contagem(s.linhas.length).replace(/^\d+ /, '')}</span></span></h2>
+        <h2 id={`area-${s.slug}`} className="mono flex gap-3 text-grafite">{s.nome}{' '}<span>{s.linhas.length}<span className="sr-only"> {t.pessoas.contagem(s.linhas.length).replace(/^\d+ /, '')}</span></span></h2>
         <ul className="mt-2">
           {s.linhas.map((p) => (
             <li
               key={`${s.slug}-${p.codigo}`}
               onPointerEnter={() => setAtiva(p.codigo)}
-              onFocus={() => setAtiva(p.codigo)}
+              onFocus={(e) => { setAtiva(p.codigo); posicao.noFoco(e.target); }}
               onBlur={() => setAtiva(null)}
               className={`grid items-baseline gap-x-4 gap-y-1 py-4 transition-opacity duration-300 lg:grid-cols-[1fr_240px_300px] ${ativa && ativa !== p.codigo ? 'opacity-30' : ''}`}
             >

@@ -14,7 +14,16 @@ export function usePosicaoCursor() {
     window.addEventListener('pointermove', mover);
     return () => window.removeEventListener('pointermove', mover);
   }, [x, y]);
-  return { x, y };
+  // Pelo teclado não há cursor: a prévia vai para o lado livre da linha focada, sem cobrir o item.
+  const noFoco = (el) => {
+    if (!el.matches(':focus-visible')) return;
+    requestAnimationFrame(() => {
+      const r = el.getBoundingClientRect();
+      x.jump(r.left > window.innerWidth / 2 ? r.left - 200 : window.innerWidth - 220);
+      y.jump(Math.max(180, Math.min(window.innerHeight - 125, r.top + r.height / 2)));
+    });
+  };
+  return { x, y, noFoco };
 }
 
 export default function PreviaCursor({ posicao, obra, vazio }) {

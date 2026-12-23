@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'motion/react';
 import { Shuffle } from 'lucide-react';
 import { navigate } from 'astro:transitions/client';
@@ -22,7 +22,7 @@ function Card({ obra }) {
     >
       <a href={obra.href} className="card block">
         <div className="relative aspect-[4/3]">
-          <div className="size-full overflow-hidden rounded-[3px] bg-superficie" style={{ viewTransitionName: `print-${obra.slug}` }}>
+          <div className="size-full overflow-hidden rounded-[3px] bg-superficie" data-print={obra.slug}>
             <Print obra={obra} />
           </div>
           <Painel obra={obra} />
@@ -48,6 +48,7 @@ function Catalogo({ lang, obras, familias, esteticas, selos }) {
 
   const contar = (teste) => obras.filter(teste).length;
   const temFiltro = filtros.f || filtros.d || filtros.e || filtros.s;
+  const contagem = useRef(null);
 
   return (
     <div>
@@ -79,10 +80,10 @@ function Catalogo({ lang, obras, familias, esteticas, selos }) {
         </div>
       </div>
 
-      <p className="mono mt-6 text-grafite" role="status">
+      <p ref={contagem} tabIndex={-1} className="mono mt-6 text-grafite outline-none" role="status">
         {t.obras(visiveis.length)}
         {temFiltro && (
-          <button type="button" onClick={limpar} className="sublinhado ml-4 text-papel">
+          <button type="button" onClick={() => { limpar(); contagem.current?.focus(); }} className="sublinhado ml-4 text-papel">
             {t.filtros.limpar}
           </button>
         )}

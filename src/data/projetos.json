@@ -818,7 +818,7 @@
       "https://de.wikipedia.org/wiki/Continental_AG",
       "https://continental.com/en/company/history/150-years/historical-anniversary-publication/from-local-trademark-to-global-brand"
     ],
-    "porque": "O redesign da Continental, empresa alemã de pneus, feito pelo Peter Schmidt Group e mostrado na assembleia de acionistas de maio de 2013. O cavalo saiu do anel, que repetia o nome da marca duas vezes em letras miúdas, e agora fica solto ao lado da palavra. O presidente, Elmar Degenhart, dizia que a pose antiga era pouco natural, de quem cai, e que especialistas em cavalos concordavam. As letras mudaram pouco: ficaram as serifas e o C que abraça o O. O laranja passou das letras para o fundo. O cavalo é marca da empresa desde o século 19, quando ela vendia protetores de borracha para cascos."
+    "porque": "O redesign da Continental, empresa alemã de pneus, feito pelo Peter Schmidt Group e mostrado na assembleia de acionistas de maio de 2013. O cavalo saiu do anel, que repetia o nome da marca duas vezes em letras miúdas, e agora fica solto ao lado da palavra. O presidente, Elmar Degenhart, dizia que a pose antiga era pouco natural, de quem cai, e que especialistas em cavalos concordavam. As letras mudaram pouco: ficaram as serifas e o C que abraça o O. O laranja passou das letras para o fundo. O cavalo é marca da empresa desde o século XIX, quando ela vendia protetores de borracha para cascos."
   },
   {
     "slug": "sao-paulino",
@@ -875,11 +875,15 @@
     ],
     "selos": [
       "premiado",
-      "classico"
+      "classico",
+      "autoral"
     ],
     "link": "https://www.monumentvalleygame.com/",
     "captura": "https://www.monumentvalleygame.com/",
     "cor": "#E89A8E",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Monument_Valley_(video_game)"
+    ],
     "porque": "Arquitetura impossível, à maneira de Escher, num jogo de celular. Cada fase parece um cartaz, e a geometria é o próprio quebra-cabeça."
   },
   {
@@ -1521,7 +1525,9 @@
       "rubber-hose",
       "cartoon-classico"
     ],
-    "selos": [],
+    "selos": [
+      "autoral"
+    ],
     "link": "https://cupheadgame.com/",
     "captura": "https://cupheadgame.com/",
     "cor": "#C49A5A",
@@ -2004,7 +2010,7 @@
       "Miligrama Design",
       "Rodrigo Gondim",
       "Rebeca Prado",
-      "José Victor Férrer",
+      "Zé Victor Férrer",
       "Lívia Perdigão"
     ],
     "cliente": "Bar Clandestino",
@@ -2025,7 +2031,7 @@
     "fontes": [
       "https://www.behance.net/gallery/72011745/Bar-Clandestino"
     ],
-    "porque": "O Clandestino nasceu na garagem da Miligrama Design, em Fortaleza, com o espírito dos bares secretos da Lei Seca americana: o que é bom se mantém em segredo, e isso vale até para a marca. O nome já vem riscado por uma tarja preta, como palavra censurada em documento oficial, e o plano era engrossar a tarja a cada seis meses, até ninguém conseguir ler mais nada. Vermelho e preto seguram tudo, do cardápio aos cartazes. O resto saiu da própria garagem: a ficha de bebida é uma porca de parafuso, e o porta-copos é um disquete. Rodrigo Gondim e Rebeca Prado dirigiram a criação, com design de José Victor Férrer e Lívia Perdigão."
+    "porque": "O Clandestino nasceu na garagem da Miligrama Design, em Fortaleza, com o espírito dos bares secretos da Lei Seca americana: o que é bom se mantém em segredo, e isso vale até para a marca. O nome já vem riscado por uma tarja preta, como palavra censurada em documento oficial, e o plano era engrossar a tarja a cada seis meses, até ninguém conseguir ler mais nada. Vermelho e preto seguram tudo, do cardápio aos cartazes. O resto saiu da própria garagem: a ficha de bebida é uma porca de parafuso, e o porta-copos é um disquete. Rodrigo Gondim e Rebeca Prado dirigiram a criação, com design de Zé Victor Férrer e Lívia Perdigão."
   },
   {
     "slug": "sesc-melhores-filmes",
@@ -2285,9 +2291,7 @@
       "ludico",
       "organico"
     ],
-    "selos": [
-      "atual"
-    ],
+    "selos": [],
     "link": "https://www.bluey.tv/",
     "origemPrint": "https://www.bluey.tv/media-hub/about-bluey/",
     "cor": "#91C7EC",
@@ -2691,7 +2695,7 @@
       "https://www.behance.net/gallery/85562283/Moka-Clube-Branding",
       "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2020.pdf#page=65"
     ],
-    "porque": "O café nasce na roça e acaba na cidade, e esta marca quis os dois na mesma embalagem. O Moka Clube é um clube de assinatura de café, um dos pioneiros do formato no Brasil. A Pedro, Pastel & Besouro desenhou para ele uma letra própria, larga e cheia de curvas, inspirada na indústria do café do começo do século 20. Nas ilustrações de Gustavo Caboco entram folhas, tijolos, xícaras e uma mão que segura o fruto, com madeira, terra, metal, fogo e água como ponto de partida. Cada pacote tem a própria estampa, e juntos eles parecem uma parede de azulejos. Dá para escolher pelo sabor, mas ninguém aqui vai julgar quem escolher pela cor."
+    "porque": "O café nasce na roça e acaba na cidade, e esta marca quis os dois na mesma embalagem. O Moka Clube é um clube de assinatura de café, um dos pioneiros do formato no Brasil. A Pedro, Pastel & Besouro desenhou para ele uma letra própria, larga e cheia de curvas, inspirada na indústria do café do começo do século XX. Nas ilustrações de Gustavo Caboco entram folhas, tijolos, xícaras e uma mão que segura o fruto, com madeira, terra, metal, fogo e água como ponto de partida. Cada pacote tem a própria estampa, e juntos eles parecem uma parede de azulejos. Dá para escolher pelo sabor, mas ninguém aqui vai julgar quem escolher pela cor."
   },
   {
     "slug": "kelpi",
@@ -3618,7 +3622,9 @@
       "maximalismo",
       "ludico"
     ],
-    "selos": [],
+    "selos": [
+      "brasil"
+    ],
     "link": "https://adhemas.com/Havaianas-X-Adhemas",
     "fontes": [
       "https://hypebeast.com/2021/5/havaianas-adhemas-batista-first-nft-drop-announcement"
@@ -3652,7 +3658,7 @@
       "https://web.archive.org/web/20210716124537/https://bornsocial.com/",
       "https://web.archive.org/web/20190716215517/https://bornsocial.co.uk/"
     ],
-    "porque": "Site da agência de redes sociais Born Social, de Londres e Nova York, feito pela Human After All junto com a nova marca, em 2021. O azul ficou, agora menos violeta. Saiu o slogan sobre Davi e Golias, e entrou a ideia de domar o caos das redes, \"Harness the Chaos\". Na abertura de 2021, metade da tela é azul chapado com essa frase, e a outra metade é uma mão em 3D que toca bolhas verdes e azuis.",
+    "porque": "Site da agência de redes sociais Born Social, de Londres e Nova York, feito pela Human After All junto com a nova marca, em 2021. O azul ficou, agora menos violeta. Saiu o slogan sobre Davi e Golias, e entrou a ideia de domar o caos das redes, “Harness the Chaos”. Na abertura de 2021, metade da tela é azul chapado com essa frase, e a outra metade é uma mão em 3D que toca bolhas verdes e azuis.",
     "origemPrint": "https://web.archive.org/web/20210716124537/https://bornsocial.com/"
   },
   {
@@ -4463,7 +4469,7 @@
       "https://www.gustavopiqueira.com.br/a-queda-de-sat%C3%A3",
       "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2022.pdf#page=132"
     ],
-    "porque": "Um Diabo pintado há séculos, com um adesivo de desconto colado bem na cara. A caixa já conta a história toda. Gustavo Piqueira juntou mais de 200 imagens para mostrar como Satã surgiu e mudou de rosto em dois mil anos, e dividiu o trabalho em dois livros. O primeiro, Satã, vai do começo do cristianismo ao fim do século 20. O segundo, A Queda de Satã, trata do tombo mais recente: hoje ele vende biscoito orgânico, perfume, pneu e cerveja, em páginas que gritam como anúncio e pedem para adicionar ao carrinho. As capas saíram em serigrafia, e os adesivos foram colados à mão, em mil exemplares. Levou prata em livros no Brasil Design Award de 2022. Dante descreveu nove círculos do inferno e esqueceu o da Black Friday."
+    "porque": "Um Diabo pintado há séculos, com um adesivo de desconto colado bem na cara. A caixa já conta a história toda. Gustavo Piqueira juntou mais de 200 imagens para mostrar como Satã surgiu e mudou de rosto em dois mil anos, e dividiu o trabalho em dois livros. O primeiro, Satã, vai do começo do cristianismo ao fim do século XX. O segundo, A Queda de Satã, trata do tombo mais recente: hoje ele vende biscoito orgânico, perfume, pneu e cerveja, em páginas que gritam como anúncio e pedem para adicionar ao carrinho. As capas saíram em serigrafia, e os adesivos foram colados à mão, em mil exemplares. Levou prata em livros no Brasil Design Award de 2022. Dante descreveu nove círculos do inferno e esqueceu o da Black Friday."
   },
   {
     "slug": "casa-estacao-da-luz",
@@ -4495,7 +4501,7 @@
       "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2022.pdf#page=190",
       "https://www.bienaladg.org.br/?action=ows:entries.details&e=159545&project_year=2024"
     ],
-    "porque": "O nome vem de uma música de Alceu Valença, e a identidade foi buscar o resto no calendário. A Casa Estação da Luz é um centro cultural num casarão do século 19, em Olinda. Como um símbolo só não dava conta, a Oblíquo fez quatro, um para cada estação do ano: sol, folha, gotas e flor, com o contorno irregular de papel cortado à mão. A cada trimestre entram o símbolo, a paleta e as estampas de triângulos e losangos daquela estação, e a agenda inteira troca de roupa. A criação e a identidade são de Erika Martins, e a narrativa, de Rafael Todeschini. Levou bronze em design de marca no Brasil Design Award de 2022. No litoral de Pernambuco, inverno é tempo de chuva, então as gotas têm trabalho garantido. A folha de outono é que vive de fé."
+    "porque": "O nome vem de uma música de Alceu Valença, e a identidade foi buscar o resto no calendário. A Casa Estação da Luz é um centro cultural num casarão do século XIX, em Olinda. Como um símbolo só não dava conta, a Oblíquo fez quatro, um para cada estação do ano: sol, folha, gotas e flor, com o contorno irregular de papel cortado à mão. A cada trimestre entram o símbolo, a paleta e as estampas de triângulos e losangos daquela estação, e a agenda inteira troca de roupa. A criação e a identidade são de Erika Martins, e a narrativa, de Rafael Todeschini. Levou bronze em design de marca no Brasil Design Award de 2022. No litoral de Pernambuco, inverno é tempo de chuva, então as gotas têm trabalho garantido. A folha de outono é que vive de fé."
   },
   {
     "slug": "gato-pingado",
@@ -4547,7 +4553,6 @@
       "reticula-halftone"
     ],
     "selos": [
-      "atual",
       "brasil"
     ],
     "link": "https://estudiocaxa.com/en/work/bar-alto",
@@ -4577,7 +4582,6 @@
       "mid-century-modern"
     ],
     "selos": [
-      "atual",
       "brasil"
     ],
     "link": "https://estudiocaxa.com/en/work/tropico-bar",
@@ -5341,7 +5345,7 @@
       "https://www.behance.net/gallery/237706505/Bolt-Redesign-Brand-Guidelines-2024",
       "https://web.archive.org/web/20220930165657/https://www.bolt.com/"
     ],
-    "porque": "A marca que o estúdio Koto criou para a Bolt, empresa americana de compras com um clique, lançada em janeiro de 2023. O raio, que era um símbolo azul ao lado do nome, agora é o vão entre o L e o T: em vez de enfeitar a palavra, nasce do corte das letras. O azul, cor de quase toda empresa de pagamento, deu lugar a um amarelo-limão elétrico, e o mote \"Shockingly Simple\" resume o tom. Não é a Bolt dos aplicativos de transporte."
+    "porque": "A marca que o estúdio Koto criou para a Bolt, empresa americana de compras com um clique, lançada em janeiro de 2023. O raio, que era um símbolo azul ao lado do nome, agora é o vão entre o L e o T: em vez de enfeitar a palavra, nasce do corte das letras. O azul, cor de quase toda empresa de pagamento, deu lugar a um amarelo-limão elétrico, e o mote “Shockingly Simple” resume o tom. Não é a Bolt dos aplicativos de transporte."
   },
   {
     "slug": "western-union",
@@ -5398,7 +5402,7 @@
       "https://www.wearedawn.co.uk/partnerships/dmfa",
       "https://web.archive.org/web/20220503051347/https://digitalmarketingforasia.com/"
     ],
-    "porque": "Nova marca da Digital Marketing for Asia, empresa do grupo SoftBank que ajuda marcas a entrar no mercado asiático, feita pela agência inglesa Dawn em 2023. A ideia vem do Akai Ito, o fio vermelho do destino das lendas asiáticas, que liga quem está destinado a se encontrar. O fio laça o M do logo, atravessa as fotos e vira as ilustrações de linha única de Alexandra Francis. Padrões japoneses tradicionais aparecem nas cores de néon de Tóquio à noite. Sai o logo cinza com quadradinhos azuis."
+    "porque": "Nova marca da Digital Marketing for Asia, empresa do grupo SoftBank que ajuda marcas a entrar no mercado asiático, feita pela agência inglesa Dawn em 2023. A ideia vem do Akai Ito, o fio vermelho do destino das lendas asiáticas, que liga quem está destinado a se encontrar. O fio laça o M do logo, atravessa as fotos e vira as ilustrações de linha única de Alexandra Francis. Padrões japoneses tradicionais aparecem nas cores de neon de Tóquio à noite. Sai o logo cinza com quadradinhos azuis."
   },
   {
     "slug": "biobrush",
@@ -5457,7 +5461,7 @@
       "https://fiasco.design/work/plant-based-brand-eat-curious",
       "https://bristolcreativeindustries.com/?p=29311"
     ],
-    "porque": "Marca da Eat Curious, empresa britânica de comida à base de plantas, criada pelo estúdio Fiasco Design, de Bristol, em 2023, com embalagens e site. No lugar do verde comportado das prateleiras veganas, rosa-chiclete, laranja e verde-escuro, letras gordas que se esticam e se curvam e frases com graça, como \"Meat-free your mind\". Cada cor marca um tipo de comida, e as fotos ampliam a textura dos nuggets até virarem estampa. As ilustrações são de Miguel Angel Camprubi, de Madri."
+    "porque": "Marca da Eat Curious, empresa britânica de comida à base de plantas, criada pelo estúdio Fiasco Design, de Bristol, em 2023, com embalagens e site. No lugar do verde comportado das prateleiras veganas, rosa-chiclete, laranja e verde-escuro, letras gordas que se esticam e se curvam e frases com graça, como “Meat-free your mind”. Cada cor marca um tipo de comida, e as fotos ampliam a textura dos nuggets até virarem estampa. As ilustrações são de Miguel Angel Camprubi, de Madri."
   },
   {
     "slug": "toundra",
@@ -5791,11 +5795,11 @@
   },
   {
     "slug": "wrights-ferry-mansion",
-    "titulo": "Wright's Ferry Mansion",
+    "titulo": "Wright’s Ferry Mansion",
     "autoria": [
       "Bom Bom"
     ],
-    "cliente": "Wright's Ferry Mansion",
+    "cliente": "Wright’s Ferry Mansion",
     "ano": 2024,
     "pais": "Estados Unidos",
     "disciplinas": [
@@ -6013,7 +6017,7 @@
     "fontes": [
       "https://www.pepite.world/figure-e-edition-4/"
     ],
-    "porque": "Site da quarta edição do Figuré.e, festival de artes gráficas que o estúdio Pépite criou e organiza em Toulouse. Abre em branco com FIGURÉ em letras verdes enormes, gordas e estreitas, de cantos redondos, com o \"quatre\" e o \"Scrollez!\" escritos à mão; são duas fontes feitas para o festival. Na rolagem, painéis de tela cheia se encaixam um a um, em verde-escuro, amarelo-claro, âmbar e rosa."
+    "porque": "Site da quarta edição do Figuré.e, festival de artes gráficas que o estúdio Pépite criou e organiza em Toulouse. Abre em branco com FIGURÉ em letras verdes enormes, gordas e estreitas, de cantos redondos, com o “quatre” e o “Scrollez!” escritos à mão; são duas fontes feitas para o festival. Na rolagem, painéis de tela cheia se encaixam um a um, em verde-escuro, amarelo-claro, âmbar e rosa."
   },
   {
     "slug": "native",
@@ -6073,7 +6077,7 @@
     "fontes": [
       "https://lisouski.com/works/elenaborisova"
     ],
-    "porque": "Site de uma psicóloga clínica, branco e arejado, com desenhos a pincel e nanquim de Ekaterina Chkhartishvili: um pássaro sobre o ninho, um olho, lápis num copo. O \"let's figure it out\" enorme começa em letras soltas e se arruma na rolagem, e setas desenhadas à mão ligam as listas. Desenho e programação de Siarhiej Lisoŭski, direção de arte de Sergey Borisov."
+    "porque": "Site de uma psicóloga clínica, branco e arejado, com desenhos a pincel e nanquim de Ekaterina Chkhartishvili: um pássaro sobre o ninho, um olho, lápis num copo. O “let’s figure it out” enorme começa em letras soltas e se arruma na rolagem, e setas desenhadas à mão ligam as listas. Desenho e programação de Siarhiej Lisoŭski, direção de arte de Sergey Borisov."
   },
   {
     "slug": "clara-kirkpatrick",
@@ -6100,7 +6104,7 @@
     "link": "https://clarakirkpatrick.com/",
     "captura": "https://clarakirkpatrick.com/",
     "cor": "#F8D818",
-    "porque": "A ilustradora de Nova York desenhou o site inteiro como uma rua da cidade, em traço de nanquim e cor chapada: o nome em letras de nuvem sobre os prédios, e o menu são as coisas da calçada, como um hidrante, placas, um panfleto colado e um pombo que diz \"Merch\". Ainda tem um rato, um saco de lixo e um tênis grudado no chiclete, e o cursor é um lápis."
+    "porque": "A ilustradora de Nova York desenhou o site inteiro como uma rua da cidade, em traço de nanquim e cor chapada: o nome em letras de nuvem sobre os prédios, e o menu são as coisas da calçada, como um hidrante, placas, um panfleto colado e um pombo que diz “Merch”. Ainda tem um rato, um saco de lixo e um tênis grudado no chiclete, e o cursor é um lápis."
   },
   {
     "slug": "the-line",
@@ -6279,7 +6283,7 @@
     "fontes": [
       "https://www.awwwards.com/sites/munnoz"
     ],
-    "porque": "Site do designer espanhol Carlos Munnoz, de animação e 3D, feito pelo estúdio Cuchillo, de Bilbao. Depois de um carregador que mede o \"nível de genialidade\" em porcentagem, a tela se enche com a cabeça dele em 3D, de bigode, piercing no septo e argolas, olhando de lado sob o nome em letras lilás enormes; os projetos abrem em botões rosa, e os links embaralham as letras ao passar o mouse. Ganhou menção honrosa no Awwwards em 2024."
+    "porque": "Site do designer espanhol Carlos Munnoz, de animação e 3D, feito pelo estúdio Cuchillo, de Bilbao. Depois de um carregador que mede o “nível de genialidade” em porcentagem, a tela se enche com a cabeça dele em 3D, de bigode, piercing no septo e argolas, olhando de lado sob o nome em letras lilás enormes; os projetos abrem em botões rosa, e os links embaralham as letras ao passar o mouse. Ganhou menção honrosa no Awwwards em 2024."
   },
   {
     "slug": "noomo-xr",
@@ -6400,7 +6404,7 @@
     "fontes": [
       "https://tastcoffee.com/"
     ],
-    "porque": "Loja da torrefação tāst Coffee, de Washington, feita pelos estúdios Golden Launch Creative, de Atlanta, e Happy Site Club. COFFEE FOR THE LIVE ONES, em letras condensadas vermelho-rosadas, com LIVE em itálico serifado, emoldura um vídeo de um homem passando café no coador numa cozinha de casa; um cartão rosa traz o verbete \"(tāst) verb. To ascertain the flavor of.\" Os cafés saem em \"volumes\" sazonais, como edições de revista."
+    "porque": "Loja da torrefação tāst Coffee, de Washington, feita pelos estúdios Golden Launch Creative, de Atlanta, e Happy Site Club. COFFEE FOR THE LIVE ONES, em letras condensadas vermelho-rosadas, com LIVE em itálico serifado, emoldura um vídeo de um homem passando café no coador numa cozinha de casa; um cartão rosa traz o verbete “(tāst) verb. To ascertain the flavor of.” Os cafés saem em “volumes” sazonais, como edições de revista."
   },
   {
     "slug": "globex",
@@ -6455,7 +6459,7 @@
       "https://www.behance.net/gallery/196051653/House-of-Wonders",
       "https://worldbranddesign.com/eiga-design-brand-development-for-artist-collective-house-of-wonders"
     ],
-    "porque": "Marca da House Of Wonders, coletivo de artistas 3D que produz imagens e vídeos, criada pela EIGA Design, de Hamburgo, e publicada em 2024. Em movimento, o nome encolhe até virar a sigla HOW, um trocadilho com \"como\", em inglês. Para não brigar com o 3D, tudo na marca é plano e em preto e branco, com três fontes próprias: uma inflada e sonhadora, uma de pixels e uma que imita metal. O barulho fica por conta de um pacote de adesivos roxos e azuis, cheio de olhos, bocas e mãos."
+    "porque": "Marca da House Of Wonders, coletivo de artistas 3D que produz imagens e vídeos, criada pela EIGA Design, de Hamburgo, e publicada em 2024. Em movimento, o nome encolhe até virar a sigla HOW, um trocadilho com “como”, em inglês. Para não brigar com o 3D, tudo na marca é plano e em preto e branco, com três fontes próprias: uma inflada e sonhadora, uma de pixels e uma que imita metal. O barulho fica por conta de um pacote de adesivos roxos e azuis, cheio de olhos, bocas e mãos."
   },
   {
     "slug": "amores",
@@ -7063,7 +7067,8 @@
     "selos": [
       "atual",
       "brasil",
-      "premiado"
+      "premiado",
+      "autoral"
     ],
     "link": "https://fabiohaagtype.com/en/font/aconchego/",
     "origemPrint": "https://fabiohaagtype.com/en/font/aconchego/",
@@ -7239,7 +7244,7 @@
     "fontes": [
       "https://github.com/jooeon/jooeonpark"
     ],
-    "porque": "Portfólio de Joo Eon Park, que trabalha com design, programação e arte em Nova York e desenhou e programou o site. Abre em preto com MULTI DISCIPLINARY em letras brancas cortadas em faixas, que se refazem como numa falha de tela, sobre \"Creative Technologist\"; junta sites, cartazes de festas de techno no Brooklyn e experimentos visuais em 3D com efeito ASCII, e tem modo claro e escuro, cursor próprio e uma seção com os discos mais ouvidos de Joo, ao vivo."
+    "porque": "Portfólio de Joo Eon Park, que trabalha com design, programação e arte em Nova York e desenhou e programou o site. Abre em preto com MULTI DISCIPLINARY em letras brancas cortadas em faixas, que se refazem como numa falha de tela, sobre “Creative Technologist”; junta sites, cartazes de festas de techno no Brooklyn e experimentos visuais em 3D com efeito ASCII, e tem modo claro e escuro, cursor próprio e uma seção com os discos mais ouvidos de Joo, ao vivo."
   },
   {
     "slug": "bonded",
@@ -7268,7 +7273,7 @@
     "fontes": [
       "https://www.awwwards.com/sites/studio-bonded"
     ],
-    "porque": "O estúdio de marca de Madison, no Wisconsin, que já trabalhou para Target, AARP e ACLU, fez o próprio site no Framer: o nome em letras creme enormes e grossas na frente de esferas vermelhas e de uma fita cromada que se enrola em 3D, vídeos dos projetos, uma faixa ALL ARE WELCOME e um relógio da próxima \"Bond Session\". Ganhou menção honrosa no Awwwards em 2025."
+    "porque": "O estúdio de marca de Madison, no Wisconsin, que já trabalhou para Target, AARP e ACLU, fez o próprio site no Framer: o nome em letras creme enormes e grossas na frente de esferas vermelhas e de uma fita cromada que se enrola em 3D, vídeos dos projetos, uma faixa ALL ARE WELCOME e um relógio da próxima “Bond Session”. Ganhou menção honrosa no Awwwards em 2025."
   },
   {
     "slug": "hogwild",
@@ -7507,7 +7512,7 @@
     "fontes": [
       "https://www.yun-gao.com/about"
     ],
-    "porque": "Portfólio da designer Yun Gao, que vive em Nova York e se formou na Cooper Union em 2023, feito por ela no Readymag. A página inicial é amarela e é um jogo de vestir: em volta de uma cara redonda desenhada em traço preto ficam orelhas de gato, uma flor, um laço, óculos e uma xícara, sob DRAG TO CREATE YOUR DESIGNER LOOK em letras pretas enormes; quem visita monta o próprio \"visual de designer\" e pode mandar o resultado para um mural."
+    "porque": "Portfólio da designer Yun Gao, que vive em Nova York e se formou na Cooper Union em 2023, feito por ela no Readymag. A página inicial é amarela e é um jogo de vestir: em volta de uma cara redonda desenhada em traço preto ficam orelhas de gato, uma flor, um laço, óculos e uma xícara, sob DRAG TO CREATE YOUR DESIGNER LOOK em letras pretas enormes; quem visita monta o próprio “visual de designer” e pode mandar o resultado para um mural."
   },
   {
     "slug": "kerstin-brueller",
@@ -7536,7 +7541,7 @@
     "fontes": [
       "https://kerstinbrueller.com/"
     ],
-    "porque": "Site da designer de marca e ilustradora austríaca Kerstin Brueller, que trabalha para empreendedoras veganas e marcas que respeitam os animais e é ativista pelos direitos animais. O logo é uma assinatura em pincel vermelho; abaixo, uma foto dela recortada em semicírculo sobre azul-claro, com \"Authentic Brand Strategy & Design\" em serifa branca, ao lado de um painel vermelho com um bordado de um cachorro entre flores, que leva à loja de arte original."
+    "porque": "Site da designer de marca e ilustradora austríaca Kerstin Brueller, que trabalha para empreendedoras veganas e marcas que respeitam os animais e é ativista pelos direitos animais. O logo é uma assinatura em pincel vermelho; abaixo, uma foto dela recortada em semicírculo sobre azul-claro, com “Authentic Brand Strategy & Design” em serifa branca, ao lado de um painel vermelho com um bordado de um cachorro entre flores, que leva à loja de arte original."
   },
   {
     "slug": "spiral-getty",
@@ -7566,7 +7571,7 @@
     "fontes": [
       "https://shaheer.info/"
     ],
-    "porque": "Ferramenta de pesquisa visual de Shaheer Tarar, que trabalha com arte de mídia e geografia em Londres. Sobre preto, uma espiral de linhas brancas finas envolve uma caixa \"Search Wikipedia\": a partir da imagem da página de um termo, ela segue uma toca de coelho de link em link e desenha o caminho, como na viagem que vai da obra de land art Spiral Jetty até os livros eletrônicos."
+    "porque": "Ferramenta de pesquisa visual de Shaheer Tarar, que trabalha com arte de mídia e geografia em Londres. Sobre preto, uma espiral de linhas brancas finas envolve uma caixa “Search Wikipedia”: a partir da imagem da página de um termo, ela segue uma toca de coelho de link em link e desenha o caminho, como na viagem que vai da obra de land art Spiral Jetty até os livros eletrônicos."
   },
   {
     "slug": "journey-digital",
@@ -7594,7 +7599,7 @@
     "fontes": [
       "https://journey-digital.com/"
     ],
-    "porque": "Site da agência independente de design e estratégia Journey Digital, de Auckland e Londres, feito por ela mesma no Framer. Abre num céu estrelado sobre o mar à noite, com o logo, uma estrela de pontas irregulares, entre \"Brave Navigators\" e \"for Bold Journeys\", e os relógios das duas cidades nas pontas."
+    "porque": "Site da agência independente de design e estratégia Journey Digital, de Auckland e Londres, feito por ela mesma no Framer. Abre num céu estrelado sobre o mar à noite, com o logo, uma estrela de pontas irregulares, entre “Brave Navigators” e “for Bold Journeys”, e os relógios das duas cidades nas pontas."
   },
   {
     "slug": "ocean-films",
@@ -7715,7 +7720,7 @@
     "fontes": [
       "https://www.awwwards.com/sites/maskatorium"
     ],
-    "porque": "Museu interativo de máscaras rituais do Web.Lab, o laboratório de experimentos do Wix Studio, desenhado por Dor Moshe, montado por Sari Lorber e programado por Matan Shomer. Sobre preto texturizado, máscaras fotografadas de madeira, bronze e fibra trançada surgem nas bordas em volta do título em serifa com brilho, \"7000 BCE – Today\"; seis culturas ganham vida com paralaxe que segue o mouse, e cada máscara, em 3D, gira e conta seu simbolismo. Ganhou menção honrosa no Awwwards em 2025."
+    "porque": "Museu interativo de máscaras rituais do Web.Lab, o laboratório de experimentos do Wix Studio, desenhado por Dor Moshe, montado por Sari Lorber e programado por Matan Shomer. Sobre preto texturizado, máscaras fotografadas de madeira, bronze e fibra trançada surgem nas bordas em volta do título em serifa com brilho, “7000 BCE – Today”; seis culturas ganham vida com paralaxe que segue o mouse, e cada máscara, em 3D, gira e conta seu simbolismo. Ganhou menção honrosa no Awwwards em 2025."
   },
   {
     "slug": "shifting-senses",
@@ -7753,7 +7758,7 @@
   },
   {
     "slug": "malavikas-notes",
-    "titulo": "Malavika's Notes",
+    "titulo": "Malavika’s Notes",
     "autoria": [
       "Malavika"
     ],
@@ -7777,7 +7782,7 @@
     "fontes": [
       "https://malavikainmotion.com/about"
     ],
-    "porque": "Caderno de notas de Malavika, designer de Bangalore que trabalha na Tandem, em Nova York, e se descreve como \"web-developer mediana\"; o site roda num tema feito sob medida. Sobre papel quadriculado creme, as notas viram uma rede de pontos roxo-escuros e verdes ligados por linhas finas, que se juntam como uma constelação; os temas vão de dança e animação a sites interativos e movimentos sociais."
+    "porque": "Caderno de notas de Malavika, designer de Bangalore que trabalha na Tandem, em Nova York, e se descreve como “web-developer mediana”; o site roda num tema feito sob medida. Sobre papel quadriculado creme, as notas viram uma rede de pontos roxo-escuros e verdes ligados por linhas finas, que se juntam como uma constelação; os temas vão de dança e animação a sites interativos e movimentos sociais."
   },
   {
     "slug": "vitamins-studio",
@@ -7806,7 +7811,7 @@
     "fontes": [
       "https://vitaminsstudio.work/"
     ],
-    "porque": "Site e identidade do coletivo de design vitamins.studio, de Nova York, feitos por ele mesmo e atualizados em julho de 2025. Sobre cinza-claro, \"vitamins | studio\" em letras grandes, com uma cápsula amarela no lugar da barra e duas pessoas recortadas se esticando nas pontas como parênteses. Tudo segue a metáfora da vitamina: os serviços viram pílulas, como a \"Identity Booster Pill\" para marcas e o \"Editorial Sunshine\" para revistas e livros."
+    "porque": "Site e identidade do coletivo de design vitamins.studio, de Nova York, feitos por ele mesmo e atualizados em julho de 2025. Sobre cinza-claro, “vitamins | studio” em letras grandes, com uma cápsula amarela no lugar da barra e duas pessoas recortadas se esticando nas pontas como parênteses. Tudo segue a metáfora da vitamina: os serviços viram pílulas, como a “Identity Booster Pill” para marcas e o “Editorial Sunshine” para revistas e livros."
   },
   {
     "slug": "seated",
@@ -7834,7 +7839,7 @@
     "fontes": [
       "https://www.awwwards.com/sites/seated"
     ],
-    "porque": "Site e identidade visual da SEATED, agência de experiências gastronômicas de Nova York que faz coquetéis, jantares, viagens e oficinas, criados do zero por Valeriia Babicheva, designer digital que vive na Geórgia. No papel cinza, o nome toma a largura da tela com S e ED em preto maciço e EAT rabiscado a giz de cera no meio, e \"CONNECT\" ganha um círculo feito à mão. Ganhou menção honrosa no Awwwards em janeiro de 2026."
+    "porque": "Site e identidade visual da SEATED, agência de experiências gastronômicas de Nova York que faz coquetéis, jantares, viagens e oficinas, criados do zero por Valeriia Babicheva, designer digital que vive na Geórgia. No papel cinza, o nome toma a largura da tela com S e ED em preto maciço e EAT rabiscado a giz de cera no meio, e “CONNECT” ganha um círculo feito à mão. Ganhou menção honrosa no Awwwards em janeiro de 2026."
   },
   {
     "slug": "prototype-studio",
@@ -7976,7 +7981,7 @@
       "https://www.nektar.tv/impressum",
       "https://unionunion.ch/"
     ],
-    "porque": "Site da produtora suíça Nektar, de filme, fotografia e animação, desenhado e programado pelo estúdio Union Union. NEKTAR, em letras largas e pesadas, fica no alto de uma montagem de imagens dos trabalhos, aqui mãos segurando uma pedra no trabalho \"A Study of: Body, Material, Terrain\", para a Arc'teryx, ao lado de uma foto em preto e branco e da lista de serviços em letras miúdas."
+    "porque": "Site da produtora suíça Nektar, de filme, fotografia e animação, desenhado e programado pelo estúdio Union Union. NEKTAR, em letras largas e pesadas, fica no alto de uma montagem de imagens dos trabalhos, aqui mãos segurando uma pedra no trabalho “A Study of: Body, Material, Terrain”, para a Arc’teryx, ao lado de uma foto em preto e branco e da lista de serviços em letras miúdas."
   },
   {
     "slug": "victoria-gee",
@@ -8037,7 +8042,7 @@
     "fontes": [
       "https://www.2025atc.com/about"
     ],
-    "porque": "Site da mostra anual do curso de Arte e Tecnologia da Universidade Sogang, em Seul, que em 2025 se chamou 울퉁불퉁하게 말아리, algo como \"falar aos solavancos\", sobre falar com a própria voz sem pedir licença. Sobre verde-menta, uma linha rabiscada e cheia de curvas vai ligando balõezinhos de fala, estrelas e uma mancha laranja. Feito pelos alunos: direção criativa de Hyunji Kim, equipe de design visual com Sunmyeong Lee e equipe de desenvolvimento web com Junsu Kim, Seoyoung Kim e Sunmyeong Lee."
+    "porque": "Site da mostra anual do curso de Arte e Tecnologia da Universidade Sogang, em Seul, que em 2025 se chamou 울퉁불퉁하게 말아리, algo como “falar aos solavancos”, sobre falar com a própria voz sem pedir licença. Sobre verde-menta, uma linha rabiscada e cheia de curvas vai ligando balõezinhos de fala, estrelas e uma mancha laranja. Feito pelos alunos: direção criativa de Hyunji Kim, equipe de design visual com Sunmyeong Lee e equipe de desenvolvimento web com Junsu Kim, Seoyoung Kim e Sunmyeong Lee."
   },
   {
     "slug": "a-unified-whole",
@@ -8065,7 +8070,7 @@
     "fontes": [
       "https://auw.studio/"
     ],
-    "porque": "Site do A Unified Whole, estúdio de design de Nova York que cria marcas para tecnologia, moda, hotelaria, cultura e bens de consumo, feito por ele mesmo. Sobre branco, só o mote \"Creating brands that feel inevitable.\" em letras condensadas miúdas e, logo abaixo, um vídeo largo dos trabalhos, aqui uma estufa de lona com um logo pintado à mão."
+    "porque": "Site do A Unified Whole, estúdio de design de Nova York que cria marcas para tecnologia, moda, hotelaria, cultura e bens de consumo, feito por ele mesmo. Sobre branco, só o mote “Creating brands that feel inevitable.” em letras condensadas miúdas e, logo abaixo, um vídeo largo dos trabalhos, aqui uma estufa de lona com um logo pintado à mão."
   },
   {
     "slug": "coparadiso",
@@ -8120,7 +8125,7 @@
     "fontes": [
       "https://celticseasalt.com/"
     ],
-    "porque": "Loja da Celtic Sea Salt, marca de sal marinho com sede em Arden, na Carolina do Norte, feita pelo estúdio View Source. Abre com uma ilustração em estilo de gravura das salinas, com tanques azuis, capim alto e um salineiro puxando o sal com o rodo, que se curva como um rótulo em volta de CELTIC SEA SALT em serifa branca, sobre a frase \"Salt as Nature Intended\"."
+    "porque": "Loja da Celtic Sea Salt, marca de sal marinho com sede em Arden, na Carolina do Norte, feita pelo estúdio View Source. Abre com uma ilustração em estilo de gravura das salinas, com tanques azuis, capim alto e um salineiro puxando o sal com o rodo, que se curva como um rótulo em volta de CELTIC SEA SALT em serifa branca, sobre a frase “Salt as Nature Intended”."
   },
   {
     "slug": "affinity",
@@ -8153,7 +8158,7 @@
       "https://www.creativebloq.com/design/branding/im-absolutely-loving-the-affinity-rebrand",
       "https://web.archive.org/web/20250814172125/https://affinity.serif.com/en-us/"
     ],
-    "porque": "Logo da Affinity, o programa de design da britânica Serif, comprada pela Canva em 2024. Rob Clarke desenhou o símbolo e o nome para a marca nova, de 2025, conduzida pela equipe criativa da Canva com o estúdio Design by Twist. O triângulo de linhas retas deu lugar a um \"a\" minúsculo que mistura curvas largas, de quem ilustra, e pontas afiadas, de quem faz design gráfico. Essa letra abre o nome e também funciona sozinha, como ícone do aplicativo. A Ohno adaptou a fonte Swear para a marca, e a Made By James fez os selos."
+    "porque": "Logo da Affinity, o programa de design da britânica Serif, comprada pela Canva em 2024. Rob Clarke desenhou o símbolo e o nome para a marca nova, de 2025, conduzida pela equipe criativa da Canva com o estúdio Design by Twist. O triângulo de linhas retas deu lugar a um “a” minúsculo que mistura curvas largas, de quem ilustra, e pontas afiadas, de quem faz design gráfico. Essa letra abre o nome e também funciona sozinha, como ícone do aplicativo. A Ohno adaptou a fonte Swear para a marca, e a Made By James fez os selos."
   },
   {
     "slug": "peixou",
@@ -8181,7 +8186,7 @@
     "fontes": [
       "https://www.behance.net/gallery/229470025/Peixou"
     ],
-    "porque": "Nome, estratégia e identidade do Peixôu, uma comedoria do mar na Mooca, em São Paulo, criados pelo Bortoletto Studio em 2025. O Ô é o peixe: um círculo com um olho dentro e o acento por cima, que funciona sozinho como assinatura. O conceito \"Do mar pra Mooca\" aparece em tudo, até numa placa como as das estações de trem. O laranja, o amarelo e o azul sobre creme, as fotos com grão de filme e os personagens de traço grosso afastam a marca do clichê de peixaria."
+    "porque": "Nome, estratégia e identidade do Peixôu, uma comedoria do mar na Mooca, em São Paulo, criados pelo Bortoletto Studio em 2025. O Ô é o peixe: um círculo com um olho dentro e o acento por cima, que funciona sozinho como assinatura. O conceito “Do mar pra Mooca” aparece em tudo, até numa placa como as das estações de trem. O laranja, o amarelo e o azul sobre creme, as fotos com grão de filme e os personagens de traço grosso afastam a marca do clichê de peixaria."
   },
   {
     "slug": "apollo",
@@ -9677,7 +9682,7 @@
     "fontes": [
       "https://digitalmeadow.studio/info/about"
     ],
-    "porque": "O estúdio de um homem só de Laird Kruger, em Eumundi, na Sunshine Coast australiana, que faz sites, gráficos, jogos e \"tecnologia obscura\", tem um site que imita um editor de código: árvore de arquivos à esquerda, números de linha, uma chuva de caracteres, letras que se embaralham e uma lista de conquistas, como visitar o prado e fazer carinho nos cachorros."
+    "porque": "O estúdio de um homem só de Laird Kruger, em Eumundi, na Sunshine Coast australiana, que faz sites, gráficos, jogos e “tecnologia obscura”, tem um site que imita um editor de código: árvore de arquivos à esquerda, números de linha, uma chuva de caracteres, letras que se embaralham e uma lista de conquistas, como visitar o prado e fazer carinho nos cachorros."
   },
   {
     "slug": "justin-lerner",
@@ -9762,7 +9767,7 @@
     "fontes": [
       "https://www.siteofsites.co/websites/omi-bahuguna"
     ],
-    "porque": "Portfólio de Omi Bahuguna, com mestrado no ITP da NYU e hoje no Google, que desenhou o site e o programou com ajuda do Claude Code. Sobre quase preto com pontos, os projetos ficam espalhados numa mesa que se arrasta com o mouse; um cartão diz HI, I'M OMI., e um botão troca a bagunça por uma grade."
+    "porque": "Portfólio de Omi Bahuguna, com mestrado no ITP da NYU e hoje no Google, que desenhou o site e o programou com ajuda do Claude Code. Sobre quase preto com pontos, os projetos ficam espalhados numa mesa que se arrasta com o mouse; um cartão diz HI, I’M OMI., e um botão troca a bagunça por uma grade."
   },
   {
     "slug": "san-rita",
@@ -9797,7 +9802,7 @@
       "https://www.awwwards.com/sites/san-rita",
       "https://tympanus.net/codrops/2026/03/24/digital-craft-wild-soul-building-san-ritas-topographic-web-experience/"
     ],
-    "porque": "O estúdio criativo San Rita, de Montreal, transformou o próprio site num mapa em 3D: depois do aviso TERRAFORMING ACTIVATED, montanhas avermelhadas, rios e florestas feitos de dados reais de altitude, com textura de foto de satélite, trilhas verde-claras e pontos que levam aos projetos, e a frase \"A creative studio where brands and stories move off-trails\" em letras condensadas. Foi Site do Dia no Awwwards em 2026 e levou o prêmio de desenvolvimento."
+    "porque": "O estúdio criativo San Rita, de Montreal, transformou o próprio site num mapa em 3D: depois do aviso TERRAFORMING ACTIVATED, montanhas avermelhadas, rios e florestas feitos de dados reais de altitude, com textura de foto de satélite, trilhas verde-claras e pontos que levam aos projetos, e a frase “A creative studio where brands and stories move off-trails” em letras condensadas. Foi Site do Dia no Awwwards em 2026 e levou o prêmio de desenvolvimento."
   },
   {
     "slug": "conversation-design",
@@ -9826,15 +9831,15 @@
     "fontes": [
       "https://www.framer.com/community/gallery/convodesign101-xyz/"
     ],
-    "porque": "Site que Chi Quach, designer de produto que nasceu em Saigon, fez em dois meses para explicar o design de conversas, a criação de diálogos entre pessoas e máquinas. Abre num céu azul-turquesa com nuvens fofas de desenho e a palavra \"conversation\" subindo do pé da tela; a rolagem desce por uma linha do tempo, da tradição oral, há 50 mil anos, até os agentes de IA de 2026, com objetos ilustrados de cada época."
+    "porque": "Site que Chi Quach, designer de produto que nasceu em Saigon, fez em dois meses para explicar o design de conversas, a criação de diálogos entre pessoas e máquinas. Abre num céu azul-turquesa com nuvens fofas de desenho e a palavra “conversation” subindo do pé da tela; a rolagem desce por uma linha do tempo, da tradição oral, há 50 mil anos, até os agentes de IA de 2026, com objetos ilustrados de cada época."
   },
   {
     "slug": "caspers-caviar",
-    "titulo": "Casper's Caviar",
+    "titulo": "Casper’s Caviar",
     "autoria": [
       "A Unified Whole"
     ],
-    "cliente": "Casper's Caviar",
+    "cliente": "Casper’s Caviar",
     "ano": 2026,
     "pais": "Estados Unidos",
     "disciplinas": [
@@ -9880,7 +9885,7 @@
     "fontes": [
       "https://chadlamson.dev/"
     ],
-    "porque": "Site da Divided by 13, fabricante californiana de amplificadores valvulados feitos à mão, um por um, desenhado e programado por Chad Lamson. Abre com uma foto em tela cheia cortada por um painel creme na diagonal, o título \"Turn it up. Break the rules.\" e o amplificador recortado por cima; abaixo, uma faixa corre com a frase \"Hand built amplifiers from California, USA\"."
+    "porque": "Site da Divided by 13, fabricante californiana de amplificadores valvulados feitos à mão, um por um, desenhado e programado por Chad Lamson. Abre com uma foto em tela cheia cortada por um painel creme na diagonal, o título “Turn it up. Break the rules.” e o amplificador recortado por cima; abaixo, uma faixa corre com a frase “Hand built amplifiers from California, USA”."
   },
   {
     "slug": "stash",
@@ -9909,7 +9914,7 @@
     "fontes": [
       "https://www.awwwards.com/sites/stash"
     ],
-    "porque": "Diretório de recursos para designers mantido por Steve Salgado, na Austrália, que começou como uma pasta de favoritos que saiu do controle. O site, programado à mão, abre com o nome em letras enormes, \"Open 24 Hours\" no topo e uma tabela numerada de ferramentas, estúdios e fundições; os sites que saíram do ar se esfarelam na tela. Ganhou menção honrosa no Awwwards em 2026."
+    "porque": "Diretório de recursos para designers mantido por Steve Salgado, na Austrália, que começou como uma pasta de favoritos que saiu do controle. O site, programado à mão, abre com o nome em letras enormes, “Open 24 Hours” no topo e uma tabela numerada de ferramentas, estúdios e fundições; os sites que saíram do ar se esfarelam na tela. Ganhou menção honrosa no Awwwards em 2026."
   },
   {
     "slug": "asim-hameed",
@@ -9968,7 +9973,7 @@
     "fontes": [
       "https://topograph.app/humans.txt"
     ],
-    "porque": "Aplicativo de navegador que transforma dados de altitude, reais ou inventados, em mapas topográficos para imprimir, desenhado e programado pelo bósnio Adi Dizdarevic. A página abre com um relevo de curvas de nível em 3D e o título \"From data to art.\" em serifa; ao rolar, o terreno passa por seis recursos numerados."
+    "porque": "Aplicativo de navegador que transforma dados de altitude, reais ou inventados, em mapas topográficos para imprimir, desenhado e programado pelo bósnio Adi Dizdarevic. A página abre com um relevo de curvas de nível em 3D e o título “From data to art.” em serifa; ao rolar, o terreno passa por seis recursos numerados."
   },
   {
     "slug": "the-find",
@@ -10001,7 +10006,7 @@
       "https://www.naughtynaughty.world/thefind/",
       "https://winners.kyoorius.com/winners/2026/kda/16884-website-design-the-find-atelier-25-seater-supper-club-in-bandra-mumbai"
     ],
-    "porque": "Clube de jantar de 25 lugares num casarão de 140 anos em Bandra, Mumbai, com identidade e site do estúdio Naughty Naughty, também de Mumbai. Uma porta de fotos de viagem em preto e branco, que mudam com o mouse, leva a uma página bege cheia de desenhos a giz de cera, como uma barraca de flores, uma mesa comprida posta, uma cloche e uma bicicleta, em volta da frase \"The More You Look, The More You Find.\" Entrou na First List do Kyoorius Design Awards de 2026."
+    "porque": "Clube de jantar de 25 lugares num casarão de 140 anos em Bandra, Mumbai, com identidade e site do estúdio Naughty Naughty, também de Mumbai. Uma porta de fotos de viagem em preto e branco, que mudam com o mouse, leva a uma página bege cheia de desenhos a giz de cera, como uma barraca de flores, uma mesa comprida posta, uma cloche e uma bicicleta, em volta da frase “The More You Look, The More You Find.” Entrou na First List do Kyoorius Design Awards de 2026."
   },
   {
     "slug": "jasmine-gunarto",
@@ -10209,7 +10214,7 @@
     "fontes": [
       "https://somethingfamiliar.co.uk/"
     ],
-    "porque": "Site da agência de marca e digital Something Familiar, de Bristol, empresa B Corp, feito por ela mesma. Abre em preto com uma frase só, \"Brands outgrow themselves. We help them catch up.\", e os relógios de Bristol e Nova York nos cantos; abaixo, os casos aparecem em cartões claros com o resultado em números, como os 117% a mais de leads qualificados que o site da Appcast passou a gerar."
+    "porque": "Site da agência de marca e digital Something Familiar, de Bristol, empresa B Corp, feito por ela mesma. Abre em preto com uma frase só, “Brands outgrow themselves. We help them catch up.”, e os relógios de Bristol e Nova York nos cantos; abaixo, os casos aparecem em cartões claros com o resultado em números, como os 117% a mais de leads qualificados que o site da Appcast passou a gerar."
   },
   {
     "slug": "komma-komma",
@@ -10239,7 +10244,7 @@
     "fontes": [
       "https://www.awwwards.com/sites/komma-komma"
     ],
-    "porque": "Site do Komma Komma, estúdio islandês de design de produto e de experiências na web tocado por Óliver e Freyr. Abre emoldurando, como por uma janela escura, a foto em tela cheia do projeto em destaque, aqui prédios com montanhas ao fundo, e a apresentação em branco no canto: um estúdio \"para marcas que se recusam a se misturar\". Ganhou menção honrosa no Awwwards em 2026."
+    "porque": "Site do Komma Komma, estúdio islandês de design de produto e de experiências na web tocado por Óliver e Freyr. Abre emoldurando, como por uma janela escura, a foto em tela cheia do projeto em destaque, aqui prédios com montanhas ao fundo, e a apresentação em branco no canto: um estúdio “para marcas que se recusam a se misturar”. Ganhou menção honrosa no Awwwards em 2026."
   },
   {
     "slug": "cure51",
@@ -10267,7 +10272,7 @@
       "https://www.framer.com/community/gallery/cure51/",
       "https://www.framer.com/@bruno/"
     ],
-    "porque": "Site da Cure51, empresa de biotecnologia de Paris que estuda por que certos pacientes sobrevivem por muito tempo a cânceres graves, os \"outliers\", para achar novos alvos de remédios; feito no Framer pela agência francesa Bruno. Sobre uma grade clara, letras mono em caixa-alta anunciam \"The biology of exceptional cancer survivors unlocked.\" acima de uma nuvem de pontos bege, com etiquetas de casos de câncer de pulmão, pâncreas e cérebro flutuando em volta."
+    "porque": "Site da Cure51, empresa de biotecnologia de Paris que estuda por que certos pacientes sobrevivem por muito tempo a cânceres graves, os “outliers”, para achar novos alvos de remédios; feito no Framer pela agência francesa Bruno. Sobre uma grade clara, letras mono em caixa-alta anunciam “The biology of exceptional cancer survivors unlocked.” acima de uma nuvem de pontos bege, com etiquetas de casos de câncer de pulmão, pâncreas e cérebro flutuando em volta."
   },
   {
     "slug": "jason-bergh",
@@ -10298,7 +10303,7 @@
     "fontes": [
       "https://www.awwwards.com/sites/jason-bergh"
     ],
-    "porque": "Portfólio do diretor, diretor de fotografia e produtor americano Jason Bergh, vencedor do Emmy, feito pelo estúdio BL/S® com a Artycoders e Serhii Polyvanyi. Cada trabalho abre como um filme em tela escura, com o título em serifa itálica partido em volta da imagem central, aqui \"The Symphony of Dance\", para a Hulu, miniaturas como fotogramas acima e abaixo, e um contador de tempo no canto. Foi Site do Dia no Awwwards em março de 2026."
+    "porque": "Portfólio do diretor, diretor de fotografia e produtor americano Jason Bergh, vencedor do Emmy, feito pelo estúdio BL/S® com a Artycoders e Serhii Polyvanyi. Cada trabalho abre como um filme em tela escura, com o título em serifa itálica partido em volta da imagem central, aqui “The Symphony of Dance”, para a Hulu, miniaturas como fotogramas acima e abaixo, e um contador de tempo no canto. Foi Site do Dia no Awwwards em março de 2026."
   },
   {
     "slug": "the-future-in-black",
@@ -10386,7 +10391,7 @@
     "fontes": [
       "https://eunjeongyoo.com/about"
     ],
-    "porque": "Portfólio da artista 3D e diretora de arte Eunjeong Yoo, que trabalha entre Tóquio e Seul com objetos do dia a dia e cenas familiares. Sobre branco, renders em 3D de coisas comuns cheias de personalidade: uma jaqueta preta num cabide com \"artist\" bordado, etiquetas e penduricalhos, e uma tigela de macarrão erguida por palitos rosa, salpicada de berloques coloridos; a série se chama \"Objects with attitude\"."
+    "porque": "Portfólio da artista 3D e diretora de arte Eunjeong Yoo, que trabalha entre Tóquio e Seul com objetos do dia a dia e cenas familiares. Sobre branco, renders em 3D de coisas comuns cheias de personalidade: uma jaqueta preta num cabide com “artist” bordado, etiquetas e penduricalhos, e uma tigela de macarrão erguida por palitos rosa, salpicada de berloques coloridos; a série se chama “Objects with attitude”."
   },
   {
     "slug": "amitch-design",
@@ -10415,7 +10420,7 @@
       "https://www.amitchdesign.com/about",
       "https://www.designrush.com/agency/profile/amitch-design"
     ],
-    "porque": "Site de Amit Peretz, que faz design de marca e direção criativa como uma agência de uma pessoa só, com o mote \"Saving brands from being boring\". Sobre fundo escuro, um chaveiro em 3D junta trabalhos de marca como berloques: um mosquetão vermelho, corrente cromada, um porta-moedas, um pote azul \"VANI BLU\", uma cabeça de óculos escuros com um bilhete \"work in progress\" e letras cromadas."
+    "porque": "Site de Amit Peretz, que faz design de marca e direção criativa como uma agência de uma pessoa só, com o mote “Saving brands from being boring”. Sobre fundo escuro, um chaveiro em 3D junta trabalhos de marca como berloques: um mosquetão vermelho, corrente cromada, um porta-moedas, um pote azul “VANI BLU”, uma cabeça de óculos escuros com um bilhete “work in progress” e letras cromadas."
   },
   {
     "slug": "kate-fm",
@@ -10445,7 +10450,7 @@
       "https://www.awwwards.com/sites/kate-fm",
       "https://www.awwwards.com/katefm/"
     ],
-    "porque": "Site da desenvolvedora criativa francesa Kate Mosquito, que faz interfaces precisas e táteis para marcas independentes, start-ups e lojas. No preto, um vidro embaçado de bordas moles, com gotas escorrendo, deixa ver um jardim de flores rosa e brancas, e \"Interfaces you can almost touch\" aparece gravado no vapor; quem visita limpa o vidro, mexe no tempo com a mão e ouve o jardim respirar."
+    "porque": "Site da desenvolvedora criativa francesa Kate Mosquito, que faz interfaces precisas e táteis para marcas independentes, start-ups e lojas. No preto, um vidro embaçado de bordas moles, com gotas escorrendo, deixa ver um jardim de flores rosa e brancas, e “Interfaces you can almost touch” aparece gravado no vapor; quem visita limpa o vidro, mexe no tempo com a mão e ouve o jardim respirar."
   },
   {
     "slug": "calendly",
@@ -10722,7 +10727,7 @@
       "https://worldbranddesign.com/birdie-coffee-shop-brand-identity-packaging-design",
       "https://madebyberik.com/"
     ],
-    "porque": "Marca e embalagens da cafeteria Birdie, criadas por Berik Yergaliyev, designer que trabalha em Lisboa, em 2026. O B do nome tem cabeça e bico, e a clientela virou um bando: tucanos de paletó, pombos de camisa aberta e uma cacatua de topete, todos em traço fino, tomando café entre vasos de planta. Verde-limão e verde-escuro cobrem copos, sacolas e toldo, e as frases seguem a brincadeira, como \"Too Good to Share with the Flock\"."
+    "porque": "Marca e embalagens da cafeteria Birdie, criadas por Berik Yergaliyev, designer que trabalha em Lisboa, em 2026. O B do nome tem cabeça e bico, e a clientela virou um bando: tucanos de paletó, pombos de camisa aberta e uma cacatua de topete, todos em traço fino, tomando café entre vasos de planta. Verde-limão e verde-escuro cobrem copos, sacolas e toldo, e as frases seguem a brincadeira, como “Too Good to Share with the Flock”."
   },
   {
     "slug": "embre",
@@ -10751,7 +10756,7 @@
       "https://worldbranddesign.com/embre-restaurant",
       "https://a4.design/about/"
     ],
-    "porque": "Marca do Embré, restaurante de frango na brasa em Teerã, criada pela A4DH e publicada em 2026. O nome junta as palavras inglesas para brasa e âmbar, e os desenhos parecem feitos pelo chef com um pedaço de carvão, enquanto a comida não fica pronta. As figuras que dançam em roda partem de \"A Dança\", de Matisse. O logo tem duas versões, uma lisa e outra áspera, e cada embalagem combina desenhos e frases diferentes: o pedido nunca chega igual."
+    "porque": "Marca do Embré, restaurante de frango na brasa em Teerã, criada pela A4DH e publicada em 2026. O nome junta as palavras inglesas para brasa e âmbar, e os desenhos parecem feitos pelo chef com um pedaço de carvão, enquanto a comida não fica pronta. As figuras que dançam em roda partem de “A Dança”, de Matisse. O logo tem duas versões, uma lisa e outra áspera, e cada embalagem combina desenhos e frases diferentes: o pedido nunca chega igual."
   },
   {
     "slug": "heisman",
@@ -10868,7 +10873,7 @@
       "https://www.behance.net/gallery/255407311/Anniversary-Campaign-Waffle-House",
       "https://www.thisisathens.org/cafes-bakeries/waffle-house"
     ],
-    "porque": "Campanha de aniversário da Waffle House grega, que não é a rede americana de mesmo nome, feita pelo Luminous Design, de Atenas, em 2026. A piada é a marca a ferro quente: um ferro em forma de casinha carimba a assinatura da loja, e o xadrez do waffle vai parar na barriga de um personagem e dentro do número 30. A frase que acompanha é \"Marking memories\", marcando memórias. As cores que a casa já usava seguram o conjunto, e os desenhos vão para copos, leques, camisetas, adesivos e para a parede da loja."
+    "porque": "Campanha de aniversário da Waffle House grega, que não é a rede americana de mesmo nome, feita pelo Luminous Design, de Atenas, em 2026. A piada é a marca a ferro quente: um ferro em forma de casinha carimba a assinatura da loja, e o xadrez do waffle vai parar na barriga de um personagem e dentro do número 30. A frase que acompanha é “Marking memories”, marcando memórias. As cores que a casa já usava seguram o conjunto, e os desenhos vão para copos, leques, camisetas, adesivos e para a parede da loja."
   },
   {
     "slug": "green-dynasty",
@@ -10925,7 +10930,7 @@
     "fontes": [
       "https://www.behance.net/gallery/258676747/EQUOS"
     ],
-    "porque": "Marca inventada por Jurr van Hout, designer de Utrecht, e publicada em 2026. Equōs é \"cavalos\" em latim, e a história é a do cavalo de Troia: o projeto cita o verso da Eneida que manda desconfiar dele. Tudo nasceu de uma letra de que o designer gostou, a GD Optio, da Garde Design, e da Odisseia de Christopher Nolan. O cavalo parece feito do mesmo material do nome: as pernas abrem na base como hastes de letra, e a pata da frente se solta, como o traço em cima do O. Um azul só, entre estátuas em preto e branco, deixa o antigo com cara de novo."
+    "porque": "Marca inventada por Jurr van Hout, designer de Utrecht, e publicada em 2026. Equōs é “cavalos” em latim, e a história é a do cavalo de Troia: o projeto cita o verso da Eneida que manda desconfiar dele. Tudo nasceu de uma letra de que o designer gostou, a GD Optio, da Garde Design, e da Odisseia de Christopher Nolan. O cavalo parece feito do mesmo material do nome: as pernas abrem na base como hastes de letra, e a pata da frente se solta, como o traço em cima do O. Um azul só, entre estátuas em preto e branco, deixa o antigo com cara de novo."
   },
   {
     "slug": "pooch-and-mutt",
@@ -10991,7 +10996,7 @@
       "https://www.rovebeyond.com/studio",
       "https://motionographer.com/news/rove-new-brand-identity-website-ashley-mckim/"
     ],
-    "porque": "Site novo da Rove, estúdio de animação e filmagem que nasceu em Portland, no Maine, em 2017, e hoje trabalha a distância. Saiu em 2026 com a nova marca: a direção de arte e o movimento são da própria Rove, o site foi feito com o STOKT, e Irene Feleo colaborou no logotipo. A abertura é uma turma roxa jogando videogame no sofá, com um gato no colo, e a frase troca \"work\" por \"play\" quando o mouse passa. Na rolagem, a cena sai de lado para dar lugar aos trabalhos, bichinhos de olhos arregalados espiam na beira da página e os nomes dos clientes seguem numa faixa ondulada. Roxo, amarelo, rosa e creme se revezam em blocos inteiros. Até o erro 404 entra na brincadeira, com um joguinho de skate."
+    "porque": "Site novo da Rove, estúdio de animação e filmagem que nasceu em Portland, no Maine, em 2017, e hoje trabalha a distância. Saiu em 2026 com a nova marca: a direção de arte e o movimento são da própria Rove, o site foi feito com o STOKT, e Irene Feleo colaborou no logotipo. A abertura é uma turma roxa jogando videogame no sofá, com um gato no colo, e a frase troca “work” por “play” quando o mouse passa. Na rolagem, a cena sai de lado para dar lugar aos trabalhos, bichinhos de olhos arregalados espiam na beira da página e os nomes dos clientes seguem numa faixa ondulada. Roxo, amarelo, rosa e creme se revezam em blocos inteiros. Até o erro 404 entra na brincadeira, com um joguinho de skate."
   },
   {
     "slug": "caixa",
@@ -11474,7 +11479,8 @@
     "selos": [
       "atual",
       "brasil",
-      "premiado"
+      "premiado",
+      "autoral"
     ],
     "link": "https://plau.design/fontes/grama",
     "origemPrint": "https://plau.design/fontes/grama",

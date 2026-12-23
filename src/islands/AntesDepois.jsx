@@ -27,7 +27,7 @@ function AntesDepois({ lang, depois, antes }) {
     <div>
       <div
         ref={caixa}
-        className="colorido relative aspect-[16/10] cursor-(--cursor-lados) touch-none select-none overflow-hidden rounded-[3px] bg-superficie"
+        className="colorido relative aspect-[16/10] cursor-(--cursor-lados) touch-pan-y select-none overflow-hidden rounded-[3px] bg-superficie"
         onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); doPonteiro(e); }}
         onPointerMove={(e) => e.buttons === 1 && doPonteiro(e)}
       >
@@ -35,7 +35,7 @@ function AntesDepois({ lang, depois, antes }) {
         <motion.div className="absolute inset-0" style={{ clipPath: recorte }}>
           {antes ? <Print obra={antes} /> : (
             <div className="flex size-full items-center justify-center bg-[#2a2a28] p-8 text-center">
-              <p className="max-w-[28ch] text-[15px] text-grafite">{t.pendente[0]}<span className="mono text-papel">{depois.slug}-antes.jpg</span>{t.pendente[1]}</p>
+              <p className="max-w-[28ch] text-[15px] text-grafite">{t.pendente}</p>
             </div>
           )}
         </motion.div>
@@ -51,8 +51,10 @@ function AntesDepois({ lang, depois, antes }) {
             aria-valuemax={100}
             aria-valuenow={Math.round(valor)}
             onKeyDown={(e) => {
-              if (e.key === 'ArrowLeft') definir(valor - 5);
-              if (e.key === 'ArrowRight') definir(valor + 5);
+              const destino = { ArrowLeft: valor - 5, ArrowRight: valor + 5, Home: 0, End: 100 }[e.key];
+              if (destino === undefined) return;
+              e.preventDefault();
+              definir(destino);
             }}
             className="absolute left-0 top-1/2 grid size-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-[1.5px] border-selecao bg-breu text-[13px] text-papel"
           >
