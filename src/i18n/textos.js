@@ -48,7 +48,7 @@ export const textos = {
       disciplinasTexto: 'As mesmas para projetos e pessoas. Passe o mouse para espiar; clique para ver as obras.',
     },
     prancheta: {
-      rotulo: 'Prancheta com todas as obras. Arraste ou use as setas para explorar.',
+      rotulo: 'Prancheta com uma seleção de obras. Arraste ou use as setas para explorar.',
       naMesa: (n) => `${n} obras na mesa. Arraste em qualquer direção.`,
       comentarios: 'Comentários do cliente',
       surpreenda: 'Me surpreenda',
@@ -274,7 +274,7 @@ export const textos = {
       disciplinasTexto: 'The same for projects and people. Hover to peek; click to see the work.',
     },
     prancheta: {
-      rotulo: 'Drawing board with every work. Drag or use the arrow keys to explore.',
+      rotulo: 'Drawing board with a selection of works. Drag or use the arrow keys to explore.',
       naMesa: (n) => `${n} works on the table. Drag in any direction.`,
       comentarios: 'Client comments',
       surpreenda: 'Surprise me',

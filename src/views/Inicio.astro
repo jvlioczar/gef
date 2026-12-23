@@ -16,7 +16,23 @@ const { lang } = Astro.props;
 const t = textos[lang];
 const { projetos, familias, disciplinas, esteticas, termos, obrasDaDisciplina, hrefDisciplina } = dadosDe(lang);
 
-const obras = await paraIlhas(projetos, 760);
+// A mesa mostra só algumas obras, para a home abrir leve: as três com comentário do cliente
+// e as mais novas, no máximo quatro por disciplina. As outras ficam em Projetos.
+const NA_MESA = 25;
+const POR_DISCIPLINA = 4;
+const comentadas = projetos.filter((p) => piadas[lang].prancheta[p.slug]);
+const porDisciplina = {};
+const mesa = [];
+for (const p of projetos) {
+  if (mesa.length === NA_MESA - comentadas.length) break;
+  const d = p.disciplina.slug;
+  if (!p.print || comentadas.includes(p) || (porDisciplina[d] ?? 0) >= POR_DISCIPLINA) continue;
+  porDisciplina[d] = (porDisciplina[d] ?? 0) + 1;
+  mesa.push(p);
+}
+// As comentadas entram espalhadas, uma delas já na primeira fileira.
+comentadas.forEach((p, i) => mesa.splice(2 + i * 8, 0, p));
+const obras = await paraIlhas(mesa, 760);
 
 const familiasLista = await Promise.all(familias.map(async (f) => ({
   slug: f.slug,

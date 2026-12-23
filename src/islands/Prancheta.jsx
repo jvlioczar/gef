@@ -6,7 +6,7 @@ import Painel from './Painel.jsx';
 import { tingir } from './cor.js';
 import { textos } from '../i18n/textos.js';
 
-// A prancheta infinita: todas as obras numa mesa sem bordas.
+// A prancheta infinita: algumas obras numa mesa sem bordas (a escolha está em Inicio.astro).
 // Arrastar move a mesa (com inércia); passar o mouse seleciona; o fundo pega a cor da obra.
 
 const MARGEM_X = 460; // maior que a obra mais larga: ela some antes de reaparecer do outro lado
@@ -23,9 +23,9 @@ function montar(obras, larguraTela, alturaTela) {
   const e = escalaDa(larguraTela);
   const margemX = MARGEM_X * e;
   const margemY = MARGEM_Y * e;
-  const larguraMesa = Math.max(2800 * e, larguraTela + margemX + 120);
+  const larguraMesa = Math.max(2400 * e, larguraTela + margemX + 120);
   const alturaMesa = Math.max(1700 * e, alturaTela + margemY + 120);
-  const colunas = 6;
+  const colunas = Math.max(1, Math.round(Math.sqrt(obras.length))); // 25 obras: 5 fileiras de 5
   const linhas = Math.ceil(obras.length / colunas);
   const celulaX = larguraMesa / colunas;
   const celulaY = alturaMesa / linhas;
