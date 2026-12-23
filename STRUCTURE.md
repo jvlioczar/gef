@@ -449,6 +449,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Blog | `/blog/` | `/pt/blog/` |
 | Post do blog | `/blog/<slug-en>/` | `/pt/blog/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
+| Política de privacidade | `/privacy/` | `/pt/privacidade/` |
 
 - Os livros têm uma página por estante (design e arte, desde 2026-12-12), em ordem de ano, do mais novo ao mais antigo (2026-12-23; vale o ano da primeira edição); cada livro abre o link direto, com o "por quê" no próprio card. As redes sociais também têm uma página só, em três grupos (portfólio e comunidade, fotografia, vídeo). Os outros tipos de Aprender (cursos, sites) seguem sem página no lançamento.
 - O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
@@ -471,7 +472,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
   - A página é separada por área, na ordem do site. Quem tem obra em mais de uma área aparece em cada uma, com as obras daquela área.
   - Cada pessoa tem uma fileira de ícones com os links que existem: Wikipedia (no idioma da página quando houver), site, Behance, Dribbble, Flickr, 500px, DeviantArt, ArtStation, Instagram, Vimeo, GitHub. Os links ficam em `src/data/pessoas.json`; os ícones das marcas vêm do Simple Icons (CC0) e o do site é um globo. Só entra link conferido.
   - Passar o mouse num nome mostra o print de uma obra dele, como no modo lista do catálogo.
-- Página Sobre (`/sobre/`): o projeto, o nome, a régua da curadoria, quem faz, os prints e o contato. Em "Quem faz", as cabeças em 3D de Tainá Rodrigues (à esquerda) e de Julio Cesar Prava (à direita), nas caixas de seleção da marca (`src/criadores/`), com o nome e o endereço do Behance embaixo. Elas acompanham o mouse bem de leve (até 5 graus), sem outra animação no hover. O balão amarelo ("Dá pra aumentar as cabeças?") é um botão: aumenta, aumenta mais e volta para a primeira versão. Ligada no menu do topo (quinto item, com o olho) e no rodapé. Tem JSON-LD `AboutPage` com os dois como autores. O canal de contato ainda não existe: a página diz que ele "entra antes do lançamento".
+- Página Sobre (`/sobre/`): o projeto, o nome, a régua da curadoria, quem faz, os prints e o contato. Em "Quem faz", as cabeças em 3D de Tainá Rodrigues (à esquerda) e de Julio Cesar Prava (à direita), nas caixas de seleção da marca (`src/criadores/`), com o nome e o endereço do Behance embaixo. Elas acompanham o mouse bem de leve (até 5 graus), sem outra animação no hover. O balão amarelo ("Dá pra aumentar as cabeças?") é um botão: aumenta, aumenta mais e volta para a primeira versão. Ligada no menu do topo (quinto item, com o olho) e no rodapé. Tem JSON-LD `AboutPage` com os dois como autores. O contato é pelo Instagram, @goodeyefor (endereço em `src/data/autores.js`).
 - Glossário com busca e filtro por grupo
 - Busca ⌘K sobre projetos, pessoas, lugares e verbetes (índice gerado no build, sem servidor)
   - Todas as estéticas entram na busca, procuradas pelo nome em português e em inglês. Toda estética leva ao seu verbete; sem termo, a busca sugere as que já têm obras.
@@ -1032,3 +1033,9 @@ gef/
   - **O botão agora faz algo que se vê:** abre os 25 balões em cascata e vira "Resolver todos", como nos comentários das ferramentas de design.
   - **"Ver em grade" virou "Ver todos os projetos em grade"** ("See all projects in a grid").
   - O aviso "25 obras na mesa" foi para o alto da mesa.
+- **2026-12-24, Instagram no topo:** a pedido do Julio, o cabeçalho ganha o ícone azul do Instagram (@goodeyefor) depois de Sobre, em `src/layouts/Base.astro`. Quando o menu desce para a segunda linha, que já está cheia, o ícone fica na linha de cima, ao lado da busca. Abaixo de 350 px ele some.
+  - **Menu do topo:** o logo e "Projetos" se sobrepunham em janelas de 1140 a 1200 px, já antes do ícone. O menu numa linha só agora começa em 1260 px.
+- **2026-12-24, idioma do navegador:** a pedido do Julio, quem abre o endereço principal com o navegador em português vai direto para `/pt/`. Só a home em inglês faz isso (script no `<head>` de `src/layouts/Base.astro`); as outras páginas abrem no idioma do link, e a navegação dentro do site não troca nada. Vale o primeiro idioma da lista do navegador. O clique em EN ou PT fica guardado (`localStorage`, item `idioma`) e vale mais que o navegador.
+- **2026-12-24, política de privacidade:** a pedido do Julio, página nova nos dois idiomas (`src/views/Privacidade.astro`), com link na linha de baixo do rodapé. O texto descreve só o que foi medido no site montado: nenhum cookie, três itens guardados no aparelho, GitHub Pages e Google Fonts recebendo o IP.
+  - **Manter em dia:** se entrar estatística (Cloudflare, por exemplo), formulário, vídeo de fora ou outra coisa que guarde ou envie dados, a política muda na mesma publicação, com a data nova em `ATUALIZADA`.
+  - **Contato:** o Sobre dizia que o canal de contato "entra antes do lançamento". Agora aponta para o Instagram, como a política.

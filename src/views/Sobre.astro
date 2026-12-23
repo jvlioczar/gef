@@ -4,7 +4,7 @@ import { siBehance } from 'simple-icons';
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import { dadosDe } from '../lib/dados.js';
-import { autores } from '../data/autores.js';
+import { autores, instagram } from '../data/autores.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
 import cabecaTaina from '../criadores/taina.webp';
 import cabecaJulio from '../criadores/julio.webp';
@@ -79,7 +79,7 @@ const conteudo = {
         'Você fez uma obra que está aqui e quer corrigir o crédito ou tirar o print? A gente atende rápido.',
         'Viu algo irretocável que falta? Manda a referência que a gente avalia.',
       ],
-      canal: 'O canal de contato entra antes do lançamento.',
+      canal: ['Escreva para ', '@goodeyefor no Instagram', '.'],
     },
     ld: { nome: 'Sobre o Good Eye For', descricao: 'O catálogo visual perfeito. Só entra o que é irretocável.' },
   },
@@ -144,7 +144,7 @@ const conteudo = {
         'Made a work that’s here and want to fix the credit or take the screenshot down? We’ll get back to you fast.',
         'Seen something flawless that’s missing? Send us the reference and we’ll take a look.',
       ],
-      canal: 'The contact channel arrives before launch.',
+      canal: ['Message ', '@goodeyefor on Instagram', '.'],
     },
     ld: { nome: 'About Good Eye For', descricao: 'The perfect visual catalog. Only flawless work gets in.' },
   },
@@ -268,7 +268,7 @@ const ld = {
         <h2 id="sobre-contato" class="titulo text-[18px] md:col-span-3">{c.contato.titulo}</h2>
         <div class="space-y-5 text-[17px] leading-relaxed text-papel/90 md:col-span-7 lg:col-span-6">
           {c.contato.paragrafos.map((p) => <p>{p}</p>)}
-          <p class="mono text-grafite">{c.contato.canal}</p>
+          <p>{c.contato.canal[0]}<a href={instagram} target="_blank" rel="noopener" class="sublinhado">{c.contato.canal[1]}</a>{c.contato.canal[2]}</p>
         </div>
       </section>
     </div>

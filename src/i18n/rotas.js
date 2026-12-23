@@ -12,6 +12,7 @@ const caminhos = {
   redes: { en: '/learn/networks/', pt: '/pt/aprender/redes/' },
   blog: { en: '/blog/', pt: '/pt/blog/' },
   sobre: { en: '/about/', pt: '/pt/sobre/' },
+  privacidade: { en: '/privacy/', pt: '/pt/privacidade/' },
 };
 
 // rota('en', 'glossario', 'rubber-hose') → /learn/glossary/rubber-hose/

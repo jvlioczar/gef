@@ -1,13 +1,14 @@
 ---
 import { ClientRouter } from 'astro:transitions';
 import { Search } from 'lucide-react';
+import { siInstagram } from 'simple-icons';
 import '../styles/global.css';
 import Busca from '../islands/Busca.jsx';
 import ModoCliente from '../islands/ModoCliente.jsx';
 import Icone from '../components/Icone.astro';
 import Marca from '../components/Marca.astro';
 import { cssCursores } from '../data/icones.js';
-import { autores } from '../data/autores.js';
+import { autores, instagram } from '../data/autores.js';
 import { dadosDe } from '../lib/dados.js';
 import { postsDe } from '../lib/blog.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
@@ -40,12 +41,31 @@ const indiceBusca = {
   disciplinas: disciplinas.map((d) => ({ nome: d.nome, outroNome: d.outroNome, familia: familias.find((f) => f.slug === d.familia)?.nome, href: d.href })),
 };
 
+// Só o endereço principal (a home em inglês) olha o idioma do navegador; as outras páginas abrem no idioma do link.
+const olhaIdioma = Astro.url.pathname === rota('en', 'inicio');
 const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].map((chave) => ({ chave, href: rota(lang, chave), rotulo: t.nav[chave] }));
 ---
 <!doctype html>
 <html lang={locais[lang].html}>
   <head>
     <meta charset="utf-8" />
+    {olhaIdioma && (
+      <script is:inline>
+        // Quem chega de fora com o navegador em português vai para /pt/. Vale mais a última escolha no botão EN/PT.
+        // Não troca quem já está no site: nem na navegação interna (o documento já carregou) nem vindo de outra página daqui.
+        (() => {
+          if (document.readyState !== 'loading' || document.referrer.startsWith(location.origin + '/')) return;
+          let escolha = null;
+          try { escolha = localStorage.getItem('idioma'); } catch {}
+          if ((escolha || navigator.languages?.[0] || navigator.language || '').slice(0, 2).toLowerCase() !== 'pt') return;
+          // Esconde a página que vai sair, para o inglês não piscar; se a troca falhar, ela volta.
+          const raiz = document.documentElement;
+          raiz.style.visibility = 'hidden';
+          setTimeout(() => (raiz.style.visibility = ''), 3000);
+          location.replace('/pt/' + location.search + location.hash);
+        })();
+      </script>
+    )}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloPagina}</title>
     <meta name="description" content={descricaoPagina} />
@@ -83,7 +103,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
     <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-selecao focus:px-3 focus:py-2">{t.base.pular}</a>
 
     <header class="sticky top-0 z-40 bg-breu/80 backdrop-blur-md">
-      <div class="margem flex h-14 items-center gap-6">
+      <div class="margem flex h-14 items-center gap-3 sm:gap-6">
       <a href={rota(lang, 'inicio')} class="com-icone flex min-w-0 items-center gap-2.5" aria-label={t.base.inicio}>
         <Marca class="size-[26px] shrink-0" />
         <span class="logo titulo min-w-0 text-[15px] tracking-tight" data-logo>
@@ -91,7 +111,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
           <span class:list={['logo-para', para && 'digitando']} data-logo-para hidden={!para} style={para ? `--letras:${para.length}` : undefined}><span data-logo-complemento>{para}</span></span>
         </span>
       </a>
-      <nav aria-label={t.base.menu} class="ml-auto hidden items-center gap-1 min-[1140px]:flex">
+      <nav aria-label={t.base.menu} class="ml-auto hidden items-center gap-1 min-[1260px]:flex">
         {nav.map((item) => (
           <a
             href={item.href}
@@ -99,8 +119,15 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
             aria-current={atual === item.chave ? 'page' : undefined}
           ><Icone nome={item.chave} class:list={['size-[14px]', atual === item.chave && 'text-selecao']} />{item.rotulo}</a>
         ))}
+        <a href={instagram} target="_blank" rel="noopener" aria-label={t.base.instagram} title={t.base.instagram} class="grid size-9 place-items-center rounded-full text-selecao transition-colors hover:text-papel">
+          <svg viewBox="0 0 24 24" class="size-[18px]" fill="currentColor" aria-hidden="true"><path d={siInstagram.path} /></svg>
+        </a>
       </nav>
-      <div class="ml-auto flex items-center gap-2 min-[1140px]:ml-0">
+      <div class="ml-auto flex items-center gap-2 min-[1260px]:ml-0">
+        <!-- Abaixo de 1260 px o menu desce e já está cheio: o Instagram fica na linha de cima. -->
+        <a href={instagram} target="_blank" rel="noopener" aria-label={t.base.instagram} title={t.base.instagram} class="grid size-9 shrink-0 place-items-center rounded-full bg-superficie text-selecao transition-colors hover:bg-linha hover:text-papel max-[349px]:hidden min-[1260px]:hidden">
+          <svg viewBox="0 0 24 24" class="size-[17px]" fill="currentColor" aria-hidden="true"><path d={siInstagram.path} /></svg>
+        </a>
         <button type="button" data-abrir-busca class="flex h-9 items-center gap-2 rounded-full bg-superficie pl-3 pr-2 text-[14px] text-grafite transition-colors hover:bg-linha hover:text-papel">
           <Search size={15} strokeWidth={1.75} aria-hidden="true" />
           <span class="hidden sm:inline">{t.base.buscar}</span>
@@ -112,12 +139,13 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
           lang={locais[outra].html}
           aria-label={t.base.idioma.rotulo}
           title={t.base.idioma.rotulo}
+          data-idioma={outra}
           data-astro-reload
           class="mono grid h-9 min-w-9 place-items-center rounded-full bg-superficie px-2.5 text-[12px] text-grafite transition-colors hover:bg-linha hover:text-papel"
         >{t.base.idioma.sigla}</a>
       </div>
       </div>
-      <nav aria-label={t.base.menu} class="margem -mt-1 grid grid-cols-[repeat(6,auto)] pb-2 max-sm:px-1.5 min-[1140px]:hidden">
+      <nav aria-label={t.base.menu} class="margem -mt-1 grid grid-cols-[repeat(6,auto)] pb-2 max-sm:px-1.5 min-[1260px]:hidden">
         {nav.map((item) => (
           <a
             href={item.href}
@@ -144,17 +172,26 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
         <nav aria-label={t.base.rodape} class="grid grid-flow-col grid-cols-2 grid-rows-4 items-center gap-x-8 gap-y-2.5 text-[15px] md:col-span-5 md:col-start-8 lg:col-span-4">
           {nav.slice(0, -1).map((item) => <a href={item.href} class="titulo self-center text-[14px] tracking-normal text-grafite hover:text-papel">{item.rotulo}</a>)}
           <a href={rota(lang, 'sobre')} class="text-grafite hover:text-papel">{t.nav.sobre}</a>
-          <a href={enderecoOutro} hreflang={locais[outra].html} lang={locais[outra].html} data-astro-reload class="text-grafite hover:text-papel">{t.base.idioma.nome}</a>
+          <a href={enderecoOutro} hreflang={locais[outra].html} lang={locais[outra].html} data-idioma={outra} data-astro-reload class="text-grafite hover:text-papel">{t.base.idioma.nome}</a>
           <button type="button" data-modo-cliente class="text-left text-grafite hover:text-postit">{t.base.naoClique}</button>
         </nav>
       </div>
       <div class="mono mt-14 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-grafite">
         <p>{t.base.prints}</p>
+        <p><a href={rota(lang, 'privacidade')} class="hover:text-papel">{t.base.privacidade}</a></p>
         <p class="flex items-center gap-2"><Marca class="size-[18px] text-papel" /><span><span class="text-papel">Good Eye For.</span> {t.base.direitos}</span></p>
       </div>
     </footer>
 
     <Busca client:idle lang={lang} indice={indiceBusca} transition:persist={`busca-${lang}`} />
     <ModoCliente client:idle lang={lang} transition:persist={`modo-cliente-${lang}`} />
+    <script>
+      // O idioma escolhido no botão EN/PT (topo ou rodapé) fica guardado para a próxima visita à home.
+      document.addEventListener('click', (e) => {
+        const link = (e.target as Element).closest?.<HTMLElement>('[data-idioma]');
+        if (!link) return;
+        try { localStorage.setItem('idioma', link.dataset.idioma!); } catch {}
+      });
+    </script>
   </body>
 </html>

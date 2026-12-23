@@ -20,3 +20,6 @@ export const autores = [
     },
   },
 ];
+
+// O perfil do site: ícone no topo, contato no Sobre e na política de privacidade.
+export const instagram = 'https://www.instagram.com/goodeyefor/';

@@ -1,0 +1,175 @@
+---
+// Política de privacidade. Tudo aqui descreve o que o site faz de verdade: se entrar uma ferramenta de estatística,
+// um formulário, um vídeo de fora ou qualquer coisa que guarde ou envie dados, este texto muda junto, com a data.
+import Base from '../layouts/Base.astro';
+import CabecalhoSecao from '../components/CabecalhoSecao.astro';
+import { instagram } from '../data/autores.js';
+import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+
+const { lang } = Astro.props;
+
+const ATUALIZADA = '2026-12-24';
+const quando = new Date(`${ATUALIZADA}T12:00:00Z`).toLocaleDateString(locais[lang].datas, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const link = (href, texto) => `<a href="${href}" target="_blank" rel="noopener">${texto}</a>`;
+
+// Como no Sobre, cada idioma tem o seu texto, escrito nele. `lista` vem depois do primeiro parágrafo.
+const conteudo = {
+  pt: {
+    titulo: 'Privacidade',
+    descricao: 'O que o Good Eye For guarda, o que não guarda e quem recebe dados quando você visita o site.',
+    intro: 'O que o site guarda, o que não guarda e quem fica sabendo da visita.',
+    resumo: {
+      titulo: 'Em resumo',
+      lead: 'O site não pede seus dados, não usa cookies e não mede a sua visita.',
+      texto: 'Não há cadastro, formulário, anúncio nem ferramenta de estatística. A gente não sabe quem você é, nem quantas camadas você deixou sem nome.',
+    },
+    partes: [
+      {
+        id: 'navegador',
+        titulo: 'No seu navegador',
+        paragrafos: [
+          'Três coisas ficam guardadas no seu aparelho, para o site funcionar. Nenhuma é enviada para a gente.',
+          'Enquanto você não escolhe um idioma, a página inicial olha o do seu navegador para decidir se abre em português. Isso acontece no seu aparelho e não é registrado.',
+        ],
+        lista: [
+          '<strong>O idioma.</strong> Quando você clica em EN ou PT, a escolha fica guardada para a página inicial abrir certo na próxima visita. Ela fica lá até você limpar os dados do site no navegador.',
+          '<strong>Onde você parou.</strong> Até onde você rolou cada página, para o botão voltar funcionar. Some quando você fecha a aba.',
+          '<strong>O “Não clique aqui” do rodapé.</strong> Se ele está ligado ou não. Também some quando você fecha a aba.',
+        ],
+      },
+      {
+        id: 'ip',
+        titulo: 'Quem recebe o seu IP',
+        paragrafos: ['Abrir qualquer página na internet mostra o endereço IP do seu aparelho a quem entrega os arquivos. Aqui são duas empresas, ambas dos Estados Unidos, e por isso esses dados podem ser tratados fora do seu país.'],
+        lista: [
+          `<strong>GitHub.</strong> Hospeda o site e registra o IP de quem visita, por segurança. A gente não tem acesso a esse registro. Leia a ${link('https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement', 'declaração de privacidade do GitHub')}.`,
+          `<strong>Google Fonts.</strong> Entrega as fontes dos textos. Recebe o IP, o navegador, o sistema e o site que pediu a fonte, e afirma que não usa isso para criar perfis nem para anúncios. Leia ${link('https://fonts.google.com/faq#privacy', 'o que o Google Fonts diz sobre privacidade')}.`,
+        ],
+      },
+      {
+        id: 'links',
+        titulo: 'Links para fora',
+        paragrafos: ['Cada obra aponta para o original, e há links para Behance, Instagram e outros sites. Ao clicar, você sai daqui e passam a valer as regras de lá.'],
+      },
+      {
+        id: 'catalogo',
+        titulo: 'Quem está no catálogo',
+        paragrafos: [
+          'As fichas e a página Pessoas trazem o nome, o crédito e os links públicos de quem fez as obras, como site, Behance, Instagram e Wikipedia. São informações de trabalho que já estavam publicadas, usadas só para dar o crédito certo.',
+          'Se é você que está aqui e algo precisa ser corrigido ou retirado, é só pedir.',
+        ],
+      },
+      {
+        id: 'direitos',
+        titulo: 'Seus direitos',
+        paragrafos: [
+          'Leis como a LGPD, no Brasil, e o GDPR, na União Europeia, dão a você o direito de saber que dados existem sobre você, de pedir correção ou exclusão e de se opor ao uso deles.',
+          'Se a nossa resposta não resolver, você pode procurar a autoridade de proteção de dados do seu país. No Brasil, é a ANPD.',
+        ],
+      },
+      {
+        id: 'contato',
+        titulo: 'Contato',
+        paragrafos: [
+          `Quem cuida do site são Julio Cesar Prava e Tainá Rodrigues. Para qualquer pedido sobre dados, escreva para ${link(instagram, '@goodeyefor no Instagram')}. A gente usa a sua mensagem só para responder, e lá valem também as regras do Instagram.`,
+          'Se esta política mudar, a versão nova entra nesta página, com a data.',
+        ],
+      },
+    ],
+    atualizada: `Atualizada em ${quando}.`,
+  },
+  en: {
+    titulo: 'Privacy',
+    descricao: 'What Good Eye For stores, what it doesn’t and who receives data when you visit the site.',
+    intro: 'What the site stores, what it doesn’t and who hears about your visit.',
+    resumo: {
+      titulo: 'In short',
+      lead: 'This site doesn’t ask for your data, doesn’t use cookies and doesn’t track your visit.',
+      texto: 'No sign-up, no forms, no ads, no analytics. We don’t know who you are, or how many of your files are called “Untitled-1.”',
+    },
+    partes: [
+      {
+        id: 'navegador',
+        titulo: 'In your browser',
+        paragrafos: [
+          'Three things are stored on your device so the site can work. None of them are sent to us.',
+          'Until you pick a language, the home page checks your browser’s language to decide whether to open in Portuguese. That happens on your device and isn’t recorded.',
+        ],
+        lista: [
+          '<strong>Your language.</strong> When you click EN or PT, the choice is saved so the home page opens the right way next time. It stays until you clear the site’s data in your browser.',
+          '<strong>Where you left off.</strong> How far you scrolled on each page, so the back button works. Gone when you close the tab.',
+          '<strong>The “Don’t click here” button in the footer.</strong> Whether it’s on or off. Also gone when you close the tab.',
+        ],
+      },
+      {
+        id: 'ip',
+        titulo: 'Who gets your IP address',
+        paragrafos: ['Opening any web page shows your device’s IP address to whoever delivers the files. Here that means two companies, both based in the United States, so this data may be processed outside your country.'],
+        lista: [
+          `<strong>GitHub.</strong> Hosts the site and logs visitors’ IP addresses for security. We have no access to that log. Read the ${link('https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement', 'GitHub privacy statement')}.`,
+          `<strong>Google Fonts.</strong> Delivers the typefaces. It receives your IP address, your browser, your operating system and the site that asked for the font, and says it doesn’t use any of that to build profiles or target ads. Read ${link('https://fonts.google.com/faq#privacy', 'what Google Fonts says about privacy')}.`,
+        ],
+      },
+      {
+        id: 'links',
+        titulo: 'Links to other sites',
+        paragrafos: ['Every work links to the original, and there are links to Behance, Instagram and other sites. Once you click, you’ve left, and their rules apply.'],
+      },
+      {
+        id: 'catalogo',
+        titulo: 'If you’re in the catalog',
+        paragrafos: [
+          'Project pages and the People page show the name, credit and public links of whoever made the work, such as a website, Behance, Instagram and Wikipedia. It’s professional information that was already public, used only to give proper credit.',
+          'If that’s you and something needs fixing or removing, just ask.',
+        ],
+      },
+      {
+        id: 'direitos',
+        titulo: 'Your rights',
+        paragrafos: [
+          'Laws such as the LGPD in Brazil and the GDPR in the European Union give you the right to know what data exists about you, to ask for it to be corrected or deleted, and to object to its use.',
+          'If our answer doesn’t settle it, you can contact the data protection authority in your country.',
+        ],
+      },
+      {
+        id: 'contato',
+        titulo: 'Contact',
+        paragrafos: [
+          `Julio Cesar Prava and Tainá Rodrigues run the site. For anything about data, message ${link(instagram, '@goodeyefor on Instagram')}. We only use your message to reply, and Instagram’s own rules apply there too.`,
+          'If this policy changes, the new version goes on this page, with its date.',
+        ],
+      },
+    ],
+    atualizada: `Updated ${quando}.`,
+  },
+};
+const c = conteudo[lang];
+---
+<Base lang={lang} titulo={c.titulo} descricao={c.descricao} alternativa={rota(outroIdioma(lang), 'privacidade')}>
+  <section class="margem @container pt-[clamp(40px,8vh,96px)]">
+    <CabecalhoSecao titulo={c.titulo} intro={c.intro} />
+
+    <div class="mt-[clamp(56px,10vh,120px)] space-y-16 md:space-y-20">
+      <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby="privacidade-resumo">
+        <h2 id="privacidade-resumo" class="titulo text-[18px] md:col-span-3">{c.resumo.titulo}</h2>
+        <div class="space-y-5 md:col-span-8 lg:col-span-7">
+          <p class="text-balance text-[clamp(22px,2.2vw,32px)] font-semibold leading-[1.15] tracking-[-0.01em]">{c.resumo.lead}</p>
+          <p class="max-w-[62ch] text-pretty text-[18px] leading-relaxed text-papel/90">{c.resumo.texto}</p>
+        </div>
+      </section>
+
+      {c.partes.map(({ id, titulo, paragrafos: [primeiro, ...outros], lista }) => (
+        <section class="grid gap-y-6 md:grid-cols-12" aria-labelledby={`privacidade-${id}`}>
+          <h2 id={`privacidade-${id}`} class="titulo text-balance text-[18px] md:col-span-3 md:pr-6">{titulo}</h2>
+          <div class="prosa md:col-span-8 lg:col-span-7">
+            <p set:html={primeiro} />
+            {lista && <ul>{lista.map((item) => <li set:html={item} />)}</ul>}
+            {outros.map((p) => <p set:html={p} />)}
+          </div>
+        </section>
+      ))}
+
+      <p class="mono text-grafite md:pl-[25%]"><time datetime={ATUALIZADA}>{c.atualizada}</time></p>
+    </div>
+  </section>
+</Base>
