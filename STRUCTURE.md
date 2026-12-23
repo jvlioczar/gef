@@ -991,3 +991,8 @@ gef/
   - **Seis marcas em Branding:** Descript (2018), Paris 2024, da Graphéine (2019), Dope Sound (2020), Dogvita, CHOPPED e OFFBRiEF (2026). Dogvita e CHOPPED entram também em Mascotes, CHOPPED em Embalagem e OFFBRiEF em Ilustração 2D.
   - **O que não é trabalho oficial fica dito na ficha:** Paris 2024 é proposta não selecionada, e o título avisa; Home Is a Feeling não tem ligação com a IKEA; Dope Sound é conceito; Disney Nationality Archive é peça de concurso; a campanha do São Paulo consta como não aprovada no arquivo do clube. As imagens de Home Is a Feeling e as simulações da CHOPPED foram feitas com ajuda de IA, como os projetos declaram.
   - **Créditos e licenças:** a página da Offwall que chegou no pedido é uma republicação de outro perfil do Behance; a ficha aponta para a original. Obras com licença CC BY-NC-ND aparecem inteiras, só com o fundo estendido até a proporção do print.
+- **2026-12-23, cinco obras:** a pedido do Julio, o catálogo vai a 391.
+  - **Ilustração 2D:** Nike Sports Bra, de Camila Rosa com a agência Live (2021), e This Is Random #18, de Sebastian Cestaro (2026).
+  - **Ilustração 3D:** Wicked Tales, de Tzeho Lai (2026), primeira obra do catálogo com a estética Estilo Pixar.
+  - **Embalagem:** Real Company, do estúdio The Brand Side (2025).
+  - **Branding:** Resystance, de Manu Lopes (2023). A ficha descreve o coletivo como o projeto o apresenta.
