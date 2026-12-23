@@ -144,17 +144,31 @@ for (const d of disciplinas) {
 
 // Pessoas: só gente. Organizações (marcas, estúdios, empresas, órgãos) e equipes internas ficam fora;
 // o crédito de uma dupla vira as duas pessoas. A autoria exibida nas obras não muda.
-const Autoria = z.object({ _sobre: z.string().optional(), organizacoes: z.array(z.string()), duplas: z.record(z.string(), z.array(z.string()).min(2)) });
+const Autoria = z.object({ _sobre: z.string().optional(), organizacoes: z.array(z.string()), duplas: z.record(z.string(), z.array(z.string()).min(2)), escritorios: z.record(z.string(), z.string()) });
 const autoria = Autoria.parse(autoriaBruta);
 {
   const creditados = new Set(projetosBase.flatMap((p) => p.autoria));
   const parados = [...autoria.organizacoes, ...Object.keys(autoria.duplas)].filter((n) => !creditados.has(n));
   if (parados.length) throw new Error(`src/data/autoria.json cita nomes que nenhuma obra credita: ${parados.join(', ')}`);
+  const soltos = Object.entries(autoria.escritorios).flat().filter((n) => !autoria.organizacoes.includes(n));
+  if (soltos.length) throw new Error(`src/data/autoria.json: escritório fora de organizacoes: ${soltos.join(', ')}`);
 }
 const pessoasDoCredito = (nome) => {
   if (/equipe interna/.test(nome) || autoria.organizacoes.includes(nome)) return [];
   return autoria.duplas[nome] ?? [nome];
 };
+// Os estúdios de um crédito, para o Ranking. Filial e nome antigo contam para a mesma agência.
+const estudiosDoCredito = (nome) => (nome !== 'Autoria não identificada' && autoria.organizacoes.includes(nome) ? [autoria.escritorios[nome] ?? nome] : []);
+
+// Ranking: quantas obras do catálogo cada nome assina. Só entra quem tem duas ou mais, empate divide a
+// posição (1, 2, 2, 4) e, dentro do empate, vale a ordem alfabética.
+function classificar(projetos, campo) {
+  const porNome = new Map();
+  for (const obra of projetos) for (const nome of new Set(obra[campo])) porNome.set(nome, [...(porNome.get(nome) ?? []), obra]);
+  const lista = [...porNome].map(([nome, obras]) => ({ nome, obras })).filter((l) => l.obras.length > 1)
+    .sort((a, b) => b.obras.length - a.obras.length || a.nome.localeCompare(b.nome, 'pt'));
+  return lista.map((l) => ({ ...l, posicao: lista.findIndex((x) => x.obras.length === l.obras.length) + 1 }));
+}
 
 // Links de cada pessoa (não há página por pessoa). Só aparecem os ícones dos links que existem.
 export const servicosPessoa = ['wikipedia', 'site', 'behance', 'dribbble', 'flickr', '500px', 'deviantart', 'artstation', 'instagram', 'vimeo', 'github'];
@@ -255,6 +269,7 @@ function montar(lang) {
       selosNomes: p.selos.map((s) => seloPorSlug[s].nome),
       // Só pessoas entram em Pessoas (ver src/data/autoria.json). Nomes de gente são iguais nos dois idiomas.
       autoriaPessoas: base.autoria.flatMap(pessoasDoCredito),
+      autoriaEstudios: base.autoria.flatMap(estudiosDoCredito),
       autoriaTexto: p.autoria.join(', '),
       print: prints[p.slug] ?? null,
       printAntes: prints[`${p.slug}-antes`] ?? null,
@@ -295,6 +310,7 @@ function montar(lang) {
     selos,
     obrasComEstetica,
     obrasDaDisciplina,
+    ranking: () => ({ estudios: classificar(projetos, 'autoriaEstudios'), pessoas: classificar(projetos, 'autoriaPessoas') }),
     hrefEstetica: (slug) => verbetePorSlug[slug]?.href ?? `${rota(lang, 'glossario')}#${esteticaL[slug].url}`,
     hrefDisciplina: (slug) => `${projetosRota}?d=${disciplinaPorSlug[slug].url}`,
     // Famílias com as suas disciplinas, no formato que as ilhas de filtro esperam.

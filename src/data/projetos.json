@@ -962,6 +962,35 @@
     "porque": "Um fora da lei resolvido com muito pouco: chapéu de caubói, bandana no rosto e dois olhos brancos no meio. O logo da Renegades, organização americana de esports, é da dinoDESIGNS e já circulava em 2015, ainda com as letras LA no alto. A ponta da bandana fecha a figura como a base de um escudo, e o nome, em letras altas e curvadas, faz as vezes da placa do saloon. Vinho, dourado e preto dão conta de tudo. A cabeça sozinha, sem o nome, também segura a marca, que é a prova final de um mascote. A organização parou em 2022. O bandido continua foragido."
   },
   {
+    "slug": "descomplica",
+    "titulo": "Descomplica Brand Expression",
+    "autoria": [
+      "Victor Sahate",
+      "Relâmpago",
+      "Cajamanga"
+    ],
+    "cliente": "Descomplica",
+    "ano": 2015,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-grafico"
+    ],
+    "esteticas": [
+      "flat-design",
+      "ludico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://cargocollective.com/sahate/filter/Rebrand/Descomplica-Brand-Expression",
+    "origemPrint": "https://cargocollective.com/sahate/filter/Rebrand/Descomplica-Brand-Expression",
+    "cor": "#00DCA5",
+    "fontes": [
+      "https://cargocollective.com/sahate/filter/Rebrand/Descomplica-Brand-Expression"
+    ],
+    "porque": "Quem já estudou para o Enem conhece a mesa: equação de um lado, filósofo do outro, prova chegando. A Descomplica, empresa brasileira de educação online, quis que essa mesa fosse mais divertida. Victor Sahate chegou em 2015 como diretor de criação e refez a comunicação com os estúdios Relâmpago e Cajamanga, do logo e da tipografia ao material das aulas. Na imagem, uma letra inclinada, com ginga de letra feita à mão, dá o mesmo ritmo à fórmula e à lista de pensadores, em cima de recortes que parecem fita adesiva. A meta era fazer do estudo uma experiência épica. Durkheim nunca pareceu tão animado para uma segunda-feira."
+  },
+  {
     "slug": "spotify-wrapped",
     "titulo": "Spotify Wrapped",
     "autoria": [
@@ -1217,6 +1246,63 @@
       "https://www.nexojornal.com.br/sobre/sobre-o-nexo"
     ],
     "porque": "O Nexo é um jornal digital que explica a notícia com contexto e dados, e o desenho trabalha do mesmo jeito. O logotipo de Celso Longo e Daniel Trench é montado com barras e meias-luas transparentes, que só viram palavra quando se encontram. A barra de ponta redonda sai do logotipo e entra na página, ao lado de cada manchete, com bastante branco em volta. Renato de Almeida Prado fez as interfaces com a dupla, e Luiza Peixe cuidou da arquitetura e da UX antes da estreia, em novembro de 2015. Um ano depois, o Nexo ganhou o ÑH, do capítulo espanhol da Society for News Design, como melhor publicação digital. A equipe do jornal refez a home em 2021, e as barras continuam lá."
+  },
+  {
+    "slug": "una-chaise-longue",
+    "titulo": "Una",
+    "autoria": [
+      "Stefano Marolla"
+    ],
+    "cliente": "Secondome",
+    "ano": 2016,
+    "pais": "Itália",
+    "disciplinas": [
+      "design-de-moveis",
+      "design-de-produto"
+    ],
+    "esteticas": [
+      "organico",
+      "artesanal-handmade"
+    ],
+    "selos": [],
+    "link": "https://www.1stdibs.com/furniture/seating/chaise-longues/una-articolo-indeterminativo-wood-chaise-longue/id-f_5558583/",
+    "origemPrint": "https://www.1stdibs.com/furniture/seating/chaise-longues/una-articolo-indeterminativo-wood-chaise-longue/id-f_5558583/",
+    "cor": "#A8714F",
+    "fontes": [
+      "https://www.1stdibs.com/furniture/seating/chaise-longues/una-articolo-indeterminativo-wood-chaise-longue/id-f_5558583/",
+      "https://stefanomarollastudio.com/chaise-longue/"
+    ],
+    "porque": "A madeira parece ter sido estendida, e não construída. As bordas ondulam, as laterais caem em pregas, e a superfície ainda guarda o desenho do veio. Stefano Marolla estudou por muito tempo o panejamento na arte, da Grécia antiga às esculturas de Bernini, e levou a lição para uma chaise longue curvada e alisada à mão. O nome inteiro é Una (Articolo Indeterminativo): o artigo indefinido do italiano, aquele que vem antes de algo ainda não identificado. Combina com uma peça que de longe é pano e de perto é móvel. A Secondome, de Roma, editou nove exemplares e três provas de artista. É o único tecido amarrotado do catálogo que ninguém vai querer passar."
+  },
+  {
+    "slug": "banco-neon",
+    "titulo": "Logo do banco Neon",
+    "autoria": [
+      "Autoria não identificada"
+    ],
+    "cliente": "Neon",
+    "ano": 2016,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "vetorial"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.generalatlantic.com/media-article/neon-receives-investment-of-r-400-million-from-general-atlantic-and-banco-votorantim/",
+    "origemPrint": "https://nexdin.com.br/melhores-bancos-digitais/",
+    "cor": "#00B8E4",
+    "fontes": [
+      "https://www.generalatlantic.com/media-article/neon-receives-investment-of-r-400-million-from-general-atlantic-and-banco-votorantim/",
+      "https://exame.com/invest/minhas-financas/zero-anuidade-e-100-digital-banco-neon-vale-a-pena/",
+      "https://www.polemicaparaiba.com.br/entretenimento/conheca-o-neon-novo-banco-brasileiro-totalmente-digital-e-sem-anuidade/",
+      "https://designersbrasileiros.com.br/nova-identidade-banco-neon/"
+    ],
+    "porque": "São quatro letras e praticamente uma peça só: um anel grosso, de pontas redondas. Inteiro, ele é o O. Aberto embaixo, vira o N. Aberto do lado, com um ponto no meio, vira o E. O degradê vai do azul ao turquesa e dá o brilho que o nome promete, sem precisar desenhar um letreiro. É o logo que o Neon já usava no lançamento, em julho de 2016, quando se apresentou como um banco todo digital e sem anuidade. O nome de quem desenhou não foi divulgado. O trabalho de marca que veio depois e o redesign de 2025, da Ana Couto, são outros projetos. Por isso o espaço do crédito continua vago aqui na ficha. Se foi você, pode levantar a mão."
   },
   {
     "slug": "cuphead",
@@ -1764,6 +1850,7 @@
     "ano": 2018,
     "pais": "Brasil",
     "disciplinas": [
+      "design-de-moveis",
       "design-de-produto"
     ],
     "esteticas": [
@@ -1782,6 +1869,157 @@
       "https://memobrasil.com/pt/collection/guto-indio-da-costa-ava-armchair-se-gi002"
     ],
     "porque": "Máquina e mão: o nome já conta como a coleção é feita. Guto Indio da Costa tinha anos de projetos para a indústria de larga escala, e esta foi a primeira linha dele com a madeira como material principal. As peças nascem em modelagem digital, são esculpidas por máquinas de controle numérico e contam com a marcenaria da San German, de Santa Catarina. Na poltrona Ava, a da imagem, a moldura escura sobe do chão, vira braço e desce como perna. O encosto de madeira clara encaixa a base nessa moldura e se abre solto, e tudo para em pé sobre três apoios. A Ava e a Lep, outra poltrona da linha, ganharam menção honrosa no 32º Prêmio Design Museu da Casa Brasileira, em 2018."
+  },
+  {
+    "slug": "guarana-antarctica",
+    "titulo": "Guaraná Antarctica Internacional",
+    "autoria": [
+      "Questtonó",
+      "Leonardo Massarelli",
+      "Thiago Marques",
+      "Rodrigo Santos",
+      "Tuia Brito",
+      "Francisco Martins",
+      "Thais Jacoponi"
+    ],
+    "cliente": "Guaraná Antarctica",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-grafico"
+    ],
+    "esteticas": [
+      "tropical",
+      "colagem"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://questtono.com/en/case/guarana-antarctica/",
+    "origemPrint": "https://www.behance.net/gallery/107592597/GUARANA-INTERNACIONAL-Research-Strategy-Branding",
+    "cor": "#0B9F48",
+    "fontes": [
+      "https://questtono.com/en/case/guarana-antarctica/",
+      "https://www.behance.net/gallery/107592597/GUARANA-INTERNACIONAL-Research-Strategy-Branding"
+    ],
+    "porque": "Como apresentar o guaraná a quem nunca ouviu falar da fruta? A Questtonó resolveu em três semanas, com pesquisa e tudo. Lá fora, Brasil lembrava praia, música e carnaval, e Amazônia lembrava fartura e mistério. O desenho ficou com a floresta. Folhas, flores, um tucano e uma borboleta saltam para fora da foto, recortados como figuras de livro antigo de botânica, e no meio de tudo uma mão segura a lata. Quem olha com calma encontra olhinhos espiando no escuro. O mote é “A twist of the Amazon”, e um guia deu às agências de cada país as regras para levar tudo isso a cartazes, caixas e pontos de ônibus. O projeto ganhou bronze no Brasil Design Award de 2019."
+  },
+  {
+    "slug": "burle-type",
+    "titulo": "Burle Type",
+    "autoria": [
+      "Tátil Design",
+      "Daniel Escudeiro",
+      "Lucas Azevedo",
+      "Fred Gelli",
+      "Ricardo Bezerra"
+    ],
+    "cliente": "Instituto Burle Marx",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "tipografia"
+    ],
+    "esteticas": [
+      "organico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://tatil.com.br/pt-br/cases/instituto-burle-marx",
+    "origemPrint": "https://tatil.com.br/pt-br/cases/instituto-burle-marx",
+    "cor": "#111111",
+    "fontes": [
+      "https://tatil.com.br/pt-br/cases/instituto-burle-marx",
+      "https://www.behance.net/gallery/87146999/Instituto-Burle-Marx",
+      "https://www.behance.net/gallery/188798013/Burle-Type",
+      "https://www.youtube.com/watch?v=2_cmXnXD1oM"
+    ],
+    "porque": "Dá para plantar um alfabeto? A Tátil tentou, para o Instituto Burle Marx. Na apresentação da fonte, o A aparece ao lado de um calçadão visto do alto, o Y ao lado das manchas de pedra portuguesa e o E ao lado de um desenho cheio de blocos de cor. As letras são largas e pesadas, e de repente uma curva escapa pela base e vai encontrar a vizinha. Repare em RA, RX e ZA, na penúltima e na última linha: viraram um canteiro só. Frações, cifrões e til receberam o mesmo cuidado. O trabalho começou no fim de 2018, e a fonte saiu em maio do ano seguinte. Ela desenha a marca do instituto, é a letra oficial da casa e ganhou o Grand Prix de tipografia do Brasil Design Award de 2019."
+  },
+  {
+    "slug": "seres",
+    "titulo": "Seres",
+    "autoria": [
+      "FutureBrand",
+      "Sarah Oliveira"
+    ],
+    "cliente": "Petz",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "ludico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.instagram.com/seres/",
+    "origemPrint": "https://www.behance.net/gallery/86243241/Naming-Seres-para-Petz",
+    "cor": "#873350",
+    "fontes": [
+      "https://www.behance.net/gallery/86243241/Naming-Seres-para-Petz",
+      "https://www.youtube.com/watch?v=6yGMNqilOX8",
+      "https://agitosp.com.br/petz-inaugura-centro-veterinario-de-alta-complexidade/",
+      "https://www.instagram.com/seres/"
+    ],
+    "porque": "Leia de trás para a frente: continua seres. O nome do centro veterinário da Petz é um palíndromo, criado por Sarah Oliveira na FutureBrand, e abraça cães, gatos e as outras espécies atendidas ali. O logotipo levou a ideia para dentro das letras. São cinco, e em cada uma mora um bicho, recortado no espaço em branco: um cachorro no primeiro s, um coelho em disparada no e, um papagaio no outro e, um gato no último s. No r há um animal esticado, com toda a cara de furão. As letras gordinhas, de pontas redondas, ajudam a acalmar quem chega nervoso, com ou sem coleira. O lema completa: “Nosso instinto é cuidar”. A marca foi lançada no começo de 2019."
+  },
+  {
+    "slug": "uma-travessia-perigosa",
+    "titulo": "Uma travessia perigosa",
+    "autoria": [
+      "Rafael Nobre"
+    ],
+    "cliente": "FTD",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "ilustracao-flat"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://rafaelnobre.com/uma-travessia-perigosa",
+    "origemPrint": "https://www.behance.net/gallery/90333253/Uma-travessia-perigosa-Book-design",
+    "cor": "#E0561B",
+    "fontes": [
+      "https://rafaelnobre.com/uma-travessia-perigosa",
+      "https://www.behance.net/gallery/90333253/Uma-travessia-perigosa-Book-design",
+      "https://literatura.ftd.com.br/obra/uma-travessia-perigosa/"
+    ],
+    "porque": "Neste livro, a dobra das páginas é uma fronteira. O romance de Jane Mitchell acompanha a família de Ghalib, que deixa Kobani, na Síria, rumo à Europa. Rafael Nobre, que assina o projeto gráfico e as ilustrações, pôs um arame farpado bem na junção das páginas, no lugar da divisa entre a Síria e a Turquia. No rodapé corre uma paisagem que muda aos poucos: nuvens, prédios e pessoas se deslocam a cada virada, como num flipbook, com as camadas movidas abertura por abertura. Na imagem, um grupo descansa antes do arame, e o mar aparece lá longe, na outra página. O texto usa a Zarid Serif, da 29LT, estúdio especializado em tipos árabes e multilíngues, e um mapa do percurso fecha o volume. Levou bronze em design de livro no Brasil Design Award de 2019."
+  },
+  {
+    "slug": "grin-scooters",
+    "titulo": "Grin Scooters",
+    "autoria": [
+      "Berta Porta",
+      "Monica Loya"
+    ],
+    "cliente": "Grin",
+    "ano": 2018,
+    "pais": "México",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "line-art",
+      "ludico"
+    ],
+    "selos": [],
+    "link": "https://www.behance.net/gallery/167054155/Grin-Scooters",
+    "origemPrint": "https://www.behance.net/gallery/167054155/Grin-Scooters",
+    "cor": "#22C274",
+    "fontes": [
+      "https://www.behance.net/gallery/167054155/Grin-Scooters"
+    ],
+    "porque": "Grin é um sorriso largo, em inglês, e a marca mexicana de patinetes compartilhados queria que o passeio tivesse essa cara. O logo tem letras arredondadas que não param quietas e serve também de ícone do aplicativo. Em volta dele, ilustrações de linha branca sobem pelo tubo verde e viram cartaz, com jeito de história em quadrinhos: ponha o capacete, estacione na zona certa. Berta Porta fez a marca e a direção criativa e dividiu os desenhos com Monica Loya. É o raro manual de instruções que as pessoas leem em pé, em cima do produto."
   },
   {
     "slug": "duolingo",
@@ -1961,6 +2199,318 @@
     "porque": "O apelido do clube dinamarquês é Tigrene, os tigres, e o escudo antigo mostrava um tigre de corpo inteiro, com a pata na bola, em cima de uma tarja preta. Em 2019, a Pupila, da Costa Rica, trocou tudo por uma cabeça de tigre feita de linhas retas, só em vermelho e amarelo. O desenho cruza geometria escandinava e padrões africanos, porque o clube é ligado à Right to Dream, academia de futebol que nasceu em Gana, e a pesquisa passou semanas nos dois países. A pessoa em forma de estrela, no alto, é o símbolo da academia. Parte da torcida reclamou no lançamento."
   },
   {
+    "slug": "ekos-type",
+    "titulo": "Ekos Type",
+    "autoria": [
+      "Daniel Sabino",
+      "Blackletra",
+      "Tátil Design"
+    ],
+    "cliente": "Natura",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "tipografia"
+    ],
+    "esteticas": [
+      "luxo-editorial"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/91787877/Ekos-Type",
+    "origemPrint": "https://tatil.com.br/pt-br/cases/natura-ekos-type",
+    "cor": "#23401A",
+    "fontes": [
+      "https://www.behance.net/gallery/91787877/Ekos-Type",
+      "https://tatil.com.br/pt-br/cases/natura-ekos-type",
+      "https://www.youtube.com/watch?v=Th5ZtprZ7is"
+    ],
+    "porque": "O logotipo da Natura Ekos tinha quatro letras. Daniel Sabino, da Blackletra, partiu delas e desenhou o alfabeto inteiro, com direção de arte da Tátil. Só há maiúsculas, em dois tamanhos ópticos, com hastes cheias e barras finas como um fio. Quem já empilhou palavras em português conhece o drama: o acento de baixo tromba com a linha de cima. Aqui existem versões acentuadas que cabem na altura das outras letras, e as linhas podem ficar bem juntas. Olhe o Ô da imagem: ele encolheu para caber de chapéu ao lado do Z. A, M, V e W também têm desenhos alternativos, para o título mudar de ritmo. A fonte foi feita só para a marca."
+  },
+  {
+    "slug": "pomar-match",
+    "titulo": "Pomar Match",
+    "autoria": [
+      "Abracadabra"
+    ],
+    "cliente": "Pomar",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "aquarela",
+      "artesanal-handmade"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://packagingoftheworld.com/2020/05/pomar-match.html",
+    "origemPrint": "https://packagingoftheworld.com/2020/05/pomar-match.html",
+    "cor": "#E9476A",
+    "fontes": [
+      "https://packagingoftheworld.com/2020/05/pomar-match.html",
+      "https://worldbranddesign.com/new-brand-identity-and-new-packages-from-brazilian-company-pomar",
+      "https://www.conceituado.com/noticias/business/pomar-traz-novidades-com-assinatura-abracadabra-branding-design/",
+      "https://www.blogdacajucultura.com/2019/12/cardeal-embalagens-premiadas.html"
+    ],
+    "porque": "Cada sabor começou com pincel, água e papel. A Abracadabra, de Fortaleza, pintou em aquarela as misturas da linha Match, do Pomar, e o branco da embalagem faz o papel do papel. O pigmento escorre, junta na borda, invade o vizinho, e foi assim mesmo para o saquinho: o roxo do açaí com a uva, o verde da maçã com a hortelã, o amarelo do abacaxi. Os ingredientes aparecem escritos por cima da tinta, um somado ao outro. A letra também é própria, inspirada no logotipo antigo da marca. A linha chegou aos mercados do Ceará em 2019, quando o Pomar da Polpa virou só Pomar, e ganhou bronze em embalagem no Brasil Design Award daquele ano."
+  },
+  {
+    "slug": "chaise-longue-machina-manus",
+    "titulo": "Chaise Longue Machina&Manus",
+    "autoria": [
+      "Guto Indio da Costa",
+      "Marcus Ribeiro"
+    ],
+    "cliente": "San German",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-moveis",
+      "design-de-produto"
+    ],
+    "esteticas": [
+      "organico",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.1stdibs.com/furniture/seating/chaise-longues/contemporary-chaise-longue-wood-guto-indio-da-costa-brazil/id-f_14416911/",
+    "origemPrint": "https://www.1stdibs.com/furniture/seating/chaise-longues/contemporary-chaise-longue-wood-guto-indio-da-costa-brazil/id-f_14416911/",
+    "cor": "#A4532A",
+    "fontes": [
+      "https://www.1stdibs.com/furniture/seating/chaise-longues/contemporary-chaise-longue-wood-guto-indio-da-costa-brazil/id-f_14416911/",
+      "https://thedesignedit.com/object-of-the-week/chaise-longue-2019/",
+      "https://indiodacosta.com/en/projetos/san-german-machinamanus-collection-2018/",
+      "https://www.marcusribeiros.com/"
+    ],
+    "porque": "O encosto costuma nascer no assento. Nesta chaise a linha faz o contrário: o assento desce até o chão, dá a volta e sobe por trás para segurar o encosto. A curva não está ali de enfeite, é ela que sustenta quem deita. Guto Indio da Costa passou meses afinando esse traço e descreve o resultado como a soma da sensualidade brasileira com a precisão suíça. A peça, que assina com Marcus Ribeiro, faz parte da coleção Machina&Manus, da San German, e segue a receita do nome: fabricação digital e trabalho à mão. Já foi mostrada na ICFF, em Nova York, e na Design Miami. Tanto esforço, e o resultado convida a não fazer nada."
+  },
+  {
+    "slug": "credicard",
+    "titulo": "Logo da Credicard",
+    "autoria": [
+      "Itaú Design"
+    ],
+    "cliente": "Credicard",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.credicard.com.br",
+    "origemPrint": "https://pt.wikipedia.org/wiki/Credicard",
+    "cor": "#020B59",
+    "fontes": [
+      "https://www.credicard.com.br",
+      "https://www.behance.net/gallery/43224459/Credicard",
+      "https://pt.wikipedia.org/wiki/Credicard",
+      "https://tecnoblog.net/noticias/credicard-zero-do-itau-chega-a-1-milhao-de-cartoes-emitidos/"
+    ],
+    "porque": "O símbolo ficou onde estava: duas elipses se cruzam e deixam um cartão recortado no meio, em negativo. Quem mudou foi a palavra ao lado. Ela vinha inclinada e em maiúsculas, por cima das auroras coloridas da identidade publicada em 2016, e agora está reta, em minúsculas, num azul quase preto que resolve sozinho. No cartão, o logo corre na vertical, em branco, junto de uma borda verde-água. Vale pôr as duas versões lado a lado e brincar de achar a diferença, o passatempo favorito de quem trabalha com marca."
+  },
+  {
+    "slug": "moka-clube",
+    "titulo": "Moka Clube",
+    "autoria": [
+      "Pedro, Pastel & Besouro",
+      "Eduardo Rosa",
+      "Gustavo Caboco",
+      "Dora Suh"
+    ],
+    "cliente": "Moka Clube",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "ludico"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/85562283/Moka-Clube-Branding",
+    "origemPrint": "https://www.behance.net/gallery/85562283/Moka-Clube-Branding",
+    "cor": "#E98F24",
+    "fontes": [
+      "https://www.behance.net/gallery/85562283/Moka-Clube-Branding",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2020.pdf#page=65"
+    ],
+    "porque": "O café nasce na roça e acaba na cidade, e esta marca quis os dois na mesma embalagem. O Moka Clube é um clube de assinatura de café, um dos pioneiros do formato no Brasil. A Pedro, Pastel & Besouro desenhou para ele uma letra própria, larga e cheia de curvas, inspirada na indústria do café do começo do século 20. Nas ilustrações de Gustavo Caboco entram folhas, tijolos, xícaras e uma mão que segura o fruto, com madeira, terra, metal, fogo e água como ponto de partida. Cada pacote tem a própria estampa, e juntos eles parecem uma parede de azulejos. Dá para escolher pelo sabor, mas ninguém aqui vai julgar quem escolher pela cor."
+  },
+  {
+    "slug": "kelpi",
+    "titulo": "Kelpi",
+    "autoria": [
+      "Enredo Brand Innovation",
+      "João Tiago Camargo",
+      "Gabriella Vieira"
+    ],
+    "cliente": "Kelpi",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "line-art",
+      "ludico"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/117985583/Kelpi-De-cachorro-pra-cachorro",
+    "origemPrint": "https://www.behance.net/gallery/117985583/Kelpi-De-cachorro-pra-cachorro",
+    "cor": "#FCA95D",
+    "fontes": [
+      "https://www.behance.net/gallery/117985583/Kelpi-De-cachorro-pra-cachorro",
+      "https://kelpi.com.br/pages/a-kelpi",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2020.pdf#page=68"
+    ],
+    "porque": "A marca fala de cachorro para cachorro, e o logo também: um K que vira cabeça, com dois pontos no lugar dos olhos e um coração no do focinho. A Enredo criou do zero esta marca de comida natural para cães, de Goiânia. Uma mancha laranja, de borda ondulada, dá a volta na caixa e deixa o resto do papelão à mostra. Nos desenhos de linha, os cães dividem a cena com os vegetais. E a caixa chama o destinatário pelo nome, em letra cursiva: “Bartô, chegou a hora mais feliz do seu dia.” Levou bronze em branding no Brasil Design Award de 2020. Quem assinou a entrega é só o mordomo."
+  },
+  {
+    "slug": "natuterra",
+    "titulo": "Natuterra",
+    "autoria": [
+      "Estúdio Pulpo",
+      "Rafaela Paoli",
+      "Milena Romão",
+      "Jane Choi"
+    ],
+    "cliente": "Natuterra",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "ludico"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://pulpo.com.br/projeto/natuterra/",
+    "origemPrint": "https://pulpo.com.br/projeto/natuterra/",
+    "cor": "#4FB355",
+    "fontes": [
+      "https://pulpo.com.br/projeto/natuterra/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2020.pdf#page=186"
+    ],
+    "porque": "Uma mão sai de um furo na caixa e equilibra o copo, que transborda. É truque de mágica, e a lateral conta o segredo: “A vaquinha sumiu e a aveia dominou a pista!” O Estúdio Pulpo renovou a identidade da Natuterra, marca de alimentos vegetais, e levou o número dos cappuccinos aos novos leites. Adesivos, balões de fala e frases do dia a dia ocupam a caixa inteira, até onde ninguém costuma olhar: a tabela nutricional se apresenta como “Aquela parte chata (importante)”. Cada sabor tem o próprio fundo claro, e a mão troca a cor da manga. Levou bronze em design de embalagem no Brasil Design Award de 2020. Aplausos para a vaquinha, que saiu de cena no melhor momento."
+  },
+  {
+    "slug": "sowl-rituais",
+    "titulo": "Sowl Rituais",
+    "autoria": [
+      "Estúdio Pulpo",
+      "Rafaela Paoli",
+      "Milena Romão"
+    ],
+    "cliente": "Sowl",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "organico"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://pulpo.com.br/projeto/rituais/",
+    "origemPrint": "https://pulpo.com.br/projeto/rituais/",
+    "cor": "#A8BC1C",
+    "fontes": [
+      "https://pulpo.com.br/projeto/rituais/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2020.pdf#page=185"
+    ],
+    "porque": "Os ingredientes aparecem achatados, como flor guardada dentro de livro. Fruta cortada ao meio, pétala, raiz e folha ficam no mesmo plano, cada uma com a sua textura. O Estúdio Pulpo fez a identidade e as embalagens dos quatro blends da Sowl, marca brasileira de chás: Energia, Zen, Leve e Imune C. O fundo é claro, uma faixa de cor diz qual é qual, e a caixa tem proporções diferentes das que o mercado usa. A ideia da marca é que o chá vire um pequeno ritual do dia. Juntas, as caixas parecem um canteiro muito bem cuidado, e levaram bronze em design de embalagem no Brasil Design Award de 2020. Dá até pena de abrir. Dá sede também."
+  },
+  {
+    "slug": "dogueiros",
+    "titulo": "Dogueiros",
+    "autoria": [
+      "Valkiria IC",
+      "Henrique Azevedo",
+      "Matheus Pinto",
+      "Eliane Lima"
+    ],
+    "cliente": "Dogueiros",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "ludico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://henriqueazevedo.co/dogueiros-valkiriaic",
+    "origemPrint": "https://henriqueazevedo.co/dogueiros-valkiriaic",
+    "cor": "#00453B",
+    "fontes": [
+      "https://henriqueazevedo.co/dogueiros-valkiriaic"
+    ],
+    "porque": "O herói destes pacotes é o abraço. Na frente de cada um, uma pessoa segura o cão com os dois braços, e a cor avisa para quem é a ração: laranja para os de pequeno porte, verde para os de médio e grande. A Valkiria IC queria fugir do visual de sempre da categoria e acabou renovando toda a linguagem da Dogueiros. As folhas ao fundo são grandes, as informações ganharam uma nova ordem, e o logo junta um D e um focinho no mesmo traço. Até a linha de corte tem personalidade, com uma tesourinha e um “Corte aqui!”. No pacote verde, o cão é quase do tamanho de quem o carrega. Ninguém ali pretende contar a ele que não é cachorro de colo."
+  },
+  {
+    "slug": "astan-bike",
+    "titulo": "Astan Bike",
+    "autoria": [
+      "RutzPell",
+      "Guilherme Pella",
+      "Nicolas Rutzen"
+    ],
+    "cliente": "Astan Bike",
+    "ano": 2019,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-produto"
+    ],
+    "esteticas": [
+      "organico",
+      "artesanal-handmade"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.autoevolution.com/news/the-astan-bike-is-a-stunning-plant-based-bicycle-proud-to-be-different-199070.html",
+    "origemPrint": "https://www.autoevolution.com/news/the-astan-bike-is-a-stunning-plant-based-bicycle-proud-to-be-different-199070.html",
+    "cor": "#C98524",
+    "fontes": [
+      "https://www.autoevolution.com/news/the-astan-bike-is-a-stunning-plant-based-bicycle-proud-to-be-different-199070.html",
+      "https://eshoje.com.br/geral/2019/11/capixabas-criam-bike-de-madeira-que-chama-atencao-a-causa-sustentavel/",
+      "https://www.design-inspiration.net/inspiration/guilherme-pella-nicolas-rutzen-astan-bike/"
+    ],
+    "porque": "O quadro desta bicicleta tem mais vazio que madeira, e é de propósito. A treliça lembra asa de borboleta, raiz ou pulmão, depende de quem olha, e pesa pouco mais de quatro quilos. A RutzPell, de Guilherme Pella e Nicolas Rutzen, corta as peças a laser no sentido do veio, cola com resina vegetal e termina com verniz automotivo. A madeira é de reflorestamento, e o que sobra do corte vira luminária e tábua. A ideia é de 2014, do Espírito Santo, e a primeira unidade a sair do país, em 2018, foi feita sob medida para o arquiteto Norman Foster. Na foto, encostada num banco de madeira, ela parece estar visitando a família."
+  },
+  {
     "slug": "stripe",
     "titulo": "Site da Stripe",
     "autoria": [
@@ -2062,6 +2612,478 @@
       "https://www.awwwards.com/sites/future-london-academy-1"
     ],
     "porque": "Escola de cursos curtos para profissionais criativos, em Londres, num site do estúdio Charmer sobre a identidade da ONY. A abertura é amarela, com o logo geométrico e letras gigantes de contorno branco cortadas pelas bordas da tela; as frases em caixa-alta se trocam com um desfoque que passa de um lado ao outro. Ganhou menção honrosa no Awwwards em 2020."
+  },
+  {
+    "slug": "cuia",
+    "titulo": "Cuia",
+    "autoria": [
+      "REBU",
+      "Pedro Mattos",
+      "Fernando Andreazi"
+    ],
+    "cliente": "Cuia Café e Restaurante",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "organico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://rebu.work/en/work/29/cuia",
+    "origemPrint": "https://rebu.work/en/work/29/cuia",
+    "cor": "#D9481C",
+    "fontes": [
+      "https://rebu.work/en/work/29/cuia",
+      "https://www.behance.net/gallery/119306939/Restaurante-Cuia",
+      "https://vejasp.abril.com.br/coluna/arnaldo-lorencato/a-chef-bel-coelho-estreia-o-cuia-cafe-e-restaurante-na-livraria-megafauna/"
+    ],
+    "porque": "Cuia é a tigela feita da casca de um fruto, herança indígena que serve para comer, beber e tomar banho. É também o nome do café e restaurante que Bel Coelho abriu em 2020 dentro da Livraria Megafauna, no Copan, em São Paulo. A REBU cuidou do nome e da identidade e tirou os dois do mesmo objeto. No logo, as letras são arcos abertos, pedaços de tigela virados para lados diferentes. Nos cardápios, as cuias viram formas cheias e empilhadas, umas bem comportadas, outras quase caindo. Nunca uma pilha de louça foi tão bem-vinda."
+  },
+  {
+    "slug": "nude",
+    "titulo": "Nude",
+    "autoria": [
+      "REBU",
+      "Pedro Mattos",
+      "Fernando Andreazi"
+    ],
+    "cliente": "Nude",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://rebu.work/en/work/34/nude",
+    "origemPrint": "https://rebu.work/en/work/34/nude",
+    "cor": "#E9D58B",
+    "fontes": [
+      "https://rebu.work/en/work/34/nude",
+      "https://www.behance.net/gallery/119814273/Nude",
+      "https://heynude.com.br/pages/quem-somos",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=20"
+    ],
+    "porque": "O nome vem de transparência, e a caixa leva isso ao pé da letra: traz impressa até a pegada de carbono do produto. A marca brasileira de bebida de aveia chegou em 2020 com nome, voz e identidade da REBU. O desenho é quase só letra, preta, pesada e estreita, em cima de tons claros que mudam com o sabor: rosado no cacau, amarelo na baunilha, verde no cálcio. Os textos conversam (“muuuita baunilha (queremos) & baixa pegada de carbono (precisamos)”), e a tampa ainda avisa que pode chacoalhar sem medo. É o único nude que pode ficar na geladeira do escritório."
+  },
+  {
+    "slug": "mascotes-educate",
+    "titulo": "Mascotes Educate",
+    "autoria": [
+      "APIS design",
+      "Mascoteria"
+    ],
+    "cliente": "Richmond Educação",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-mascotes"
+    ],
+    "esteticas": [
+      "ludico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/113396345/Mascotes-Educate",
+    "origemPrint": "https://www.behance.net/gallery/113396345/Mascotes-Educate",
+    "cor": "#F2D740",
+    "fontes": [
+      "https://www.behance.net/gallery/113396345/Mascotes-Educate",
+      "https://mascoteria.com.br/en/portifolios/educateen/"
+    ],
+    "porque": "Nari é coreana, fala inglês e está aprendendo português. Norton, o Ton, é brasileiro, fala português e está aprendendo inglês. Cada um sabe o que falta ao outro, e a ideia toda cabe nesse encontro: são os mascotes do Educate, programa de ensino bilíngue da Richmond. A APIS design preferiu fugir do super-herói e deu aos dois manias de gente. Ton joga basquete e gosta de tecnologia, Nari não larga a câmera. A modelagem em 3D é da Mascoteria, e vale chegar perto para ver a trama do tecido, a costura do tênis, a textura do cabelo. Ninguém ali voa nem solta raio pelos olhos. Falar duas línguas antes de sair da escola já é superpoder suficiente."
+  },
+  {
+    "slug": "netflix-tudum",
+    "titulo": "Almanaque Tudum",
+    "autoria": [
+      "PORTO ROCHA",
+      "Leo Porto",
+      "Felipe Rocha",
+      "Trip"
+    ],
+    "cliente": "Netflix",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "maximalismo",
+      "vintage-retro"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.portorocha.com/netflix-tudum",
+    "origemPrint": "https://www.portorocha.com/netflix-tudum",
+    "cor": "#E8352C",
+    "fontes": [
+      "https://www.portorocha.com/netflix-tudum",
+      "https://www.papelpop.com/2020/10/netflix-disponibiliza-versao-online-do-almanaque-tudum/"
+    ],
+    "porque": "A lombada diz “2019+1”, jeito educado de não tocar no nome de 2020. Naquele ano, o Tudum, festival da Netflix no Brasil, teve de virar evento digital, e parte da festa foi para o papel: um almanaque com testes, entrevistas e passatempos, enviado de graça aos fãs. A PORTO ROCHA fez o projeto gráfico, a Trip cuidou do editorial, e as ilustrações tiveram direção da Tátil. A capa é lotada como caderno em fim de ano letivo: adesivo, recorte, lápis, coração e uma letra gorda e estreita que ocupa o que sobrou. Por dentro, títulos em Agipo e textos em Grenette. O estúdio fala em mais de 200 mil fãs alcançados, e boa parte deve ter respondido aos testes a caneta."
+  },
+  {
+    "slug": "covidesigners",
+    "titulo": "Covidesigners",
+    "autoria": [
+      "Sam Profeta"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "impacto-social"
+    ],
+    "esteticas": [
+      "risografia"
+    ],
+    "selos": [
+      "brasil",
+      "autoral",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/105054799/covidesigners",
+    "origemPrint": "https://www.behance.net/gallery/105054799/covidesigners",
+    "cor": "#F0189C",
+    "fontes": [
+      "https://www.behance.net/gallery/105054799/covidesigners",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2020.pdf#page=233",
+      "https://updateordie.com/2020/07/17/como-o-design-pode-ajudar-em-tempos-de-crise/",
+      "https://www.hojeemdia.com.br/entretenimento/formas-de-ajudar-covidesigners-faz-arrecadac-o-colaborativa-via-posteres-1.781357"
+    ],
+    "porque": "Em março de 2020, com quase todo mundo trancado em casa, Sam Profeta fez a pergunta que muita gente do ramo se fez: para que serve o design numa hora dessas? A resposta aproveitou o nome da crise. O Covidesigners juntou criativos para desenhar cartazes de ânimo, primeiro no Instagram e depois em risografia, impressos pela Entrecampo como recompensa de um financiamento coletivo. O valor líquido foi para o Ninguém Mora na Rua, que apoia pessoas em situação de rua em São Paulo. No cartaz da imagem, de Ana Laydner, mãos verdes se estendem atrás de letras cor-de-rosa: “Logo a gente se abraça de novo.” O projeto levou prata em Design de Impacto Positivo no Brasil Design Award de 2020."
+  },
+  {
+    "slug": "elas-no-congresso",
+    "titulo": "Elas no Congresso",
+    "autoria": [
+      "Café.art.br",
+      "Leandro Amorim"
+    ],
+    "cliente": "Revista AzMina",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "colagem"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.elasnocongresso.com.br/",
+    "origemPrint": "https://azmina.com.br/colunas/ia-feminista-monitora-congresso/",
+    "cor": "#16C9CF",
+    "fontes": [
+      "https://mostradi.sbdi.org.br/selecionado/2021/elas-no-congresso/",
+      "https://institutoazmina.org.br/projetos/elas-no-congresso/",
+      "https://azmina.com.br/colunas/ia-feminista-monitora-congresso/",
+      "https://www.elasnocongresso.com.br/sobre"
+    ],
+    "porque": "Acompanhar o Congresso é difícil até para quem vive disso: são 513 deputados, 81 senadores e projeto de lei que não acaba mais. A Revista AzMina quis mostrar como cada parlamentar atua em temas ligados aos direitos das mulheres, e a Café.art.br deu forma de site à resposta. Organizações parceiras avaliavam as propostas como favoráveis ou desfavoráveis, e o resultado virava um ranking aberto a qualquer pessoa. O visual é de colagem, com as torres do Congresso em preto e branco, um céu que vai do azul ao rosa e o nome em cima de uma pincelada turquesa. Entrou na Mostra de Design da Informação de 2021. O ranking acabou em 2024 e o site foi relançado em 2026. A imagem é da versão de 2020."
+  },
+  {
+    "slug": "faces-of-assassination",
+    "titulo": "Faces of Assassination",
+    "autoria": [
+      "Café.art.br",
+      "Disarme Gráfico",
+      "Leandro Amorim",
+      "Henrique Ilidio"
+    ],
+    "cliente": "Global Initiative Against Transnational Organized Crime",
+    "ano": 2020,
+    "pais": "Suíça",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "reticula-halftone",
+      "colagem"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://assassination.globalinitiative.net/faces-of-assassination",
+    "origemPrint": "https://assassination.globalinitiative.net/faces-of-assassination",
+    "cor": "#373253",
+    "fontes": [
+      "https://assassination.globalinitiative.net/faces-of-assassination",
+      "https://www.behance.net/gallery/100651071/Faces-of-Assassination",
+      "https://www.indigoaward.com/winners/3042",
+      "https://www.awwwards.com/sites/faces-of-assassination",
+      "https://dfbwaward.com/premiado/faces-of-assassination/"
+    ],
+    "captura": "https://assassination.globalinitiative.net/faces-of-assassination",
+    "porque": "Os rostos aparecem em tiras, como papel rasgado. São de pessoas assassinadas por enfrentar o crime organizado, entre elas Marielle Franco e Daphne Caruana Galizia, e os nomes se repetem no fundo da tela, linha após linha. O projeto começou como livro da Global Initiative e virou site pelas mãos da Café.art.br e da Disarme Gráfico. A hachura dos retratos lembra a de uma cédula, porque o dinheiro é o principal motivo desses crimes, segundo os autores. Ela também resolve uma questão prática: as fotos encontradas na pesquisa tinham qualidades muito diferentes, e o mesmo traço dá unidade a todas. A navegação se aproxima de cada rosto e depois vira página de leitura, sem sensacionalismo. Levou ouro no Indigo Design Award de 2021, entre os sites voltados à mudança social."
+  },
+  {
+    "slug": "tango",
+    "titulo": "Tango",
+    "autoria": [
+      "Estúdio Passeio",
+      "Domi Kronemberger",
+      "Flora de Carvalho",
+      "Beatriz Batisteli"
+    ],
+    "cliente": "Tango",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "ludico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/111232843/Tango",
+    "origemPrint": "https://www.behance.net/gallery/111232843/Tango",
+    "cor": "#FF7433",
+    "fontes": [
+      "https://www.behance.net/gallery/111232843/Tango"
+    ],
+    "porque": "O Tango é o estúdio criativo do fotógrafo Leonardo Braga, e o logo não tem câmera. Tem uma cabeça de topete, com máscara de bico, e o lema “Be a weirdo”. O Estúdio Passeio achou melhor mostrar a personalidade da casa do que explicar o serviço, e daí saiu uma turma inspirada no universo do skate e da música: um lápis cheio de voltas, uma flor que anda de skate, uma raposa de óculos escuros, dois fantasmas que só aparecem em dupla, porque “It takes two to tango”. O desenho tem jeito de feito à mão, a tipografia é séria, e um equilibra o outro até na proposta comercial. A ideia era que tudo pudesse virar camiseta, adesivo e boné. O lápis enrolado, aliás, é o melhor retrato já feito de uma quinta rodada de alterações."
+  },
+  {
+    "slug": "canal-brasil",
+    "titulo": "Canal Brasil VF",
+    "autoria": [
+      "Plau",
+      "Tátil Design",
+      "Daniel Escudeiro",
+      "Carlos Mignot",
+      "Rodrigo Saiani"
+    ],
+    "cliente": "Canal Brasil",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "tipografia"
+    ],
+    "esteticas": [
+      "desconstrutivismo-tipografico",
+      "alto-contraste"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://plau.design/en/custom-fonts/canal-brasil-custom-font",
+    "origemPrint": "https://plau.design/en/custom-fonts/canal-brasil-custom-font",
+    "cor": "#111111",
+    "fontes": [
+      "https://plau.design/en/custom-fonts/canal-brasil-custom-font",
+      "https://tatil.com.br/pt-br/cases/canal-brasil",
+      "https://typenetwork.com/articles/canal-brasil",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=40"
+    ],
+    "porque": "Um canal que mostra muitos Brasis precisava de uma fonte que não ficasse quieta. A Tátil dirigiu e a Plau desenhou esta variável só de maiúsculas, com dois eixos, largura e expressão. Num extremo ela é uma sem serifa neutra, com um toque de Ad Lib, letra que Ziraldo usava muito. No outro, cada caractere vira um personagem: serifa pontuda, bolha, linha tripla. O sistema gera 14 logotipos variáveis para o canal. Levou ouro em tipografia no Brasil Design Award de 2021. A Plau conta que o I, letra que se resolve com quatro pontos, chegou a precisar de sessenta. Todo projeto tem esse I: aquele item que na proposta estava descrito como simples."
+  },
+  {
+    "slug": "nowall-school",
+    "titulo": "Universo visual da Nowall School",
+    "autoria": [
+      "Henrique Petrus"
+    ],
+    "cliente": "Nowall School",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "vetorial",
+      "ludico"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/109455741/Nowall-School-Universo-Visual",
+    "origemPrint": "https://www.behance.net/gallery/109455741/Nowall-School-Universo-Visual",
+    "cor": "#E8308A",
+    "fontes": [
+      "https://www.behance.net/gallery/109455741/Nowall-School-Universo-Visual"
+    ],
+    "porque": "Um corre com o cérebro à mostra num pote de vidro. Outro é um olho enorme de tênis cor-de-rosa. Henrique Petrus criou estes personagens para as redes da Nowall School com uma regra de brinquedo de montar: cabeça, braço e perna trocam de dono, e cada troca dá alguém novo. A escola tinha um ilustrador na equipe, e o projeto foi pensado para essa pessoa. Um manual explica quais pincéis usar, com que espessura, quais cores combinam e como fazer traço e preenchimento, para que o universo cresça sem mudar de sotaque. É um jeito generoso de entregar trabalho. Quem já recebeu um logo em JPG, sem mais explicações, vai ler esse manual com lágrimas nos olhos."
+  },
+  {
+    "slug": "super-vegan",
+    "titulo": "Redesign da Super Vegan",
+    "autoria": [
+      "Carinhas"
+    ],
+    "cliente": "Super Vegan",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "redesign",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "ludico"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://carinhas.com.br/portfolio/super-vegan/",
+    "origemPrint": "https://carinhas.com.br/portfolio/super-vegan/",
+    "cor": "#C2542D",
+    "fontes": [
+      "https://carinhas.com.br/portfolio/super-vegan/",
+      "https://www.behance.net/gallery/117351167/Super-Vegan",
+      "https://superveganchoc.com.br/sobre-a-super-vegan/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=122"
+    ],
+    "porque": "A raposinha já estava lá, de capa, na embalagem antiga. A Carinhas chamou reforços: macaquinho, esquilinho e gatinha completam a liga de super-heróis deste chocolate sem crueldade, de São Paulo. Todos trazem o coração no peito, e os raios em volta deles e do logotipo cuidam da energia. Antes, o chocolate derretia em cores fortes sobre o branco. Agora cada sabor tem fundo próprio, folhas, ingredientes e um herói de plantão. O nome virou um desenho de letras tortas, que cabe na frente da caixa como título de gibi. Levou bronze em embalagem no Brasil Design Award de 2021. A fundadora contou que a equipe passou a tarde babando pelo projeto. Com chocolate envolvido, a gente entende."
+  },
+  {
+    "slug": "mar-dry-gin",
+    "titulo": "MAR Dry Gin",
+    "autoria": [
+      "Thiago Limón",
+      "FIB Fábrica de Ideias Brasileiras",
+      "Mariana Jorge",
+      "Ivy Miranda"
+    ],
+    "cliente": "MAR Dry Gin",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "artesanal-handmade",
+      "organico"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/112726225/MAR-Dry-Gin",
+    "origemPrint": "https://www.behance.net/gallery/112726225/MAR-Dry-Gin",
+    "cor": "#16256B",
+    "fontes": [
+      "https://www.behance.net/gallery/112726225/MAR-Dry-Gin",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=128"
+    ],
+    "porque": "A palavra ondula e um sol nasce em cima do M. Está pronto o cartão-postal. Thiago Limón fez a identidade deste gin brasileiro como homenagem aos povos do litoral, sobretudo os da Bahia, e foi buscar o traço na escrita popular, a que se vê pintada em barcos e placas. Na ilustração de apoio, a Morena do Mar da canção de Dorival Caymmi solta um cabelo que é também maré: nele nadam peixes e passa um barco com alguém olhando longe. A paleta é azul de mar, amarelo de sol e bege de areia, e a garrafa branca lembra cerâmica. O projeto levou bronze em embalagem no Brasil Design Award de 2021. Três cores e uma onda: é a apresentação que coube num slide só."
+  },
+  {
+    "slug": "retrato-sensorial",
+    "titulo": "Retrato Sensorial",
+    "autoria": [
+      "Mariana Scheeren"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "impacto-social"
+    ],
+    "esteticas": [
+      "portrait",
+      "minimalismo"
+    ],
+    "selos": [
+      "autoral",
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.univates.br/noticia/30695-estudante-da-univates-vence-o-grand-prix-de-um-dos-maiores-premios-de-design-do-brasil",
+    "origemPrint": "https://www.univates.br/noticia/30695-estudante-da-univates-vence-o-grand-prix-de-um-dos-maiores-premios-de-design-do-brasil",
+    "cor": "#3B4A2E",
+    "fontes": [
+      "https://www.univates.br/noticia/30695-estudante-da-univates-vence-o-grand-prix-de-um-dos-maiores-premios-de-design-do-brasil",
+      "https://grupoahora.net.br/conteudos/2021/10/12/o-retrato-sensorial-e-uma-peca-de-reflexao/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=171"
+    ],
+    "porque": "Dois retratos da mesma pessoa, lado a lado: um para ver, outro para tocar. Mariana Scheeren, que trabalha com fotografia e design, reuniu numa moldura a foto impressa e a versão em relevo, feita em impressão 3D, com descrição em braile e acesso à audiodescrição. A peça foi pensada para pessoas cegas e parte de uma ideia que Mariana defende sem rodeios: todo mundo merece ter suas memórias registradas em fotografia. Foi o trabalho de conclusão do curso de Design na Univates, no Rio Grande do Sul, com orientação da professora Silvia Dapper, e pediu que Mariana aprendesse modelagem 3D no caminho. Levou ouro em design de impacto positivo e o Grand Prix entre estudantes no Brasil Design Award de 2021. É uma ótima resposta para a tia que pergunta o que se faz nesse curso."
+  },
+  {
+    "slug": "criacura",
+    "titulo": "Criacura",
+    "autoria": [
+      "Thomas Cosin"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "impacto-social"
+    ],
+    "esteticas": [
+      "reticula-halftone",
+      "alto-contraste"
+    ],
+    "selos": [
+      "brasil",
+      "autoral",
+      "premiado"
+    ],
+    "link": "https://criacura.cc/",
+    "origemPrint": "https://criacura.cc/",
+    "cor": "#F5E14B",
+    "fontes": [
+      "https://criacura.cc/",
+      "https://www.thomascosin.com/",
+      "https://hubrikka.com/en/criacura/",
+      "https://decorstyle.com.br/premio-brasil-design-award-revela-vencedores-de-2021-foram-mais-de-1-600-projetos-inscritos/"
+    ],
+    "porque": "O nome junta criar e curar, e o projeto faz as duas coisas. Thomas Cosin começou a Criacura em 2020 para abrir espaço para a cultura visual brasileira, com atenção a quem trabalha fora do eixo Rio-São Paulo. Na série 3Refs, cada profissional conta sua trajetória e indica três referências brasileiras, o que aos poucos forma um mapa de quem aprendeu com quem. A série levou medalha no Brasil Design Award de 2021. O site segue a mesma ideia de repartir a ferramenta: a foto de flores do fundo vira uma retícula de pontos, e quem visita troca as cores, mexe no tamanho do grão, põe uma imagem sua ou liga a câmera, e baixa o resultado. Dá para entrar atrás de referência e sair com foto de perfil nova."
+  },
+  {
+    "slug": "eletromidia",
+    "titulo": "Redesign da Eletromidia",
+    "autoria": [
+      "Ana Couto",
+      "Gabriel M. Ramos",
+      "Fernanda Salgado"
+    ],
+    "cliente": "Eletromidia",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://anacouto.com.br/cases/eletromidia/",
+    "origemPrint": "https://anacouto.com.br/cases/eletromidia/",
+    "cor": "#FF3D00",
+    "fontes": [
+      "https://anacouto.com.br/cases/eletromidia/",
+      "https://www.behance.net/gallery/108565927/Eletromidia",
+      "https://www.behance.net/gallery/48022193/Eletromidia",
+      "https://nossomeio.com.br/eletromidia-apresenta-nova-marca-para-se-propor-ao-novo/"
+    ],
+    "porque": "No logo antigo, a letra O era um pino de mapa. No novo, a marca virou o próprio mapa: um E e um M empilhados, com traços largos que parecem ruas vistas de cima. A mudança veio com a compra da Elemidia, em 2020, que juntou duas das principais empresas de mídia de rua do Brasil. A agência Ana Couto foi buscar o resto na calçada: a estampa de barras sai da faixa de pedestres, e a de bolas, do semáforo. Gabriel M. Ramos, que tinha feito o logo de 2017, assina também o novo, com Fernanda Salgado. O processo inteiro aconteceu a distância, com todo mundo na mesma sala do Zoom. O estudo de caso não informa quantas vezes alguém falou com o microfone fechado."
   },
   {
     "slug": "c40",
@@ -2252,6 +3274,339 @@
       "https://commons.wikimedia.org/wiki/File:Pfizer.svg"
     ],
     "porque": "Marca da farmacêutica Pfizer desde janeiro de 2021, criada no estúdio Team Design, de Nova York, com direção de criação de John Clark e Amy Globus e Sabri Akın à frente do design. O logo antigo era um oval azul com cara de comprimido. O novo abre esse comprimido: a borda se solta, gira e vira uma fita em dois azuis, que lembra a hélice do DNA. O nome saiu de dentro do oval com as letras quase iguais, refinadas por Jeremy Mickel, e por isso a marca mudou sem ficar irreconhecível. Em 3D, a mesma fita vira cartaz, capa de manual e animação. O trabalho levou 18 meses e está entre os premiados em rebranding do RGD, do Canadá, em 2023."
+  },
+  {
+    "slug": "a301",
+    "titulo": "A301",
+    "autoria": [
+      "Candy Shop"
+    ],
+    "cliente": "Atelier 301",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "naive-design"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://candyshop.ag/portfolio/branding/",
+    "origemPrint": "https://candyshop.ag/portfolio/branding/",
+    "cor": "#F7941D",
+    "fontes": [
+      "https://candyshop.ag/portfolio/branding/"
+    ],
+    "porque": "Um ateliê de vasos, plantas e macramês pedia uma marca com um pouco de terra embaixo da unha. A Candy Shop desenhou o A301, de Curitiba, a pincel: linha grossa e meio trêmula, falha de tinta à mostra, nenhuma preocupação com perspectiva. Nos cartazes, alguém se dobra inteiro para plantar uma muda, uma pessoa leva um ramo no chapéu e um gato dorme no vaso, embaixo das folhas em forma de coração. As frases têm a mesma simplicidade: “Quem planta, os males espanta” e “Vontade de te guardar em um vasinho”. A letra serifada e as quatro cores lisas põem ordem no canteiro. Quem tem gato e vaso em casa sabe que o terceiro cartaz é documentário."
+  },
+  {
+    "slug": "todes-telecom",
+    "titulo": "Todes Telecom",
+    "autoria": [
+      "Ismo Design",
+      "Caroline Campos",
+      "Felipe Johann"
+    ],
+    "cliente": "Todes Telecom",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "maximalismo"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/121674195/Todes-Telecom-Ismo",
+    "origemPrint": "https://www.behance.net/gallery/121674195/Todes-Telecom-Ismo",
+    "cor": "#5B2D91",
+    "fontes": [
+      "https://www.behance.net/gallery/121674195/Todes-Telecom-Ismo",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=21"
+    ],
+    "porque": "O nome já explica a empresa. A Todes nasceu para atender bem quem costumava ser mal atendido, e se apresentou como a primeira operadora de celular LGBTQIA+ do Brasil. Em 45 dias de naming, a Ismo juntou mais de 300 opções e ficou com a que usa a linguagem neutra para incluir todo mundo. O logo segue a ideia: cada letra tem um formato, e juntas formam uma palavra só. As cores vêm das 28 bandeiras do movimento, e os cartazes falam com clareza e carinho: “Amplie sua voz com todes”, “Como você gostaria de ser chamade?” Levou bronze em naming no Brasil Design Award de 2021. Fica a nossa solidariedade a quem organizou a planilha dos 300 nomes."
+  },
+  {
+    "slug": "abastece-ai",
+    "titulo": "Voz do abastece-aí",
+    "autoria": [
+      "Pharus Bright Design"
+    ],
+    "cliente": "Posto Ipiranga",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "voz-de-marca"
+    ],
+    "esteticas": [
+      "flat-design"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=29",
+    "origemPrint": "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=29",
+    "cor": "#5778BF",
+    "fontes": [
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=29"
+    ],
+    "porque": "Vai, vem, volta, chegar. O vocabulário do abastece-aí, aplicativo de benefícios do Posto Ipiranga, cabe numa tela, e quase tudo nele se mexe. A Pharus Bright Design mergulhou no universo dos carros para criar uma voz próxima e descomplicada, que fala do que a pessoa ganha antes de falar do aplicativo. Entre uma palavra e outra entram bolinhas, triângulos e losangos coloridos, como uma pontuação que pegou a estrada. As notificações soam como recado de gente: “Bom dia com cashback”, “E aí, dia cheio?”, “Na volta, passa lá”. Levou bronze em voz de marca no Brasil Design Award de 2021. Repare que ninguém escreveu “solução completa”. Dá para ouvir o redator descansando."
+  },
+  {
+    "slug": "caju",
+    "titulo": "CAJU",
+    "autoria": [
+      "Kauan Miranda"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "tipografia"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "tropical"
+    ],
+    "selos": [
+      "autoral",
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/110402605/CAJU-Typeface",
+    "origemPrint": "https://www.behance.net/gallery/110402605/CAJU-Typeface",
+    "cor": "#FFAB00",
+    "fontes": [
+      "https://www.behance.net/gallery/110402605/CAJU-Typeface"
+    ],
+    "porque": "O R estica a perna e acolhe o O como quem oferece lugar no sofá. Kauan Miranda desenhou a CAJU a partir de duas lembranças gráficas brasileiras: as letras da revista O Cruzeiro e as capas de LP dos anos 60, do que o autor chama de design bossa nova. O contraste é forte, com hastes grossas e ligações finas, e o O se inclina para trás, sem pressa nenhuma. Em amarelo sobre verde-escuro, parece um disco que alguém guardou direito. O nome vem da fruta, que o autor descreve como doce, forte e cativante. Nos comentários do projeto, volta e meia alguém pergunta como comprar. É o elogio mais sincero que uma fonte pode receber: designer oferecendo dinheiro."
+  },
+  {
+    "slug": "bacio-di-latte",
+    "titulo": "Bacio di Latte",
+    "autoria": [
+      "REBU",
+      "Pedro Mattos",
+      "Fernando Andreazi",
+      "Camilla Mattos",
+      "Bruno Faiotto"
+    ],
+    "cliente": "Bacio di Latte",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "luxo-editorial",
+      "pastel-dreamy"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/120422245/Bacio-di-Latte",
+    "origemPrint": "https://www.behance.net/gallery/120422245/Bacio-di-Latte",
+    "cor": "#E9C7AE",
+    "fontes": [
+      "https://www.behance.net/gallery/120422245/Bacio-di-Latte"
+    ],
+    "porque": "A letra é tão fina que parece riscada com a ponta de uma agulha, e mesmo assim manda no pote. A REBU desenhou o conjunto de embalagens desta marca de gelato em cima de um contraste: o nome do sabor em letras altas, delicadas, que se cruzam e se encaixam, e ao lado uma ilustração minúscula, com cara de gravura antiga. Cada sabor tem a sua cor, quase sempre clara, e a tampa com borda dourada junta todos na mesma família. Em COCCO, os dois C se abraçam no meio da palavra. Sobra espaço vazio, e a embalagem usa isso para falar baixo. Repare que o logo está pequeno e a marca sobreviveu. Dá para imprimir e levar na próxima reunião."
+  },
+  {
+    "slug": "capitosa",
+    "titulo": "Cervejaria Capitosa",
+    "autoria": [
+      "Miligrama Design",
+      "Rodrigo Gondim",
+      "Rebeca Prado",
+      "Juvenal Joaquim",
+      "Zé Victor Férrer",
+      "Lorena Araújo"
+    ],
+    "cliente": "Cervejaria Capitosa",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem",
+      "design-grafico"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "artesanal-handmade"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/133223719/Cervejaria-Capitosa",
+    "origemPrint": "https://www.behance.net/gallery/133223719/Cervejaria-Capitosa",
+    "cor": "#12805C",
+    "fontes": [
+      "https://www.behance.net/gallery/133223719/Cervejaria-Capitosa",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=125"
+    ],
+    "porque": "As letras entram na lata como quem entra em ônibus cheio: umas espremidas, outras espalhadas, todas dentro. A Miligrama, de Fortaleza, fez da largura variável a voz desta cervejaria cearense, que gosta de falar de linguagem e de sentidos. IPA ocupa a lata inteira, e LAGOA REDONDA se ajeita em duas linhas. As ilustrações têm contraste de xilogravura e juntam uma parte do corpo a um elemento da cerveja: um olho, uma boca, uma mão. Nos cartazes, a mesma letra avisa que “Todo mundo pode beber cerveja boa” e que “Antes de tudo, uma cerveja”. Levou bronze em embalagem no Brasil Design Award de 2021. É a única situação conhecida em que esticar a letra foi decisão de design, e não um acidente com o mouse."
+  },
+  {
+    "slug": "oscarina",
+    "titulo": "Cadeira Oscarina",
+    "autoria": [
+      "Linda Martins"
+    ],
+    "cliente": "Studio Linda Martins",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-produto",
+      "design-de-moveis"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "artesanal-handmade"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://boobam.com.br/produto/cadeira-oscarina-palha-33370",
+    "origemPrint": "https://boobam.com.br/produto/cadeira-oscarina-palha-33370",
+    "cor": "#D28E98",
+    "fontes": [
+      "https://boobam.com.br/produto/cadeira-oscarina-palha-33370",
+      "https://competition.adesignaward.com/ada-winner-design.php?ID=121653",
+      "https://competition.adesignaward.com/design.php?ID=121653"
+    ],
+    "porque": "Dois materiais e nenhuma vontade de mostrar serviço: madeira e palhinha. Linda Martins desenhou a Oscarina olhando para o móvel modernista brasileiro, de Lina Bo Bardi e Joaquim Tenreiro, e para as linhas da Catedral de Brasília, de Oscar Niemeyer, que acabou no nome. As pernas afinam até o chão, a estrutura faz a curva entre assento e encosto sem quina, e duas esferas torneadas arrematam o alto, como pontos finais. Cada cadeira é feita à mão, uma por uma, com ajuda do torno, e a palhinha entra em canais abertos na madeira. Levou bronze em móveis no A’ Design Award de 2021. É daquelas cadeiras em que a gente evita jogar o casaco. No escritório de designer, é o elogio máximo."
+  },
+  {
+    "slug": "george-orwell",
+    "titulo": "Box George Orwell",
+    "autoria": [
+      "Rafael Nobre"
+    ],
+    "cliente": "Editora Nova Fronteira",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "colagem",
+      "alto-contraste"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.behance.net/gallery/116655819/George-Orwell",
+    "origemPrint": "https://www.behance.net/gallery/116655819/George-Orwell",
+    "cor": "#D6009A",
+    "fontes": [
+      "https://www.behance.net/gallery/116655819/George-Orwell",
+      "https://www.novafronteira.com.br/produto/box-george-orwell.html",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=296"
+    ],
+    "porque": "Um porco de farda, com o corpo feito de pinceladas, no meio dos outros bichos. Um avião que solta bombas com escamas de peixe. Uma multidão de papel que, de longe, forma um alvo. Rafael Nobre fez as capas destes três romances de George Orwell com colagens em preto e branco sobre uma cor só: laranja para A revolução dos bichos, azul para Um pouco de ar, por favor! e rosa para 1984. Na capa de 1984, um barbante liga as silhuetas umas às outras. Na caixa roxa ele volta e amarra três letras O do sobrenome. Por dentro, o mesmo projeto se ajusta à estrutura de cada texto. Levou bronze em livros no Brasil Design Award de 2021. Fica ótimo na estante, embora dê a impressão de que é a estante que olha para você."
+  },
+  {
+    "slug": "lyka",
+    "titulo": "Marca da Lyka",
+    "autoria": [
+      "Made Together"
+    ],
+    "cliente": "Lyka",
+    "ano": 2021,
+    "pais": "Austrália",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "organico",
+      "ludico"
+    ],
+    "selos": [],
+    "link": "https://madetogether.com.au/work/lyka",
+    "origemPrint": "https://madetogether.com.au/work/lyka",
+    "cor": "#009C7C",
+    "fontes": [
+      "https://madetogether.com.au/work/lyka",
+      "https://lyka.com.au/blog/our-lyka-story",
+      "https://en.wikipedia.org/wiki/Lyka_(company)"
+    ],
+    "porque": "Lyka é o nome da cachorra de Anna Podolsky, que começou a cozinhar para ela e acabou fundando uma empresa de comida fresca para cães, na Austrália. O estúdio Made Together, de Sydney, relançou a marca por volta de 2021 e fez a estratégia, a identidade e as embalagens. A posição cabe numa frase: For puppers living their best life, algo como para doguinhos vivendo a melhor fase. O resto fala a mesma língua. A caixa avisa que é hora do rango, o livreto dá as boas-vindas à matilha, e a estampa verde de linhas finas parece pelo visto de muito perto. No logo, o verde escuro segura o tom, para a graça não virar bagunça. Na foto do projeto, um cão cheira a caixa com toda a atenção. É raro ver uma reunião de aprovação tão tranquila."
+  },
+  {
+    "slug": "bar-exquisito",
+    "titulo": "Bar Exquisito",
+    "autoria": [
+      "Estúdio Caxa",
+      "Vitor Brito Pereira",
+      "Renato Brito Mamede"
+    ],
+    "cliente": "Bar Exquisito",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "artesanal-handmade",
+      "ilustracao-flat"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://estudiocaxa.com/en/work/exquisito",
+    "origemPrint": "https://estudiocaxa.com/en/work/exquisito",
+    "cor": "#EE5A2C",
+    "fontes": [
+      "https://estudiocaxa.com/en/work/exquisito",
+      "https://www.behance.net/gallery/128687385/Bar-Exquisito",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2022.pdf#page=38",
+      "https://www.bienaladg.org.br/?action=ows:entries.details&e=158653&project_year=2024"
+    ],
+    "porque": "Em espanhol, exquisito quer dizer delicioso. Em português, soa como outra coisa, e a identidade aproveita as duas. Depois de 15 anos no centro de São Paulo, o bar fechou na pandemia e reabriu em Pinheiros, com um visual novo do Estúdio Caxa, de Vitor Brito Pereira e Renato Brito Mamede. As ilustrações trazem limão, coentro, sapo e outros ícones latino-americanos, em poucas cores e com a borda meio torta, na linha das pinturas de parede, dos panfletos baratos e das caixas de fruta. O estúdio também desenhou uma fonte inspirada nos letreiros de feiras e lojinhas, e o nome dela é Estraña. A ilustração levou bronze no Brasil Design Award de 2022. Na parede, o rodapé cuida da clientela: “Se bebeu, vá pra casa de metrô, é bem pertinho.”"
+  },
+  {
+    "slug": "sape",
+    "titulo": "SAPĖ",
+    "autoria": [
+      "Estúdio Barca",
+      "Jun Ioneda",
+      "Sofia de Carvalho"
+    ],
+    "cliente": "SAPĖ",
+    "ano": 2021,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ludico",
+      "ilustracao-flat"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.wearebarca.com/en/work/sape/",
+    "origemPrint": "https://www.wearebarca.com/en/work/sape/",
+    "cor": "#1B2AA8",
+    "fontes": [
+      "https://www.wearebarca.com/en/work/sape/",
+      "https://www.behance.net/gallery/164982803/Sape-Packaging-Brand-Illustrations",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2022.pdf#page=89",
+      "https://www.bienaladg.org.br/?action=ows:entries.details&e=157701&project_year=2024"
+    ],
+    "porque": "A gente espera que xampu em barra venha em papel pardo, com uma folhinha verde no canto. A SAPĖ fez o contrário. A marca brasileira de cosméticos sólidos foi lançada em outubro de 2021 com oito produtos em cores fortes, dentro de caixinhas de papel certificado que se fecham sem cola. Cada nome virou uma cena, desenhada por Jun Ioneda: uma flor pedala no Lá da Horta, um cubo de gelo se refresca com o ventilador no Fresco, Eu?, e uma pomba faz as vezes de cupido no Seu Amor de Volta. A embalagem é de Ioneda e Sofia de Carvalho, no Estúdio Barca, e levou bronze no Brasil Design Award de 2022. Os ingredientes são veganos, e não há plástico na embalagem. A lateral da caixa resume a fórmula: sem silicones, sem sulfatos, sem vergonha."
   },
   {
     "slug": "rooftop-movies",
@@ -2477,6 +3832,164 @@
       "https://johnandhackmann.com/projects/Mir"
     ],
     "porque": "A marca de um prédio residencial em Porto Alegre, com nome, posicionamento e design da John & Hackmann. As letras têm serifas finas, de ar clássico, e a perna do R se estica, passa por baixo do A, dá a volta e vira a barra dele, como um galho que se enrola. O acento é uma folha. No tapume da obra, o dourado fica em relevo sobre folhas enormes em verde, azul e amarelo, cores do Brasil sem bandeira. É a prova de que uma marca de construtora pode ter planta, e não só planta baixa."
+  },
+  {
+    "slug": "valo-hyperfoil",
+    "titulo": "Valo Hyperfoil",
+    "autoria": [
+      "REBU",
+      "Pedro Mattos",
+      "Fernando Andreazi"
+    ],
+    "cliente": "Boundary Layer Technologies",
+    "ano": 2022,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "futurista",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://rebu.work/en/work/74/valo-hyperfoil",
+    "origemPrint": "https://rebu.work/en/work/74/valo-hyperfoil",
+    "cor": "#1C1C1E",
+    "fontes": [
+      "https://rebu.work/en/work/74/valo-hyperfoil",
+      "https://www.behance.net/gallery/165995505/Valo-Hyperfoil",
+      "https://electrek.co/2022/11/30/valo-hyperfoil-electric-jetski-watercraft/"
+    ],
+    "porque": "O veículo precisava de um nome, e a categoria também. A Boundary Layer Technologies, dos Estados Unidos, projetou uma moto aquática elétrica que ergue o casco e corre apoiada em asas submersas, e a REBU batizou os dois: Valo, o produto, e Hyperfoil, o tipo de coisa que ele é. O logo combina com a máquina. As letras são largas e baixas, de traço constante, e trocam a quina por um corte na diagonal, como as arestas do casco. A empresa apresentou o projeto em novembro de 2022 e prometeu até 58 milhas por hora, uns 93 km/h. Ele voa por cima da água, e a gente ficou parado olhando o cartão de visita."
+  },
+  {
+    "slug": "amassa",
+    "titulo": "Marca da Amassa",
+    "autoria": [
+      "Estúdio Girundi",
+      "Hudson Girundi",
+      "William Girundi"
+    ],
+    "cliente": "Amassa",
+    "ano": 2022,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "flat-design"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.bienaladg.org.br/?action=ows:entries.details&e=160410&project_year=2024",
+    "origemPrint": "https://www.bienaladg.org.br/?action=ows:entries.details&e=160410&project_year=2024",
+    "cor": "#FF9C0A",
+    "fontes": [
+      "https://www.bienaladg.org.br/?action=ows:entries.details&e=160410&project_year=2024",
+      "https://www.amassacozinha.com.br/",
+      "https://en.wikipedia.org/wiki/Reverse-contrast_typefaces"
+    ],
+    "porque": "O nome trabalha em três turnos. É a massa, com o artigo grudado. É ama e assa, dois verbos que resumem bem uma cozinha. E é amassar, gíria para quem faz algo muito bem feito. O Estúdio Girundi, de Hudson e William Girundi, criou a marca para as massas artesanais dos irmãos Miguel e Pedro Valente, de Belo Horizonte, e o logo entrou na brincadeira: um retângulo de borda ondulada, igual a uma folha de lasanha recém-cortada. As letras têm os traços horizontais mais grossos que os verticais, o contrário do costume. O tipo mais antigo que se conhece nesse estilo saiu em Londres, por volta de 1821, e a fundição Caslon o batizou de Italian. O projeto foi selecionado na 14ª Bienal Brasileira de Design, em 2024, em naming. Nenhum trocadilho passou do ponto."
+  },
+  {
+    "slug": "a-queda-de-sata",
+    "titulo": "A Queda de Satã",
+    "autoria": [
+      "Gustavo Piqueira",
+      "Casa Rex"
+    ],
+    "cliente": "WMF Martins Fontes",
+    "ano": 2022,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "colagem",
+      "maximalismo"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://casarex.com/pesquisas/queda-de-sata/",
+    "origemPrint": "https://www.gustavopiqueira.com.br/a-queda-de-sat%C3%A3",
+    "cor": "#D8102F",
+    "fontes": [
+      "https://casarex.com/pesquisas/queda-de-sata/",
+      "https://www.gustavopiqueira.com.br/a-queda-de-sat%C3%A3",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2022.pdf#page=132"
+    ],
+    "porque": "Um Diabo pintado há séculos, com um adesivo de desconto colado bem na cara. A caixa já conta a história toda. Gustavo Piqueira juntou mais de 200 imagens para mostrar como Satã surgiu e mudou de rosto em dois mil anos, e dividiu o trabalho em dois livros. O primeiro, Satã, vai do começo do cristianismo ao fim do século 20. O segundo, A Queda de Satã, trata do tombo mais recente: hoje ele vende biscoito orgânico, perfume, pneu e cerveja, em páginas que gritam como anúncio e pedem para adicionar ao carrinho. As capas saíram em serigrafia, e os adesivos foram colados à mão, em mil exemplares. Levou prata em livros no Brasil Design Award de 2022. Dante descreveu nove círculos do inferno e esqueceu o da Black Friday."
+  },
+  {
+    "slug": "casa-estacao-da-luz",
+    "titulo": "Casa Estação da Luz",
+    "autoria": [
+      "Oblíquo",
+      "Erika Martins",
+      "Rafael Todeschini"
+    ],
+    "cliente": "Casa Estação da Luz",
+    "ano": 2022,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-grafico"
+    ],
+    "esteticas": [
+      "flat-design",
+      "tropical"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://obliquo.com.br/en/projeto/casa-estacao-da-luz/",
+    "origemPrint": "https://obliquo.com.br/en/projeto/casa-estacao-da-luz/",
+    "cor": "#1F2FC4",
+    "fontes": [
+      "https://obliquo.com.br/en/projeto/casa-estacao-da-luz/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2022.pdf#page=190",
+      "https://www.bienaladg.org.br/?action=ows:entries.details&e=159545&project_year=2024"
+    ],
+    "porque": "O nome vem de uma música de Alceu Valença, e a identidade foi buscar o resto no calendário. A Casa Estação da Luz é um centro cultural num casarão do século 19, em Olinda. Como um símbolo só não dava conta, a Oblíquo fez quatro, um para cada estação do ano: sol, folha, gotas e flor, com o contorno irregular de papel cortado à mão. A cada trimestre entram o símbolo, a paleta e as estampas de triângulos e losangos daquela estação, e a agenda inteira troca de roupa. A criação e a identidade são de Erika Martins, e a narrativa, de Rafael Todeschini. Levou bronze em design de marca no Brasil Design Award de 2022. No litoral de Pernambuco, inverno é tempo de chuva, então as gotas têm trabalho garantido. A folha de outono é que vive de fé."
+  },
+  {
+    "slug": "gato-pingado",
+    "titulo": "Gato Pingado",
+    "autoria": [
+      "Petrikór",
+      "Gabriel Macohin",
+      "Paulo Doi"
+    ],
+    "cliente": "Gato Pingado",
+    "ano": 2022,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "ludico",
+      "vintage-retro"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://petrikor.design/projeto/gato-pingado",
+    "origemPrint": "https://petrikor.design/projeto/gato-pingado",
+    "cor": "#FF3D1F",
+    "fontes": [
+      "https://petrikor.design/projeto/gato-pingado",
+      "https://www.behance.net/gallery/200413161/Gato-Pingado-Cat-Cafe",
+      "https://sp.agenciasebrae.com.br/cultura-empreendedora/negocio-une-cafe-e-gatos-em-sao-paulo/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2023.pdf#page=12"
+    ],
+    "porque": "Pingado é pedido clássico de balcão de padaria, e gatos pingados são aquelas cinco pessoas que aparecem na reunião de condomínio. O nome já chegou com a piada pronta. O Gato Pingado abriu em 2022, em Pinheiros, São Paulo, com café de um lado e, do outro, gatos do abrigo SOS Gatinhos à espera de adoção. Até junho de 2024, mais de 150 tinham ganhado casa. A Petrikór, de Londrina, fez estratégia, nome, identidade e embalagens, com direção criativa de Gabriel Macohin. Com Paulo Doi, o estúdio desenhou também os produtos: canecas, meias e uma tigela de cerâmica mais alta, para o gato comer com conforto. No Brasil Design Award de 2023, levou ouro em estratégia, prata em naming e bronze em design de marca. O bordão da marca é “ok, humano”. Vindo de um gato, é declaração de amor."
   },
   {
     "slug": "headspace",
@@ -3435,6 +4948,136 @@
     "porque": "A marca de uma startup suíça nascida na Universidade de Zurique, que vende produtos com própolis. A MetaDesign fez nome, estratégia, identidade e embalagem em um mês. A palavra parece escrita com uma linha só, que sobe, dá voltas e desce, como a dança que as abelhas fazem para contar às outras onde há flores. As pontas soltas das letras parecem antenas. O laço do y desce e o do b sobe no mesmo ponto, bem no meio do nome, e o traço de espessura única permite bordar, imprimir e animar a marca do mesmo jeito."
   },
   {
+    "slug": "ribon",
+    "titulo": "Ribon",
+    "autoria": [
+      "Salsicha",
+      "Estúdio Passeio",
+      "Domi Kronemberger",
+      "Polar"
+    ],
+    "cliente": "Ribon",
+    "ano": 2023,
+    "pais": "Brasil",
+    "disciplinas": [
+      "ilustracao-2d"
+    ],
+    "esteticas": [
+      "ilustracao-flat",
+      "sketch-esboco"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://salsicha.co/ribon/",
+    "origemPrint": "https://salsicha.co/ribon/",
+    "cor": "#4FD8B6",
+    "fontes": [
+      "https://salsicha.co/ribon/",
+      "https://polar.ltda/ribon",
+      "https://www.behance.net/gallery/172377225/Ribon"
+    ],
+    "porque": "O cabelo é uma linha verde que não acabou de se decidir. Os braços começam num traço e terminam numa mancha. Nesta linguagem de ilustração para a Ribon, plataforma de doações, as pessoas são montadas com rabiscos coloridos, e onde um passa por cima do outro nasce uma terceira cor. A identidade da marca é da Polar, e o desenho, assinado pela Salsicha e pelo Estúdio Passeio, entra para dar calor humano a um produto de alta tecnologia. O fundo fica quase vazio, com umas pílulas soltas no ar, e o olho completa o resto. O rosto nem tem olhos, e mesmo assim dá para saber que ela está prestando atenção na reunião. Já é mais do que muita câmera ligada."
+  },
+  {
+    "slug": "que-seja-doce",
+    "titulo": "Que Seja Doce, 9ª temporada",
+    "autoria": [
+      "Salsicha"
+    ],
+    "cliente": "GNT",
+    "ano": 2023,
+    "pais": "Brasil",
+    "disciplinas": [
+      "motion-graphics"
+    ],
+    "esteticas": [
+      "cartoon-classico",
+      "pastel-dreamy"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://salsicha.co/qsd_9/",
+    "origemPrint": "https://salsicha.co/qsd_9/",
+    "cor": "#F2A7BF",
+    "fontes": [
+      "https://salsicha.co/qsd_9/",
+      "https://www.justwatch.com/br/serie/que-seja-doce/temporada-9"
+    ],
+    "porque": "O bolo tem três andares e gira. No lugar dos cavalinhos, sobem e descem docinhos cobertos de granulado. A Salsicha dirigiu, ilustrou e animou a abertura, os títulos e as tarjas da nona temporada de Que Seja Doce, competição de confeitaria do GNT, e transformou a cozinha em parque de diversões: roda-gigante de cupcakes, xícaras que rodam, máquina de garra cheia de macarons. O traço fino, as cores de cobertura e um leve grão dão jeito de desenho animado antigo, e os letreiros parecem bilhete de entrada. Está tudo desenhado para dar vontade de ir e de comer, nessa ordem ou na outra. Só faltou a máquina de garra que entrega o prêmio de primeira, mas aí já seria ficção científica."
+  },
+  {
+    "slug": "sp-invisivel",
+    "titulo": "Redesign da SP Invisível",
+    "autoria": [
+      "FutureBrand",
+      "Fábio Haag Type",
+      "Felipe Luz",
+      "Amanda Oliveira"
+    ],
+    "cliente": "SP Invisível",
+    "ano": 2023,
+    "pais": "Brasil",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "reticula-halftone",
+      "artesanal-handmade"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://www.futurebrand.com/work/sp-invisivel/",
+    "origemPrint": "https://www.behance.net/gallery/171914455/SP-Invisivel",
+    "cor": "#FF4B0A",
+    "fontes": [
+      "https://www.futurebrand.com/work/sp-invisivel/",
+      "https://www.behance.net/gallery/171914455/SP-Invisivel",
+      "https://fabiohaagtype.com/sp-invisivel-uma-fonte-criada-nas-ruas/",
+      "https://www.abcdacomunicacao.com.br/sp-invisivel-lanca-nova-identidade-assinada-pela-futurebrand/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2023.pdf#page=14"
+    ],
+    "porque": "De perto, o logo é feito de pontinhos, como os cartazes de rua. Eles borram o IN e diminuem letra a letra, até o visível ficar nítido. A SP Invisível conta desde 2014 as histórias de quem vive nas ruas de São Paulo, e em 2023 a FutureBrand refez a marca, com direção criativa de Felipe Luz e design de Amanda Oliveira e equipe. A fonte, chamada De Rua, nasceu da letra dessas pessoas. Com a Fábio Haag Type, o time levou pincel, tinta e papelão a dois centros de acolhida e voltou com material para 107 letras. O M é da Maria, o R é do Rogério, o D é da Daniela. Elas estampam moletons, doados na rua e vendidos no site para sustentar a organização. No Brasil Design Award de 2023, o projeto levou prata e dois bronzes, e a fonte, outra prata. Aqui, cada letra é de alguém."
+  },
+  {
+    "slug": "cabulosa",
+    "titulo": "Cabulosa",
+    "autoria": [
+      "Interbrand São Paulo",
+      "Leandro Strobel",
+      "Carlos Hakim"
+    ],
+    "cliente": "Grupo Habib’s",
+    "ano": 2023,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "ludico"
+    ],
+    "selos": [
+      "brasil",
+      "premiado"
+    ],
+    "link": "https://leandrostrobel.com/projects/cabulosa",
+    "origemPrint": "https://leandrostrobel.com/projects/cabulosa",
+    "cor": "#EE4B23",
+    "fontes": [
+      "https://leandrostrobel.com/projects/cabulosa",
+      "https://www.linkedin.com/posts/interbrandbrasil_parte-crucial-do-projeto-de-cabulosa-para-activity-7062420562844786688-Eqb0",
+      "https://hojediario.com/2023/06/02/habibs-abre-duas-novas-empresas-a-mita-especializada-em-marmitas-e-a-cabulosa-focada-em-pizzas/",
+      "https://www.dicio.com.br/cabuloso/",
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2023.pdf#page=16"
+    ],
+    "porque": "No dicionário, cabuloso é quem traz azar, dá medo ou aborrece. Na gíria, é elogio. A Interbrand ficou com a gíria ao criar a marca de pizza para entrega do Grupo Habib’s, lançada em 2023, com direção criativa de Leandro Strobel e identidade visual de Carlos Hakim. As letras foram desenhadas do zero, com muito contraste e gingado. O C é um sorriso, e o U tem um detalhe para lembrar que nenhum pedaço de pizza sai igual ao outro. Os asteriscos amarelos da caixa mostram os jeitos de fatiar, conforme o tamanho da turma. O nome, de Isabel Lacerda e Ingrid Taveira, levou bronze no Brasil Design Award de 2023. A ideia que guiou tudo cabe na boca: se alegria fosse comida, seria pizza. Em contrato, asterisco é problema. Aqui, é fatia."
+  },
+  {
     "slug": "change-the-game",
     "titulo": "Site da Change The Game",
     "autoria": [
@@ -4348,6 +5991,37 @@
       "https://www.itsnicethat.com/articles/jones-knowles-ritchie-rspca-graphic-design-project-110424"
     ],
     "porque": "A RSPCA, organização britânica de proteção animal, fez 200 anos em 2024 e ganhou a primeira grande mudança de marca em 50 anos, da Jones Knowles Ritchie. O logo antigo prendia as letras num octógono azul que, dentro da organização, tinha o apelido de caixão. No novo, o octógono saiu de volta das letras, encolheu e virou ponto final: é uma janela onde moram coelho, cão, raposa, ouriço e muitos outros. A fonte, Wilberforce Sans, feita com o Studio DRAMA, parte de cartazes de protesto do arquivo da organização. Levou ouro e o prêmio principal de identidade no Brand Impact Awards de 2024."
+  },
+  {
+    "slug": "nasce-um-pais",
+    "titulo": "Nasce um país",
+    "autoria": [
+      "Casa Rex",
+      "Gustavo Piqueira"
+    ],
+    "cliente": "Publicações BBM",
+    "ano": 2024,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "colagem",
+      "vintage-retro"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://casarex.com/projeto/nasce-um-pais/",
+    "origemPrint": "https://casarex.com/projeto/nasce-um-pais/",
+    "cor": "#0BE00B",
+    "fontes": [
+      "https://casarex.com/projeto/nasce-um-pais/",
+      "https://casarex.com/destaques/nasce-um-pais-publicacoes-bbm/",
+      "https://livrosabertos.abcd.usp.br/portaldelivrosUSP/en/catalog/book/1566"
+    ],
+    "porque": "O texto inteiro foi escrito por anúncios. Gustavo Piqueira passou por revistas brasileiras de 1889 a 1910, as duas primeiras décadas da República, recortou frases, letras e figuras, e montou com elas uma narrativa que o próprio livro define como cômica, se não fosse tão trágica. O assunto é o progresso, tal como se vendia à elite letrada da época: ceroulas, telefones, tecidos “puramente inglez”. O preto e o verde quase fluorescente tiram os recortes do museu e põem tudo gritando ao mesmo tempo, em páginas que ora parecem cartaz, ora parecem classificado. Dá para baixar de graça no portal de livros da USP. E dá para descobrir que “successo incessante” já era texto de anúncio há mais de cem anos, com um c a mais e a mesma cara de pau."
   },
   {
     "slug": "visit-south-bank",
@@ -5539,6 +7213,129 @@
       "https://www.behance.net/gallery/230006351/Cuna-Chocolate"
     ],
     "porque": "Embalagens e marca da Cuna, chocolate artesanal de luxo da Arábia Saudita, criadas por Ali Mamdouh, designer do Cairo, em 2025. O logo é bilíngue: o nome em árabe, com uma letra que se estica como um traço de pena, pousa sobre o nome em latim, os dois em dourado. Na caixa azul-claro, o mesmo galho de cacau se repete em todos os sabores, e só muda o vizinho: tâmara, figo, morango, amêndoa. A cor da etiqueta acompanha o recheio, e a linha fica organizada sem perder a delicadeza."
+  },
+  {
+    "slug": "pley-by-ney",
+    "titulo": "Pley by Ney",
+    "autoria": [
+      "REBU",
+      "Cezar Berje"
+    ],
+    "cliente": "Tial e NR Sports",
+    "ano": 2025,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "doodle",
+      "ludico"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://rebu.work/en/work/152/pley",
+    "origemPrint": "https://rebu.work/en/work/152/pley",
+    "cor": "#3FD63A",
+    "fontes": [
+      "https://rebu.work/en/work/152/pley",
+      "https://gastronominho.com.br/bebidas/2025/05/tial-e-neymar-jr-lancam-pley-by-ney/"
+    ],
+    "porque": "Play com Ney dá Pley. A bebida de fruta e água de coco de Neymar Jr. saiu em 2025 pela Tial, com a NR Sports, e a REBU cuidou da marca e da caixa. O logo é preto, pontudo e meio torto, com cara de coisa riscada no caderno. Embaixo dele, os desenhos de Cezar Berje põem na mesma roda limão, uva, guitarra, bola de futebol e guaraná. O guaraná, que na natureza já parece um olho, aqui encara quem está com sede. Os sabores têm nome de ritmo, Tropisamba, Mangofunk e Greengroov, e cada um ganhou uma cor que ninguém confunde de longe. Se a geladeira fosse uma arquibancada, esta caixa estaria em pé."
+  },
+  {
+    "slug": "ameza",
+    "titulo": "Ameza",
+    "autoria": [
+      "Studio Will Nunes",
+      "Will Nunes",
+      "Rodrigo Andrade",
+      "Chá de Bold"
+    ],
+    "cliente": "Ameza",
+    "ano": 2025,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "artesanal-handmade",
+      "line-art"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/219698363/Ameza",
+    "origemPrint": "https://www.behance.net/gallery/219698363/Ameza",
+    "cor": "#B04228",
+    "fontes": [
+      "https://www.behance.net/gallery/219698363/Ameza"
+    ],
+    "porque": "Leia em voz alta: a mesa. O nome, da Chá de Bold, já põe todo mundo sentado. Will Nunes partiu de uma fonte serifada para desenhar o logotipo e deu às letras cortes retos e terminações afiadas, como fatias, porque a Ameza é uma loja de queijos e frios. Em volta vêm as ilustrações de Rodrigo Andrade, com mãos e taças em linha solta, e as estampas de casa do interior: listra, xadrez de toalha, tudo com a borda irregular de quem pintou sem régua. O vermelho terroso puxa a paleta, e cada cor ganhou nome de cardápio, como Vermelho Gouda e Vinho Curado. Alguém defendeu o Vermelho Gouda numa reunião, com a maior seriedade, e tinha razão."
+  },
+  {
+    "slug": "fer-snacks",
+    "titulo": "Snacks Fer",
+    "autoria": [
+      "Céu Design",
+      "Vítor Scarpato",
+      "Glauber Vilvert"
+    ],
+    "cliente": "Fernandes Alimentos",
+    "ano": 2025,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "flat-design"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://ceu.design/project/snacks-fer-alimentos",
+    "origemPrint": "https://ceu.design/project/snacks-fer-alimentos",
+    "cor": "#7FC9A4",
+    "fontes": [
+      "https://ceu.design/project/snacks-fer-alimentos"
+    ],
+    "porque": "O biscoito quebra e vira estampa. A Fer Alimentos estreava nos snacks salgados, e a Céu Design precisava de um pacote que fosse Fer à primeira vista sem parecer mais do mesmo. O logo cresceu até ocupar metade da frente, e pedaços do produto se espalham em volta, na diagonal, como se alguém tivesse aberto o saco com entusiasmo demais. São duas cores e dois sabores: verde para o de gergelim, pêssego para o de linhaça. O aviso “Zero glúten lactose” entra em letra fina e deixa o logo trabalhar. De longe, já se sabe a marca e o sabor. De perto também, e aí o conteúdo não costuma durar até o fim do briefing."
+  },
+  {
+    "slug": "bloom-coffee-house",
+    "titulo": "Bloom Coffee House",
+    "autoria": [
+      "Céu Design",
+      "Vítor Scarpato",
+      "Glauber Vilvert",
+      "Marlon Bruno da Silva",
+      "Caixa Preta Design"
+    ],
+    "cliente": "Bloom Coffee House",
+    "ano": 2025,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "naive-design",
+      "organico"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://ceu.design/project/bloom-coffee-house",
+    "origemPrint": "https://ceu.design/project/bloom-coffee-house",
+    "cor": "#D9676B",
+    "fontes": [
+      "https://ceu.design/project/bloom-coffee-house"
+    ],
+    "porque": "Blooming é o nome do instante em que a água encontra o café fresco e sobem as primeiras bolhas. A Céu Design tomou a palavra ao pé da letra e fez a marca florescer: os dois O do logo viraram flores, e um jardineiro rega margaridas que crescem dentro de um coador. A ilustração, da Caixa Preta Design, tem linha solta, proporção desobediente e uma abelha que deixa o caminho riscado no ar. A cafeteria fica em Volta Redonda, no estado do Rio, e as frases seguem o jardim: “Café para flor e ser”, “De flor em flor, de gole em gole”. No pacote preto, o desenho branco aparece como giz na lousa. O jardineiro rega o café com toda a calma do mundo. Dá para ver que o prazo dele é a primavera."
   },
   {
     "slug": "brisbane-vegan-guide",
@@ -7647,5 +9444,70 @@
       "https://www.behance.net/gallery/260263491/CHAT-Caf-Branding-Packaging"
     ],
     "porque": "Conceito de cafeteria de Armine Davtyan, de Ierevan, feito em aula e publicado em dezembro de 2026. A ideia é a conversa entre três amigos, e eles estão no pacote: três rostos de traço torto, riscados sobre manchas de cor, um deles espiando entre os dedos. Em volta, jatos de spray em verde e roxo. O logo faz o contrário, com letras pesadas e retas, e guarda uma surpresa: a mesma forma de amêndoa abre o vão do H e do A, e tanto pode ser olho quanto boca. No copo, a pergunta que começa qualquer fofoca em inglês: “What’s the tea???”. O desenho parece solto, e o sistema por baixo é bem firme."
+  },
+  {
+    "slug": "voris",
+    "titulo": "Redesign da Voris",
+    "autoria": [
+      "Skave",
+      "Mateus Ritter",
+      "Iara Librelon",
+      "Ítalo Micael"
+    ],
+    "cliente": "Voris",
+    "ano": 2026,
+    "pais": "Brasil",
+    "disciplinas": [
+      "redesign",
+      "branding"
+    ],
+    "esteticas": [
+      "flat-design",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://www.behance.net/gallery/248961651/Voris",
+    "origemPrint": "https://www.behance.net/gallery/248961651/Voris",
+    "cor": "#D3ED17",
+    "fontes": [
+      "https://www.behance.net/gallery/248961651/Voris"
+    ],
+    "porque": "M&I Assessoria Empresarial era um nome que explicava o serviço, como o de muitas empresas de contabilidade. A Skave trocou o nome e a marca de uma vez só. Voris vem de vor, raiz germânica que quer dizer antes, e serve a uma consultoria de Santa Catarina que prefere chegar antes do problema. O símbolo junta quatro ideias numa forma única: crescimento, a letra V, movimento e colaboração. Saíram o azul-marinho e a letra com serifa, entrou um verde-limão que se enxerga do outro lado da rua. A direção é de Mateus Ritter, o nome é de Iara Librelon e o desenho é de Ítalo Micael. Contabilidade em verde-limão: a planilha que lute."
+  },
+  {
+    "slug": "petra",
+    "titulo": "Redesign da Petra",
+    "autoria": [
+      "Ana Couto",
+      "Fábio Haag Type"
+    ],
+    "cliente": "Grupo Petrópolis",
+    "ano": 2026,
+    "pais": "Brasil",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "flat-design",
+      "vetorial"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://anacouto.com.br/cases/petra/",
+    "origemPrint": "https://anacouto.com.br/cases/petra/",
+    "cor": "#C6A062",
+    "fontes": [
+      "https://anacouto.com.br/cases/petra/",
+      "https://inspi.com.br/2026/09/petra-apresenta-sua-nova-identidade-visual-veja-como-ficou/",
+      "https://vocefaloucerveja.com.br/petra-rebranding-cerveja-ultra/"
+    ],
+    "porque": "Na lata antiga, a serra e o sol dividiam o rótulo, desenhados com traços de gravura. Na nova, os dois cabem no mesmo sinal: o sol está nos raios, e a serra de Petrópolis, no espaço vazio que eles deixam embaixo. A agência Ana Couto redesenhou a cerveja em 2026, com direção de design de Rafael Torres e Fernanda Casas, e fez essa ideia descer pela lata. As faixas de cor ondulam como a montanha, o cobre puxa a paleta ao lado do azul-escuro e do branco, e as letras do nome ficaram mais robustas, com refinamento da Fábio Haag Type. O sol já era da marca, e por isso a mudança é grande sem parecer outra cerveja. Tem gente que vai levar anos para notar a montanha. Quem leu até aqui não consegue mais desver."
   }
 ]

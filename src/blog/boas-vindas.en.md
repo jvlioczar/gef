@@ -2,7 +2,7 @@
 endereco: welcome
 titulo: Welcome to Good Eye For
 descricao: What this catalog is, how a work gets in and who the two people are who both have to say yes.
-data: 2026-12-23
+data: 2026-12-12
 autoria: [julio, taina]
 capa: criadores
 apresentacao: true
@@ -33,10 +33,17 @@ Two people do the curating, and every work needs a yes from both. The question n
 
 Fame earns no points. The [Coca-Cola logo](/projects/coca-cola/) shares the catalog with an [encyclopedia of snakes](/projects/milenaria-serpiente/) made for a college course in Buenos Aires. Both came in through the same door.
 
+## Yes, there’s a ranking
+
+Every designer claims not to care about rankings, then scrolls looking for one particular name. So we made [ours](/people/ranking/), with the agencies, studios and designers who have the most work in the catalog. One work, one point. Ties share a position, and the list updates itself whenever something new gets in.
+
+It measures presence around here, not talent. Everyone with a single work cleared the same bar.
+
 ## Where to start
 
 - [Projects](/projects/): the work, with filters by discipline, aesthetic and seal.
 - [People](/people/): who made it, and where to see more from each of them.
+- [Ranking](/people/ranking/): who has the most work in the catalog, by studio and by designer.
 - [Learn](/learn/): books and networks that deserve your time.
 - [Glossary](/learn/glossary/): aesthetics and trade terms, from rubber hose to kerning, one sentence each.
 

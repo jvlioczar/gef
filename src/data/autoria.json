@@ -1,5 +1,5 @@
 {
-  "_sobre": "Quem aparece na página Pessoas. A autoria das obras fica como foi creditada; aqui se diz o que é organização (marca, estúdio, empresa ou órgão, fora de Pessoas) e quais créditos de dupla viram duas pessoas. Equipes internas já ficam de fora pelo texto (equipe interna).",
+  "_sobre": "Quem aparece na página Pessoas. A autoria das obras fica como foi creditada; aqui se diz o que é organização (marca, estúdio, empresa ou órgão, fora de Pessoas) e quais créditos de dupla viram duas pessoas. Equipes internas já ficam de fora pelo texto (equipe interna). \"escritorios\" junta, só no Ranking, os nomes diferentes de uma mesma agência (filial ou nome antigo).",
   "organizacoes": [
     "&Something",
     "A Unified Whole",
@@ -167,12 +167,57 @@
     "Oz Estratégia + Design",
     "Daó",
     "Estúdio Maquinário",
-    "Casa Rex"
+    "Casa Rex",
+    "Questtonó",
+    "Blackletra",
+    "Abracadabra",
+    "Relâmpago",
+    "Cajamanga",
+    "Itaú Design",
+    "Pedro, Pastel & Besouro",
+    "REBU",
+    "Skave",
+    "Enredo Brand Innovation",
+    "APIS design",
+    "Mascoteria",
+    "PORTO ROCHA",
+    "Trip",
+    "Estúdio Pulpo",
+    "Valkiria IC",
+    "Café.art.br",
+    "Disarme Gráfico",
+    "Candy Shop",
+    "RutzPell",
+    "Estúdio Passeio",
+    "Studio Will Nunes",
+    "Chá de Bold",
+    "Ismo Design",
+    "Pharus Bright Design",
+    "Plau",
+    "Salsicha",
+    "Polar",
+    "Carinhas",
+    "Céu Design",
+    "Caixa Preta Design",
+    "FIB Fábrica de Ideias Brasileiras",
+    "Ana Couto",
+    "Fábio Haag Type",
+    "Estúdio Girundi",
+    "Made Together",
+    "Estúdio Caxa",
+    "Estúdio Barca",
+    "Oblíquo",
+    "Petrikór"
   ],
   "duplas": {
     "Kuntzel + Deygas": [
       "Olivier Kuntzel",
       "Florence Deygas"
     ]
+  },
+  "escritorios": {
+    "Interbrand São Paulo": "Interbrand",
+    "MetaDesign China": "MetaDesign",
+    "Chermayeff & Geismar": "Chermayeff & Geismar & Haviv"
   }
 }

@@ -2,7 +2,7 @@
 endereco: boas-vindas
 titulo: Boas-vindas ao Good Eye For
 descricao: O que é este catálogo, como uma obra entra e quem são as duas pessoas que precisam dizer sim.
-data: 2026-12-23
+data: 2026-12-12
 autoria: [julio, taina]
 capa: criadores
 apresentacao: true
@@ -33,10 +33,17 @@ A curadoria é de duas pessoas, e cada obra precisa do sim das duas. A pergunta 
 
 Fama não conta ponto. O [logo da Coca-Cola](/pt/projetos/coca-cola/) divide o catálogo com uma [enciclopédia sobre serpentes](/pt/projetos/milenaria-serpiente/) feita para uma matéria de faculdade em Buenos Aires. As duas passaram pela mesma porta.
 
+## Sim, tem ranking
+
+Todo designer diz que não liga para ranking e depois procura o próprio nome. Por isso fizemos [o nosso](/pt/pessoas/ranking/), com as agências, os estúdios e os designers que têm mais obras no catálogo. Cada obra vale um ponto, empate divide a posição, e a lista muda sozinha quando entra trabalho novo.
+
+Ele mede presença aqui dentro, não talento. Quem tem uma obra só passou pela mesma régua.
+
 ## Por onde começar
 
 - [Projetos](/pt/projetos/): as obras, com filtro por disciplina, estética e selo.
 - [Pessoas](/pt/pessoas/): quem assina, com o caminho para o trabalho de cada um.
+- [Ranking](/pt/pessoas/ranking/): quem tem mais obras no catálogo, por estúdio e por designer.
 - [Aprender](/pt/aprender/): livros e redes que valem o seu tempo.
 - [Glossário](/pt/aprender/glossario/): estéticas e termos do ofício, de rubber hose a kerning, uma frase para cada.
 

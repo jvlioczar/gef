@@ -4,6 +4,7 @@ const caminhos = {
   inicio: { en: '/', pt: '/pt/' },
   projetos: { en: '/projects/', pt: '/pt/projetos/' },
   pessoas: { en: '/people/', pt: '/pt/pessoas/' },
+  ranking: { en: '/people/ranking/', pt: '/pt/pessoas/ranking/' },
   aprender: { en: '/learn/', pt: '/pt/aprender/' },
   glossario: { en: '/learn/glossary/', pt: '/pt/aprender/glossario/' },
   livrosDesign: { en: '/learn/design-books/', pt: '/pt/aprender/livros-de-design/' },

@@ -1,0 +1,90 @@
+---
+// Prévia de um projeto no hover (pedido do Julio em 2026-12-23): uma caixa só por página, que aparece
+// perto do link com `data-previa`. Os atributos saem de `dadosPrevia` (src/lib/previa.js).
+// É um extra visual para mouse e teclado: o link já diz para onde vai, então a caixa fica fora da leitura
+// de tela. No toque não existe hover e nada muda. A imagem só é baixada quando alguém passa por cima.
+---
+<div id="previa" class="previa" aria-hidden="true">
+  <div class="previa-quadro"></div>
+  <p class="previa-dados"><span class="previa-titulo titulo"></span><span class="previa-credito"></span></p>
+  <span class="selecao"><i></i><i></i><i></i><i></i></span>
+</div>
+
+<script>
+  const FOLGA = 20;
+  const MARGEM = 24; // as alças da seleção passam da caixa, então ela não encosta na borda da tela
+  let atual: HTMLElement | null = null;
+  let espera = 0;
+
+  const alvoDe = (e: Event) => (e.target instanceof Element ? e.target.closest<HTMLElement>('[data-previa]') : null);
+
+  function esconder() {
+    clearTimeout(espera);
+    atual = null;
+    document.getElementById('previa')?.classList.remove('aberta');
+  }
+
+  function mostrar(alvo: HTMLElement) {
+    const caixa = document.getElementById('previa');
+    if (!caixa || !alvo.isConnected) return;
+    const d = alvo.dataset;
+    const quadro = caixa.querySelector<HTMLElement>('.previa-quadro')!;
+    // Imagem nova a cada item: trocar o src deixaria a obra anterior na tela até a próxima carregar.
+    const img = new Image();
+    img.alt = '';
+    img.style.objectPosition = d.previaFoco ?? '';
+    img.src = d.previa!;
+    quadro.style.backgroundColor = d.previaCor ?? '';
+    quadro.replaceChildren(img);
+    caixa.querySelector('.previa-titulo')!.textContent = d.previaTitulo ?? '';
+    caixa.querySelector('.previa-credito')!.textContent = d.previaCredito ?? '';
+
+    // Em cima do item, para não cobrir o que vem depois. Sem espaço, embaixo.
+    const r = alvo.getClientRects()[0] ?? alvo.getBoundingClientRect();
+    const topo = document.querySelector('header')?.getBoundingClientRect().bottom ?? 0;
+    const { offsetWidth: largura, offsetHeight: altura } = caixa;
+    const cima = r.top - altura - FOLGA;
+    const y = cima > topo + 10 ? cima : Math.min(r.bottom + FOLGA, innerHeight - altura - MARGEM);
+    const x = Math.max(MARGEM, Math.min(r.left, document.documentElement.clientWidth - largura - MARGEM));
+    caixa.style.translate = `${Math.round(x)}px ${Math.round(y)}px`;
+    caixa.classList.add('aberta');
+  }
+
+  function abrir(alvo: HTMLElement) {
+    if (alvo === atual) return;
+    // Entre um item e outro a troca é na hora. A primeira espera um instante, para não piscar com o mouse de passagem.
+    const jaAberta = atual !== null && document.getElementById('previa')?.classList.contains('aberta');
+    clearTimeout(espera);
+    atual = alvo;
+    espera = window.setTimeout(() => mostrar(alvo), jaAberta ? 0 : 90);
+  }
+
+  document.addEventListener('pointerover', (e) => {
+    if (e.pointerType === 'touch') return;
+    const alvo = alvoDe(e);
+    if (alvo) abrir(alvo);
+  });
+  document.addEventListener('pointerout', (e) => {
+    const alvo = alvoDe(e);
+    if (alvo && alvo === atual && !alvo.contains(e.relatedTarget as Node | null)) esconder();
+  });
+  document.addEventListener('focusin', (e) => {
+    const alvo = alvoDe(e);
+    if (alvo?.matches(':focus-visible')) abrir(alvo);
+  });
+  document.addEventListener('focusout', (e) => { if (alvoDe(e) === atual) esconder(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') esconder(); });
+  window.addEventListener('scroll', () => {
+    const alvo = atual;
+    if (!alvo) return;
+    esconder();
+    // Com Tab, o navegador rola a página para mostrar o item em foco. A prévia volta quando a rolagem para.
+    if (alvo !== document.activeElement || !alvo.matches(':focus-visible')) return;
+    atual = alvo;
+    espera = window.setTimeout(() => {
+      const r = alvo.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < innerHeight) mostrar(alvo);
+    }, 140);
+  }, { passive: true });
+  document.addEventListener('astro:before-swap', esconder);
+</script>

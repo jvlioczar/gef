@@ -1,0 +1,70 @@
+---
+// Pessoas → Ranking: estúdios e designers por quantidade de obras no catálogo (pedido do Julio em 2026-12-23).
+// A conta sai da autoria das obras (ranking(), em src/lib/dados.js) e se refaz a cada build.
+import { Globe } from 'lucide-react';
+import Base from '../layouts/Base.astro';
+import CabecalhoSecao from '../components/CabecalhoSecao.astro';
+import Cartao from '../components/Cartao.astro';
+import { dadosDe } from '../lib/dados.js';
+import { iconesDaPessoa } from '../lib/iconesPessoa.js';
+import { rota, outroIdioma } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+
+const { lang } = Astro.props;
+const tt = textos[lang];
+const t = tt.paginas.ranking;
+const { estudios, pessoas } = dadosDe(lang).ranking();
+const secoes = [
+  { id: lang === 'en' ? 'studios' : 'estudios', nome: t.estudios, linhas: estudios.map((l) => ({ ...l, links: [] })) },
+  { id: 'designers', nome: t.pessoas, linhas: pessoas.map((l) => ({ ...l, links: iconesDaPessoa(l.nome, lang, tt.paginas.pessoas.site) })) },
+];
+---
+<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'ranking')}>
+  <section class="margem @container pt-[clamp(40px,8vh,96px)]">
+    <p class="mono text-grafite"><a href={rota(lang, 'pessoas')} class="hover:text-papel">{tt.nav.pessoas}</a> / {t.titulo}</p>
+    <CabecalhoSecao titulo={t.titulo} icone="pessoas" intro={t.intro} class="mt-4" />
+    <nav class="mt-10 flex flex-wrap gap-x-8 gap-y-2" aria-label={t.titulo}>
+      {secoes.map((s) => <a href={`#${s.id}`} class="titulo text-[clamp(18px,2vw,26px)] hover:text-selecao">{s.nome}</a>)}
+    </nav>
+
+    {secoes.map((s) => (
+      <section id={s.id} aria-labelledby={`titulo-${s.id}`} class="mt-16 scroll-mt-36">
+        <h2 id={`titulo-${s.id}`} class="titulo text-[clamp(28px,4vw,56px)] leading-none">{s.nome}</h2>
+        <ol class="mt-8">
+          {s.linhas.map((l, i) => (
+            <li class="grid gap-x-8 gap-y-5 border-t border-linha py-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)]">
+              <div class="flex items-start gap-5">
+                <span class="titulo w-[1.6em] shrink-0 text-[clamp(28px,3.4vw,48px)] leading-none text-grafite">{l.posicao}</span>
+                <div class="min-w-0">
+                  <h3 class="titulo text-[clamp(22px,2.6vw,36px)] leading-[1.02]">{l.nome}</h3>
+                  <p class="mono mt-2 text-grafite">{tt.obras(l.obras.length)}</p>
+                  {l.links.length > 0 && (
+                    <ul class="-ml-2 mt-2 flex flex-wrap gap-1">
+                      {l.links.map((k) => (
+                        <li>
+                          <a href={k.href} target="_blank" rel="noopener" aria-label={tt.pessoas.link(k.rotulo, l.nome)} title={k.rotulo} class="grid size-8 place-items-center rounded-full text-grafite transition-colors hover:bg-superficie hover:text-papel">
+                            {k.d
+                              ? <svg viewBox="0 0 24 24" class="size-4" fill="currentColor" aria-hidden="true" focusable="false"><path d={k.d} /></svg>
+                              : <Globe className="size-4" aria-hidden="true" strokeWidth={2} />}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
+                {l.obras.map((o) => <Cartao lang={lang} obra={o} transicao={`ranking-${s.id}-${i}-${o.slug}`} />)}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+
+    <div class="mt-16 grid gap-6 border-t border-linha pt-8 text-[17px] text-grafite lg:grid-cols-2">
+      <p class="max-w-[60ch]">{t.criterio}</p>
+      <p class="max-w-[60ch]">{t.aviso}</p>
+    </div>
+  </section>
+</Base>

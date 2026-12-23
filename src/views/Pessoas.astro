@@ -2,14 +2,16 @@
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import Pessoas from '../islands/Pessoas.jsx';
-import { dadosDe, linksDaPessoa } from '../lib/dados.js';
-import { siWikipedia, siBehance, siDribbble, siFlickr, si500px, siDeviantart, siArtstation, siInstagram, siVimeo, siGithub } from 'simple-icons';
+import { ArrowRight } from 'lucide-react';
+import { dadosDe } from '../lib/dados.js';
+import { iconesDaPessoa } from '../lib/iconesPessoa.js';
 import { paraIlha } from '../lib/imagens.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 
 const { lang } = Astro.props;
 const t = textos[lang].paginas.pessoas;
+const tr = textos[lang].paginas.ranking;
 const { projetos, disciplinas, esteticas, familiasComDisciplinas } = dadosDe(lang);
 const ordem = locais[lang].ordem;
 
@@ -25,10 +27,6 @@ for (const obra of projetos) {
   }
 }
 
-// Ícones das marcas (Simple Icons, CC0). O site pessoal usa o globo desenhado na ilha.
-const marcas = { wikipedia: siWikipedia, behance: siBehance, dribbble: siDribbble, flickr: siFlickr, '500px': si500px, deviantart: siDeviantart, artstation: siArtstation, instagram: siInstagram, vimeo: siVimeo, github: siGithub };
-const links = (nome) => linksDaPessoa(nome, lang).map((l) => ({ ...l, rotulo: marcas[l.servico]?.title ?? t.site, d: marcas[l.servico]?.path ?? null }));
-
 const ordemDisciplina = Object.fromEntries(disciplinas.map((d, i) => [d.slug, i]));
 
 const pessoas = await Promise.all(
@@ -40,7 +38,7 @@ const pessoas = await Promise.all(
       return {
         codigo: `P-${String(i + 1).padStart(3, '0')}`, // só identifica a linha (hover e chave); não aparece na página
         nome,
-        links: links(nome),
+        links: iconesDaPessoa(nome, lang, t.site),
         disciplinas: slugsDisciplina,
         esteticas: [...new Set(obras.flatMap((o) => o.esteticas))],
         obras: obras.map((o) => ({ titulo: o.titulo, href: o.href, disciplinas: o.disciplinas })),
@@ -57,6 +55,9 @@ const esteticasUsadas = esteticas
 <Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'pessoas')}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="pessoas" intro={t.intro} class="mb-10" />
+    <p class="mb-4">
+      <a href={rota(lang, 'ranking')} class="titulo inline-flex items-center gap-3 text-[clamp(18px,2vw,26px)] hover:text-selecao">{tr.atalho} <ArrowRight size={22} strokeWidth={1.75} aria-hidden="true" /></a>
+    </p>
     <Pessoas client:load lang={lang} pessoas={pessoas} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} />
   </section>
 </Base>

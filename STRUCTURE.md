@@ -91,7 +91,7 @@ PROJETOS  ──feito por──▶  PESSOAS
 
 ## 4. Taxonomia
 
-### 4.1 As 32 disciplinas (as mesmas para Projetos e Pessoas)
+### 4.1 As 34 disciplinas (as mesmas para Projetos e Pessoas)
 
 É uma lista só, compartilhada pelos dois eixos. Para a navegação não virar uma parede de botões, as disciplinas ficam agrupadas em 9 famílias. O número de cada uma é fixo e entra no código de catálogo (§5): disciplina nova ganha o próximo número livre, mesmo que entre numa família antiga (é o caso de Storytelling, 26).
 
@@ -105,7 +105,8 @@ PROJETOS  ──feito por──▶  PESSOAS
 | 04 | **Gráfico & Tipografia** | Design gráfico | cartazes, sinalização, peças avulsas |
 | 05 | | Design editorial | livros, revistas, jornais, publicações digitais |
 | 32 | | Tipografia | desenho de letras: fontes, famílias tipográficas e letreiros |
-| 06 | **Objeto & Ofício** | Design de produto | objetos, mobiliário, eletrônicos |
+| 06 | **Objeto & Ofício** | Design de produto | objetos, eletrônicos, utensílios |
+| 33 | | Design de móveis | cadeiras, mesas, estantes, da peça de série à edição limitada |
 | 07 | | Design de embalagem | embalagens, rótulos, unboxing |
 | 08 | | Artesanato | ofício feito à mão: cerâmica, tecelagem e bordado à mão, marcenaria, encadernação |
 | 27 | | Design têxtil | tecidos e estampas: padronagem, tecelagem e malharia industrial, coleções de tecido |
@@ -117,6 +118,7 @@ PROJETOS  ──feito por──▶  PESSOAS
 | 12 | | Design de jogos | direção de arte, interface de jogo, jogos inteiros |
 | 13 | **Imagem** | Ilustração e design 2D | ilustração, lettering, pintura digital, personagens 2D |
 | 14 | | Ilustração e design 3D | modelagem, render, personagens e cenas 3D |
+| 34 | | Design de mascotes | personagens que falam por uma marca, um evento ou um time |
 | 15 | | Fotografia | séries, ensaios e campanhas fotográficas |
 | 16 | **Movimento** | Vídeo | filmes publicitários, videoclipes, curtas: direção e fotografia |
 | 17 | | Motion graphics | marcas em movimento, vinhetas, aberturas, tipografia animada |
@@ -181,7 +183,9 @@ Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e o
 
 ### 4.4 Glossário (em Aprender → Entender)
 
-O glossário reúne **as estéticas, os termos do ofício e as 32 disciplinas**, nessa ordem, com atalhos para as três partes no alto da página. É rápido e direto: uma frase que explica e, nas estéticas e nos termos, uma piada.
+O glossário reúne **as estéticas, os termos do ofício e as 34 disciplinas**, nessa ordem, com atalhos para as três partes no alto da página. É rápido e direto: uma frase que explica e, nas estéticas e nos termos, uma piada.
+
+**Prévia no hover (2026-12-23):** ao passar o mouse, ou ao chegar pelo teclado, em uma estética ou disciplina que já tem obra, aparece a imagem de um projeto, com título, autoria e ano. A caixa é `src/components/Previa.astro` e a escolha da obra fica em `src/lib/previa.js`. No toque nada muda, e item sem obra segue sem prévia.
 
 **Formato do verbete:**
 1. Nome + época, numa linha
@@ -415,6 +419,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Projetos | `/projects/` | `/pt/projetos/` |
 | Ficha de projeto | `/projects/<slug>/` | `/pt/projetos/<slug>/` |
 | Pessoas | `/people/` | `/pt/pessoas/` |
+| Ranking | `/people/ranking/` | `/pt/pessoas/ranking/` |
 | Aprender | `/learn/` | `/pt/aprender/` |
 | Livros de design | `/learn/design-books/` | `/pt/aprender/livros-de-design/` |
 | Livros de arte | `/learn/art-books/` | `/pt/aprender/livros-de-arte/` |
@@ -422,7 +427,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 | Glossário | `/learn/glossary/` | `/pt/aprender/glossario/` |
 | Verbete | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Termo (73) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
-| Disciplina (32) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
+| Disciplina (34) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
 | Blog | `/blog/` | `/pt/blog/` |
 | Post do blog | `/blog/<slug-en>/` | `/pt/blog/<slug>/` |
 | Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
@@ -442,7 +447,8 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 - Prancheta infinita na home (§10)
 - Listagens com filtros por família, disciplina, estética, selo, década e país. Os filtros ficam no endereço, então qualquer recorte vira link.
 - Ficha de projeto em formato de etiqueta de museu, com obras relacionadas (mesma autoria, mesma estética)
-- Pessoas filtráveis pelas mesmas áreas do catálogo: as 9 famílias, as 32 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
+- Pessoas filtráveis pelas mesmas áreas do catálogo: as 9 famílias, as 34 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
+  - **Ranking** (desde 2026-12-23): página dentro de Pessoas, com atalho no alto da lista. Conta quantas obras do catálogo cada estúdio e cada designer assina, a partir da autoria das fichas (`ranking()`, em `src/lib/dados.js`), e se refaz a cada build. Só entra quem tem duas obras ou mais; empate divide a posição. Filiais e nomes antigos de uma mesma agência se juntam em `escritorios`, no `src/data/autoria.json`. Ficam fora "Autoria não identificada" e as equipes internas. A página diz que a conta mede presença, não talento.
   - Não há página por pessoa (decisão de 2026-12-12). A lista sai da autoria das obras e só tem gente: marcas, estúdios, empresas, órgãos e equipes internas ficam fora (`src/data/autoria.json`, que também desfaz duplas como Kuntzel + Deygas em duas pessoas). Cada nome herda as disciplinas e as estéticas das obras que assina e ganha um código interno `P-001`, em ordem alfabética, que não aparece na página.
   - A página é separada por área, na ordem do site. Quem tem obra em mais de uma área aparece em cada uma, com as obras daquela área.
   - Cada pessoa tem uma fileira de ícones com os links que existem: Wikipedia (no idioma da página quando houver), site, Behance, Dribbble, Flickr, 500px, DeviantArt, ArtStation, Instagram, Vimeo, GitHub. Os links ficam em `src/data/pessoas.json`; os ícones das marcas vêm do Simple Icons (CC0) e o do site é um globo. Só entra link conferido.
@@ -960,3 +966,16 @@ gef/
 - **2026-12-23, Embraer, Nexo e Bar Clandestino:** a pedido do Julio, entram a marca da Embraer (1969, José Maria Ramis Melquizo), com a proporção usada até 2007, o Nexo Jornal (2016, Celso Longo e Daniel Trench com Renato de Almeida Prado e Luiza Peixe), em Design digital, e o Bar Clandestino (2018, Miligrama Design). O catálogo vai a 263 obras.
 - **2026-12-23, Icon Aviation, Sesc, Moça Light e Machina&Manus:** a pedido do Julio, entram a marca da Icon Aviation (2017, Oz Estratégia + Design), hoje Voar Aviation, em Branding; o 44º Festival Sesc Melhores Filmes (2018, Daó e Pedro Veneziano), em Design editorial; as latas colecionáveis Moça Light (2018, Estúdio Maquinário), em Design de embalagem; e a coleção Machina&Manus (2018, Guto Indio da Costa para a San German), em Design de produto, que também recebe mobiliário. O catálogo vai a 267 obras.
 - **2026-12-23, Oito viagens ao Brasil:** a pedido do Julio, entra a caixa de oito livros de Gustavo Piqueira, da Casa Rex (2017), em Design editorial. O catálogo vai a 268 obras.
+- **2026-12-23, Guaraná Antarctica Internacional:** a pedido do Julio, entra o trabalho da Questtonó (2018), só em Design gráfico. O catálogo vai a 269 obras.
+- **2026-12-23, Burle Type, Seres e Ekos Type:** a pedido do Julio, entram Burle Type (Tátil Design, 2018) e Ekos Type (Daniel Sabino, Blackletra, com a Tátil, 2019) em Tipografia, e Seres (FutureBrand, 2018) em Branding. Os anos de Burle Type e Seres são os que o Julio deu; as fontes mostram a fonte lançada em maio de 2019 e a marca lançada no começo de 2019, e as fichas dizem isso. O catálogo vai a 272 obras.
+- **2026-12-23, Pomar Match:** a pedido do Julio, entra a linha Match do Pomar (Abracadabra, 2019), em Design de embalagem. É linha nova, sem "antes", por isso não entra em Redesign. O catálogo vai a 273 obras.
+- **2026-12-23, Design de móveis:** nova disciplina (33), em Objeto & Ofício, a pedido do Julio. Entram Una (Stefano Marolla, 2016) e a Chaise Longue Machina&Manus (Guto Indio da Costa e Marcus Ribeiro, 2019), e a coleção Machina&Manus passa a ter também essa disciplina. Em Design editorial entra Uma travessia perigosa (Rafael Nobre, 2018). O catálogo vai a 276 obras.
+- **2026-12-23, nove trabalhos e o Ranking:** a pedido do Julio, entram Descomplica Brand Expression (2015, só em Design gráfico), Grin Scooters (2018), Moka Clube (2019), Cuia e Nude (2020), Valo Hyperfoil (2022) e Pley by Ney (2025, só em Design de embalagem), e dois redesigns com antes e depois: Credicard (Itaú Design, 2019) e Voris (Skave, 2026). O catálogo vai a 285 obras. O ano e o crédito da Credicard são os que o Julio deu: nenhuma fonte aberta confirma, e uma foto de 2018 já mostra o logo novo num cartão. Nasce o Ranking, dentro de Pessoas porque o menu do celular já está cheio com seis itens.
+- **2026-12-23, treze trabalhos, mascotes, prévia do glossário e blog:** a pedido do Julio, entram Kelpi, Natuterra, Sowl Rituais, Dogueiros e Astan Bike (2019), Mascotes Educate, Almanaque Tudum, Covidesigners, Elas no Congresso, Faces of Assassination e Tango (2020), A301 (2021) e Ameza (2025). Nasce a disciplina **Design de mascotes** (34), na família Imagem. O glossário ganha a prévia de um projeto no hover. O texto de boas-vindas do blog passa a ter a data em que o site foi ao ar, 2026-12-12, e fala do Ranking. O Elas no Congresso é de 2020, pelas fontes (o Julio tinha dito 2019). O catálogo vai a 298 obras.
+- **2026-12-23, dezesseis trabalhos:** a pedido do Julio, entram a fonte do Canal Brasil, o universo da Nowall School, MAR Dry Gin e Retrato Sensorial (2020), Super Vegan (2020, redesign com antes e depois), Todes Telecom, a voz do abastece-aí, CAJU, Bacio di Latte, Cervejaria Capitosa e a cadeira Oscarina (2021), Ribon e a abertura de Que Seja Doce (2023), Nasce um país (2024), Snacks Fer e Bloom Coffee House (2025). O catálogo vai a 314 obras.
+- **2026-12-23, mais três:** Criacura e Eletromidia (2020, esta com antes e depois) e o box George Orwell (2021). A série 3Refs, da Criacura, aparece como ouro num site e como prata em outro, e não foi achada no catálogo oficial do prêmio: o texto diz só que levou medalha. O catálogo vai a 317 obras.
+- **2026-12-23, mais quatro:** logo original do banco Neon (2016, autoria não identificada; não confundir com o redesign de 2025, da Ana Couto), Lyka (2021 estimado: o estudo de caso não traz data), Amassa (2022) e Petra (2026, com antes e depois). O catálogo vai a 321 obras.
+- **2026-12-23, mais sete:** Bar Exquisito e SAPĖ (2021), A Queda de Satã, Casa Estação da Luz e Gato Pingado (2022), SP Invisível (redesign com antes e depois) e Cabulosa (2023). As medalhas foram conferidas nos catálogos oficiais do Brasil Design Award, em PDF, de 2022 e 2023. Exquisito é identidade nova de um bar que já existia, mas fica só em Branding, como Julio pediu. O portfólio de Leandro Strobel põe a Cabulosa em 2024; a marca saiu em maio de 2023. O catálogo vai a 328 obras.
+  - **Prêmios conferidos no catálogo oficial do Brasil Design Award de 2021:** Todes (p. 21), abastece-aí (p. 29), Canal Brasil (p. 40), Super Vegan (p. 122), Capitosa (p. 125) e MAR (p. 128). A Nude, que já estava no site, ganhou o selo pelo bronze em naming (p. 20).
+  - **Sem selo de prêmio:** a CAJU, porque a prata que a página do projeto cita não aparece na seção de craft do catálogo de 2022 (p. 29 a 47), e o Tango, que não foi achado no de 2020.
+  - **abastece-aí:** a única fonte aberta é o catálogo do prêmio; a imagem saiu dele.

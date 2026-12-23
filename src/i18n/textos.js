@@ -130,6 +130,16 @@ export const textos = {
         intro: 'Quem assina as obras do catálogo, separado por área. Os ícones levam aonde cada um mostra o próprio trabalho.',
         site: 'Site',
       },
+      ranking: {
+        titulo: 'Ranking',
+        descricao: 'Os estúdios e os designers com mais obras no Good Eye For.',
+        intro: 'Os estúdios e os designers com mais obras no catálogo. Cada obra listada vale um ponto, e só.',
+        estudios: 'Agências e estúdios',
+        pessoas: 'Designers',
+        atalho: 'Ver o ranking de estúdios e designers',
+        criterio: 'Aqui aparece quem assina pelo menos duas obras. A conta segue o crédito de cada ficha: quando a fonte só cita o estúdio, o ponto vai para o estúdio. Empate divide a posição, em ordem alfabética, e a lista muda sozinha a cada obra que entra.',
+        aviso: 'Isto mede presença no catálogo, não talento. Quem tem uma obra só passou pela mesma régua.',
+      },
       aprender: {
         titulo: 'Aprender',
         descricao: 'Livros, cursos, sites e redes para aprender, descobrir e mostrar o que você faz.',
@@ -345,6 +355,16 @@ export const textos = {
         descricao: 'The people behind the catalog’s work, by area and aesthetic.',
         intro: 'The people who signed the catalog’s work, by area. The icons lead to where each one shows their own work.',
         site: 'Website',
+      },
+      ranking: {
+        titulo: 'Ranking',
+        descricao: 'The studios and designers with the most work in Good Eye For.',
+        intro: 'The studios and designers with the most work in the catalog. One listed work, one point. That’s the whole formula.',
+        estudios: 'Agencies and studios',
+        pessoas: 'Designers',
+        atalho: 'See the studio and designer ranking',
+        criterio: 'You need at least two works to show up here. The count follows the credits on each page: when the source only names the studio, the point goes to the studio. Ties share a position, in alphabetical order, and the list updates itself with every new work.',
+        aviso: 'It measures presence in the catalog, not talent. Everyone with a single work cleared the same bar.',
       },
       aprender: {
         titulo: 'Learn',

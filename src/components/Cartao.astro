@@ -4,14 +4,15 @@
 import { versao } from '../lib/imagens.js';
 import { tintaSobre } from '../islands/cor.js';
 import { textos } from '../i18n/textos.js';
-const { obra, lang } = Astro.props;
+// `transicao` muda quando a mesma obra aparece mais de uma vez na página: o nome precisa ser único.
+const { obra, lang, transicao = `print-${obra.slug}` } = Astro.props;
 const t = textos[lang].print;
 const src = await versao(obra.print, 760);
 const tinta = tintaSobre(obra.cor);
 ---
 <a href={obra.href} class="card block">
   <div class="relative aspect-[4/3]">
-    <div class="size-full overflow-hidden rounded-[3px] bg-superficie" transition:name={`print-${obra.slug}`}>
+    <div class="size-full overflow-hidden rounded-[3px] bg-superficie" transition:name={transicao}>
       {src ? (
         <img src={src} alt={t.alt(obra.titulo, obra.autoriaTexto)} loading="lazy" class="print size-full object-cover" style={`object-position:${obra.foco};background-color:${obra.corCarregando}`} />
       ) : (

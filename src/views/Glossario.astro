@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
+import Previa from '../components/Previa.astro';
 import { dadosDe } from '../lib/dados.js';
+import { dadosPrevia } from '../lib/previa.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 
@@ -32,6 +34,12 @@ const grupos = gruposEsteticas.map((g) => ({
     obras: obrasComEstetica(e.slug).length,
   })),
 }));
+
+// No hover, cada item que já tem obra mostra uma delas.
+const previas = await dadosPrevia([
+  ...esteticas.map((e) => ({ slug: e.slug, campo: 'esteticas', obras: obrasComEstetica(e.slug) })),
+  ...disciplinas.map((d) => ({ slug: d.slug, campo: 'disciplinas', obras: obrasDaDisciplina(d.slug) })),
+]);
 ---
 <Base lang={lang} titulo={t.titulo} atual="glossario" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'glossario')}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
@@ -55,7 +63,7 @@ const grupos = gruposEsteticas.map((g) => ({
           <ul class="grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3 lg:col-span-9 lg:grid-cols-4">
             {g.itens.map((e) => (
               <li id={e.url} class="glossario-item scroll-mt-24">
-                <a href={hrefEstetica(e.slug)} class="flex items-center gap-2 text-[16px] text-papel hyphens-auto [overflow-wrap:anywhere] hover:text-selecao">
+                <a href={hrefEstetica(e.slug)} {...previas[e.slug]} class="flex items-center gap-2 text-[16px] text-papel hyphens-auto [overflow-wrap:anywhere] hover:text-selecao">
                   <span class:list={['size-2.5 shrink-0', e.obras > 0 ? 'bg-selecao' : 'bg-linha']}></span>{e.nome}
                   {e.obras > 0 && <span class="mono text-grafite">{e.obras}<span class="sr-only"> {tt.obra(e.obras)}</span></span>}
                 </a>
@@ -85,7 +93,7 @@ const grupos = gruposEsteticas.map((g) => ({
             </ul>
             {g.tambem.length > 0 && (
               <p class="mt-7 text-[14px] leading-relaxed text-grafite">
-                {t.tambem} {g.tambem.map((x, i) => (<>{i > 0 && ', '}<a href={x.href} class="sublinhado text-papel hover:text-selecao">{x.nome}</a></>))}.
+                {t.tambem} {g.tambem.map((x, i) => (<>{i > 0 && ', '}<a href={x.href} {...previas[x.slug]} class="sublinhado text-papel hover:text-selecao">{x.nome}</a></>))}.
               </p>
             )}
           </div>
@@ -101,7 +109,7 @@ const grupos = gruposEsteticas.map((g) => ({
           <ul class="grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:col-span-9 xl:grid-cols-3">
             {a.itens.map((d) => (
               <li id={`area-${d.url}`} class="glossario-item scroll-mt-24">
-                <a href={d.href} class="group block">
+                <a href={d.href} {...previas[d.slug]} class="group block">
                   <span class="flex items-center gap-2 text-[16px] text-papel group-hover:text-selecao">
                     <span class:list={['size-2.5 shrink-0', d.obras > 0 ? 'bg-selecao' : 'bg-linha']}></span>{d.nome}
                     {d.obras > 0 && <span class="mono text-grafite">{d.obras}<span class="sr-only"> {tt.obra(d.obras)}</span></span>}
@@ -115,6 +123,7 @@ const grupos = gruposEsteticas.map((g) => ({
       ))}
     </div>
   </section>
+  <Previa />
 </Base>
 
 <script>
