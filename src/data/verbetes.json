@@ -3563,5 +3563,325 @@
       "https://en.wikipedia.org/wiki/Pixar"
     ],
     "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "design-escandinavo",
+    "epoca": "desde o começo do século 20, auge nos anos 1950",
+    "definicao": "Simplicidade, função e conforto: móveis e objetos de linha limpa, feitos para a casa de todo dia, vindos dos países nórdicos.",
+    "sinais": [
+      "madeira clara e linhas limpas",
+      "cores neutras com um ponto de cor",
+      "forma simples, pensada para o uso"
+    ],
+    "piada": "Tão aconchegante que o moodboard pediu para tirar o sapato.",
+    "nota": "Reúne Dinamarca, Finlândia, Islândia, Noruega e Suécia. Em 1954, a mostra Design in Scandinavia passou pelo Brooklyn Museum, e a moda pegou nos Estados Unidos. O Prêmio Lunning, dado entre 1951 e 1970, ajudou a tornar o nome conhecido.",
+    "veja_tambem": [
+      "mid-century-modern",
+      "bauhaus",
+      "minimalismo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Scandinavian_design"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "arte-conceitual",
+    "epoca": "desde os anos 1960",
+    "definicao": "Arte em que a ideia pesa mais que o objeto: a obra pode ser um texto, uma instrução ou uma ação.",
+    "sinais": [
+      "texto ou instrução no lugar da imagem",
+      "objeto comum apresentado como obra",
+      "registro em papel ou foto do que aconteceu"
+    ],
+    "piada": "A obra ficou ótima. Só falta existir.",
+    "nota": "Sol LeWitt resumiu: a ideia vira uma máquina que faz a arte. Algumas obras são só um conjunto de instruções, que qualquer pessoa pode seguir. Não confunda com concept art, o desenho que planeja jogos e filmes.",
+    "veja_tambem": [
+      "fluxus",
+      "minimalismo",
+      "concept-art"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Conceptual_art"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "afrofuturismo",
+    "epoca": "nome de 1993, com raízes nas décadas anteriores",
+    "definicao": "Futuros imaginados a partir da cultura africana e da diáspora negra: ciência, tecnologia e ancestralidade na mesma cena.",
+    "sinais": [
+      "pessoas negras no centro da cena",
+      "padrões e símbolos africanos ao lado de tecnologia",
+      "espaço sideral, metal e brilho"
+    ],
+    "piada": "O foguete é novo. O ritmo já estava pronto.",
+    "nota": "O crítico Mark Dery criou o termo em 1993, no ensaio Black to the Future. A ideia é anterior: já estava no jazz cósmico de Sun Ra e nos livros de Octavia Butler. Também aparece na música de Janelle Monáe e no herói Pantera Negra.",
+    "veja_tambem": [
+      "futurista",
+      "retrofuturismo",
+      "space-age"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Afrofuturism"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "arte-generativa",
+    "epoca": "desde os anos 1960",
+    "definicao": "Arte feita por um sistema de regras: quem cria escreve o processo, e a máquina, o acaso ou a matemática decide o resto.",
+    "sinais": [
+      "muitas variações da mesma regra",
+      "linhas, partículas ou malhas em grande quantidade",
+      "ordem com um pouco de acaso"
+    ],
+    "piada": "A versão 212 era perfeita. Ninguém anotou a semente.",
+    "nota": "Georg Nees expôs desenhos feitos por computador em fevereiro de 1965, e Vera Molnár está entre as primeiras mulheres a usar a máquina na arte. Hoje o nome também aparece ligado à IA, mas a ideia é bem mais antiga.",
+    "veja_tambem": [
+      "op-art",
+      "ascii-art",
+      "glitch"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Generative_art",
+      "https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "ascii-art",
+    "epoca": "desde os anos 1960",
+    "definicao": "Imagem montada só com letras, números e sinais do teclado.",
+    "sinais": [
+      "figura feita de caracteres, sem linha desenhada",
+      "fonte de largura fixa",
+      "sombra feita com sinais mais cheios ou mais vazios"
+    ],
+    "piada": "Trocaram a fonte do e-mail e o gato virou neve.",
+    "nota": "O padrão ASCII é de 1963 e tem 95 sinais que dá para imprimir. Entre as imagens mais antigas que se conhecem estão as de Kenneth Knowlton, feitas por volta de 1966 nos Bell Labs. Só funciona direito com fonte de largura fixa, como a Courier.",
+    "veja_tambem": [
+      "terminal-retro",
+      "web-1-0",
+      "dithering"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/ASCII_art"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "estencil",
+    "epoca": "técnica antiga, forte na rua desde os anos 1980",
+    "definicao": "Desenho feito com molde vazado: a tinta passa só pelos furos e deixa a imagem na parede, no papel ou no tecido.",
+    "sinais": [
+      "bordas duras e áreas chapadas",
+      "pontes que seguram o miolo das letras",
+      "névoa de spray em volta"
+    ],
+    "piada": "O miolo do O caiu. Agora é uma bola.",
+    "nota": "O mesmo molde repete a imagem muitas vezes, rápido e barato, e por isso serviu à política e à arte urbana. Blek le Rat começou a pintar ratos em Paris no início dos anos 1980; Banksy, em Bristol, nos anos 1990.",
+    "veja_tambem": [
+      "grafite-e-hip-hop",
+      "serigrafia",
+      "punk-zine"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Stencil",
+      "https://en.wikipedia.org/wiki/Street_stencil"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "linogravura",
+    "epoca": "desde o início do século 20",
+    "definicao": "Gravura em relevo: o desenho é cavado numa placa de linóleo, e só o que fica em pé recebe tinta.",
+    "sinais": [
+      "contraste forte, sem meio-tom",
+      "marcas da goiva nas áreas claras",
+      "traço grosso e canto seco"
+    ],
+    "piada": "Lembrou que a imagem sai espelhada? Tarde demais.",
+    "nota": "É parente da xilogravura, com uma placa mais fácil de cortar, e por isso virou aula de arte em muitas escolas. Matisse e Picasso também usaram. Picasso mostrou que dá para imprimir várias cores com uma placa só, cavando um pouco mais a cada cor.",
+    "veja_tambem": [
+      "cordel-xilogravura-popular",
+      "expressionismo",
+      "letterpress"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Linocut"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "mosaico",
+    "epoca": "desde o terceiro milênio a.C.",
+    "definicao": "Imagem montada com pedacinhos de pedra, vidro ou cerâmica, lado a lado, presos numa superfície.",
+    "sinais": [
+      "peças pequenas com rejunte aparente",
+      "contornos feitos de cacos",
+      "brilho que muda conforme a luz"
+    ],
+    "piada": "Pixel art com rejunte.",
+    "nota": "A história começa na Mesopotâmia. As figuras se espalharam na Grécia e em Roma, e o Império Bizantino levou a técnica ao auge, entre os séculos 6 e 15.",
+    "veja_tambem": [
+      "arte-bizantina",
+      "arte-romana",
+      "pixel-art"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Mosaic"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "vitral",
+    "epoca": "desde a Idade Média, nas igrejas da Europa",
+    "definicao": "Vidro colorido cortado em pedaços e unido por tiras de chumbo: a imagem só acende quando a luz atravessa.",
+    "sinais": [
+      "contorno escuro e grosso entre as cores",
+      "cores intensas e translúcidas",
+      "figuras divididas em recortes"
+    ],
+    "piada": "Em dia nublado, a obra tira folga.",
+    "nota": "A cor vem de sais metálicos misturados ao vidro: o cobalto, por exemplo, faz o azul que deu fama à Catedral de Chartres. Mais tarde, as luminárias de Louis Comfort Tiffany levaram o vidro colorido para dentro de casa.",
+    "veja_tambem": [
+      "gotico",
+      "art-nouveau",
+      "mosaico"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Stained_glass"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "tecnica-mista",
+    "epoca": "desde 1912",
+    "definicao": "Obra que junta materiais diferentes na mesma peça: tinta, papel, tecido, madeira, objeto achado.",
+    "sinais": [
+      "materiais que não costumam andar juntos",
+      "relevo e textura de verdade",
+      "camadas coladas, pintadas ou costuradas"
+    ],
+    "piada": "Na ficha técnica: tinta, papel e o que tinha na gaveta.",
+    "nota": "Uma colagem de Picasso de 1912, Natureza-morta com Cadeira de Palhinha, costuma ser citada como a primeira obra moderna do tipo: tem papel, tecido, tinta e corda. Não é o mesmo que multimídia, que soma som, vídeo ou interação.",
+    "veja_tambem": [
+      "colagem",
+      "cubismo",
+      "dadaismo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Mixed_media",
+      "https://en.wikipedia.org/wiki/Still_Life_with_Chair_Caning"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "duotone",
+    "epoca": "herança da impressão em retícula",
+    "definicao": "Foto reduzida a duas cores: uma puxa as sombras e a outra, as luzes.",
+    "sinais": [
+      "só duas cores na foto inteira",
+      "sombra numa cor, luz na outra",
+      "contraste alto e pouco detalhe"
+    ],
+    "piada": "Foto ruim em duas cores vira conceito.",
+    "nota": "Na gráfica, são duas retículas sobrepostas, em geral preto com azul, amarelo, marrom ou vermelho, para dar corpo aos meios-tons. Na tela, virou um jeito rápido de dar a mesma cara a fotos de origens diferentes.",
+    "veja_tambem": [
+      "reticula-halftone",
+      "risografia",
+      "preto-e-branco"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Duotone"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "retrofuturismo",
+    "epoca": "nome dos anos 1980, em alta nos anos 2020",
+    "definicao": "O futuro como se imaginava no passado: carro voador, robô de lata e cidade em cúpula de vidro.",
+    "sinais": [
+      "tecnologia impossível com forma antiga",
+      "curvas, aletas e cromados de meados do século 20",
+      "paleta e textura de revista velha"
+    ],
+    "piada": "Prometeram carro voador. Entregaram reunião por vídeo.",
+    "nota": "O dicionário Oxford cita um uso da palavra num anúncio da Bloomingdale’s de 1983. A série de jogos Fallout é um exemplo conhecido, com um futuro que parou nos anos 1950. Não é o mesmo que futurismo, que olhava para a frente.",
+    "veja_tambem": [
+      "space-age",
+      "googie-era-atomica",
+      "futurista"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Retrofuturism"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "wabi-sabi",
+    "epoca": "tradição japonesa, com raízes budistas",
+    "definicao": "A beleza do que é simples, gasto e imperfeito, e que um dia vai acabar.",
+    "sinais": [
+      "assimetria e superfície irregular",
+      "material natural com a marca do tempo",
+      "pouca coisa em cena e cor calma"
+    ],
+    "piada": "Seu rascunho não é wabi-sabi. É rascunho.",
+    "nota": "Wabi costuma ser traduzido como beleza sóbria e contida; sabi, como pátina rústica. Um parente próximo é o kintsugi, que conserta cerâmica quebrada com laca e pó de ouro, prata ou platina e deixa o remendo à vista.",
+    "veja_tambem": [
+      "rustico",
+      "artesanal-handmade",
+      "minimalismo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Wabi-sabi",
+      "https://en.wikipedia.org/wiki/Kintsugi"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "preto-e-branco",
+    "epoca": "desde o século 19",
+    "definicao": "Fotografia sem cor: luz, sombra, forma e textura contam tudo.",
+    "sinais": [
+      "só tons de cinza, do preto ao branco",
+      "textura e luz no lugar da cor",
+      "contraste escolhido a dedo"
+    ],
+    "piada": "Tirou a cor e o café da manhã ficou existencial.",
+    "nota": "Já foi limite do filme; hoje é escolha. Por volta de 1939, Ansel Adams e Fred Archer criaram o Sistema de Zonas, um método para controlar exposição e revelação e decidir quanto detalhe sobra em cada tom.",
+    "veja_tambem": [
+      "alto-contraste",
+      "analogico",
+      "documental"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Monochrome_photography",
+      "https://en.wikipedia.org/wiki/Zone_System"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "dupla-exposicao",
+    "epoca": "do filme ao digital",
+    "definicao": "Duas imagens no mesmo quadro: uma foto por cima da outra, com as duas à vista.",
+    "sinais": [
+      "silhueta preenchida por outra cena",
+      "partes transparentes, com ar de fantasma",
+      "duas escalas na mesma imagem"
+    ],
+    "piada": "Perfil com floresta dentro: já pode ser cartaz de série.",
+    "nota": "No filme, basta abrir o obturador duas vezes sem avançar o rolo, e muita gente fez isso sem querer. No computador, o efeito sai de duas camadas e um modo de mesclagem.",
+    "veja_tambem": [
+      "colagem",
+      "surrealismo",
+      "analogico"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Multiple_exposure"
+    ],
+    "verificado_em": "2026-12-23"
   }
 ]

@@ -91,20 +91,24 @@ PROJETOS  ──feito por──▶  PESSOAS
 
 ## 4. Taxonomia
 
-### 4.1 As 34 disciplinas (as mesmas para Projetos e Pessoas)
+### 4.1 As 52 disciplinas (as mesmas para Projetos e Pessoas)
 
-É uma lista só, compartilhada pelos dois eixos. Para a navegação não virar uma parede de botões, as disciplinas ficam agrupadas em 9 famílias. O número de cada uma é fixo e entra no código de catálogo (§5): disciplina nova ganha o próximo número livre, mesmo que entre numa família antiga (é o caso de Storytelling, 26).
+É uma lista só, compartilhada pelos dois eixos. Para a navegação não virar uma parede de botões, as disciplinas ficam agrupadas em 10 famílias. O número de cada uma é fixo e entra no código de catálogo (§5): disciplina nova ganha o próximo número livre, mesmo que entre numa família antiga (é o caso de Storytelling, 26).
 
-**Ordem e números (2026-12-12):** no site, as famílias e as disciplinas seguem uma ordem de leitura, não a numeração: do plano ao tempo, ao objeto, à tela, ao público, aos sistemas e à IA (Gráfico & Tipografia → Marca & Identidade visual → Imagem → Movimento → Objeto & Ofício → Digital & Interação → Conteúdo & Social → Sistemas & Futuro → Criação com IA; dentro de cada família, do fundamento ao derivado, por exemplo Branding → Redesign → Voz de marca). A ordem vive em `src/data/taxonomia.js`. Os números não aparecem nas listas, só no código das obras. A definição de uma frase de cada disciplina, que aparece no glossário, fica em `src/data/disciplinas.json` e `src/data/en/disciplinas.json`.
+**Ordem e números (2026-12-12):** no site, as famílias e as disciplinas seguem uma ordem de leitura, não a numeração: do plano ao tempo, ao objeto, ao espaço, à tela, ao público, aos sistemas e à IA (Gráfico & Tipografia → Marca & Identidade visual → Imagem → Movimento → Objeto & Ofício → Espaço → Digital & Interação → Conteúdo & Social → Sistemas & Futuro → Criação com IA; dentro de cada família, do fundamento ao derivado, por exemplo Branding → Redesign → Voz de marca). A ordem vive em `src/data/taxonomia.js`. Os números não aparecem nas listas, só no código das obras. A definição de uma frase de cada disciplina, que aparece no glossário, fica em `src/data/disciplinas.json` e `src/data/en/disciplinas.json`.
 
 | Nº | Família | Disciplina | Escopo (o que entra) |
 |---|---|---|---|
 | 01 | **Marca & Identidade visual** | Branding | sistemas de identidade: símbolo, tipografia, cor, aplicações |
 | 02 | | Redesign | a mudança de uma marca, produto ou interface, sempre com antes e depois |
 | 03 | | Voz de marca | como a marca fala: tom, microcopy, notificações, naming, manifesto, redes. Exemplo-padrão: Duolingo |
-| 04 | **Gráfico & Tipografia** | Design gráfico | cartazes, sinalização, peças avulsas |
+| 35 | | Design de logotipo | o logo como obra: símbolo, monograma, palavra desenhada, escudo |
+| 04 | **Gráfico & Tipografia** | Design gráfico | peças avulsas e sistemas gráficos (cartaz e sinalização têm disciplina própria desde 2026-12-23) |
 | 05 | | Design editorial | livros, revistas, jornais, publicações digitais |
 | 32 | | Tipografia | desenho de letras: fontes, famílias tipográficas e letreiros |
+| 36 | | Design de cartaz | cartazes de rua, cinema, show e causa |
+| 37 | | Design de ícones | pictogramas, famílias de ícones, ícones de aplicativo |
+| 38 | | Visualização de dados | gráficos, mapas, infográficos e telas de dados |
 | 06 | **Objeto & Ofício** | Design de produto | objetos, eletrônicos, utensílios |
 | 33 | | Design de móveis | cadeiras, mesas, estantes, da peça de série à edição limitada |
 | 07 | | Design de embalagem | embalagens, rótulos, unboxing |
@@ -112,17 +116,31 @@ PROJETOS  ──feito por──▶  PESSOAS
 | 27 | | Design têxtil | tecidos e estampas: padronagem, tecelagem e malharia industrial, coleções de tecido |
 | 28 | | Design de superfície | padrões aplicados a qualquer superfície: papel de parede, azulejo, louça, papelaria, revestimentos |
 | 29 | | Design de moda | coleções, roupas, calçados e acessórios |
+| 43 | | Design de brinquedos | brinquedos e jogos de mesa |
+| 44 | | Design de joias | joias e bijuterias |
+| 45 | | Design automotivo | carros, motos e outros veículos a motor (bicicleta fica em Design de produto) |
+| 46 | **Espaço** | Arquitetura | edifícios e cidades |
+| 47 | | Design de interiores | ambientes por dentro |
+| 48 | | Paisagismo | jardins, praças e parques |
+| 49 | | Design de exposições | expografia: percurso, suportes, luz e textos de uma mostra |
+| 50 | | Cenografia e figurino | cenários, figurinos, objetos de cena e vitrines |
+| 51 | | Sinalização | placas, mapas, letreiros e grafismos no ambiente |
 | 09 | **Digital & Interação** | UI/UX & Web design | sites, apps e produtos digitais |
 | 10 | | Design digital | ⚠ definir. Proposta: peças para tela que não são interface (campanhas, key visuals, arte generativa) |
-| 11 | | Interatividade | ⚠ definir. Proposta: instalações, experiências interativas, WebGL, realidade aumentada e virtual |
+| 11 | | Interatividade | ⚠ definir. Proposta: instalações, experiências interativas, WebGL (realidade aumentada e virtual é a 52) |
 | 12 | | Design de jogos | direção de arte, interface de jogo, jogos inteiros |
+| 52 | | Realidade aumentada e virtual | camadas digitais no mundo real e mundos virtuais |
 | 13 | **Imagem** | Ilustração e design 2D | ilustração, lettering, pintura digital, personagens 2D |
 | 14 | | Ilustração e design 3D | modelagem, render, personagens e cenas 3D |
 | 34 | | Design de mascotes | personagens que falam por uma marca, um evento ou um time |
 | 15 | | Fotografia | séries, ensaios e campanhas fotográficas |
+| 39 | | Direção de arte | a aparência do conjunto: luz, cenário, elenco, cor, tipografia |
+| 40 | | Belas artes | pintura, desenho, escultura, gravura, instalação |
+| 41 | | Arte urbana | murais, grafite, estêncil, lambe-lambe, intervenções |
 | 16 | **Movimento** | Vídeo | filmes publicitários, videoclipes, curtas: direção e fotografia |
 | 17 | | Motion graphics | marcas em movimento, vinhetas, aberturas, tipografia animada |
 | 18 | | Efeitos especiais | VFX, composição, CGI em cinema e publicidade |
+| 42 | | Animação | desenho animado, stop motion, animação 3D e de personagem |
 | 19 | **Conteúdo & Social** | Social media design | sistemas visuais para redes, campanhas, templates |
 | 20 | | Criação de conteúdo | séries, canais e perfis que são referência de formato |
 | 26 | | Storytelling | ⚠ definir. Proposta: a narrativa como obra: campanhas, manifestos, cases e séries cuja força está em como a história é contada |
@@ -157,15 +175,15 @@ Candidatos para depois do lançamento: podcasts, newsletters, museus e acervos, 
 
 Cada projeto leva de **1 a 3 estéticas**, a principal primeiro. As pessoas herdam as estéticas recorrentes dos projetos delas (cálculo automático). Cada estética tem um verbete no glossário, e o verbete mostra sozinho todas as obras do catálogo que a usam.
 
-São 162 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
+São 177 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
 
 **1. Antes de 1900:** Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts
 
 **2. Vanguardas e modernismo (1890–1945):** Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Abstracionismo · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up
 
-**3. Pós-guerra (1945–1979):** Estilo Internacional Suíço · Mid-century modern · Concretismo · Neoconcretismo · Expressionismo abstrato · Googie / Era atômica · Space age · Pop art · Op art · Arte cinética · Psicodelia · Tropicália · Minimalismo · Hard-edge · Fluxus · Hiper-realismo
+**3. Pós-guerra (1945–1979):** Estilo Internacional Suíço · Mid-century modern · Design escandinavo · Concretismo · Neoconcretismo · Expressionismo abstrato · Googie / Era atômica · Space age · Pop art · Op art · Arte cinética · Psicodelia · Tropicália · Minimalismo · Hard-edge · Fluxus · Arte conceitual · Hiper-realismo
 
-**4. Pós-modernos e subculturas (1980–1999):** Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Steampunk · Superflat
+**4. Pós-modernos e subculturas (1980–1999):** Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Afrofuturismo · Steampunk · Superflat
 
 **5. Internet e nostalgia digital (2000 →):** Y2K · Frutiger Aero · Web 1.0 · Vaporwave · Synthwave / Outrun · Acid graphics · Cottagecore · Dark academia · Whimsigoth · Kawaii · Lo-fi · Solarpunk
 
@@ -173,17 +191,17 @@ São 162 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro 
 
 **7. Ilustração e traço:** Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Estilo Disney · Estilo Pixar · Quadrinhos · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground
 
-**8. Textura e técnica (quando a técnica vira estética):** Risografia · Serigrafia · Letterpress · Retícula / halftone · Xerox · Colagem · Overpainting · Papercraft · Aquarela · Guache · Grão de filme · Glitch · Dithering · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado
+**8. Textura e técnica (quando a técnica vira estética):** Risografia · Serigrafia · Estêncil · Linogravura · Letterpress · Retícula / halftone · Duotone · Xerox · Colagem · Técnica mista · Overpainting · Papercraft · Mosaico · Vitral · Aquarela · Guache · Grão de filme · Glitch · Dithering · Arte generativa · ASCII art · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado
 
-**9. Atitude e tom:** Maximalismo · Rústico · Artesanal / handmade · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Brega / kitsch · Vernacular popular brasileiro (letreiros pintados à mão) · Tropical · Neon noturno · Corporativo · Lúdico
+**9. Atitude e tom:** Maximalismo · Rústico · Artesanal / handmade · Wabi-sabi · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Retrofuturismo · Brega / kitsch · Vernacular popular brasileiro (letreiros pintados à mão) · Tropical · Neon noturno · Corporativo · Lúdico
 
-**10. Fotografia:** Analógico · Flash direto · Cinematográfico · Alto contraste · Pastel / dreamy · Documental · Boudoir · Portrait · Still life
+**10. Fotografia:** Analógico · Flash direto · Cinematográfico · Alto contraste · Preto e branco · Dupla exposição · Pastel / dreamy · Documental · Boudoir · Portrait · Still life
 
 Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e os 38 termos da Biblioteca de Design.
 
 ### 4.4 Glossário (em Aprender → Entender)
 
-O glossário reúne **as estéticas, os termos do ofício e as 34 disciplinas**, nessa ordem, com atalhos para as três partes no alto da página. É rápido e direto: uma frase que explica e, nas estéticas e nos termos, uma piada.
+O glossário reúne **as estéticas, os termos do ofício e as 52 disciplinas**, nessa ordem, com atalhos para as três partes no alto da página. É rápido e direto: uma frase que explica e, nas estéticas e nos termos, uma piada.
 
 **Prévia no hover (2026-12-23):** ao passar o mouse, ou ao chegar pelo teclado, em uma estética ou disciplina que já tem obra, aparece a imagem de um projeto, com título, autoria e ano. A caixa é `src/components/Previa.astro` e a escolha da obra fica em `src/lib/previa.js`. No toque nada muda, e item sem obra segue sem prévia.
 
@@ -447,7 +465,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 - Prancheta infinita na home (§10)
 - Listagens com filtros por família, disciplina, estética, selo, década e país. Os filtros ficam no endereço, então qualquer recorte vira link.
 - Ficha de projeto em formato de etiqueta de museu, com obras relacionadas (mesma autoria, mesma estética)
-- Pessoas filtráveis pelas mesmas áreas do catálogo: as 9 famílias, as 34 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
+- Pessoas filtráveis pelas mesmas áreas do catálogo: as 10 famílias, as 52 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
   - **Ranking** (desde 2026-12-23): página dentro de Pessoas, com atalho no alto da lista. Conta quantas obras do catálogo cada estúdio e cada designer assina, a partir da autoria das fichas (`ranking()`, em `src/lib/dados.js`), e se refaz a cada build. Só entra quem tem duas obras ou mais; empate divide a posição. Filiais e nomes antigos de uma mesma agência se juntam em `escritorios`, no `src/data/autoria.json`. Ficam fora "Autoria não identificada" e as equipes internas. A página diz que a conta mede presença, não talento.
   - Não há página por pessoa (decisão de 2026-12-12). A lista sai da autoria das obras e só tem gente: marcas, estúdios, empresas, órgãos e equipes internas ficam fora (`src/data/autoria.json`, que também desfaz duplas como Kuntzel + Deygas em duas pessoas). Cada nome herda as disciplinas e as estéticas das obras que assina e ganha um código interno `P-001`, em ordem alfabética, que não aparece na página.
   - A página é separada por área, na ordem do site. Quem tem obra em mais de uma área aparece em cada uma, com as obras daquela área.
@@ -992,6 +1010,8 @@ gef/
   - **O que não é trabalho oficial fica dito na ficha:** Paris 2024 é proposta não selecionada, e o título avisa; Home Is a Feeling não tem ligação com a IKEA; Dope Sound é conceito; Disney Nationality Archive é peça de concurso; a campanha do São Paulo consta como não aprovada no arquivo do clube. As imagens de Home Is a Feeling e as simulações da CHOPPED foram feitas com ajuda de IA, como os projetos declaram.
   - **Créditos e licenças:** a página da Offwall que chegou no pedido é uma republicação de outro perfil do Behance; a ficha aponta para a original. Obras com licença CC BY-NC-ND aparecem inteiras, só com o fundo estendido até a proporção do print.
 - **2026-12-23, cinco obras:** a pedido do Julio, o catálogo vai a 391.
+- **2026-12-23, categorias novas:** o Julio pediu as categorias, estéticas e termos que faltassem e mandou a lista de campos criativos do Behance, sem o que não for design, arte, motion ou vídeo. Entram 18 disciplinas (35 a 52), a família **Espaço** (Spaces, com arquitetura, interiores, paisagismo, exposições, cenografia e sinalização), 15 estéticas e 23 termos em três grupos novos do glossário (gêneros de fotografia, vídeo e movimento, interface e produto digital), todos com fontes. São 52 disciplinas em 10 famílias, 177 estéticas e 96 termos. Ficaram de fora culinária, arranjos de flores, maquiagem, música, educação, programação, estilização de comida, artes cênicas, modelagem de passarela e escrita.
+- **2026-12-23, obras nas categorias novas:** a disciplina principal de cada obra não muda; a nova entra no fim da lista. **Design de logotipo** só vale para obra cuja imagem é o próprio logo (70). Cartaz tem 7; Visualização de dados e Animação, 5 cada; Direção de arte, 3. As outras 13 seguem em curadoria. Das estéticas, Duotone tem 2 e ASCII art, Arte generativa, Afrofuturismo e Preto e branco têm 1 cada (Yann Calinski trocou Alto contraste por Preto e branco, porque o limite é de 3).
   - **Ilustração 2D:** Nike Sports Bra, de Camila Rosa com a agência Live (2021), e This Is Random #18, de Sebastian Cestaro (2026).
   - **Ilustração 3D:** Wicked Tales, de Tzeho Lai (2026), primeira obra do catálogo com a estética Estilo Pixar.
   - **Embalagem:** Real Company, do estúdio The Brand Side (2025).

@@ -1395,5 +1395,433 @@
       "https://en.wikipedia.org/wiki/Satire"
     ],
     "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "retoque",
+    "nome": "Retoque",
+    "en": "Photo retouching",
+    "para": "Retouching",
+    "grupo": "tecnicas",
+    "definicao": "Ajuste fino de uma foto: tirar uma mancha, equilibrar a pele, limpar o fundo, sem trocar a imagem por outra.",
+    "nota": "É mais antigo que o computador: já se fazia com tinta, pincel e aerógrafo. O limite muda com o uso. Em jornalismo, não se altera o que a cena mostrava; em publicidade e moda, corpo e pele inventados rendem crítica há muito tempo.",
+    "piada": "Tirou a espinha, a olheira e, sem querer, um dedo.",
+    "veja_tambem": [
+      "fotografia-de-beleza",
+      "fotojornalismo",
+      "efeitos-especiais"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Photograph_manipulation"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "modelagem-3d",
+    "nome": "Modelagem 3D",
+    "en": "3D modeling",
+    "grupo": "tecnicas",
+    "definicao": "Construção da forma de um objeto no computador, com pontos, arestas e faces num espaço de três dimensões.",
+    "nota": "Dá para modelar à mão, por regras ou a partir de um escaneamento. O objeto de teste mais famoso é o bule de Utah, que Martin Newell fez em 1975, a partir do bule que tinha em casa.",
+    "piada": "A xícara ficou pronta em dez minutos. A alça, na quinta-feira.",
+    "veja_tambem": [
+      "ilustracao-3d",
+      "low-poly",
+      "visualizacao-arquitetonica"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/3D_modeling",
+      "https://en.wikipedia.org/wiki/Utah_teapot"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "visualizacao-arquitetonica",
+    "nome": "Visualização arquitetônica",
+    "en": "Architectural visualization",
+    "para": "Archviz",
+    "grupo": "tecnicas",
+    "definicao": "Imagem ou animação que mostra um projeto de arquitetura antes de ele existir.",
+    "nota": "No meio, atende por archviz. Hoje costuma sair de um modelo 3D com luz e materiais realistas, mas a perspectiva pintada à mão cumpre o mesmo papel.",
+    "piada": "No render, toda vaga de garagem está livre.",
+    "veja_tambem": [
+      "arquitetura",
+      "modelagem-3d",
+      "hiper-realismo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Architectural_illustration"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "marcenaria",
+    "nome": "Marcenaria",
+    "en": "Woodworking",
+    "grupo": "tecnicas",
+    "definicao": "Trabalho em madeira para fazer móveis e objetos: cortar, encaixar, lixar e dar acabamento.",
+    "nota": "Muita peça se sustenta só no encaixe. O rabo de andorinha, comum em gavetas, resiste a ser puxado e, depois de colado, dispensa prego e parafuso.",
+    "piada": "Meça duas vezes, corte uma, compre outra tábua.",
+    "veja_tambem": [
+      "artesanato",
+      "design-de-moveis",
+      "artesanal-handmade"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Woodworking",
+      "https://en.wikipedia.org/wiki/Dovetail_joint"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "colorizacao",
+    "nome": "Colorização",
+    "en": "Coloring",
+    "grupo": "tecnicas",
+    "definicao": "Etapa que põe cor num desenho já feito a traço, comum em quadrinhos e ilustração.",
+    "nota": "Em boa parte do século 20, a cor dos quadrinhos era pintada com pincel e corante num guia, e dali saíam as chapas de impressão. Desde o fim do século, o trabalho é quase todo digital. Quem faz assina como colorista.",
+    "piada": "Foram só trezentos baldinhos de tinta na página quatro.",
+    "veja_tambem": [
+      "quadrinhos",
+      "line-art",
+      "cel-shading"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Colorist"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "fotografia-de-moda",
+    "nome": "Fotografia de moda",
+    "en": "Fashion photography",
+    "grupo": "generos-de-fotografia",
+    "definicao": "Fotografia que mostra roupas e acessórios e, junto com eles, um jeito de viver.",
+    "nota": "Em 1911, Edward Steichen fotografou vestidos de Paul Poiret para a revista Art et Décoration, marco simbólico da fotografia de moda moderna. A popularidade cresceu a partir dos anos 1930. Sai em campanha, em catálogo e em editorial, e cada um pede uma coisa.",
+    "piada": "Casaco de lã sintética, sol de janeiro, ninguém reclama.",
+    "veja_tambem": [
+      "design-de-moda",
+      "ilustracao-de-moda",
+      "luxo-editorial"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Fashion_photography"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "fotografia-de-produto",
+    "nome": "Fotografia de produto",
+    "en": "Product photography",
+    "grupo": "generos-de-fotografia",
+    "definicao": "Foto feita para mostrar um produto com clareza: forma, cor, material e tamanho.",
+    "nota": "A versão mais direta é o packshot, o produto com a embalagem, muitas vezes sobre fundo branco. A outra é a foto de uso, com o produto na mão de alguém ou num ambiente. Luz controlada faz a maior parte do trabalho.",
+    "piada": "Quarenta minutos limpando a mesma impressão digital.",
+    "veja_tambem": [
+      "design-de-embalagem",
+      "still-life",
+      "fotografia-publicitaria"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Packshot",
+      "https://www.adobe.com/creativecloud/photography/type/product-photography.html"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "fotografia-publicitaria",
+    "nome": "Fotografia publicitária",
+    "en": "Advertising photography",
+    "grupo": "generos-de-fotografia",
+    "definicao": "Fotografia feita para vender um produto, um serviço ou uma ideia, a partir de um briefing.",
+    "nota": "Quase sempre é trabalho de equipe, com direção de arte, produção, luz e pós-produção. Cabe de tudo, do retrato à arquitetura, porque o que define o gênero é o uso da imagem, e não o assunto.",
+    "piada": "Vinte pessoas no estúdio para a mão parecer espontânea.",
+    "veja_tambem": [
+      "publicidade",
+      "direcao-de-arte",
+      "fotografia-de-produto"
+    ],
+    "fontes": [
+      "https://www.adobe.com/creativecloud/photography/type/commercial-photography.html"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "fotografia-de-beleza",
+    "nome": "Fotografia de beleza",
+    "en": "Beauty photography",
+    "grupo": "generos-de-fotografia",
+    "definicao": "Close de rosto, pele, cabelo ou maquiagem, com luz que valoriza textura e cor.",
+    "nota": "Uma ferramenta clássica é o beauty dish, refletor em forma de prato que dá uma luz no meio do caminho entre a direta e a difusa. O gênero serve a campanhas e revistas, e é onde o excesso de retoque mais aparece.",
+    "piada": "“Quase sem maquiagem.” Levou só duas horas.",
+    "veja_tambem": [
+      "retoque",
+      "portrait",
+      "fotografia-de-moda"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Beauty_dish",
+      "https://en.wikipedia.org/wiki/Fashion_photography"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "fotografia-de-comida",
+    "nome": "Fotografia de comida",
+    "en": "Food photography",
+    "grupo": "generos-de-fotografia",
+    "definicao": "Fotografia que dá fome: pratos e ingredientes em cena para cardápio, embalagem, revista ou anúncio.",
+    "nota": "Costuma ter alguém só para arrumar a comida, o food styling. Truques antigos incluem cola branca no lugar do leite e gelo de acrílico. Exagero dá problema: redes de lanchonete já foram processadas por mostrar na foto um produto maior que o servido.",
+    "piada": "O prato esfriou há três horas. A luz continua linda.",
+    "veja_tambem": [
+      "still-life",
+      "design-de-embalagem",
+      "fotografia-publicitaria"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Food_photography"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "fotografia-de-arquitetura",
+    "nome": "Fotografia de arquitetura",
+    "en": "Architectural photography",
+    "grupo": "generos-de-fotografia",
+    "definicao": "Fotografia de prédios e espaços que procura ser bonita e fiel ao projeto.",
+    "nota": "A regra clássica é manter as linhas verticais retas, com câmera de grande formato, lente tilt-shift ou correção depois. Julius Shulman passou uns setenta anos registrando a arquitetura moderna de Los Angeles e arredores.",
+    "piada": "Esperou o sol, a nuvem e a van da entrega sair.",
+    "veja_tambem": [
+      "arquitetura",
+      "brutalismo",
+      "visualizacao-arquitetonica"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Architectural_photography"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "fotojornalismo",
+    "nome": "Fotojornalismo",
+    "en": "Photojournalism",
+    "grupo": "generos-de-fotografia",
+    "definicao": "Fotografia que conta uma notícia, com o compromisso de mostrar o que aconteceu.",
+    "nota": "Segue regras éticas mais rígidas que as de gêneros vizinhos, como a foto documental e a de rua. A Leica de 35 mm, de 1925, deu agilidade a quem fotografava e ajudou a abrir o caminho das grandes revistas ilustradas.",
+    "piada": "Sem pose, sem filtro, sem segunda chance.",
+    "veja_tambem": [
+      "documental",
+      "design-editorial",
+      "retoque"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Photojournalism"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "direcao-de-fotografia",
+    "nome": "Direção de fotografia",
+    "en": "Cinematography",
+    "grupo": "video-e-movimento",
+    "definicao": "O desenho da imagem de um filme: luz, lente, enquadramento e movimento de câmera.",
+    "nota": "Quem assina comanda as equipes de câmera e de luz e decide, com a direção, como cada cena vai parecer. Muitas vezes acompanha a cor até o fim. A ASC, primeira associação da área, nasceu em Hollywood em 1919.",
+    "piada": "Três horas esperando uma nuvem sair da frente.",
+    "veja_tambem": [
+      "video",
+      "cinematografico",
+      "correcao-de-cor"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Cinematographer",
+      "https://en.wikipedia.org/wiki/Cinematography"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "montagem",
+    "nome": "Montagem",
+    "en": "Film editing",
+    "grupo": "video-e-movimento",
+    "definicao": "Escolher, cortar e juntar planos para que a história ande.",
+    "nota": "Por volta de 1918, Lev Kuleshov intercalou o mesmo rosto de um ator com um prato de sopa, uma criança e um caixão, para mostrar que o corte muda o que se lê no rosto. Quando é boa, quase ninguém nota: o apelido é arte invisível.",
+    "piada": "O melhor plano do filme ficou de fora. Era o seu preferido.",
+    "veja_tambem": [
+      "video",
+      "storyboard",
+      "direcao-de-fotografia"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Film_editing"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "correcao-de-cor",
+    "nome": "Correção de cor",
+    "en": "Color grading",
+    "grupo": "video-e-movimento",
+    "definicao": "Ajuste de cor, contraste e luz depois da filmagem, para igualar os planos e dar clima ao filme.",
+    "nota": "Há quem separe em duas etapas: corrigir, para que tudo pareça filmado na mesma hora, e dar o tom, o grading do inglês. No fim dos anos 1990, filmes como Pleasantville ajudaram a levar o processo para o computador.",
+    "piada": "Azul na sombra, laranja na pele, pipoca no colo.",
+    "veja_tambem": [
+      "direcao-de-fotografia",
+      "cinematografico",
+      "duotone"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Color_grading"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "design-de-som",
+    "nome": "Design de som",
+    "en": "Sound design",
+    "grupo": "video-e-movimento",
+    "definicao": "Criação do que se ouve num filme, num jogo ou num produto: ruídos, ambientes, efeitos e silêncio.",
+    "nota": "No cinema, Francis Ford Coppola deu o título de sound designer a Walter Murch. Muito do que se ouve não veio da cena: passos e tecidos costumam ser refeitos em estúdio, no processo chamado foley. Vale também para telas, onde um toque curto avisa que o pagamento passou.",
+    "piada": "A tempestade era uma chapa de metal com muita vontade.",
+    "veja_tambem": [
+      "video",
+      "animacao",
+      "design-de-jogos"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Sound_design",
+      "https://en.wikipedia.org/wiki/Foley_(sound_design)"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "gif-animado",
+    "nome": "GIF animado",
+    "en": "Animated GIF",
+    "para": "GIFs",
+    "grupo": "video-e-movimento",
+    "definicao": "Sequência curta de quadros num arquivo só, que roda sozinha e costuma se repetir sem fim.",
+    "nota": "O formato é de 1987, da CompuServe, e usa até 256 cores por quadro. O Netscape 2.0 trouxe a repetição em 1995. Steve Wilhite, que liderou a equipe, falava “djif”; a maioria das pessoas prefere o g de gato.",
+    "piada": "Três segundos de vídeo, doze megas de arquivo.",
+    "veja_tambem": [
+      "web-1-0",
+      "dithering",
+      "motion-graphics"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/GIF"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "projecao-mapeada",
+    "nome": "Projeção mapeada",
+    "en": "Projection mapping",
+    "grupo": "video-e-movimento",
+    "definicao": "Vídeo projetado sobre um objeto ou prédio, com a imagem ajustada à forma de cada superfície.",
+    "nota": "Em 1969, a casa mal-assombrada da Disneyland já projetava rostos que cantavam em cima de bustos. Hoje aparece em fachadas, shows e teatro. Um programa guarda o modelo do objeto e ajusta a imagem para o projetor.",
+    "piada": "O prédio dançou. O síndico quer conversar.",
+    "veja_tambem": [
+      "instalacao-artistica",
+      "arquitetura",
+      "interatividade"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Projection_mapping"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "arquitetura-da-informacao",
+    "nome": "Arquitetura da informação",
+    "en": "Information architecture",
+    "grupo": "produto-digital",
+    "definicao": "Organização do conteúdo de um site ou aplicativo para que as pessoas encontrem o que procuram.",
+    "nota": "Decide nomes, grupos, menus e caminhos antes de existir qualquer tela. O termo é de Richard Saul Wurman. Na web, a referência é o livro de Louis Rosenfeld e Peter Morville, com edições de 1998 a 2015.",
+    "piada": "Fica em Menu, Mais, Outros, Geral. Óbvio.",
+    "veja_tambem": [
+      "ui-ux-web",
+      "wireframe",
+      "teste-de-usabilidade"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Information_architecture"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "wireframe",
+    "nome": "Wireframe",
+    "en": "Wireframe",
+    "para": "Wireframes",
+    "grupo": "produto-digital",
+    "definicao": "Esqueleto de uma tela: mostra o que vai onde, sem cor, foto nem tipografia final.",
+    "nota": "Serve para discutir função e prioridade antes da aparência. Pode ser papel e caneta ou uma versão mais detalhada no computador. É rápido e barato de mudar, e a graça está aí.",
+    "piada": "“Gostei. Mas vai ser tudo cinza assim?”",
+    "veja_tambem": [
+      "arquitetura-da-informacao",
+      "prototipo",
+      "layout"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Website_wireframe"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "prototipo",
+    "nome": "Protótipo",
+    "en": "Prototype",
+    "para": "Prototypes",
+    "grupo": "produto-digital",
+    "definicao": "Versão de teste de um produto, feita para experimentar antes de gastar com a versão final.",
+    "nota": "Pode ser papel recortado, telas clicáveis ou um objeto impresso em 3D. Costuma mostrar só uma parte do que o produto vai fazer, e já basta para descobrir onde as pessoas travam.",
+    "piada": "Só um botão funciona. Adivinhe em qual ninguém clicou.",
+    "veja_tambem": [
+      "teste-de-usabilidade",
+      "wireframe",
+      "design-de-produto"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Software_prototyping",
+      "https://en.wikipedia.org/wiki/Paper_prototyping"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "design-system",
+    "nome": "Design system",
+    "en": "Design system",
+    "para": "Design systems",
+    "grupo": "produto-digital",
+    "definicao": "Conjunto de regras, componentes e documentação que mantém um produto digital com a mesma cara e o mesmo comportamento.",
+    "nota": "Reúne cores, tipografia, espaçamento, botões prontos e o código de cada um. O Material Design, do Google, e o Carbon, da IBM, são exemplos públicos. O livro Atomic Design, de Brad Frost, ajudou a popularizar o nome.",
+    "piada": "Um sistema só. E dezessete cinzas “temporários”.",
+    "veja_tambem": [
+      "ui-ux-web",
+      "material-design",
+      "design-de-icones"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Design_system",
+      "https://atomicdesign.bradfrost.com/"
+    ],
+    "verificado_em": "2026-12-23"
+  },
+  {
+    "slug": "teste-de-usabilidade",
+    "nome": "Teste de usabilidade",
+    "en": "Usability testing",
+    "grupo": "produto-digital",
+    "definicao": "Observar pessoas reais usando o produto para descobrir onde elas se perdem.",
+    "nota": "Avalia o produto, e não a pessoa. No começo dos anos 1990, Jakob Nielsen popularizou a ideia de testar com umas cinco pessoas, corrigir e testar de novo. O número já foi questionado por outros estudos; o que Nielsen defende são várias rodadas pequenas, não um teste só.",
+    "piada": "Regra de ouro: não aponte o botão. Nem com o queixo.",
+    "veja_tambem": [
+      "ui-ux-web",
+      "prototipo",
+      "design-inclusivo"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Usability_testing"
+    ],
+    "verificado_em": "2026-12-23"
   }
 ]

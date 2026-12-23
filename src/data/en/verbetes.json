@@ -1780,5 +1780,170 @@
     ],
     "piada": "Making clients cry, but this time on purpose.",
     "nota": "Toy Story, from 1995, was the first feature made entirely with computer animation. The studio began in 1979 inside Lucasfilm’s computer division and became a company in 1986, with funding from Steve Jobs."
+  },
+  "design-escandinavo": {
+    "epoca": "since the early 20th century, at its height in the 1950s",
+    "definicao": "Simplicity, function and comfort: clean-lined furniture and objects made for everyday homes, from the Nordic countries.",
+    "sinais": [
+      "pale wood and clean lines",
+      "neutral colors with one bright note",
+      "simple shapes built around use"
+    ],
+    "piada": "One chair, one lamp and a long winter to look at them.",
+    "nota": "It covers Denmark, Finland, Iceland, Norway and Sweden. In 1954 the exhibition Design in Scandinavia was shown at the Brooklyn Museum and the look caught on in the United States. The Lunning Prize, awarded from 1951 to 1970, helped make the name known."
+  },
+  "arte-conceitual": {
+    "epoca": "since the 1960s",
+    "definicao": "Art where the idea matters more than the object: the work can be a text, an instruction or an action.",
+    "sinais": [
+      "text or instructions in place of an image",
+      "an ordinary object presented as art",
+      "paper or photo records of what took place"
+    ],
+    "piada": "Shipping was cheap. It was one sentence.",
+    "nota": "Sol LeWitt put it this way: the idea becomes a machine that makes the art. Some works are just a set of written instructions that anyone can follow. Not to be confused with concept art, the drawings that plan games and films."
+  },
+  "afrofuturismo": {
+    "epoca": "named in 1993, with roots in earlier decades",
+    "definicao": "Futures imagined from African culture and the Black diaspora, with science, technology and ancestry in the same scene.",
+    "sinais": [
+      "Black people at the center of the scene",
+      "African patterns and symbols next to technology",
+      "outer space, metal and shine"
+    ],
+    "piada": "The future has better music.",
+    "nota": "Critic Mark Dery coined the term in 1993, in the essay Black to the Future. The idea is older: it was already there in Sun Ra’s cosmic jazz and Octavia Butler’s books. You’ll also find it in Janelle Monáe’s music and in the superhero Black Panther."
+  },
+  "arte-generativa": {
+    "epoca": "since the 1960s",
+    "definicao": "Art made by a system of rules: the artist writes the process, and the machine, chance or math decides the rest.",
+    "sinais": [
+      "many variations on one rule",
+      "lines, particles or meshes in large numbers",
+      "order with a little chance mixed in"
+    ],
+    "piada": "It’s not a bug. It’s number 4 of 500.",
+    "nota": "Georg Nees exhibited computer-made drawings in February 1965, and Vera Molnár was one of the first women to use the machine in her art. Today the name is also linked to AI, but the idea is much older."
+  },
+  "ascii-art": {
+    "epoca": "since the 1960s",
+    "definicao": "Pictures built only from letters, numbers and keyboard symbols.",
+    "sinais": [
+      "figures made of characters, with no drawn lines",
+      "a fixed-width font",
+      "shading done with fuller and emptier symbols"
+    ],
+    "piada": "Drawn entirely in semicolons. Somewhere, a program is missing one.",
+    "nota": "The ASCII standard dates from 1963 and has 95 printable characters. Among the oldest known examples are the images Kenneth Knowlton made around 1966 at Bell Labs. It only works properly in a fixed-width font, such as Courier."
+  },
+  "estencil": {
+    "epoca": "an old technique, strong on the street since the 1980s",
+    "definicao": "A drawing made with a cut-out template: paint goes only through the holes and leaves the image on a wall, paper or fabric.",
+    "sinais": [
+      "hard edges and flat areas",
+      "bridges that hold the centers of the letters",
+      "a haze of spray around the shape"
+    ],
+    "piada": "Cut once, spray, walk away slowly.",
+    "nota": "One template repeats an image many times, fast and cheap, which is why it served both politics and street art. Blek le Rat began stenciling rats in Paris in the early 1980s; Banksy started out in Bristol in the 1990s."
+  },
+  "linogravura": {
+    "epoca": "since the early 20th century",
+    "definicao": "A relief print: the design is carved into a sheet of linoleum, and only the parts left standing take the ink.",
+    "sinais": [
+      "strong contrast with no midtones",
+      "gouge marks in the light areas",
+      "thick lines and sharp corners"
+    ],
+    "piada": "Every beginner carves one word backwards. Well, forwards.",
+    "nota": "It’s related to the woodcut, but the sheet is easier to cut, which is why so many schools teach it. Matisse and Picasso used it too. Picasso showed that one block can print several colors if you carve a little more away each time."
+  },
+  "mosaico": {
+    "epoca": "since the third millennium BCE",
+    "definicao": "A picture made of small pieces of stone, glass or ceramic, set side by side on a surface.",
+    "sinais": [
+      "small pieces with visible grout",
+      "outlines built from fragments",
+      "a shimmer that changes with the light"
+    ],
+    "piada": "Zoom in far enough and it’s just floor.",
+    "nota": "The story begins in Mesopotamia. Figures and scenes became widespread in Greece and Rome, and mosaic flourished in the Byzantine Empire from the 6th to the 15th century."
+  },
+  "vitral": {
+    "epoca": "since the Middle Ages, in Europe’s churches",
+    "definicao": "Colored glass cut into pieces and joined with strips of lead: the image only lights up when the sun comes through.",
+    "sinais": [
+      "thick dark outlines between colors",
+      "intense, translucent color",
+      "figures split into cut shapes"
+    ],
+    "piada": "Backlit since the Middle Ages.",
+    "nota": "The color comes from metallic salts added to the glass: cobalt, for one, makes the blue that Chartres Cathedral is famous for. Later, Louis Comfort Tiffany’s lamps brought colored glass into the living room."
+  },
+  "tecnica-mista": {
+    "epoca": "since 1912",
+    "definicao": "Work that combines different materials in one piece: paint, paper, fabric, wood, found objects.",
+    "sinais": [
+      "materials that don’t usually meet",
+      "real relief and texture",
+      "layers that are glued, painted or stitched"
+    ],
+    "piada": "Materials: ink, canvas, one bus ticket, mild regret.",
+    "nota": "Picasso’s 1912 collage Still Life with Chair Caning is often cited as the first modern work of its kind: it has paper, cloth, paint and rope. It isn’t the same as multimedia, which adds sound, video or interaction."
+  },
+  "duotone": {
+    "epoca": "inherited from halftone printing",
+    "definicao": "A photo reduced to two colors: one takes the shadows and the other takes the light.",
+    "sinais": [
+      "only two colors in the whole photo",
+      "shadows in one color, highlights in the other",
+      "high contrast and little detail"
+    ],
+    "piada": "Two inks walk into a photo. Nobody asks about the lighting.",
+    "nota": "In print it’s two halftones laid over each other, usually black with blue, yellow, brown or red, to give the midtones more body. On screen it became a quick way to make photos from different sources look related."
+  },
+  "retrofuturismo": {
+    "epoca": "named in the 1980s, back in fashion in the 2020s",
+    "definicao": "The future as the past imagined it: flying cars, tin robots and cities under glass domes.",
+    "sinais": [
+      "impossible technology in an old-fashioned shape",
+      "mid-century curves, fins and chrome",
+      "the palette and texture of an old magazine"
+    ],
+    "piada": "We were promised jetpacks. We got cookie banners.",
+    "nota": "The Oxford English Dictionary quotes an early use in a 1983 Bloomingdale’s ad. The Fallout games are a well-known example, set in a future that got stuck in the 1950s. It isn’t the same as futurism, which looked ahead."
+  },
+  "wabi-sabi": {
+    "epoca": "Japanese tradition with Buddhist roots",
+    "definicao": "The beauty of things that are simple, worn and imperfect, and that won’t last forever.",
+    "sinais": [
+      "asymmetry and uneven surfaces",
+      "natural materials that show their age",
+      "very little on display, in quiet colors"
+    ],
+    "piada": "The crack was approved in round one.",
+    "nota": "Wabi is often translated as subdued, austere beauty, and sabi as rustic patina. A close relative is kintsugi, which mends broken pottery with lacquer and powdered gold, silver or platinum and leaves the repair in plain sight."
+  },
+  "preto-e-branco": {
+    "epoca": "since the 19th century",
+    "definicao": "Photography without color: light, shadow, shape and texture tell the whole story.",
+    "sinais": [
+      "only shades of gray, from black to white",
+      "texture and light in place of color",
+      "carefully chosen contrast"
+    ],
+    "piada": "Everyone looks like they’re about to publish a novel.",
+    "nota": "It used to be a limit of film; now it’s a choice. Around 1939, Ansel Adams and Fred Archer worked out the Zone System, a method for controlling exposure and development and deciding how much detail each tone keeps."
+  },
+  "dupla-exposicao": {
+    "epoca": "from film to digital",
+    "definicao": "Two images in one frame: one photo on top of another, with both still visible.",
+    "sinais": [
+      "a silhouette filled with another scene",
+      "see-through, ghostly areas",
+      "two scales in the same image"
+    ],
+    "piada": "Used to mean you forgot to wind the film.",
+    "nota": "On film, you open the shutter twice without winding on. On a computer, it takes two layers and a blend mode."
   }
 }

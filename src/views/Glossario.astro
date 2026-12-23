@@ -55,14 +55,14 @@ const previas = await dadosPrevia([
       <span class="flex items-center gap-2"><span class="size-2.5 bg-linha"></span>{t.semObras}</span>
     </p>
 
-    <h2 id="esteticas" class="titulo mt-16 scroll-mt-24 text-[clamp(28px,3.6vw,52px)]">{t.esteticas}</h2>
+    <h2 id="esteticas" class="titulo mt-16 scroll-mt-36 text-[clamp(28px,3.6vw,52px)]">{t.esteticas}</h2>
     <div>
       {grupos.map((g) => (
         <section class="grid gap-y-4 py-8 lg:grid-cols-12" aria-labelledby={`grupo-${g.slug}`}>
-          <h3 id={`grupo-${g.slug}`} class="titulo text-[18px] leading-[1.03] lg:col-span-3">{g.nome}</h3>
+          <h3 id={`grupo-${g.slug}`} class="titulo scroll-mt-36 text-[18px] leading-[1.03] lg:col-span-3 lg:pr-6">{g.nome}</h3>
           <ul class="grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3 lg:col-span-9 lg:grid-cols-4">
             {g.itens.map((e) => (
-              <li id={e.url} class="glossario-item scroll-mt-24">
+              <li id={e.url} class="glossario-item scroll-mt-36">
                 <a href={hrefEstetica(e.slug)} {...previas[e.slug]} class="flex items-center gap-2 text-[16px] text-papel hyphens-auto [overflow-wrap:anywhere] hover:text-selecao">
                   <span class:list={['size-2.5 shrink-0', e.obras > 0 ? 'bg-selecao' : 'bg-linha']}></span>{e.nome}
                   {e.obras > 0 && <span class="mono text-grafite">{e.obras}<span class="sr-only"> {tt.obra(e.obras)}</span></span>}
@@ -74,16 +74,16 @@ const previas = await dadosPrevia([
       ))}
     </div>
 
-    <h2 id="termos" class="titulo mt-20 scroll-mt-24 text-[clamp(28px,3.6vw,52px)]">{t.termos}</h2>
+    <h2 id="termos" class="titulo mt-20 scroll-mt-36 text-[clamp(28px,3.6vw,52px)]">{t.termos}</h2>
     <p class="mt-4 max-w-[52ch] text-[17px] text-grafite">{t.termosTexto}</p>
     <div>
       {termosPorGrupo.map((g) => (
         <section class="grid gap-y-4 py-8 lg:grid-cols-12" aria-labelledby={`termos-${g.slug}`}>
-          <h3 id={`termos-${g.slug}`} class="titulo scroll-mt-24 text-[18px] leading-[1.03] lg:col-span-3">{g.nome}</h3>
+          <h3 id={`termos-${g.slug}`} class="titulo scroll-mt-36 text-[18px] leading-[1.03] lg:col-span-3 lg:pr-6">{g.nome}</h3>
           <div class="lg:col-span-9">
             <ul class="grid gap-x-8 gap-y-5 sm:grid-cols-2 xl:grid-cols-3">
               {g.itens.map((x) => (
-                <li id={x.url} class="glossario-item scroll-mt-24">
+                <li id={x.url} class="glossario-item scroll-mt-36">
                   <a href={x.href} class="group block">
                     <span class="block text-[16px] text-papel group-hover:text-selecao">{x.nome}</span>
                     <span class="mt-1 block text-[14px] leading-snug text-grafite">{x.definicao}</span>
@@ -101,14 +101,14 @@ const previas = await dadosPrevia([
       ))}
     </div>
 
-    <h2 id="disciplinas" class="titulo mt-20 scroll-mt-24 text-[clamp(28px,3.6vw,52px)]">{t.areas}</h2>
+    <h2 id="disciplinas" class="titulo mt-20 scroll-mt-36 text-[clamp(28px,3.6vw,52px)]">{t.areas}</h2>
     <div>
       {areas.map((a) => (
         <section class="grid gap-y-4 py-8 lg:grid-cols-12" aria-labelledby={`area-grupo-${a.slug}`}>
-          <h3 id={`area-grupo-${a.slug}`} class="titulo text-[18px] leading-[1.03] lg:col-span-3">{a.nome}</h3>
+          <h3 id={`area-grupo-${a.slug}`} class="titulo scroll-mt-36 text-[18px] leading-[1.03] lg:col-span-3 lg:pr-6">{a.nome}</h3>
           <ul class="grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:col-span-9 xl:grid-cols-3">
             {a.itens.map((d) => (
-              <li id={`area-${d.url}`} class="glossario-item scroll-mt-24">
+              <li id={`area-${d.url}`} class="glossario-item scroll-mt-36">
                 <a href={d.href} {...previas[d.slug]} class="group block">
                   <span class="flex items-center gap-2 text-[16px] text-papel group-hover:text-selecao">
                     <span class:list={['size-2.5 shrink-0', d.obras > 0 ? 'bg-selecao' : 'bg-linha']}></span>{d.nome}

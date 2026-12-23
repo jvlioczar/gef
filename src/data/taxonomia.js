@@ -1,5 +1,5 @@
 // Taxonomia do catálogo: famílias, disciplinas e estéticas.
-// A ordem das listas é a ordem do site (do plano ao tempo, ao objeto, à tela, ao público, aos sistemas e à IA).
+// A ordem das listas é a ordem do site (do plano ao tempo, ao objeto, ao espaço, à tela, ao público, aos sistemas e à IA).
 // O número `n` de cada disciplina não aparece nas listas: é fixo e só entra no código das obras (ex.: 01.014).
 // `en` é o nome na versão em inglês do site. `para` é a forma curta que completa o logo
 // com a categoria aberta ("Good Eye for Illustration"); quando falta, o logo usa `en`.
@@ -10,6 +10,7 @@ export const familias = [
   { slug: 'imagem', nome: 'Imagem', en: 'Image', para: 'Images' },
   { slug: 'movimento', nome: 'Movimento', en: 'Motion' },
   { slug: 'objeto-oficio', nome: 'Objeto & Ofício', en: 'Objects & craft' },
+  { slug: 'espaco', nome: 'Espaço', en: 'Spaces' },
   { slug: 'digital-interacao', nome: 'Digital & Interação', en: 'Digital & interaction' },
   { slug: 'conteudo-social', nome: 'Conteúdo & Social', en: 'Content & social' },
   { slug: 'sistemas-futuro', nome: 'Sistemas & Futuro', en: 'Systems & futures' },
@@ -18,28 +19,46 @@ export const familias = [
 
 export const disciplinas = [
   { n: '04', slug: 'design-grafico', nome: 'Design gráfico', familia: 'grafico-tipografia', en: 'Graphic design' },
+  { n: '36', slug: 'design-de-cartaz', nome: 'Design de cartaz', familia: 'grafico-tipografia', en: 'Poster design', para: 'Posters' },
   { n: '05', slug: 'design-editorial', nome: 'Design editorial', familia: 'grafico-tipografia', en: 'Editorial design' },
   { n: '32', slug: 'tipografia', nome: 'Tipografia', familia: 'grafico-tipografia', en: 'Typography' },
+  { n: '37', slug: 'design-de-icones', nome: 'Design de ícones', familia: 'grafico-tipografia', en: 'Icon design', para: 'Icons' },
+  { n: '38', slug: 'visualizacao-de-dados', nome: 'Visualização de dados', familia: 'grafico-tipografia', en: 'Data visualization', para: 'Data viz' },
   { n: '01', slug: 'branding', nome: 'Branding', familia: 'marca-identidade', en: 'Branding' },
+  { n: '35', slug: 'design-de-logotipo', nome: 'Design de logotipo', familia: 'marca-identidade', en: 'Logo design', para: 'Logos' },
   { n: '02', slug: 'redesign', nome: 'Redesign', familia: 'marca-identidade', en: 'Redesign' },
   { n: '03', slug: 'voz-de-marca', nome: 'Voz de marca', familia: 'marca-identidade', en: 'Brand voice' },
+  { n: '39', slug: 'direcao-de-arte', nome: 'Direção de arte', familia: 'imagem', en: 'Art direction' },
   { n: '15', slug: 'fotografia', nome: 'Fotografia', familia: 'imagem', en: 'Photography' },
   { n: '13', slug: 'ilustracao-2d', nome: 'Ilustração e design 2D', familia: 'imagem', en: 'Illustration & 2D design', para: 'Illustration' },
   { n: '14', slug: 'ilustracao-3d', nome: 'Ilustração e design 3D', familia: 'imagem', en: 'Illustration & 3D design', para: '3D' },
   { n: '34', slug: 'design-de-mascotes', nome: 'Design de mascotes', familia: 'imagem', en: 'Mascot design', para: 'Mascots' },
+  { n: '40', slug: 'belas-artes', nome: 'Belas artes', familia: 'imagem', en: 'Fine art' },
+  { n: '41', slug: 'arte-urbana', nome: 'Arte urbana', familia: 'imagem', en: 'Street art' },
   { n: '16', slug: 'video', nome: 'Vídeo', familia: 'movimento', en: 'Video' },
+  { n: '42', slug: 'animacao', nome: 'Animação', familia: 'movimento', en: 'Animation' },
   { n: '17', slug: 'motion-graphics', nome: 'Motion graphics', familia: 'movimento', en: 'Motion graphics' },
   { n: '18', slug: 'efeitos-especiais', nome: 'Efeitos especiais', familia: 'movimento', en: 'Visual effects', para: 'VFX' },
   { n: '08', slug: 'artesanato', nome: 'Artesanato', familia: 'objeto-oficio', en: 'Craft' },
   { n: '06', slug: 'design-de-produto', nome: 'Design de produto', familia: 'objeto-oficio', en: 'Product design' },
   { n: '33', slug: 'design-de-moveis', nome: 'Design de móveis', familia: 'objeto-oficio', en: 'Furniture design', para: 'Furniture' },
+  { n: '43', slug: 'design-de-brinquedos', nome: 'Design de brinquedos', familia: 'objeto-oficio', en: 'Toy design', para: 'Toys' },
+  { n: '45', slug: 'design-automotivo', nome: 'Design automotivo', familia: 'objeto-oficio', en: 'Automotive design' },
   { n: '07', slug: 'design-de-embalagem', nome: 'Design de embalagem', familia: 'objeto-oficio', en: 'Packaging design', para: 'Packaging' },
   { n: '27', slug: 'design-textil', nome: 'Design têxtil', familia: 'objeto-oficio', en: 'Textile design', para: 'Textiles' },
   { n: '28', slug: 'design-de-superficie', nome: 'Design de superfície', familia: 'objeto-oficio', en: 'Surface design' },
   { n: '29', slug: 'design-de-moda', nome: 'Design de moda', familia: 'objeto-oficio', en: 'Fashion design', para: 'Fashion' },
+  { n: '44', slug: 'design-de-joias', nome: 'Design de joias', familia: 'objeto-oficio', en: 'Jewelry design', para: 'Jewelry' },
+  { n: '46', slug: 'arquitetura', nome: 'Arquitetura', familia: 'espaco', en: 'Architecture' },
+  { n: '47', slug: 'design-de-interiores', nome: 'Design de interiores', familia: 'espaco', en: 'Interior design', para: 'Interiors' },
+  { n: '48', slug: 'paisagismo', nome: 'Paisagismo', familia: 'espaco', en: 'Landscape design', para: 'Landscapes' },
+  { n: '49', slug: 'design-de-exposicoes', nome: 'Design de exposições', familia: 'espaco', en: 'Exhibition design', para: 'Exhibitions' },
+  { n: '50', slug: 'cenografia', nome: 'Cenografia e figurino', familia: 'espaco', en: 'Set & costume design', para: 'Set design' },
+  { n: '51', slug: 'sinalizacao', nome: 'Sinalização', familia: 'espaco', en: 'Wayfinding' },
   { n: '10', slug: 'design-digital', nome: 'Design digital', familia: 'digital-interacao', en: 'Digital design' },
   { n: '09', slug: 'ui-ux-web', nome: 'UI/UX & Web design', familia: 'digital-interacao', en: 'UI/UX & web design', para: 'UI/UX & web' },
   { n: '11', slug: 'interatividade', nome: 'Interatividade', familia: 'digital-interacao', en: 'Interactivity' },
+  { n: '52', slug: 'realidade-aumentada-e-virtual', nome: 'Realidade aumentada e virtual', familia: 'digital-interacao', en: 'AR & VR' },
   { n: '12', slug: 'design-de-jogos', nome: 'Design de jogos', familia: 'digital-interacao', en: 'Game design' },
   { n: '31', slug: 'publicidade', nome: 'Publicidade', familia: 'conteudo-social', en: 'Advertising' },
   { n: '26', slug: 'storytelling', nome: 'Storytelling', familia: 'conteudo-social', en: 'Storytelling' },
@@ -57,14 +76,14 @@ export const disciplinas = [
 const gruposBrutos = [
   ['antes-de-1900', 'Antes de 1900', 'Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts'],
   ['vanguardas', 'Vanguardas e modernismo', 'Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Abstracionismo · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up'],
-  ['pos-guerra', 'Pós-guerra', 'Estilo Internacional Suíço · Mid-century modern · Concretismo · Neoconcretismo · Expressionismo abstrato · Googie / Era atômica · Space age · Pop art · Op art · Arte cinética · Psicodelia · Tropicália · Minimalismo · Hard-edge · Fluxus · Hiper-realismo'],
-  ['pos-modernos', 'Pós-modernos e subculturas', 'Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Steampunk · Superflat'],
+  ['pos-guerra', 'Pós-guerra', 'Estilo Internacional Suíço · Mid-century modern · Design escandinavo · Concretismo · Neoconcretismo · Expressionismo abstrato · Googie / Era atômica · Space age · Pop art · Op art · Arte cinética · Psicodelia · Tropicália · Minimalismo · Hard-edge · Fluxus · Arte conceitual · Hiper-realismo'],
+  ['pos-modernos', 'Pós-modernos e subculturas', 'Pós-modernismo · Memphis · New Wave · Punk / Zine · Grunge · Desconstrutivismo tipográfico · Rave / Acid · Grafite e hip-hop · Neoexpressionismo · Cyberpunk · Afrofuturismo · Steampunk · Superflat'],
   ['internet', 'Internet e nostalgia digital', 'Y2K · Frutiger Aero · Web 1.0 · Vaporwave · Synthwave / Outrun · Acid graphics · Cottagecore · Dark academia · Whimsigoth · Kawaii · Lo-fi · Solarpunk'],
   ['interfaces', 'Interfaces', 'Skeuomorfismo · Flat design · Metro Design · Material Design · Neumorfismo · Glassmorfismo · Liquid Glass · Claymorfismo · Neobrutalismo · Bento grid · Gradiente aurora / mesh · Terminal retrô'],
   ['ilustracao', 'Ilustração e traço', 'Sketch / esboço · Doodle · Line art · Monoline · Ligne claire · Cartoon clássico · Estilo Disney · Estilo Pixar · Quadrinhos · Mangá / anime · Chibi · Ilustração flat · Corporate Memphis · Isométrico · Naïf · Naive design · Ilustração botânica e científica · Cordel / xilogravura popular · Tatuagem tradicional · Concept art · Pintura digital · Quadrinho underground'],
-  ['textura', 'Textura e técnica', 'Risografia · Serigrafia · Letterpress · Retícula / halftone · Xerox · Colagem · Overpainting · Papercraft · Aquarela · Guache · Grão de filme · Glitch · Dithering · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado'],
-  ['atitude', 'Atitude e tom', 'Maximalismo · Rústico · Artesanal / handmade · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Brega / kitsch · Vernacular popular brasileiro · Tropical · Neon noturno · Corporativo · Lúdico'],
-  ['fotografia', 'Fotografia', 'Analógico · Flash direto · Cinematográfico · Alto contraste · Pastel / dreamy · Documental · Boudoir · Portrait · Still life'],
+  ['textura', 'Textura e técnica', 'Risografia · Serigrafia · Estêncil · Linogravura · Letterpress · Retícula / halftone · Duotone · Xerox · Colagem · Técnica mista · Overpainting · Papercraft · Mosaico · Vitral · Aquarela · Guache · Grão de filme · Glitch · Dithering · Arte generativa · ASCII art · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado'],
+  ['atitude', 'Atitude e tom', 'Maximalismo · Rústico · Artesanal / handmade · Wabi-sabi · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Retrofuturismo · Brega / kitsch · Vernacular popular brasileiro · Tropical · Neon noturno · Corporativo · Lúdico'],
+  ['fotografia', 'Fotografia', 'Analógico · Flash direto · Cinematográfico · Alto contraste · Preto e branco · Dupla exposição · Pastel / dreamy · Documental · Boudoir · Portrait · Still life'],
 ];
 
 export function slugify(texto) {
@@ -241,6 +260,21 @@ const esteticasEn = {
   'boudoir': ['Boudoir'],
   'portrait': ['Portrait'],
   'still-life': ['Still life'],
+  'dupla-exposicao': ['Double exposure'],
+  'preto-e-branco': ['Black and white'],
+  'wabi-sabi': ['Wabi-sabi'],
+  'retrofuturismo': ['Retrofuturism'],
+  'duotone': ['Duotone'],
+  'tecnica-mista': ['Mixed media'],
+  'vitral': ['Stained glass'],
+  'mosaico': ['Mosaic', 'Mosaics'],
+  'linogravura': ['Linocut', 'Linocuts'],
+  'estencil': ['Stencil', 'Stencils'],
+  'ascii-art': ['ASCII art'],
+  'arte-generativa': ['Generative art'],
+  'afrofuturismo': ['Afrofuturism'],
+  'arte-conceitual': ['Conceptual art'],
+  'design-escandinavo': ['Scandinavian design'],
 };
 
 // Nome dos grupos do glossário na versão em inglês.
@@ -272,7 +306,7 @@ export const esteticas = gruposBrutos.flatMap(([grupo, , lista]) =>
   })
 );
 
-// Termos do glossário (src/data/termos.json), em sete grupos: o vocabulário do ofício, que não é estética.
+// Termos do glossário (src/data/termos.json), em dez grupos: o vocabulário do ofício, que não é estética.
 // `tambem`: estéticas e disciplinas que também são técnica, processo ou gênero e já têm página própria.
 export const gruposTermos = [
   { slug: 'layout', nome: 'Página e layout', en: 'Page & layout', tambem: [] },
@@ -280,6 +314,9 @@ export const gruposTermos = [
   { slug: 'redacao', nome: 'Redação e edição', en: 'Newsroom & editing', tambem: [] },
   { slug: 'fechamento', nome: 'Fechamento de arquivo', en: 'File prep', tambem: [] },
   { slug: 'impressao', nome: 'Impressão e acabamento', en: 'Printing & finishing', tambem: ['serigrafia', 'letterpress', 'risografia', 'reticula-halftone', 'xerox'] },
-  { slug: 'tecnicas', nome: 'Técnicas artísticas', en: 'Art techniques', tambem: ['pintura-digital', 'aquarela', 'guache', 'colagem', 'overpainting', 'papercraft', 'grafite-e-hip-hop', 'ilustracao-3d', 'sintografia'] },
+  { slug: 'tecnicas', nome: 'Técnicas artísticas', en: 'Art techniques', tambem: ['pintura-digital', 'aquarela', 'guache', 'colagem', 'overpainting', 'papercraft', 'grafite-e-hip-hop', 'estencil', 'linogravura', 'mosaico', 'vitral', 'tecnica-mista', 'ilustracao-3d', 'sintografia'] },
   { slug: 'generos', nome: 'Gêneros de ilustração', en: 'Illustration genres', tambem: ['ilustracao-botanica-e-cientifica', 'vetorial', 'vexel', 'cartoon-classico', 'quadrinhos', 'manga-anime', 'concept-art'] },
+  { slug: 'generos-de-fotografia', nome: 'Gêneros de fotografia', en: 'Photography genres', tambem: ['portrait', 'still-life', 'documental', 'boudoir', 'preto-e-branco'] },
+  { slug: 'video-e-movimento', nome: 'Vídeo e movimento', en: 'Video & motion', tambem: ['video', 'animacao', 'motion-graphics', 'efeitos-especiais', 'stop-motion', 'massinha-claymation'] },
+  { slug: 'produto-digital', nome: 'Interface e produto digital', en: 'Interface & digital product', tambem: ['ui-ux-web', 'interatividade', 'design-de-icones', 'flat-design', 'material-design'] },
 ];

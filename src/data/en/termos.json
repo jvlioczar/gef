@@ -363,5 +363,120 @@
     "definicao": "Humor with a target: it ridicules a vice, a power or an institution to make people think.",
     "nota": "It uses irony, exaggeration and parody, and shows up in cartoons, posters, magazine covers and memes. It doesn’t always make you laugh: the criticism is the point.",
     "piada": "Hard to write these days. Reality keeps stealing the punch lines."
+  },
+  "retoque": {
+    "definicao": "Fine adjustments to a photo: removing a spot, evening out skin, cleaning up a background, without turning it into a different picture.",
+    "nota": "It’s older than the computer: people did it with ink, brushes and airbrushes. The limit depends on the use. In news, you don’t change what the scene showed; in advertising and fashion, invented bodies and skin have long drawn criticism.",
+    "piada": "Skin has pores. Leave two or three."
+  },
+  "modelagem-3d": {
+    "definicao": "Building the shape of an object on a computer, with points, edges and faces in three-dimensional space.",
+    "nota": "You can model by hand, by rules or from a scan. The most famous test object is the Utah teapot, which Martin Newell made in 1975 from the teapot he had at home.",
+    "piada": "Step one: delete the cube."
+  },
+  "visualizacao-arquitetonica": {
+    "definicao": "An image or animation that shows an architectural project before it exists.",
+    "nota": "In the trade it goes by archviz. Today it usually comes from a 3D model with realistic light and materials, but a hand-painted perspective does the same job.",
+    "piada": "It’s always golden hour, and someone is always holding a balloon."
+  },
+  "marcenaria": {
+    "definicao": "Working wood into furniture and objects: cutting, joining, sanding and finishing.",
+    "nota": "Plenty of pieces hold together through their joints alone. The dovetail, common in drawers, resists being pulled apart and, once glued, needs no nails or screws.",
+    "piada": "The shelf is level. It’s the house that isn’t."
+  },
+  "colorizacao": {
+    "definicao": "The step that adds color to a finished line drawing, common in comics and illustration.",
+    "nota": "For most of the 20th century, comics were colored with brushes and dyes on a guide that was then used to make the printing plates. Since the end of the century it has mostly been digital. The person who does it is credited as the colorist.",
+    "piada": "One gap in the outline and the whole page turns blue."
+  },
+  "fotografia-de-moda": {
+    "definicao": "Photography that shows clothes and accessories and, along with them, a way of life.",
+    "nota": "In 1911 Edward Steichen photographed Paul Poiret’s gowns for the magazine Art et Décoration, a symbolic start for modern fashion photography. Its popularity spread from the mid-1930s. It appears in campaigns, catalogs and editorials, and each one asks for something different.",
+    "piada": "Look bored. No, more expensive than that."
+  },
+  "fotografia-de-produto": {
+    "definicao": "Photos made to show a product clearly: shape, color, material and size.",
+    "nota": "The most direct version is the packshot, the product with its packaging, often on a white background. The other is the lifestyle shot, with the product in someone’s hand or in a room. Controlled light does most of the work.",
+    "piada": "The bottle needs a minute. And its own trailer."
+  },
+  "fotografia-publicitaria": {
+    "definicao": "Photography made to sell a product, a service or an idea, working from a brief.",
+    "nota": "It’s almost always teamwork, with art direction, production, lighting and post-production. Anything fits, from portraits to architecture, because what defines the genre is how the image is used, not what it shows.",
+    "piada": "Candid moment, take 64."
+  },
+  "fotografia-de-beleza": {
+    "definicao": "Close-ups of faces, skin, hair or makeup, lit to bring out texture and color.",
+    "nota": "A classic tool is the beauty dish, a dish-shaped reflector whose light falls between direct and diffused. The genre serves campaigns and magazines, and it’s where heavy retouching shows the most.",
+    "piada": "Eyelash number 43 is out of place. Again, please."
+  },
+  "fotografia-de-comida": {
+    "definicao": "Photography that makes you hungry: dishes and ingredients staged for menus, packaging, magazines or ads.",
+    "nota": "There’s often someone whose only job is to arrange the food, the food stylist. Old tricks include white glue instead of milk and acrylic ice cubes. Overdoing it can backfire: fast-food chains have been sued over photos showing items larger than the ones served.",
+    "piada": "Do not eat the salad. The salad is varnish."
+  },
+  "fotografia-de-arquitetura": {
+    "definicao": "Photography of buildings and spaces that aims to be both beautiful and true to the project.",
+    "nota": "The classic rule is to keep vertical lines straight, with a view camera, a tilt-shift lens or a fix afterward. Julius Shulman spent about seventy years documenting modern architecture in and around Los Angeles.",
+    "piada": "Everyone who lives here was asked to step out of frame."
+  },
+  "fotojornalismo": {
+    "definicao": "Photography that tells a news story, committed to showing what happened.",
+    "nota": "It follows stricter ethical rules than its neighbors, such as documentary and street photography. The 35mm Leica of 1925 let photographers move faster and helped open the way for the great picture magazines.",
+    "piada": "There are no reshoots."
+  },
+  "direcao-de-fotografia": {
+    "definicao": "Designing the image of a film: light, lens, framing and camera movement.",
+    "nota": "The cinematographer leads the camera and lighting crews and decides, with the director, how each scene will look, often following the color through to the end. The ASC, the first society in the field, was formed in Hollywood in 1919.",
+    "piada": "“Just natural light,” says someone unloading a truck of lamps."
+  },
+  "montagem": {
+    "definicao": "Choosing, cutting and joining shots so the story moves.",
+    "nota": "Around 1918, Lev Kuleshov cut the same shot of an actor’s face with a bowl of soup, a child and a casket, to show that the cut changes what we read in the face. When it’s good, hardly anyone notices: they call it the invisible art.",
+    "piada": "Kill your darlings, then wait an hour for the export."
+  },
+  "correcao-de-cor": {
+    "definicao": "Adjusting color, contrast and light after the shoot, to match the shots and set the mood of a film.",
+    "nota": "Some people split it in two: correction, so everything looks shot at the same hour, and grading, which sets the tone. In the late 1990s, films such as Pleasantville helped move the process onto computers.",
+    "piada": "It’s noon. By Friday it will be midnight."
+  },
+  "design-de-som": {
+    "definicao": "Creating what you hear in a film, a game or a product: noises, atmospheres, effects and silence.",
+    "nota": "In film, Francis Ford Coppola gave Walter Murch the title of sound designer. Much of what you hear didn’t come from the scene: footsteps and fabric are often re-created in a studio, a process called foley. It works on screens too, where a short chime says the payment went through.",
+    "piada": "That spaceship is a vacuum cleaner with confidence."
+  },
+  "gif-animado": {
+    "definicao": "A short run of frames in a single file that plays by itself and usually loops forever.",
+    "nota": "The format dates from 1987, came from CompuServe and uses up to 256 colors per frame. Netscape 2.0 added looping in 1995. Steve Wilhite, who led the team, said it with a soft g, like the peanut butter; most people don’t.",
+    "piada": "However you say it, someone will correct you."
+  },
+  "projecao-mapeada": {
+    "definicao": "Video projected onto an object or a building, with the image fitted to the shape of each surface.",
+    "nota": "In 1969, Disneyland’s Haunted Mansion was already projecting singing faces onto busts. Today you’ll see it on facades, at concerts and in theater. Software holds a model of the object and adjusts the image for the projector.",
+    "piada": "A flawless show, apart from one very bright streetlight."
+  },
+  "arquitetura-da-informacao": {
+    "definicao": "Organizing the content of a website or app so people can find what they came for.",
+    "nota": "It settles names, groups, menus and paths before any screen exists. Richard Saul Wurman coined the term. On the web, the reference is the book by Louis Rosenfeld and Peter Morville, with editions from 1998 to 2015.",
+    "piada": "The menu had a menu. We had a talk."
+  },
+  "wireframe": {
+    "definicao": "The skeleton of a screen: it shows what goes where, with no color, photos or final type.",
+    "nota": "It’s for discussing function and priority before looks. It can be pen and paper or a more detailed version on a computer. It’s quick and cheap to change, which is the whole idea.",
+    "piada": "A rectangle with an X in it. Dream big."
+  },
+  "prototipo": {
+    "definicao": "A test version of a product, made so you can try it before paying for the final one.",
+    "nota": "It can be cut paper, clickable screens or a 3D-printed object. It usually shows only part of what the product will do, and that’s enough to find out where people get stuck.",
+    "piada": "Held together by tape and optimism."
+  },
+  "design-system": {
+    "definicao": "A set of rules, components and documentation that keeps a digital product looking and behaving the same everywhere.",
+    "nota": "It brings together colors, type, spacing, ready-made buttons and the code behind each one. Google’s Material Design and IBM’s Carbon are public examples. Brad Frost’s book Atomic Design helped popularize the name.",
+    "piada": "Forty kinds of button walked in. Four walked out."
+  },
+  "teste-de-usabilidade": {
+    "definicao": "Watching real people use a product to find out where they get lost.",
+    "nota": "It tests the product, not the person. In the early 1990s, Jakob Nielsen popularized the idea of testing with about five people, fixing things and testing again. Other studies have questioned the number; what Nielsen argues for is several small rounds, not a single test.",
+    "piada": "Watching someone miss your button: a horror film."
   }
 }
