@@ -291,5 +291,36 @@
       "en": "https://en.wikipedia.org/wiki/Raymond_Loewy",
       "pt": "https://pt.wikipedia.org/wiki/Raymond_Loewy"
     }
+  },
+  "Art Paul": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Art_Paul",
+      "pt": "https://pt.wikipedia.org/wiki/Art_Paul"
+    }
+  },
+  "Peter Moore": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Peter_Moore_(shoe_designer)"
+    }
+  },
+  "Tinker Hatfield": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Tinker_Hatfield"
+    }
+  },
+  "Michael Bierut": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Michael_Bierut"
+    }
+  },
+  "Marc Newson": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Marc_Newson"
+    }
+  },
+  "Emily Oberman": {
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Emily_Oberman"
+    }
   }
 }

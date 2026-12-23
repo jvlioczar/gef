@@ -929,3 +929,11 @@ gef/
 - **2026-12-22, três imagens novas em Branding:** a pedido do Julio, Charlie, Amazônia e Purple Garden trocam o print da página do estúdio, com menu, por uma imagem só da marca, tirada da mesma página.
   - **Charlie:** o outdoor. **Purple Garden:** a mesma arte de antes, no arquivo original. **Amazônia:** o logo, no último quadro do vídeo da FutureBrand, com o fundo verde estendido em cima e embaixo; o print antigo mostrava o título da página, não o logo.
   - As três perdem o campo `captura`, para `tools/capturar.mjs` não trazer o print da página de volta.
+- **2026-12-23, quatorze logos:** a pedido do Julio, entram Playboy (1953), Jumpman (1988), MIT Media Lab (2014), Qantas (2016), Rotten Tomatoes (2018), Jetta e Elefante (2019), Kenvue e Mirá (2022), heybee (2023), Decathlon, Impossible e RSPCA (2024) e Caixa (2026). Oito são redesigns e têm "antes": MIT, Qantas, Rotten Tomatoes, Elefante, Decathlon, Impossible, RSPCA e Caixa. O catálogo vai a 233 obras.
+  - **Interpretações da lista:** Qantas é a versão atual, de 2016; Jetta é a marca que a Volkswagen criou na China, não o carro; Elefante é o extrato de tomate, com a lata nova e a antiga lado a lado no comparador.
+  - **Playboy:** só o coelho, que é o desenho de 1953. A palavra ao lado dele no arquivo da Wikipédia ficou de fora.
+  - **Jumpman:** as fontes divergem no crédito. A Wikipédia dá o desenho a Peter Moore; o People's Graphic Design Archive, a Tinker Hatfield, sobre um esboço de Moore. Os dois aparecem, e o texto conta a divergência.
+  - **Anos sem confirmação do autor:** o de heybee vem do cadastro dos produtos na loja da marca (outubro de 2023); o de Mirá, da divulgação do prédio (novembro de 2022). As páginas dos estúdios não trazem data.
+  - **Impossible:** no logo normal não há garfo entre os dois S; ele só aparece na peça em que a JKR espelha o primeiro S. O texto diz isso.
+  - **Prêmio:** só a RSPCA leva o selo, com o ouro e o prêmio principal de identidade do Brand Impact Awards de 2024. O iF da heybee não foi conferido.
+  - **Imagens pequenas:** os "antes" de MIT e Rotten Tomatoes vêm da comparação da Brand New, de 1000 px de largura, e ficam um pouco macios. Os logos sem fundo próprio entram centrados em #F2F1EE ou em branco, igual ao par deles.
