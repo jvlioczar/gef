@@ -1,0 +1,29 @@
+---
+// A caneta, o traço, as alças e os quatro pontos da pen tool. Começa escondida; quem anima
+// é src/lib/pena.js. A classe que vem de fora diz a posição e a medida da caixa.
+const { class: classe } = Astro.props;
+---
+<svg class:list={['pena pointer-events-none absolute overflow-visible', classe]} aria-hidden="true" hidden>
+  <path class="pena-traco" d="M0 0" />
+  <line class="pena-alca-linha" />
+  <circle class="pena-alca-ponta" r="2.75" />
+  <circle class="pena-alca-ponta" r="2.75" />
+  {[0, 1, 2, 3].map(() => <rect class="pena-ancora" width="8" height="8" style="display:none" />)}
+  <g class="pena-cursor">
+    <path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" />
+    <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" />
+    <path d="m3 3 6.586 6.586" />
+    <circle cx="11" cy="11" r="2" />
+    <circle class="pena-fechar" cx="25" cy="9" r="2.6" style="display:none" />
+  </g>
+</svg>
+
+<style>
+  .pena-traco { fill: none; stroke: var(--color-selecao); stroke-width: 1.5; }
+  .pena-alca-linha { stroke: var(--color-selecao); stroke-width: 1; }
+  .pena-alca-ponta { fill: var(--color-selecao); }
+  .pena-ancora { fill: var(--color-breu); stroke: var(--color-selecao); stroke-width: 1.5; }
+  .pena-ancora.ativa { fill: var(--color-selecao); }
+  .pena-cursor { fill: var(--color-breu); stroke: var(--color-papel); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .pena-fechar { fill: none; }
+</style>

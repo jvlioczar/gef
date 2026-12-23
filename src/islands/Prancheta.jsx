@@ -232,6 +232,7 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
   return (
     <motion.section
       ref={secao}
+      data-sem-rastro
       tabIndex={0}
       aria-label={t.rotulo}
       className="pontos relative h-[min(86vh,880px)] min-h-[560px] select-none overflow-hidden outline-none transition-[background-color] duration-700 focus-visible:shadow-[inset_0_0_0_1.5px_var(--color-selecao)]"

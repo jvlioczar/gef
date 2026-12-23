@@ -558,7 +558,7 @@ Onde aparecem:
 - no menu, em azul na seção atual;
 - na barra de quatro colunas do celular;
 - ao lado dos títulos das seções, na altura das maiúsculas;
-- nas portas da home. Quando uma porta abre, as outras encolhem e mostram só o ícone.
+- nas portas da home, que são blocos sem imagem. A porta aberta fica azul e a pen tool traça o contorno dela; as outras encolhem e mostram só o ícone.
 
 Histórico:
 - **Primeira versão:** primitivas soltas. A vitrine 2 × 2, a figura, o alfinete e o livro.
@@ -612,6 +612,7 @@ O rigor está na seleção; a graça está no jeito de falar. A diagramação im
 | Momento | O que acontece | Como |
 |---|---|---|
 | Entrada (1× por sessão) | A caixa de seleção é traçada com a pen tool em volta do logo (pontos, alças de bézier, lados que endireitam com mola); as letras sobem por trás de uma máscara; a prancheta aparece em cascata | Motion: stagger + pathLength |
+| Linha da pen tool (home) | Enquanto o mouse anda, a caneta deixa pontos e desenha uma curva de bézier por eles, com as alças dos dois últimos à mostra; a linha some em cerca de 1 s, ou fica enquanto o botão está apertado. Azul no fundo escuro, branca sobre a porta aberta. Não aparece na mesa de obras, no toque nem com movimento reduzido | SVG + requestAnimationFrame (`src/components/Rastro.astro`) |
 | Prancheta (25 obras) | Arrastar com inércia; roda ou pinça = zoom; paralaxe leve; prints entram a partir da cor dominante | Motion: drag + valores de movimento; só desenha o que está na tela |
 | Seleção (hover em qualquer card) | Contorno e alças aparecem; o painel azul com os dados desce do topo do bloco; na mesa da home, o fundo assume a cor da obra | Motion + variável CSS com transição |
 | Cursor contextual | Vira "Abrir ↗" e "Arrastar" | Só em mouse; some no toque |
@@ -667,7 +668,7 @@ gef/
     lib/imagens.js      versões webp dos prints para as ilhas
     prints/             <slug>.jpg (+ <slug>-antes.jpg para redesign)
     pages/              só PT por enquanto
-    components/         Cartao.astro, Portas.astro
+    components/         Cartao.astro, Portas.astro, Pena.astro (a pen tool do hero e das portas), Rastro.astro (a linha que segue o mouse)
     islands/            React + Motion (Prancheta, Catalogo, Busca, AntesDepois, ModoCliente…)
     styles/global.css   Tailwind + tokens
   tools/
@@ -1012,6 +1013,8 @@ gef/
 - **2026-12-23, cinco obras:** a pedido do Julio, o catálogo vai a 391.
 - **2026-12-23, categorias novas:** o Julio pediu as categorias, estéticas e termos que faltassem e mandou a lista de campos criativos do Behance, sem o que não for design, arte, motion ou vídeo. Entram 18 disciplinas (35 a 52), a família **Espaço** (Spaces, com arquitetura, interiores, paisagismo, exposições, cenografia e sinalização), 15 estéticas e 23 termos em três grupos novos do glossário (gêneros de fotografia, vídeo e movimento, interface e produto digital), todos com fontes. São 52 disciplinas em 10 famílias, 177 estéticas e 96 termos. Ficaram de fora culinária, arranjos de flores, maquiagem, música, educação, programação, estilização de comida, artes cênicas, modelagem de passarela e escrita.
 - **2026-12-23, obras nas categorias novas:** a disciplina principal de cada obra não muda; a nova entra no fim da lista. **Design de logotipo** só vale para obra cuja imagem é o próprio logo (70). Cartaz tem 7; Visualização de dados e Animação, 5 cada; Direção de arte, 3. As outras 13 seguem em curadoria. Das estéticas, Duotone tem 2 e ASCII art, Arte generativa, Afrofuturismo e Preto e branco têm 1 cada (Yann Calinski trocou Alto contraste por Preto e branco, porque o limite é de 3).
+- **2026-12-24, portas da home:** a pedido do Julio, os quatro blocos (Projetos, Pessoas, Aprender, Glossário) perdem as imagens e ficam mais baixos: de 560 para 232 px no computador. No hover, o bloco fica azul e a pen tool traça o contorno, com o mesmo desenho do hero, agora em `src/lib/pena.js`. O cursor sobre eles é a caneta.
+- **2026-12-24, linha da pen tool:** a pedido do Julio, na home o mouse desenha uma curva de bézier por onde passa (`src/components/Rastro.astro`).
   - **Ilustração 2D:** Nike Sports Bra, de Camila Rosa com a agência Live (2021), e This Is Random #18, de Sebastian Cestaro (2026).
   - **Ilustração 3D:** Wicked Tales, de Tzeho Lai (2026), primeira obra do catálogo com a estética Estilo Pixar.
   - **Embalagem:** Real Company, do estúdio The Brand Side (2025).

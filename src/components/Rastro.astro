@@ -1,0 +1,160 @@
+---
+// A linha da pen tool: enquanto o mouse anda pela home, a caneta deixa pontos e desenha uma
+// curva de bézier por eles, com as alças dos pontos mais novos à mostra. A linha some logo
+// depois. Com o botão apertado ela fica, e só some quando o botão solta.
+// Azul sobre o fundo escuro, branca sobre as portas (que ficam azuis no hover).
+// Só para mouse; não aparece com movimento reduzido nem na mesa de obras, que já se arrasta.
+---
+<svg class="rastro pointer-events-none fixed inset-0 z-20 size-full" aria-hidden="true" hidden></svg>
+
+<style is:global>
+  .rastro { --tinta: var(--color-selecao); --miolo: var(--color-breu); }
+  .rastro .claro { --tinta: white; --miolo: var(--color-selecao); }
+  .rastro path { fill: none; stroke: var(--tinta); stroke-width: 1.5; stroke-linecap: round; }
+  .rastro line { stroke: var(--tinta); stroke-width: 1; }
+  .rastro circle { fill: var(--tinta); }
+  .rastro rect { fill: var(--miolo); stroke: var(--tinta); stroke-width: 1.5; }
+</style>
+
+<script>
+  const PASSO = 110; // distância entre dois pontos, em px
+  const CURVA = 44; // numa curva fechada, o ponto vem antes
+  const VIDA = 700; // ms com a linha inteira na tela
+  const SUMIR = 450; // ms do apagar
+  const MAXIMO = 120; // pontos guardados com o botão apertado
+  const SVG = 'http://www.w3.org/2000/svg';
+
+  let limpar = null;
+
+  function ligar() {
+    limpar?.();
+    const svg = document.querySelector('.rastro');
+    if (!svg || !matchMedia('(pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    // Cada ponto guarda a posição na página, as alças (a que chega e a que sai) e os seus desenhos: o trecho que
+    // chega nele, o quadrado e a linha das alças.
+    let pontos = [];
+    let ponta = null; // onde o mouse está: o trecho ainda sendo puxado
+    let apertado = false;
+    let quadro = 0;
+    const vivo = document.createElementNS(SVG, 'path');
+
+    const novo = (nome) => document.createElementNS(SVG, nome);
+    const n = (x) => x.toFixed(1);
+
+    function criar(x, y, claro, inicio = false) {
+      const g = novo('g');
+      g.classList.toggle('claro', claro);
+      const p = { x, y, inicio, chega: [0, 0], sai: [0, 0], hora: performance.now(), g, trecho: novo('path'), alca: novo('line'), pontas: [novo('circle'), novo('circle')], quadrado: novo('rect') };
+      p.pontas.forEach((c) => c.setAttribute('r', '2.75'));
+      p.quadrado.setAttribute('width', '7');
+      p.quadrado.setAttribute('height', '7');
+      g.append(p.trecho, p.alca, ...p.pontas, p.quadrado);
+      svg.append(g);
+      return p;
+    }
+
+    // O ponto anterior da mesma linha (o primeiro de cada linha não tem).
+    const anterior = (i) => (pontos[i].inicio ? null : pontos[i - 1]);
+
+    // As alças seguem a reta entre o ponto anterior e o próximo; cada lado tem um terço da
+    // distância até o vizinho, para a curva não dobrar quando o mouse vira rápido.
+    function ajustarAlca(i, proximo) {
+      const p = pontos[i];
+      const antes = anterior(i) ?? p;
+      const dx = proximo.x - antes.x;
+      const dy = proximo.y - antes.y;
+      const reta = Math.hypot(dx, dy) || 1;
+      const lado = (q) => Math.hypot(q.x - p.x, q.y - p.y) / 3 / reta;
+      p.chega = [dx * lado(antes), dy * lado(antes)];
+      p.sai = [dx * lado(proximo), dy * lado(proximo)];
+    }
+
+    const curva = (a, ta, b, tb, sx, sy) =>
+      `M${n(a.x - sx)} ${n(a.y - sy)}C${n(a.x + ta[0] - sx)} ${n(a.y + ta[1] - sy)} ${n(b.x - tb[0] - sx)} ${n(b.y - tb[1] - sy)} ${n(b.x - sx)} ${n(b.y - sy)}`;
+
+    function desenhar(agora) {
+      quadro = 0;
+      if (apertado) pontos.forEach((p) => (p.hora = agora));
+      while (pontos.length && agora - pontos[0].hora > VIDA + SUMIR) pontos.shift().g.remove();
+      if (!pontos.length) { ponta = null; vivo.remove(); svg.setAttribute('hidden', ''); return; }
+
+      const sx = scrollX;
+      const sy = scrollY;
+      const ultimo = pontos.length - 1;
+      if (ponta) ajustarAlca(ultimo, ponta);
+      pontos.forEach((p, i) => {
+        const opaco = 1 - Math.max(0, agora - p.hora - VIDA) / SUMIR;
+        p.g.style.opacity = opaco;
+        const antes = anterior(i);
+        p.trecho.setAttribute('d', antes ? curva(antes, antes.sai, p, p.chega, sx, sy) : '');
+        p.quadrado.setAttribute('x', n(p.x - sx - 3.5));
+        p.quadrado.setAttribute('y', n(p.y - sy - 3.5));
+        // Só os dois pontos mais novos mostram as alças; o que está na mão fica cheio.
+        const comAlca = i >= ultimo - 1 && Math.hypot(...p.chega) + Math.hypot(...p.sai) > 6;
+        p.alca.style.display = comAlca ? '' : 'none';
+        p.pontas.forEach((c) => (c.style.display = comAlca ? '' : 'none'));
+        p.quadrado.style.fill = i === ultimo ? 'var(--tinta)' : '';
+        if (comAlca) {
+          const a = [p.x - p.chega[0] - sx, p.y - p.chega[1] - sy];
+          const b = [p.x + p.sai[0] - sx, p.y + p.sai[1] - sy];
+          p.alca.setAttribute('x1', n(a[0])); p.alca.setAttribute('y1', n(a[1]));
+          p.alca.setAttribute('x2', n(b[0])); p.alca.setAttribute('y2', n(b[1]));
+          [a, b].forEach((c, k) => { p.pontas[k].setAttribute('cx', n(c[0])); p.pontas[k].setAttribute('cy', n(c[1])); });
+        }
+      });
+      if (!ponta) vivo.remove();
+      else {
+        const p = pontos[ultimo];
+        vivo.setAttribute('d', curva(p, p.sai, ponta, [0, 0], sx, sy));
+        if (vivo.parentNode !== p.g) p.g.append(vivo);
+      }
+      quadro = requestAnimationFrame(desenhar);
+    }
+
+    function mover(e) {
+      if (e.pointerType !== 'mouse') return;
+      const alvo = e.target instanceof Element ? e.target : null;
+      // Na mesa, no menu e na busca a caneta levanta: o que já foi desenhado some sozinho.
+      if (!alvo?.closest('main') || alvo.closest('[data-sem-rastro]')) { ponta = null; return; }
+      const x = e.clientX + scrollX;
+      const y = e.clientY + scrollY;
+      const claro = Boolean(alvo.closest('.porta'));
+
+      if (!ponta) {
+        // A caneta encosta de novo: começa outra linha, e a de antes termina de sumir.
+        ponta = { x, y };
+        pontos.push(criar(x, y, claro, true));
+      } else {
+        ponta = { x, y };
+        const p = pontos[pontos.length - 1];
+        const antes = anterior(pontos.length - 1);
+        const d = Math.hypot(x - p.x, y - p.y);
+        const giro = antes && d > CURVA
+          ? Math.abs(Math.atan2((p.x - antes.x) * (y - p.y) - (p.y - antes.y) * (x - p.x), (p.x - antes.x) * (x - p.x) + (p.y - antes.y) * (y - p.y)))
+          : 0;
+        if (d > PASSO || giro > 0.7) {
+          ajustarAlca(pontos.length - 1, ponta);
+          pontos.push(criar(x, y, claro));
+          if (pontos.length > MAXIMO) pontos.shift().g.remove();
+        } else {
+          p.hora = performance.now(); // o ponto na mão não envelhece enquanto o mouse anda
+        }
+      }
+      svg.removeAttribute('hidden');
+      if (!quadro) quadro = requestAnimationFrame(desenhar);
+    }
+
+    const fim = new AbortController();
+    const opcoes = { passive: true, signal: fim.signal };
+    document.addEventListener('pointermove', mover, opcoes);
+    document.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse' && e.button === 0) apertado = true; }, opcoes);
+    for (const nome of ['pointerup', 'pointercancel', 'dragend']) document.addEventListener(nome, () => (apertado = false), opcoes);
+    window.addEventListener('blur', () => (apertado = false), opcoes);
+    document.documentElement.addEventListener('pointerleave', () => (ponta = null), opcoes);
+    limpar = () => { fim.abort(); cancelAnimationFrame(quadro); limpar = null; };
+  }
+
+  document.addEventListener('astro:page-load', ligar);
+  document.addEventListener('astro:before-swap', () => limpar?.());
+</script>
