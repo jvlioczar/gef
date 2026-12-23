@@ -13,7 +13,8 @@
       "Stripe (in-house team)"
     ],
     "pais": "United States",
-    "porque": "Animated gradient, precise typography and technical illustration. The site and its docs became the benchmark for digital products, and half the world copied the gradient."
+    "porque": "Animated gradient, precise typography and technical illustration. The site and its docs became the benchmark for digital products, and half the world copied the gradient.",
+    "resumo": "The Stripe website became the benchmark for digital products, with precise typography, technical illustration and a gradient half the world copied."
   },
   "bruno-simon": {
     "titulo": "Bruno Simon’s portfolio",
@@ -75,7 +76,8 @@
   "visit-south-bank": {
     "titulo": "South Bank website",
     "pais": "Australia",
-    "porque": "The site for Brisbane’s riverside parklands wears the new brand by VML: the SB monogram becomes a window onto footage of the place, set on deep purple with magenta."
+    "porque": "The site for Brisbane’s riverside parklands wears the new brand by VML: the SB monogram becomes a window onto footage of the place, set on deep purple with magenta.",
+    "resumo": "The site for South Bank, Brisbane’s riverside parklands, turns the SB monogram into a window onto footage of the place."
   },
   "goldcoaster": {
     "titulo": "GoldCoaster",
@@ -85,7 +87,8 @@
   "starface": {
     "titulo": "Starface website",
     "pais": "United States",
-    "porque": "The pimple-patch brand that treats acne as something fun carries that into its store: saturated yellow and green, smiling stars and the name set vertically in a sidebar."
+    "porque": "The pimple-patch brand that treats acne as something fun carries that into its store: saturated yellow and green, smiling stars and the name set vertically in a sidebar.",
+    "resumo": "Starface treats acne as something fun, and its store follows: saturated yellow and green, smiling stars and pimple patches."
   },
   "headspace": {
     "titulo": "Headspace website",
@@ -116,19 +119,22 @@
   "rooftop-movies": {
     "titulo": "Rooftop Movies website",
     "pais": "Australia",
-    "porque": "The cinema on top of a Perth parking garage opens its site with the city itself drawn in isometric, at night and animated: popcorn rising between the buildings and a dinosaur that roars when you click. It won Best in Show: Design at the 2023 Australian Web Awards."
+    "porque": "The cinema on top of a Perth parking garage opens its site with the city itself drawn in isometric, at night and animated: popcorn rising between the buildings and a dinosaur that roars when you click. It won Best in Show: Design at the 2023 Australian Web Awards.",
+    "resumo": "A rooftop cinema in Perth opens its site with the city drawn in isometric, at night: popcorn rising and a dinosaur that roars when you click."
   },
   "britt-taylor": {
     "titulo": "Britt Taylor website",
     "cliente": "Self-initiated",
     "pais": "Canada",
-    "porque": "The Vancouver designer introduces herself with a cut-paper illustration seen from above: her at a laptop on a crowded desk, with a kettle, scissors, a plant and a cat. Below, a cream page, italics with hand-drawn underlines and the projects in a list you take in at a glance."
+    "porque": "The Vancouver designer introduces herself with a cut-paper illustration seen from above: her at a laptop on a crowded desk, with a kettle, scissors, a plant and a cat. Below, a cream page, italics with hand-drawn underlines and the projects in a list you take in at a glance.",
+    "resumo": "Britt Taylor, a Vancouver designer, opens the site with a cut-paper illustration seen from above: a crowded desk, scissors, a plant and a cat."
   },
   "child-appetite": {
     "titulo": "Child Appetite",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "Korean artist Iris Kwon’s site opens like a door: colored dashed lines rippling over navy and, as you scroll, a metallic flower-shaped button grows, the background turns red and you’re invited in."
+    "porque": "Korean artist Iris Kwon’s site opens like a door: colored dashed lines rippling over navy and, as you scroll, a metallic flower-shaped button grows, the background turns red and you’re invited in.",
+    "resumo": "Korean artist Iris Kwon’s site opens like a door: dashed lines rippling over navy and a metallic, flower-shaped button that grows."
   },
   "humaan": {
     "titulo": "Humaan website",
@@ -162,7 +168,8 @@
   "casa-momo": {
     "titulo": "Casa Momo website",
     "pais": "Austria",
-    "porque": "Nine designer apartments in Graz, presented like a film: the site opens on footage from inside one of them, under a huge cream CASA MOMO wordmark that shrinks into the header logo as you scroll. It was Site of the Day on both Awwwards and CSS Design Awards in 2026."
+    "porque": "Nine designer apartments in Graz, presented like a film: the site opens on footage from inside one of them, under a huge cream CASA MOMO wordmark that shrinks into the header logo as you scroll. It was Site of the Day on both Awwwards and CSS Design Awards in 2026.",
+    "resumo": "Nine designer apartments in Graz, presented like a film, under a huge CASA MOMO wordmark that shrinks into the header logo as you scroll."
   },
   "emblematica": {
     "titulo": "emblematica website",
@@ -173,7 +180,8 @@
   "chande-bootcamp": {
     "titulo": "Chande Bootcamp website",
     "pais": "Vietnam",
-    "porque": "The site for a yearly retreat for Vietnamese designers near Hanoi opens with a mosaic of participant portraits between green tiles that look like pixels, then tells the three days through photos of hikes, gardens and crafting tables. It was Site of the Day on Awwwards in 2026 and took the Developer Award."
+    "porque": "The site for a yearly retreat for Vietnamese designers near Hanoi opens with a mosaic of participant portraits between green tiles that look like pixels, then tells the three days through photos of hikes, gardens and crafting tables. It was Site of the Day on Awwwards in 2026 and took the Developer Award.",
+    "resumo": "The site for a yearly retreat for Vietnamese designers, near Hanoi, opens with portraits between green tiles that look like pixels."
   },
   "the-romans": {
     "titulo": "The Romans website",
@@ -183,18 +191,21 @@
   "agrumea-farm": {
     "titulo": "Agrumea Farm website",
     "pais": "Italy",
-    "porque": "The Sicilian citrus, pistachio and almond farm shows its pantry as a 3D shop window: jars of jam and pesto, drawn in WebGL with real lighting, slide sideways as you scroll. It was Site of the Day on Awwwards in 2026 and took the Developer Award."
+    "porque": "The Sicilian citrus, pistachio and almond farm shows its pantry as a 3D shop window: jars of jam and pesto, drawn in WebGL with real lighting, slide sideways as you scroll. It was Site of the Day on Awwwards in 2026 and took the Developer Award.",
+    "resumo": "Agrumea Farm, in Sicily, shows its pantry as a 3D shop window: jars of jam and pesto slide sideways as you scroll."
   },
   "daddy-yankee": {
     "titulo": "Daddy Yankee website",
     "pais": "United States",
-    "porque": "Made for the album La Postal, the site is a postcard sent home: his whole career becomes a timeline you travel by scrolling, with a year counter, portrait cutouts, huge type and one color per chapter, in English and Spanish side by side. It was Site of the Day on Awwwards in 2026."
+    "porque": "Made for the album La Postal, the site is a postcard sent home: his whole career becomes a timeline you travel by scrolling, with a year counter, portrait cutouts, huge type and one color per chapter, in English and Spanish side by side. It was Site of the Day on Awwwards in 2026.",
+    "resumo": "The site for Daddy Yankee’s album La Postal is a postcard sent home: a whole career becomes a timeline you travel by scrolling."
   },
   "ttm": {
     "titulo": "TTM website",
     "cliente": "Self-initiated",
     "pais": "Netherlands",
-    "porque": "TTM, short for Templates That Move, sells animated social media templates and introduces itself in motion: the cards play on loop and orbit in rings around the huge headline as you scroll, over near-black with lilac, green and yellow."
+    "porque": "TTM, short for Templates That Move, sells animated social media templates and introduces itself in motion: the cards play on loop and orbit in rings around the huge headline as you scroll, over near-black with lilac, green and yellow.",
+    "resumo": "TTM sells animated social media templates and introduces itself in motion: the cards orbit in rings around the huge headline."
   },
   "savvia": {
     "titulo": "savvia website",
@@ -209,7 +220,8 @@
       "Kinetic Studio"
     ],
     "pais": "United States",
-    "porque": "The New York point-of-sale system for independent coffee shops relaunched its brand in 2026 in the colors of the counter itself, such as espresso, oat milk and matcha. The site follows in warm beige, with big serif headlines and rounded cards, each holding a 3D counter object, such as an apron, a clipboard and a tip jar."
+    "porque": "The New York point-of-sale system for independent coffee shops relaunched its brand in 2026 in the colors of the counter itself, such as espresso, oat milk and matcha. The site follows in warm beige, with big serif headlines and rounded cards, each holding a 3D counter object, such as an apron, a clipboard and a tip jar.",
+    "resumo": "The site of Dripos, a point-of-sale system for coffee shops, wears the colors of the counter, such as espresso, oat milk and matcha."
   },
   "thunderbuns": {
     "titulo": "Thunderbuns website",
@@ -219,17 +231,20 @@
   "hot-black": {
     "titulo": "Hot Black website",
     "pais": "Australia",
-    "porque": "The Melbourne architecture and interiors studio opens with two photos of the same room, one wide and one close-up, cut by organic blobs that slowly change shape and show one through the other, under the motto “Different as usual” in huge capitals. It won an Honorable Mention on Awwwards in 2020."
+    "porque": "The Melbourne architecture and interiors studio opens with two photos of the same room, one wide and one close-up, cut by organic blobs that slowly change shape and show one through the other, under the motto “Different as usual” in huge capitals. It won an Honorable Mention on Awwwards in 2020.",
+    "resumo": "The site of Hot Black, a Melbourne architecture studio, opens with two photos of the same room, cut by blobs that slowly change shape."
   },
   "boldly": {
     "titulo": "Boldly website",
     "pais": "United States",
-    "porque": "The vegan seafood brand, made from konjac, got its name, identity and site from New York studio WØRKS: bright orange, cream, tall condensed type and photos of food floating over a soft background. It won an Honorable Mention on Awwwards in 2023."
+    "porque": "The vegan seafood brand, made from konjac, got its name, identity and site from New York studio WØRKS: bright orange, cream, tall condensed type and photos of food floating over a soft background. It won an Honorable Mention on Awwwards in 2023.",
+    "resumo": "Vegan seafood made from konjac: Boldly got its name, identity and site from New York studio WØRKS, in bright orange and tall condensed type."
   },
   "sidejob": {
     "titulo": "Sidejob website",
     "pais": "Norway",
-    "porque": "The Oslo production agency, which builds a tailored crew for each job, shows nothing but campaign photography, with photo cards floating in 3D over a large photo, huge type and film grain over everything. Press “m” and a music player opens beside the page."
+    "porque": "The Oslo production agency, which builds a tailored crew for each job, shows nothing but campaign photography, with photo cards floating in 3D over a large photo, huge type and film grain over everything. Press “m” and a music player opens beside the page.",
+    "resumo": "Sidejob, a production agency in Oslo, shows nothing but campaign photography, with photo cards floating in 3D, huge type and film grain."
   },
   "camille-mormal": {
     "titulo": "Camille Mormal portfolio",
@@ -241,7 +256,8 @@
     "titulo": "Nanna de Jong website",
     "cliente": "Self-initiated",
     "pais": "Netherlands",
-    "porque": "The Dutch illustrator and muralist, who works as Nanski Punanski, opens her site with her work scattered over an orange-to-pink gradient, each piece in a different cut-out shape, arch, flower or cloud: murals, a painted van, sandals and editorial illustrations, under a wavy-lettered logo."
+    "porque": "The Dutch illustrator and muralist, who works as Nanski Punanski, opens her site with her work scattered over an orange-to-pink gradient, each piece in a different cut-out shape, arch, flower or cloud: murals, a painted van, sandals and editorial illustrations, under a wavy-lettered logo.",
+    "resumo": "Nanna de Jong, who works as Nanski Punanski, scatters murals and illustrations over an orange-to-pink gradient, each in its own shape."
   },
   "round-and-round": {
     "titulo": "Round and Round",
@@ -253,13 +269,15 @@
     "titulo": "Cotton website",
     "cliente": "Self-initiated",
     "pais": "United Kingdom",
-    "porque": "The Manchester studio, where code meets design, spells its name in black squares, and every letter is a toy: a C that bends when you drag it, a clock with a pink second hand, particles pouring through the T and paint drips in the N."
+    "porque": "The Manchester studio, where code meets design, spells its name in black squares, and every letter is a toy: a C that bends when you drag it, a clock with a pink second hand, particles pouring through the T and paint drips in the N.",
+    "resumo": "Cotton, a studio in Manchester, spells its name in black squares, and every letter is a toy: the C bends when you drag it."
   },
   "cotton-launch": {
     "titulo": "Cotton launch site",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "Talia Cotton’s branding and technology agency, founded after Pentagram, launched its brand on a black stage where the name Cotton becomes ten coded toys: balloons with physics, a playable Tetris, waves of color on every click and a tribute to Paul Rand. Every eight seconds, it switches on its own."
+    "porque": "Talia Cotton’s branding and technology agency, founded after Pentagram, launched its brand on a black stage where the name Cotton becomes ten coded toys: balloons with physics, a playable Tetris, waves of color on every click and a tribute to Paul Rand. Every eight seconds, it switches on its own.",
+    "resumo": "Talia Cotton’s agency launched its brand by turning the name Cotton into ten coded toys, from a playable Tetris to balloons with physics."
   },
   "sense": {
     "titulo": "Sense identity",
@@ -285,7 +303,8 @@
     "titulo": "Benjamin Nespoulous website",
     "cliente": "Self-initiated",
     "pais": "France",
-    "porque": "The Lyon art director opens with his name and trade in a huge serif, acid lime on dark olive, between thin rules and two frosted-glass circles that lead to Works and Contact. The projects follow as a numbered list, one row per project. It won an Honorable Mention on Awwwards in 2023."
+    "porque": "The Lyon art director opens with his name and trade in a huge serif, acid lime on dark olive, between thin rules and two frosted-glass circles that lead to Works and Contact. The projects follow as a numbered list, one row per project. It won an Honorable Mention on Awwwards in 2023.",
+    "resumo": "The site of Benjamin Nespoulous, an art director in Lyon, opens with the name in a huge serif, acid lime on dark olive."
   },
   "pov-budapest": {
     "titulo": "POV Budapest",
@@ -296,7 +315,8 @@
   "wrights-ferry-mansion": {
     "titulo": "Wright’s Ferry Mansion",
     "pais": "United States",
-    "porque": "A 1738 stone house museum in Pennsylvania, presented like a coffee table book: the site runs sideways, in full-height panels with photos of the rooms and pale lime uppercase headings on forest green. Made by the Lancaster studio Bom Bom, it was Site of the Day on Awwwards in 2024."
+    "porque": "A 1738 stone house museum in Pennsylvania, presented like a coffee table book: the site runs sideways, in full-height panels with photos of the rooms and pale lime uppercase headings on forest green. Made by the Lancaster studio Bom Bom, it was Site of the Day on Awwwards in 2024.",
+    "resumo": "A 1738 stone house museum in Pennsylvania, presented like a coffee table book: the site runs sideways, in full-height panels."
   },
   "savoirfaire": {
     "titulo": "SavoirFaire website",
@@ -331,7 +351,8 @@
     "titulo": "Kurt Winter website",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "The Australian product designer, now living in California, opens his portfolio with a grainy wash of color, orange to pink, drifting over light gray, under a sentence in a large light serif. Small mono labels and a live clock sit in the corners."
+    "porque": "The Australian product designer, now living in California, opens his portfolio with a grainy wash of color, orange to pink, drifting over light gray, under a sentence in a large light serif. Small mono labels and a live clock sit in the corners.",
+    "resumo": "Kurt Winter, an Australian product designer in California, opens the portfolio with a grainy wash of orange and pink drifting over light gray."
   },
   "human-nyc": {
     "titulo": "Human website",
@@ -342,19 +363,22 @@
   "peden-munk": {
     "titulo": "Peden + Munk",
     "pais": "United States",
-    "porque": "The New York photo and film duo, with a lot of food work, got an identity, a site and a custom typeface from the Oxford studio Lundqvist & Dallyn: the PEDEN MUNK logo, in heavy, tightly joined letters, stays fixed and large on screen. Below it, each photo grows from a corner until it fills the screen, and the background changes color with every project. It was Site of the Day on Awwwards in 2024."
+    "porque": "The New York photo and film duo, with a lot of food work, got an identity, a site and a custom typeface from the Oxford studio Lundqvist & Dallyn: the PEDEN MUNK logo, in heavy, tightly joined letters, stays fixed and large on screen. Below it, each photo grows from a corner until it fills the screen, and the background changes color with every project. It was Site of the Day on Awwwards in 2024.",
+    "resumo": "Peden + Munk, a New York photo and film duo, got an identity, a site and a custom typeface from the Oxford studio Lundqvist & Dallyn."
   },
   "shirakaba": {
     "titulo": "Shirakaba website",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "The two-person Michigan studio scatters cut-out photos of objects it made for clients across a black background, a cap, a house, a race car, a snack bag, which lift and tilt as the mouse passes. A switch turns on Forest Mode: the logo goes green, a dither pattern follows the cursor and forest sounds play to match the time of day."
+    "porque": "The two-person Michigan studio scatters cut-out photos of objects it made for clients across a black background, a cap, a house, a race car, a snack bag, which lift and tilt as the mouse passes. A switch turns on Forest Mode: the logo goes green, a dither pattern follows the cursor and forest sounds play to match the time of day.",
+    "resumo": "Shirakaba Studio, two people in Michigan, scatters cut-out photos of objects made for clients, which tilt as the mouse passes."
   },
   "romain-granai": {
     "titulo": "Romain Granai website",
     "cliente": "Self-initiated",
     "pais": "Belgium",
-    "porque": "The Belgian developer and designer shows his projects on 14 3D MacBooks floating over a blue background, on top of the huge words of his introduction; on hover, a laptop straightens up and plays the project’s video. In light mode they become drawn toy laptops in blue halftone. It won an Honorable Mention on Awwwards in 2024."
+    "porque": "The Belgian developer and designer shows his projects on 14 3D MacBooks floating over a blue background, on top of the huge words of his introduction; on hover, a laptop straightens up and plays the project’s video. In light mode they become drawn toy laptops in blue halftone. It won an Honorable Mention on Awwwards in 2024.",
+    "resumo": "The projects of Romain Granai, a Belgian developer and designer, play on 14 MacBooks in 3D, floating over a blue background."
   },
   "t72t": {
     "titulo": "T72T",
@@ -365,7 +389,8 @@
   "gg-aide": {
     "titulo": "GG Aide",
     "pais": "Canada",
-    "porque": "A one-day charity conference for Quebec’s video game industry, with all proceeds going to Centraide in Montreal. The agency LG2 made 3D game-controller mascots with wide eyes: one click on the controller swaps the character and repaints the whole page in another color. It won bronze for websites at the 2024 ADCC awards."
+    "porque": "A one-day charity conference for Quebec’s video game industry, with all proceeds going to Centraide in Montreal. The agency LG2 made 3D game-controller mascots with wide eyes: one click on the controller swaps the character and repaints the whole page in another color. It won bronze for websites at the 2024 ADCC awards.",
+    "resumo": "On the site of GG Aide, a charity conference for Quebec’s game industry, one click changes the 3D mascot and repaints the whole page."
   },
   "noun": {
     "titulo": "NOUN",
@@ -381,7 +406,8 @@
   "koishikawa-xross": {
     "titulo": "Koishikawa Xross",
     "pais": "Japan",
-    "porque": "TOPPAN’s digital cultural heritage museum in Tokyo opens in the dark with its tagline in widely spaced Japanese, appearing letter by letter in random order, over a WebGL fluid that swirls browns, olives and greens under the mouse. Each zone of the museum is a video that grows as you scroll and tilts in 3D. Site by the studio Actuel Image."
+    "porque": "TOPPAN’s digital cultural heritage museum in Tokyo opens in the dark with its tagline in widely spaced Japanese, appearing letter by letter in random order, over a WebGL fluid that swirls browns, olives and greens under the mouse. Each zone of the museum is a video that grows as you scroll and tilts in 3D. Site by the studio Actuel Image.",
+    "resumo": "TOPPAN’s digital heritage museum in Tokyo opens in the dark: the tagline appears letter by letter, in random order, over a fluid."
   },
   "black-mango": {
     "titulo": "Black Mango Production",
@@ -392,13 +418,15 @@
     "titulo": "Eylon Malkevich website",
     "cliente": "Self-initiated",
     "pais": "Israel",
-    "porque": "The Jerusalem-based multidisciplinary designer fits on a single black screen with no scrolling: in the middle, a pile of white cut-out shapes, one per project, which double as each project’s logo. Below, the numbered list runs as text, and a four-color asterisk in the corner scatters all the shapes."
+    "porque": "The Jerusalem-based multidisciplinary designer fits on a single black screen with no scrolling: in the middle, a pile of white cut-out shapes, one per project, which double as each project’s logo. Below, the numbered list runs as text, and a four-color asterisk in the corner scatters all the shapes.",
+    "resumo": "The site of Eylon Malkevich, a designer in Jerusalem, fits on a single screen: a pile of white cut-out shapes, one for each project."
   },
   "tote": {
     "titulo": "tote website",
     "cliente": "Self-initiated",
     "pais": "Japan",
-    "porque": "The Tokyo studio, which makes sound-driven interactive sites for musicians, opens on a close-up photo of a donkey’s face with a chicken on their head and an iridescent cube on their nose, over a blue sky where the clouds spell the name. Inside is a blue 3D world with fog: a maze of paper tote bags and a warp tunnel, with music. It won an Honorable Mention on Awwwards in 2023."
+    "porque": "The Tokyo studio, which makes sound-driven interactive sites for musicians, opens on a close-up photo of a donkey’s face with a chicken on their head and an iridescent cube on their nose, over a blue sky where the clouds spell the name. Inside is a blue 3D world with fog: a maze of paper tote bags and a warp tunnel, with music. It won an Honorable Mention on Awwwards in 2023.",
+    "resumo": "The site of tote, a Tokyo studio that makes interactive sites with sound for musicians, opens on a donkey with a chicken on their head."
   },
   "future-london-academy": {
     "titulo": "Future London Academy",
@@ -409,7 +437,8 @@
     "titulo": "TRIONN website",
     "cliente": "Self-initiated",
     "pais": "India",
-    "porque": "The Rajkot studio built its own dark, sound-filled site: it opens on the 3D brand mark, made of dark blades with an orange glow, which breaks into shards when you hold the click. Further down, a lion cut into strips opens like a curtain when dragged and growls, and in the footer the cursor plucks the lines of the name over smoke. It was Site of the Day on Awwwards and CSS Winner in 2026."
+    "porque": "The Rajkot studio built its own dark, sound-filled site: it opens on the 3D brand mark, made of dark blades with an orange glow, which breaks into shards when you hold the click. Further down, a lion cut into strips opens like a curtain when dragged and growls, and in the footer the cursor plucks the lines of the name over smoke. It was Site of the Day on Awwwards and CSS Winner in 2026.",
+    "resumo": "The site of TRIONN, in Rajkot, is dark and full of sound: the 3D brand mark breaks into shards when you hold the click."
   },
   "figure-e-4": {
     "titulo": "Figuré.e #4",
@@ -448,7 +477,8 @@
     "titulo": "Clara Kirkpatrick website",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "The New York illustrator drew her whole site as a city street, in ink line and flat color: her name in cloud letters over the buildings, and the menu is the stuff on the sidewalk, like a hydrant, signs, a pasted flyer and a pigeon saying “Merch.” There is also a rat, a trash bag and a sneaker stuck in gum, and the cursor is a pencil."
+    "porque": "The New York illustrator drew her whole site as a city street, in ink line and flat color: her name in cloud letters over the buildings, and the menu is the stuff on the sidewalk, like a hydrant, signs, a pasted flyer and a pigeon saying “Merch.” There is also a rat, a trash bag and a sneaker stuck in gum, and the cursor is a pencil.",
+    "resumo": "Clara Kirkpatrick drew the whole site as a city street, in ink and flat color. The menu is the stuff on the sidewalk, pigeon included."
   },
   "the-line": {
     "titulo": "THE LINE website",
@@ -465,30 +495,35 @@
     "titulo": "backBIPOC",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "A directory of small businesses owned by Black, Indigenous and other people of color, now also queer and trans, created in 2021 by the designer Paulina Laroya of LARO Studio, who redesigned its brand and site in 2024. The opening barely changed: it is a photo of crumpled green satin, with BACK and POCKET in outline, set vertically at the sides, and a round orange badge; the button uses a whimsical typeface with a 1970s feel. The rest did change: the beige got lighter, a blurred orange sun moved in behind the headings and the menu shrank."
+    "porque": "A directory of small businesses owned by Black, Indigenous and other people of color, now also queer and trans, created in 2021 by the designer Paulina Laroya of LARO Studio, who redesigned its brand and site in 2024. The opening barely changed: it is a photo of crumpled green satin, with BACK and POCKET in outline, set vertically at the sides, and a round orange badge; the button uses a whimsical typeface with a 1970s feel. The rest did change: the beige got lighter, a blurred orange sun moved in behind the headings and the menu shrank.",
+    "resumo": "A directory of small businesses owned by Black, Indigenous and other people of color, with brand and site by Paulina Laroya of LARO Studio."
   },
   "motion-sickness": {
     "titulo": "Motion Sickness",
     "pais": "New Zealand",
-    "porque": "An Auckland creative agency, on a site by Nick de Jardine of the studio Grafik, made to relax and disorient: it opens on a stacking game of real cut-out rocks that fall with physics on a gray ground, with volume controls for pan flute, birdsong and a babbling brook. Close the game and the name appears huge in condensed letters while the mouse leaves a trail of photos. It was Site of the Day on Awwwards in 2023 and won gold at the 2024 Best Awards."
+    "porque": "An Auckland creative agency, on a site by Nick de Jardine of the studio Grafik, made to relax and disorient: it opens on a stacking game of real cut-out rocks that fall with physics on a gray ground, with volume controls for pan flute, birdsong and a babbling brook. Close the game and the name appears huge in condensed letters while the mouse leaves a trail of photos. It was Site of the Day on Awwwards in 2023 and won gold at the 2024 Best Awards.",
+    "resumo": "Nick de Jardine opened the site of Motion Sickness, an Auckland creative agency, with a rock-stacking game and volume controls for birdsong."
   },
   "funkhaus": {
     "titulo": "funkhaus website",
     "cliente": "Self-initiated",
     "pais": "Germany",
-    "porque": "The Rostock branding and digital studio built its own near-black site, which opens with ribbons of pink, violet and white light rendered live in 3D, under a headline that mixes sans-serif letters with a serif italic. Then a huge scrolling text band introduces the projects in full-width images. It was Site of the Day on Awwwards in 2024, with a Developer Award."
+    "porque": "The Rostock branding and digital studio built its own near-black site, which opens with ribbons of pink, violet and white light rendered live in 3D, under a headline that mixes sans-serif letters with a serif italic. Then a huge scrolling text band introduces the projects in full-width images. It was Site of the Day on Awwwards in 2024, with a Developer Award.",
+    "resumo": "The studio funkhaus, in Rostock, built its own near-black site, which opens with ribbons of pink, violet and white light, live in 3D."
   },
   "fla-chief-design-officer": {
     "titulo": "Chief Design Officer Series",
     "cliente": "Self-initiated",
     "pais": "United Kingdom",
-    "porque": "The page for Future London Academy’s series of live interviews with chief design officers from companies such as Zoom, Cisco and citizenM, made by the school itself in Readymag. Everything sits on black: huge white uppercase headlines, text bands that scroll sideways and glowing green, cyan and blue orbs that rise at different speeds as you scroll."
+    "porque": "The page for Future London Academy’s series of live interviews with chief design officers from companies such as Zoom, Cisco and citizenM, made by the school itself in Readymag. Everything sits on black: huge white uppercase headlines, text bands that scroll sideways and glowing green, cyan and blue orbs that rise at different speeds as you scroll.",
+    "resumo": "The page for Future London Academy’s live interviews with chief design officers from companies such as Zoom and Cisco, made in Readymag."
   },
   "ben-elwyn": {
     "titulo": "Ben Elwyn website",
     "cliente": "Self-initiated",
     "pais": "United Kingdom",
-    "porque": "The London designer and coder, who makes websites, generative identities and motion for record labels and museums, opens his own site with horizontal blue stripes that twist into contour lines to form a huge E, rippling with the mouse and the click. In one corner, an angel drawn in ASCII characters asks whether you are looking for it."
+    "porque": "The London designer and coder, who makes websites, generative identities and motion for record labels and museums, opens his own site with horizontal blue stripes that twist into contour lines to form a huge E, rippling with the mouse and the click. In one corner, an angel drawn in ASCII characters asks whether you are looking for it.",
+    "resumo": "The site of Ben Elwyn, a London designer and coder, opens with blue stripes that twist into a huge E and ripple with the mouse."
   },
   "extraordinary-things": {
     "titulo": "Extraordinary Things",
@@ -500,7 +535,8 @@
     "titulo": "Drexler website",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "The Baltimore studio, which has made websites and stores for direct-to-consumer brands since 2009, opens its own site with its name in white on black, so large that only the first three letters fit; it is cut into 27 strips that slide sideways in a wave as you scroll, and the small logo sits in pink in the corner. Then project photos move toward the viewer in 3D depth. It won an Honorable Mention on Awwwards in 2025."
+    "porque": "The Baltimore studio, which has made websites and stores for direct-to-consumer brands since 2009, opens its own site with its name in white on black, so large that only the first three letters fit; it is cut into 27 strips that slide sideways in a wave as you scroll, and the small logo sits in pink in the corner. Then project photos move toward the viewer in 3D depth. It won an Honorable Mention on Awwwards in 2025.",
+    "resumo": "The name of Drexler, a Baltimore studio, opens its site so large that only three letters fit, cut into strips that slide as you scroll."
   },
   "munnoz": {
     "titulo": "Munnoz",
@@ -517,7 +553,8 @@
     "titulo": "Noomo Labs",
     "cliente": "Self-initiated",
     "pais": "United States",
-    "porque": "Noomo Agency’s lab of immersive experiences greets you with a gate: IMMERSE ME IN in huge condensed black letters on a pale blue gradient, with a round START button in the middle and a note that the site uses sound. On the other side, a glass jellyfish inside a sphere, in live 3D; glass shards shatter and follow the mouse with physics, and you can change the glass’s color and shine. It was Site of the Day on Awwwards and CSS Design Awards in 2024 and made the D&AD shortlist in 2025."
+    "porque": "Noomo Agency’s lab of immersive experiences greets you with a gate: IMMERSE ME IN in huge condensed black letters on a pale blue gradient, with a round START button in the middle and a note that the site uses sound. On the other side, a glass jellyfish inside a sphere, in live 3D; glass shards shatter and follow the mouse with physics, and you can change the glass’s color and shine. It was Site of the Day on Awwwards and CSS Design Awards in 2024 and made the D&AD shortlist in 2025.",
+    "resumo": "Noomo Agency’s lab of immersive experiences greets you with a gate: huge condensed letters, a round START button and a note about sound."
   },
   "geokash": {
     "titulo": "Geokash",
@@ -541,13 +578,15 @@
     "titulo": "Bonded",
     "pais": "United States",
     "porque": "The Madison, Wisconsin, brand studio, whose clients include Target, AARP and the ACLU, built its own site in Framer: its name in huge, heavy cream letters in front of red spheres and a chrome ribbon curling in 3D, project videos, an ALL ARE WELCOME strip and a clock counting to the next “Bond Session.” It won an Honorable Mention on Awwwards in 2025.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "The studio Bonded, in Madison, Wisconsin, built its own site: its name in huge cream letters, red spheres and a chrome ribbon in 3D."
   },
   "hogwild": {
     "titulo": "Hogwild",
     "pais": "United Kingdom",
     "porque": "London’s Rory James Allen drew the map of Tinsel Town, the town in the made-up Wild West of the Wild Hogs, in isometric pixel art and hand-coded it all; each building leads to a site Rory made or to a friend’s site. Smoke rises from chimneys, a handcar runs along the tracks, a radio tower broadcasts messages letter by letter, and there is a minesweeper and a noticeboard visitors can draw on.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "Rory James Allen drew Tinsel Town, from a made-up Wild West, in isometric pixel art. Each building leads to a site by Rory or a friend."
   },
   "the-people-i-know": {
     "titulo": "The People I Know",
@@ -559,7 +598,8 @@
     "titulo": "Chus Margallo Space",
     "pais": "Spain",
     "porque": "The portfolio of Barcelona art director and interface designer Chus Margallo, built as an old operating system: it loads like an amber terminal with scanlines, then opens a pixel desktop with a beach, palm trees and a wave, holding Paint, a music player, a guestbook, a skateboarding game and the trash. The site was built with Lovable, a tool that generates apps with AI. It won an Honorable Mention on Awwwards and was Site of the Month on Orpetron.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "The portfolio of Chus Margallo is an old operating system in pixels, with a beach, Paint, a music player, a skateboarding game and the trash."
   },
   "anima": {
     "titulo": "Anima",
@@ -570,18 +610,21 @@
     "titulo": "Tanaya Khadke",
     "pais": "United States",
     "porque": "The portfolio of illustrator and motion designer Tanaya Khadke, who is Indian, is based in Brooklyn and designed it as a visual journal, building it in Framer with designer Anjali Darbha. On grid paper, the name in huge black brush script and a draggable collage of work: a newspaper, a painted card, a tea can, a tiger, a stamp, among pink and green shapes.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "Tanaya Khadke, an illustrator and motion designer in Brooklyn, designed the portfolio as a visual journal, built with Anjali Darbha."
   },
   "digital-meadow": {
     "titulo": "Digital Meadow",
     "pais": "Australia",
     "porque": "Laird Kruger’s one-man studio in Eumundi, on Australia’s Sunshine Coast, which makes websites, graphics, games and “obscure tech,” has a site that imitates a code editor: a file tree on the left, line numbers, falling character rain, scrambling letters and a list of achievements, such as visiting the meadow and petting the dogs.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "The site of Digital Meadow, a one-man studio in Eumundi, Australia, imitates a code editor, with achievements such as petting the dogs."
   },
   "camila-rosa": {
     "titulo": "Camila Rosa website",
     "pais": "United States",
-    "porque": "The site of Brazilian illustrator Camila Rosa, who lives in Brooklyn and has drawn for The New Yorker, Nike and Apple, made by Brazilian designer Edgard Kozlowski. On white, a minimal menu and a small drawn face in the center; below, on a hot-pink band, a reel of Camila’s work, such as a skatepark painted in Rio, then a list of clients in big letters, each with a small illustration beside it. It won an Honorable Mention on Awwwards in 2025."
+    "porque": "The site of Brazilian illustrator Camila Rosa, who lives in Brooklyn and has drawn for The New Yorker, Nike and Apple, made by Brazilian designer Edgard Kozlowski. On white, a minimal menu and a small drawn face in the center; below, on a hot-pink band, a reel of Camila’s work, such as a skatepark painted in Rio, then a list of clients in big letters, each with a small illustration beside it. It won an Honorable Mention on Awwwards in 2025.",
+    "resumo": "The site of Camila Rosa, a Brazilian illustrator who has drawn for The New Yorker, Nike and Apple, made by Edgard Kozlowski."
   },
   "justin-lerner": {
     "titulo": "Justin Lerner",
@@ -604,7 +647,8 @@
     "titulo": "San Rita",
     "pais": "Canada",
     "porque": "Montreal creative studio San Rita turned its own site into a 3D map: after a TERRAFORMING ACTIVATED notice come reddish mountains, rivers and forests built from real elevation data, with a satellite-photo texture, pale green trails and hotspots leading to projects, and the line “A creative studio where brands and stories move off-trails” in condensed letters. It was Site of the Day on Awwwards in 2026 and won the Developer Award.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "San Rita, a creative studio in Montreal, turned its site into a 3D map, with mountains, rivers and forests built from real elevation data."
   },
   "conversation-design": {
     "titulo": "Conversation Design",
@@ -632,7 +676,8 @@
     "titulo": "ASIM.O",
     "pais": "Norway",
     "porque": "The portfolio of Norway-based architect and researcher Asim Hameed, where the Arabic letters of Asim’s name are the menu: four letters in Nastaliq script that you can move, rotate, scale and mirror, on cream, beside a blurred orb of light that slowly changes color, with grain on top.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "In the portfolio of Asim Hameed, the menu is four Arabic letters in Nastaliq script that you can move, rotate, scale and mirror."
   },
   "topograph": {
     "titulo": "Topograph",
@@ -654,7 +699,8 @@
   "jasmine-gunarto": {
     "titulo": "Jasmine Gunarto website",
     "pais": "United States",
-    "porque": "The portfolio of Indonesian motion designer Jasmine Gunarto, who lives in New York, designed by Diar Adelita Sury and coded by Raihan Rachman, both in Indonesia. A counter from 000 to 100 in condensed numerals gives way to a huge black JASMINE GUNARTO across the top of an off-white page, with a video between the words A MOTION and DESIGNER. It was Site of the Day on Awwwards in 2026."
+    "porque": "The portfolio of Indonesian motion designer Jasmine Gunarto, who lives in New York, designed by Diar Adelita Sury and coded by Raihan Rachman, both in Indonesia. A counter from 000 to 100 in condensed numerals gives way to a huge black JASMINE GUNARTO across the top of an off-white page, with a video between the words A MOTION and DESIGNER. It was Site of the Day on Awwwards in 2026.",
+    "resumo": "The portfolio of Jasmine Gunarto, an Indonesian motion designer, designed by Diar Adelita Sury and coded by Raihan Rachman."
   },
   "karin-kiho": {
     "titulo": "Karin Kiho",
@@ -676,13 +722,15 @@
   "the-red": {
     "titulo": "The Red",
     "pais": "United States",
-    "porque": "The leasing site for the 44-story red tower in downtown Chicago that SHVO renamed The Red in 2025, made by the studio Made Thought with developer Aristide Benoist. It opens on the red tower among the downtown buildings at dusk, with a red strip along the bottom; as you scroll, a 3D tunnel whose walls are lined with heavy wine-colored letters: BUILT TO BE BOLD. It won an Honorable Mention on Awwwards in 2026."
+    "porque": "The leasing site for the 44-story red tower in downtown Chicago that SHVO renamed The Red in 2025, made by the studio Made Thought with developer Aristide Benoist. It opens on the red tower among the downtown buildings at dusk, with a red strip along the bottom; as you scroll, a 3D tunnel whose walls are lined with heavy wine-colored letters: BUILT TO BE BOLD. It won an Honorable Mention on Awwwards in 2026.",
+    "resumo": "The leasing site for a 44-story red tower in Chicago, renamed The Red in 2025, by Made Thought with developer Aristide Benoist."
   },
   "searching-for-utopian-living": {
     "titulo": "Searching for Utopian Living",
     "pais": "United Kingdom",
     "porque": "A long read about Shrewsbury Market Hall, a 1965 Brutalist building in England, made by &Something, Tony Clarkson’s studio in the same town, for the building’s 60th anniversary. Huge condensed letters, SMH, fill the screen and darken as you scroll; then come black-and-white photos, the list of traders and an audio interview.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "A long read about Shrewsbury Market Hall, a 1965 Brutalist building in England, made by &Something for its 60th anniversary."
   },
   "born-social": {
     "titulo": "Born Social",
@@ -698,13 +746,15 @@
     "titulo": "Yann Calinski’s photographs",
     "cliente": "Self-initiated",
     "pais": "Netherlands",
-    "porque": "French photographer Yann Calinski, born in 1988 and based in Amsterdam, shoots only black-and-white film and prints by hand in a personal darkroom, on gelatin silver paper. The series travel through Amsterdam, Marseille, Scotland, Morocco, Myanmar and Laos: close, wide-angle street portraits in natural light, with visible grain and deep blacks, in the line of French humanist photography."
+    "porque": "French photographer Yann Calinski, born in 1988 and based in Amsterdam, shoots only black-and-white film and prints by hand in a personal darkroom, on gelatin silver paper. The series travel through Amsterdam, Marseille, Scotland, Morocco, Myanmar and Laos: close, wide-angle street portraits in natural light, with visible grain and deep blacks, in the line of French humanist photography.",
+    "resumo": "Yann Calinski, a French photographer based in Amsterdam, shoots only black-and-white film and prints by hand on gelatin silver paper."
   },
   "chasing-echo": {
     "titulo": "Chasing Echo",
     "cliente": "Self-initiated",
     "pais": "France",
-    "porque": "An editorial by Paris photographer and director Mathieu Maury, produced by Paris’s Cortège, at a greyhound track: muzzled dogs in numbered jackets, young models holding them, empty grandstands and a dog at full stretch. Soft, low-contrast color like film, overcast light, full-length portraits against a white wall and close details of corduroy, knit and tartan; there is also a short film in 4:3."
+    "porque": "An editorial by Paris photographer and director Mathieu Maury, produced by Paris’s Cortège, at a greyhound track: muzzled dogs in numbered jackets, young models holding them, empty grandstands and a dog at full stretch. Soft, low-contrast color like film, overcast light, full-length portraits against a white wall and close details of corduroy, knit and tartan; there is also a short film in 4:3.",
+    "resumo": "An editorial by Mathieu Maury at a greyhound track: muzzled dogs in numbered jackets, young models and empty grandstands."
   },
   "yun-gao": {
     "titulo": "Yun Gao",
@@ -716,7 +766,8 @@
     "titulo": "Kerstin Brueller",
     "pais": "Austria",
     "porque": "The site of Austrian brand designer and illustrator Kerstin Brueller, who works for vegan women entrepreneurs and animal-friendly brands and is an animal rights activist. The logo is a red brush signature; below, a photo of her cropped in a half circle on pale blue, with “Authentic Brand Strategy & Design” in white serif, beside a red panel with an embroidered dog among flowers that leads to her original art shop.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "The site of Kerstin Brueller, an Austrian brand designer and illustrator who works for animal-friendly brands."
   },
   "spiral-getty": {
     "titulo": "Spiral Getty",
@@ -766,7 +817,8 @@
     "titulo": "Shifting Senses",
     "pais": "Israel",
     "porque": "A visual story from Web.Lab, the Wix Studio lab, about what warming does to wild animals, from mountaintops to the seabed, made by Jean Lorenzo, Saleena Aggarwal and May Goldshtain. It opens on black with blurred horizontal bands of orange, pink and blue, like a heat map, under the title in condensed serif; each stop is an animal and an altitude, such as the Andean condor at 18,000 feet, who relies on rising warm air to fly almost without flapping, with sources for every figure. It won an Honorable Mention on Awwwards in 2025.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "A visual story about what warming does to wild animals, from mountaintops to the seabed, made at Web.Lab, the Wix Studio lab."
   },
   "malavikas-notes": {
     "titulo": "Malavika’s Notes",
@@ -783,18 +835,21 @@
   "seated": {
     "titulo": "SEATED",
     "pais": "United States",
-    "porque": "The site and visual identity of SEATED, a New York culinary experience agency that does cocktails, dinners, getaways and workshops, built from scratch by Valeriia Babicheva, a digital designer based in Georgia. On gray paper, the name fills the width of the screen with S and ED in solid black and EAT scrawled in crayon in between, and “CONNECT” gets a hand-drawn circle. It won an Honorable Mention on Awwwards in January 2026."
+    "porque": "The site and visual identity of SEATED, a New York culinary experience agency that does cocktails, dinners, getaways and workshops, built from scratch by Valeriia Babicheva, a digital designer based in Georgia. On gray paper, the name fills the width of the screen with S and ED in solid black and EAT scrawled in crayon in between, and “CONNECT” gets a hand-drawn circle. It won an Honorable Mention on Awwwards in January 2026.",
+    "resumo": "The site and identity of SEATED, a New York culinary experience agency, built from scratch by digital designer Valeriia Babicheva."
   },
   "prototype-studio": {
     "titulo": "Prototype",
     "pais": "France",
-    "porque": "The site of Prototype, a Paris creative house founded in 2017 by Sophie Goussin and Fred Bauer that combines consulting, production and a digital factory, designed and developed by the Lyon studio Beaucoup. It opens with a counter from 00 to 100 and sorts its services into four numbered strands: branding, creative storytelling, production and post-production."
+    "porque": "The site of Prototype, a Paris creative house founded in 2017 by Sophie Goussin and Fred Bauer that combines consulting, production and a digital factory, designed and developed by the Lyon studio Beaucoup. It opens with a counter from 00 to 100 and sorts its services into four numbered strands: branding, creative storytelling, production and post-production.",
+    "resumo": "The site of Prototype, a Paris creative house that combines consulting, production and a digital factory, by the Lyon studio Beaucoup."
   },
   "ukwial": {
     "titulo": "UKWIAŁ",
     "pais": "United States",
     "porque": "The site of UKWIAŁ, the artist name of Justyna Bugajczyk, a Polish-born artist based in Los Angeles who works in photography, ceramics, installation and art direction; built in Framer. UKWIAŁ, in condensed red letters, fills the width of the screen, and in the middle a long-haired woman rises from a soft blue form like a piece of ceramics; the menu has four boxes, one for each strand.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "The site of UKWIAŁ, the artist name of Justyna Bugajczyk, who works in photography, ceramics and installation in Los Angeles."
   },
   "minor-rose": {
     "titulo": "Minor Rose",
@@ -826,7 +881,8 @@
     "titulo": "2025 Art & Technology Conference",
     "pais": "South Korea",
     "porque": "The site of the annual show of the Art & Technology program at Sogang University, in Seoul, titled 울퉁불퉁하게 말아리 in 2025, roughly “speaking in bumps,” about speaking in your own voice without asking permission. On mint green, a bumpy scribbled line links little speech bubbles, stars and an orange blob. Made by students: creative direction by Hyunji Kim, a visual design team including Sunmyeong Lee and a web development team of Junsu Kim, Seoyoung Kim and Sunmyeong Lee.",
-    "cliente": "Sogang University"
+    "cliente": "Sogang University",
+    "resumo": "The site of the 2025 Art & Technology show at Sogang University, in Seoul, about speaking in your own voice without asking permission."
   },
   "komma-komma": {
     "titulo": "Komma Komma",
@@ -848,7 +904,8 @@
   "cure51": {
     "titulo": "Cure51",
     "pais": "France",
-    "porque": "The site of Cure51, a Paris techbio company that studies why certain patients survive serious cancers for a long time, the “outliers,” to find new drug targets; built in Framer by the French agency Bruno. On a pale grid, uppercase monospace announces “The biology of exceptional cancer survivors unlocked.” above a cloud of beige dots, with labels for lung, pancreatic and brain cancer cases floating around it."
+    "porque": "The site of Cure51, a Paris techbio company that studies why certain patients survive serious cancers for a long time, the “outliers,” to find new drug targets; built in Framer by the French agency Bruno. On a pale grid, uppercase monospace announces “The biology of exceptional cancer survivors unlocked.” above a cloud of beige dots, with labels for lung, pancreatic and brain cancer cases floating around it.",
+    "resumo": "The site of Cure51, a Paris company that studies why certain patients survive serious cancers for a long time, built by the agency Bruno."
   },
   "jason-bergh": {
     "titulo": "Jason Bergh",
@@ -858,7 +915,8 @@
   "the-future-in-black": {
     "titulo": "The Future in Black",
     "pais": "United States",
-    "porque": "The site of The Future in Black, a New York cultural intelligence studio founded by Joy Fennell so that Black creatives don’t just take part in the future but build it; made in Squarespace by Atlanta’s Golden Launch Creative. THE FUTURE IN BLACK, in ultra-heavy black letters on white, is partly covered by a surreal portrait: a Black woman in a turtleneck and a cap with an embroidered eye, before a green hill under a starry sky. It won an Honorable Mention on Awwwards in 2026."
+    "porque": "The site of The Future in Black, a New York cultural intelligence studio founded by Joy Fennell so that Black creatives don’t just take part in the future but build it; made in Squarespace by Atlanta’s Golden Launch Creative. THE FUTURE IN BLACK, in ultra-heavy black letters on white, is partly covered by a surreal portrait: a Black woman in a turtleneck and a cap with an embroidered eye, before a green hill under a starry sky. It won an Honorable Mention on Awwwards in 2026.",
+    "resumo": "The site of The Future in Black, a New York cultural intelligence studio, made in Squarespace by Golden Launch Creative."
   },
   "celtic-sea-salt": {
     "titulo": "Celtic Sea Salt",
@@ -909,12 +967,14 @@
   "jeem-tv": {
     "titulo": "Jeem TV logo",
     "pais": "Qatar",
-    "porque": "The logo of Jeem TV, the children’s channel of the Al Jazeera network in Qatar, designed by Tarek Atrissi, of the studio Tarek Atrissi Design in the Netherlands, in 2013. The channel stopped being JCC, Al Jazeera Children’s Channel, and the studio helped create the new name: Jeem, the Arabic letter ج, first letter of “Jazeera.” The magenta sphere with the Al Jazeera calligraphy gave way to that hand-lettered letter, in teal, with a round orange diacritic dot that became one of the brand’s elements. It came with a font family, Latin and Arabic, in three weights, made for the screen."
+    "porque": "The logo of Jeem TV, the children’s channel of the Al Jazeera network in Qatar, designed by Tarek Atrissi, of the studio Tarek Atrissi Design in the Netherlands, in 2013. The channel stopped being JCC, Al Jazeera Children’s Channel, and the studio helped create the new name: Jeem, the Arabic letter ج, first letter of “Jazeera.” The magenta sphere with the Al Jazeera calligraphy gave way to that hand-lettered letter, in teal, with a round orange diacritic dot that became one of the brand’s elements. It came with a font family, Latin and Arabic, in three weights, made for the screen.",
+    "resumo": "The logo of Jeem TV, the children’s channel of the Al Jazeera network in Qatar, designed by Tarek Atrissi in 2013."
   },
   "calendly": {
     "titulo": "Calendly identity",
     "pais": "United States",
-    "porque": "The identity of Calendly, the American scheduling platform, redrawn by the Philadelphia studio Smith & Diction in 2026, when the service added an email assistant and a meeting notetaker. The studio tried sunrises and hourglasses and ended up back at the C, now with a single ripple around it: one link sent that travels far. The name got firmer, with letters that flow into each other. It replaces Pentagram’s 2021 identity, which became a joke for looking like a toilet seen from above."
+    "porque": "The identity of Calendly, the American scheduling platform, redrawn by the Philadelphia studio Smith & Diction in 2026, when the service added an email assistant and a meeting notetaker. The studio tried sunrises and hourglasses and ended up back at the C, now with a single ripple around it: one link sent that travels far. The name got firmer, with letters that flow into each other. It replaces Pentagram’s 2021 identity, which became a joke for looking like a toilet seen from above.",
+    "resumo": "The identity of Calendly, the American scheduling platform, redrawn in 2026 by Smith & Diction, a studio in Philadelphia."
   },
   "amperos": {
     "titulo": "Amperos identity",
@@ -925,7 +985,8 @@
     "titulo": "Amazônia identity",
     "pais": "Brazil",
     "cliente": "Embratur and Rotas Amazônicas Integradas",
-    "porque": "The destination brand for the Amazon, the first shared by the nine states of Brazil’s Legal Amazon, designed by FutureBrand São Paulo for Embratur and Rotas Amazônicas Integradas and launched in 2026. The whole alphabet comes from the real curves of the region’s roughly 25,000 kilometers of navigable rivers, traced from satellite images. Colors and elements change to show the fauna, flora and culture of each state, and the work brought in illustrators, photographers and sign painters from the region. It came with the Feito de Amazônia seal for local products. It won a Silver Lion in Design at Cannes."
+    "porque": "The destination brand for the Amazon, the first shared by the nine states of Brazil’s Legal Amazon, designed by FutureBrand São Paulo for Embratur and Rotas Amazônicas Integradas and launched in 2026. The whole alphabet comes from the real curves of the region’s roughly 25,000 kilometers of navigable rivers, traced from satellite images. Colors and elements change to show the fauna, flora and culture of each state, and the work brought in illustrators, photographers and sign painters from the region. It came with the Feito de Amazônia seal for local products. It won a Silver Lion in Design at Cannes.",
+    "resumo": "The destination brand for the Amazon, the first shared by the nine states of Brazil’s Legal Amazon, designed by FutureBrand São Paulo."
   },
   "arko-narrativo": {
     "titulo": "Arko Narrativo",
@@ -935,12 +996,14 @@
   "purple-garden": {
     "titulo": "Purple Garden identity",
     "pais": "United States",
-    "porque": "The identity of Purple Garden, a platform that connects people with spiritual advisors by video, voice and chat, designed by the London studio Mother Design in 2026. The project began with a séance, led by one of the platform’s own practitioners, with automatic drawing exercises inspired by the painter Hilma af Klint. Out of it came an ornate wordmark with ligatures that sprout like plants, a glyph inspired by flowers, crystals and energy, and seven warm purples, far from the bluish purple the whole category uses. Out goes the purple flower with an eye at its center."
+    "porque": "The identity of Purple Garden, a platform that connects people with spiritual advisors by video, voice and chat, designed by the London studio Mother Design in 2026. The project began with a séance, led by one of the platform’s own practitioners, with automatic drawing exercises inspired by the painter Hilma af Klint. Out of it came an ornate wordmark with ligatures that sprout like plants, a glyph inspired by flowers, crystals and energy, and seven warm purples, far from the bluish purple the whole category uses. Out goes the purple flower with an eye at its center.",
+    "resumo": "The identity of Purple Garden, which connects people with spiritual advisors, by Mother Design. The project began with a séance."
   },
   "the-linda-hall": {
     "titulo": "The Linda Hall identity",
     "pais": "United States",
-    "porque": "The identity of The Linda Hall, a science library in Kansas City, designed by the studio Jekyll, from the same city, in 2026, the year the institution turned 80. Linda Hall Library became The Linda Hall: Science Library and Arboretum and swapped its three windows with a planet, a compass and DNA for a swan, the Cygnus, taken from the Hall family crest. The aim was to open to the general public a place that holds original works by Galileo, Newton and Darwin and was seen as a place for researchers, with the invitation “Unleash Your Curiosity.”"
+    "porque": "The identity of The Linda Hall, a science library in Kansas City, designed by the studio Jekyll, from the same city, in 2026, the year the institution turned 80. Linda Hall Library became The Linda Hall: Science Library and Arboretum and swapped its three windows with a planet, a compass and DNA for a swan, the Cygnus, taken from the Hall family crest. The aim was to open to the general public a place that holds original works by Galileo, Newton and Darwin and was seen as a place for researchers, with the invitation “Unleash Your Curiosity.”",
+    "resumo": "The Linda Hall, a science library in Kansas City, swapped three windows for a swan from the family crest. The identity is by Jekyll."
   },
   "sanamekan": {
     "titulo": "Sanamekan",
@@ -1016,7 +1079,8 @@
   "western-union": {
     "titulo": "Western Union identity",
     "pais": "United States",
-    "porque": "The current identity of Western Union, the American money transfer company, created by the Los Angeles agency Love Street & Company, with a symbol by Darrin Crescenzi, and presented in 2023. Before, the name was glued to the initials WU, with two slanted bars in between. The initials are gone, replaced by a symbol: a monogram of thick diagonals, with cut and rounded ends, in which the W and the U merge. The same diagonals divide posters and photos. The yellow and black stayed."
+    "porque": "The current identity of Western Union, the American money transfer company, created by the Los Angeles agency Love Street & Company, with a symbol by Darrin Crescenzi, and presented in 2023. Before, the name was glued to the initials WU, with two slanted bars in between. The initials are gone, replaced by a symbol: a monogram of thick diagonals, with cut and rounded ends, in which the W and the U merge. The same diagonals divide posters and photos. The yellow and black stayed.",
+    "resumo": "The Western Union identity since 2023, created by the Los Angeles agency Love Street & Company, with a symbol by Darrin Crescenzi."
   },
   "dmfa": {
     "titulo": "DMFA identity",
@@ -1071,7 +1135,8 @@
   "superinteressante": {
     "titulo": "Superinteressante magazine",
     "pais": "Brazil",
-    "porque": "A Brazilian magazine of science and curiosities, published by Editora Abril since 1987 and known for its infographics. The spread here is the Literary Map of Brazil, from July 2017, designed by Thales Molina and illustrated by Ricardo Davino: the country appears cut into layers of purple, wine and orange paper, and each state becomes the portrait of a writer, like Guimarães Rosa in Minas Gerais and Clarice Lispector in Rio. The magazine says that in 2002 the Malofiej awards, in Spain, named it the best user of infographics in the world."
+    "porque": "A Brazilian magazine of science and curiosities, published by Editora Abril since 1987 and known for its infographics. The spread here is the Literary Map of Brazil, from July 2017, designed by Thales Molina and illustrated by Ricardo Davino: the country appears cut into layers of purple, wine and orange paper, and each state becomes the portrait of a writer, like Guimarães Rosa in Minas Gerais and Clarice Lispector in Rio. The magazine says that in 2002 the Malofiej awards, in Spain, named it the best user of infographics in the world.",
+    "resumo": "The Literary Map of Brazil, from Superinteressante magazine, cuts the country out of paper: each state is a literary name."
   },
   "wired": {
     "titulo": "WIRED magazine",
@@ -1081,7 +1146,8 @@
   "galileu": {
     "titulo": "Galileu magazine",
     "pais": "Brazil",
-    "porque": "The 2018 design of the Brazilian science magazine published by Editora Globo, with creative direction by Feu, art direction by May Tanferri and Mayra Martins, and Thais Solano on the team. Instead of breaking with the 2015 design, the team kept the best of it: the heavy logo stays at the top, now without the black frame. Each issue has three colors, which start on the cover and run through the pages, and the sections are easier to find. In the comparison, one cover from the 2015 design and one from the 2018 design."
+    "porque": "The 2018 design of the Brazilian science magazine published by Editora Globo, with creative direction by Feu, art direction by May Tanferri and Mayra Martins, and Thais Solano on the team. Instead of breaking with the 2015 design, the team kept the best of it: the heavy logo stays at the top, now without the black frame. Each issue has three colors, which start on the cover and run through the pages, and the sections are easier to find. In the comparison, one cover from the 2015 design and one from the 2018 design.",
+    "resumo": "The 2018 design of Galileu, a Brazilian science magazine, with creative direction by Feu and art direction by May Tanferri and Mayra Martins."
   },
   "redheads": {
     "titulo": "Redheads identity",
@@ -1091,7 +1157,8 @@
   "casa-esquina": {
     "titulo": "Casa Esquina identity",
     "pais": "Argentina",
-    "porque": "The identity of Casa Esquina, from Córdoba, Argentina, which brings together architecture, restored old furniture and objects by designers, created by Parche Brand Studio in 2026. The studio started from the signs of old Argentine general stores and arrived at letters so fat there is barely any space left inside them. The symbol is a house with its corners cut off and two arched doorways. Burgundy, orange-red and yellow warm up boxes, tape and building-site hoardings, and the tag sums it all up: objects that come from somewhere and find somewhere else."
+    "porque": "The identity of Casa Esquina, from Córdoba, Argentina, which brings together architecture, restored old furniture and objects by designers, created by Parche Brand Studio in 2026. The studio started from the signs of old Argentine general stores and arrived at letters so fat there is barely any space left inside them. The symbol is a house with its corners cut off and two arched doorways. Burgundy, orange-red and yellow warm up boxes, tape and building-site hoardings, and the tag sums it all up: objects that come from somewhere and find somewhere else.",
+    "resumo": "The identity of Casa Esquina, in Córdoba, Argentina, which joins architecture, restored furniture and design objects, by Parche Brand Studio."
   },
   "waffle-house": {
     "titulo": "Waffle House, 30 years",
@@ -1112,12 +1179,14 @@
   "garden-pizza": {
     "titulo": "Garden Pizza identity",
     "pais": "Spain",
-    "porque": "The new identity of Garden Pizza, a Catalan pizzeria chain that started in a former garden at the foot of the Collserola hills, by Requena Office, from Barcelona. In use since 2024, it traded a logo of tall, narrow capitals for letters that sprout. The studio started from Avant Garde, Herb Lubalin’s geometric typeface, and bent its straight stems until a new one grew, Avant Garden, where letters look like flowers and sentences look like plants. The g became the symbol because it resembles an 8: eight slices of pizza, eight petals. The rest is cut-out shapes in green, orange and yellow, big enough to take over the lid of the box."
+    "porque": "The new identity of Garden Pizza, a Catalan pizzeria chain that started in a former garden at the foot of the Collserola hills, by Requena Office, from Barcelona. In use since 2024, it traded a logo of tall, narrow capitals for letters that sprout. The studio started from Avant Garde, Herb Lubalin’s geometric typeface, and bent its straight stems until a new one grew, Avant Garden, where letters look like flowers and sentences look like plants. The g became the symbol because it resembles an 8: eight slices of pizza, eight petals. The rest is cut-out shapes in green, orange and yellow, big enough to take over the lid of the box.",
+    "resumo": "The identity of Garden Pizza, a Catalan pizzeria chain that started in a former garden: Requena Office gave it letters that sprout."
   },
   "toundra": {
     "titulo": "Toundra identity",
     "pais": "Canada",
-    "porque": "The new identity of Serres Toundra, which grows cucumbers all year round in greenhouses in Saint-Félicien, in northern Quebec, created by the agency LG2 in 2023, with illustrations by Nicolas Poulin. The old logo had thin letters and a triangle in place of the A, and felt like a tech company. The new one is fat and round, with a lowercase t leading a line of capitals, and it looks at home even printed on a cardboard box. Forest green and sunshine yellow hold everything together, and single-line drawings, such as the smiling sun, the pine trees and the greenhouse, turn up on labels and tote bags. It won bronze for rebranding at Canada’s ADCC awards in 2023."
+    "porque": "The new identity of Serres Toundra, which grows cucumbers all year round in greenhouses in Saint-Félicien, in northern Quebec, created by the agency LG2 in 2023, with illustrations by Nicolas Poulin. The old logo had thin letters and a triangle in place of the A, and felt like a tech company. The new one is fat and round, with a lowercase t leading a line of capitals, and it looks at home even printed on a cardboard box. Forest green and sunshine yellow hold everything together, and single-line drawings, such as the smiling sun, the pine trees and the greenhouse, turn up on labels and tote bags. It won bronze for rebranding at Canada’s ADCC awards in 2023.",
+    "resumo": "The identity of Serres Toundra, which grows cucumbers all year round in northern Quebec, by LG2, with illustrations by Nicolas Poulin."
   },
   "nimph": {
     "titulo": "Nimph",
@@ -1128,7 +1197,8 @@
   "pfizer": {
     "titulo": "Pfizer identity",
     "pais": "United States",
-    "porque": "The identity of drugmaker Pfizer since January 2021, created at Team Design, a New York studio, with creative direction by John Clark and Amy Globus and Sabri Akın as design lead. The old logo was a blue oval that looked like a pill. The new one opens the pill: the edge comes loose, turns and becomes a ribbon in two blues that recalls the DNA helix. The name stepped out of the oval with almost the same letters, refined by Jeremy Mickel, so the brand changed and you still know who it is. In 3D, the same ribbon becomes posters, manual covers and animation. The work took 18 months and is among the rebrand winners of Canada’s RGD Branding Awards in 2023."
+    "porque": "The identity of drugmaker Pfizer since January 2021, created at Team Design, a New York studio, with creative direction by John Clark and Amy Globus and Sabri Akın as design lead. The old logo was a blue oval that looked like a pill. The new one opens the pill: the edge comes loose, turns and becomes a ribbon in two blues that recalls the DNA helix. The name stepped out of the oval with almost the same letters, refined by Jeremy Mickel, so the brand changed and you still know who it is. In 3D, the same ribbon becomes posters, manual covers and animation. The work took 18 months and is among the rebrand winners of Canada’s RGD Branding Awards in 2023.",
+    "resumo": "The Pfizer identity since January 2021, created at Team Design, a New York studio, with Sabri Akın as design lead."
   },
   "turismo-de-taiwan": {
     "slug": "taiwan-tourism",
@@ -1170,7 +1240,8 @@
   "wwf": {
     "titulo": "WWF panda",
     "pais": "Switzerland",
-    "porque": "The WWF panda in its 1986 version, by Landor’s San Francisco office: Jenny Leibundgut as primary designer, Jerry Kuyper as design director and Tom Suiter as creative director. The symbol dates from 1961, from a sketch by Gerald Watterson, refined by Peter Scott and inspired by Chi-Chi, a panda who lived at London Zoo. Landor changed the angle, erased the line between the ears and took out the eyes: the black patches are enough, and the viewer fills in the rest. The panda from 2000 still builds on this drawing."
+    "porque": "The WWF panda in its 1986 version, by Landor’s San Francisco office: Jenny Leibundgut as primary designer, Jerry Kuyper as design director and Tom Suiter as creative director. The symbol dates from 1961, from a sketch by Gerald Watterson, refined by Peter Scott and inspired by Chi-Chi, a panda who lived at London Zoo. Landor changed the angle, erased the line between the ears and took out the eyes: the black patches are enough, and the viewer fills in the rest. The panda from 2000 still builds on this drawing.",
+    "resumo": "The 1986 version of the WWF panda, designed by Jenny Leibundgut at Landor in San Francisco, with Jerry Kuyper and Tom Suiter."
   },
   "nbc": {
     "titulo": "NBC Peacock",
@@ -1185,7 +1256,8 @@
   "vaio": {
     "titulo": "VAIO logo",
     "pais": "Japan",
-    "porque": "The logo of VAIO, the line of computers Sony launched in 1996, designed by Teiyu Goto, of the company’s Creative Center, who also worked on the name and the first machines. The V and the A form a wave, the analog signal; the I and the O are the 1 and 0 of digital. Read from left to right, the word tells the passage from one to the other, and it still works as a name. In 2014 Sony let VAIO go, and the new company kept the same logo."
+    "porque": "The logo of VAIO, the line of computers Sony launched in 1996, designed by Teiyu Goto, of the company’s Creative Center, who also worked on the name and the first machines. The V and the A form a wave, the analog signal; the I and the O are the 1 and 0 of digital. Read from left to right, the word tells the passage from one to the other, and it still works as a name. In 2014 Sony let VAIO go, and the new company kept the same logo.",
+    "resumo": "The logo of VAIO, the computer line Sony launched in 1996, designed by Teiyu Goto, who also worked on the name and the first machines."
   },
   "formula-1": {
     "titulo": "Formula 1 logo",
@@ -1240,7 +1312,8 @@
   "jetta": {
     "titulo": "Jetta brand",
     "pais": "China",
-    "porque": "In February 2019, the car that put a generation of Chinese drivers on wheels went from Volkswagen model to brand of its own. MetaDesign China created the identity. The symbol is a capital J leaning forward, made from a band that folds, with the feel of speed and road, and it fits on the grille without needing the name. The graphic system uses two lines for the idea of a proud past and a bright future, and the same structure shaped the sound signature."
+    "porque": "In February 2019, the car that put a generation of Chinese drivers on wheels went from Volkswagen model to brand of its own. MetaDesign China created the identity. The symbol is a capital J leaning forward, made from a band that folds, with the feel of speed and road, and it fits on the grille without needing the name. The graphic system uses two lines for the idea of a proud past and a bright future, and the same structure shaped the sound signature.",
+    "resumo": "Jetta went from Volkswagen model to brand of its own in 2019. MetaDesign China drew the symbol, a capital J made of a folding band."
   },
   "elefante": {
     "titulo": "Elefante tomato paste redesign",
@@ -1250,7 +1323,8 @@
   "kenvue": {
     "titulo": "Kenvue brand",
     "pais": "United States",
-    "porque": "Kenvue was born when Johnson & Johnson spun off its consumer health business, home to Band-Aid and Listerine. The name was already set when Wolff Olins started: it joins ken, a word for knowledge used mainly in Scotland, and vue, for sight. The studio drew the symbol, a K made of two shapes that shouldn’t match and do: an exact rectangle, for science, and a rounded form, for care. Announced in September 2022, the brand shows up in green, far from the red of the company it came from."
+    "porque": "Kenvue was born when Johnson & Johnson spun off its consumer health business, home to Band-Aid and Listerine. The name was already set when Wolff Olins started: it joins ken, a word for knowledge used mainly in Scotland, and vue, for sight. The studio drew the symbol, a K made of two shapes that shouldn’t match and do: an exact rectangle, for science, and a rounded form, for care. Announced in September 2022, the brand shows up in green, far from the red of the company it came from.",
+    "resumo": "The symbol of Kenvue, home to Band-Aid and Listerine, is a K made of two shapes: an exact rectangle and a rounded form. By Wolff Olins, 2022."
   },
   "mira": {
     "titulo": "Mirá",
@@ -1303,7 +1377,8 @@
     "titulo": "Milenaria Serpiente",
     "pais": "Argentina",
     "cliente": "Self-initiated",
-    "porque": "An encyclopedia about the snake as a mythological animal, made by Angello Torres in 2016 for the Typography 2 course, Longinotti chair, at the University of Buenos Aires. Old engravings of snakes, bones and plants come back in halftone, mostly in blue and ocher. When the subject is venom, the page goes black, and the word VENENO breaks into three lines of green letters, with the snake’s body passing behind and in front of them. The same green returns on the facing page as a highlighter, over the names of the species: the color warns you before you start reading. It’s a college assignment that looks like a rare book."
+    "porque": "An encyclopedia about the snake as a mythological animal, made by Angello Torres in 2016 for the Typography 2 course, Longinotti chair, at the University of Buenos Aires. Old engravings of snakes, bones and plants come back in halftone, mostly in blue and ocher. When the subject is venom, the page goes black, and the word VENENO breaks into three lines of green letters, with the snake’s body passing behind and in front of them. The same green returns on the facing page as a highlighter, over the names of the species: the color warns you before you start reading. It’s a college assignment that looks like a rare book.",
+    "resumo": "An encyclopedia about the snake as a mythological animal, made by Angello Torres in 2016 at the University of Buenos Aires."
   },
   "ladn-7": {
     "titulo": "L’ADN No. 7",
@@ -1318,7 +1393,8 @@
   "good-grain": {
     "titulo": "Good Grain redesign",
     "pais": "United Kingdom",
-    "porque": "Brecks bought an English cereal brand and asked Robot Food, from Leeds, to start over. The old box was beige, with ears of wheat and a health food aisle look. The new one, from March 2017, is purple, yellow or burgundy, and the name lives inside a sun with hand-drawn rays. Some of those rays have a dot and turn into the letter i, like the only lowercase in GRAiN. The bowl in the photo has a job too: the product information is written on it. And a black seal tells you to flip the box, where five breakfast ideas wait for five days. The name of the cereal sits below, without shouting."
+    "porque": "Brecks bought an English cereal brand and asked Robot Food, from Leeds, to start over. The old box was beige, with ears of wheat and a health food aisle look. The new one, from March 2017, is purple, yellow or burgundy, and the name lives inside a sun with hand-drawn rays. Some of those rays have a dot and turn into the letter i, like the only lowercase in GRAiN. The bowl in the photo has a job too: the product information is written on it. And a black seal tells you to flip the box, where five breakfast ideas wait for five days. The name of the cereal sits below, without shouting.",
+    "resumo": "The beige cereal box turned purple, yellow or burgundy, and the name Good Grain moved into a sun with handmade rays. By Robot Food, in Leeds."
   },
   "south-beach-iv": {
     "titulo": "South Beach IV",
@@ -1372,17 +1448,20 @@
       "Designer not identified"
     ],
     "pais": "Russia",
-    "porque": "The Russian esports club has been around since 2003 and already had a bear, but a metal one, full of reflections that vanished at small sizes and on jerseys. In 2012 the brief was a logo that worked on merch, websites and video, with the NBA and NHL teams that use animals as the reference. The new bear shows up in profile, in a few flat shapes, with a thick outline and an orange band behind. Aleksey “LeX” Kolesnikov, one of the team’s historic names, held out against the orange for a week and lost. The color survived the 2018 restyling. The reports mention the designers without saying who they were."
+    "porque": "The Russian esports club has been around since 2003 and already had a bear, but a metal one, full of reflections that vanished at small sizes and on jerseys. In 2012 the brief was a logo that worked on merch, websites and video, with the NBA and NHL teams that use animals as the reference. The new bear shows up in profile, in a few flat shapes, with a thick outline and an orange band behind. Aleksey “LeX” Kolesnikov, one of the team’s historic names, held out against the orange for a week and lost. The color survived the 2018 restyling. The reports mention the designers without saying who they were.",
+    "resumo": "The 2012 bear of the Russian esports club Virtus.pro: in profile, in a few flat shapes, with a thick outline and an orange band behind."
   },
   "g2-esports": {
     "titulo": "G2 Esports redesign",
     "pais": "Germany",
-    "porque": "G2 was born as Gamers2, and the logo was a black G and a red 2, both leaning forward. In 2015, Level99 worked with Carlos “ocelote” Rodríguez, who founded the team, and swapped the letters for a veteran samurai. Well, sort of swapped: the face is made of a G and a 2, drawn to read as symmetrical. The cut over one eye recalls the slash that ran through the old logo, and the kabuto, the war helmet, closes the silhouette. The result works as a badge and as a character at the same time, and stays clear in a single color."
+    "porque": "G2 was born as Gamers2, and the logo was a black G and a red 2, both leaning forward. In 2015, Level99 worked with Carlos “ocelote” Rodríguez, who founded the team, and swapped the letters for a veteran samurai. Well, sort of swapped: the face is made of a G and a 2, drawn to read as symmetrical. The cut over one eye recalls the slash that ran through the old logo, and the kabuto, the war helmet, closes the silhouette. The result works as a badge and as a character at the same time, and stays clear in a single color.",
+    "resumo": "In 2015, Level99 swapped G2’s letters for a veteran samurai. The face is built from a G and a 2, drawn to be symmetrical."
   },
   "toronto-raptors": {
     "titulo": "Toronto Raptors redesign",
     "pais": "Canada",
-    "porque": "For twenty years, the team’s logo was a dinosaur in sneakers dribbling a ball. In the new one, by Sid Lee, the dinosaur left and only the damage stayed: a basketball ripped by claws, inside a round badge. The logo was unveiled in December 2014, the year of the We The North campaign, and debuted the following season. The trick is to remove the character and keep the attack, with three tears doing the work of an entire illustration. The reception was mixed, and plenty of people thought of the Brooklyn Nets badge, also round. The current version builds on this design."
+    "porque": "For twenty years, the team’s logo was a dinosaur in sneakers dribbling a ball. In the new one, by Sid Lee, the dinosaur left and only the damage stayed: a basketball ripped by claws, inside a round badge. The logo was unveiled in December 2014, the year of the We The North campaign, and debuted the following season. The trick is to remove the character and keep the attack, with three tears doing the work of an entire illustration. The reception was mixed, and plenty of people thought of the Brooklyn Nets badge, also round. The current version builds on this design.",
+    "resumo": "On the Toronto Raptors logo by Sid Lee, the dinosaur left and only the damage stayed: a basketball ripped by claws."
   },
   "renegades": {
     "titulo": "Renegades logo",
@@ -1392,7 +1471,8 @@
   "us-soccer": {
     "titulo": "U.S. Soccer crest redesign",
     "pais": "United States",
-    "porque": "The 1995 crest of the American national teams had a flying ball, three stars, blue stripes and a red field, the flag’s colors the wrong way around. It aged right along with its decade. Nike worked with the federation for about two years and, in February 2016, showed the opposite: three letters over thirteen stripes, seven red and six white, as on the flag. Not even the ball stayed. The reveal was in virtual reality, with cardboard viewers sent to ten thousand people, among members, players and friends of the federation. The 90 Minutes typeface, by Tal Leming, completes the identity."
+    "porque": "The 1995 crest of the American national teams had a flying ball, three stars, blue stripes and a red field, the flag’s colors the wrong way around. It aged right along with its decade. Nike worked with the federation for about two years and, in February 2016, showed the opposite: three letters over thirteen stripes, seven red and six white, as on the flag. Not even the ball stayed. The reveal was in virtual reality, with cardboard viewers sent to ten thousand people, among members, players and friends of the federation. The 90 Minutes typeface, by Tal Leming, completes the identity.",
+    "resumo": "In 2016, Nike traded the busy 1995 crest of the American national teams for three letters over thirteen stripes, seven red and six white."
   },
   "team-liquid": {
     "titulo": "Team Liquid logo",
@@ -1408,7 +1488,8 @@
     "titulo": "Thailand crest redesign",
     "pais": "Thailand",
     "cliente": "Football Association of Thailand",
-    "porque": "The national team is known as Changsuek, the war elephants, but the old crest showed a small elephant playing with a ball in front of the flag’s stripes. In 2017 the association ran a competition, won by Torpong Buranapichet, and the proposal was refined with Interbrand. In the new crest the elephant came in close: the face fills everything, and white space is what draws the tusks and the trunk. The colors of the flag are still there, only now they’re part of the animal. A lesson in negative space, with a serious stare included."
+    "porque": "The national team is known as Changsuek, the war elephants, but the old crest showed a small elephant playing with a ball in front of the flag’s stripes. In 2017 the association ran a competition, won by Torpong Buranapichet, and the proposal was refined with Interbrand. In the new crest the elephant came in close: the face fills everything, and white space is what draws the tusks and the trunk. The colors of the flag are still there, only now they’re part of the animal. A lesson in negative space, with a serious stare included.",
+    "resumo": "On the new Thailand crest, the elephant’s face fills everything, and the white space draws the tusks and trunk. By Torpong Buranapichet."
   },
   "avangar": {
     "titulo": "AVANGAR redesign",
@@ -1416,27 +1497,32 @@
       "Designer not identified"
     ],
     "pais": "Kazakhstan",
-    "porque": "The Kazakh esports team started in 2017 with a red-outlined hexagon full of folded bands and shine, hard to read and even harder to remember. In May 2018 it swapped all that for a red A that looks like a spear tip. Three blades point up, in just a few tones, with a fold in the middle that gives volume without asking for a reflection. The initial became the weapon, and the logo finally fit in the corner of a broadcast, which is where esports logos really live. In 2019 the team wore it to second place at the Berlin Major. The club shut down in 2020. We found no record of who designed it."
+    "porque": "The Kazakh esports team started in 2017 with a red-outlined hexagon full of folded bands and shine, hard to read and even harder to remember. In May 2018 it swapped all that for a red A that looks like a spear tip. Three blades point up, in just a few tones, with a fold in the middle that gives volume without asking for a reflection. The initial became the weapon, and the logo finally fit in the corner of a broadcast, which is where esports logos really live. In 2019 the team wore it to second place at the Berlin Major. The club shut down in 2020. We found no record of who designed it.",
+    "resumo": "The Kazakh esports team AVANGAR traded a hexagon full of shine, hard to remember, for a red A shaped like a spearhead."
   },
   "austin-fc": {
     "titulo": "Austin FC crest",
     "pais": "United States",
-    "porque": "The tree on this crest has a backstory. The Treaty Oak, a famous Austin tree, was poisoned in 1989, and a second tree was planted beside it to share resources through the roots. The Butler Bros, a local studio, took that idea to the club: what looks like one tree is two, intertwined, one for the club and one for the city. There are eleven leaves, like the eleven on the field, and four roots, for north, south, east and west. The rest is restraint: a very bright green, black and plain letters. The crest came out in August 2018, almost three years before the first game."
+    "porque": "The tree on this crest has a backstory. The Treaty Oak, a famous Austin tree, was poisoned in 1989, and a second tree was planted beside it to share resources through the roots. The Butler Bros, a local studio, took that idea to the club: what looks like one tree is two, intertwined, one for the club and one for the city. There are eleven leaves, like the eleven on the field, and four roots, for north, south, east and west. The rest is restraint: a very bright green, black and plain letters. The crest came out in August 2018, almost three years before the first game.",
+    "resumo": "The tree on the Austin FC crest recalls the Treaty Oak, a famous local tree that was poisoned in 1989 and got a second tree planted beside it."
   },
   "inter-miami": {
     "titulo": "Inter Miami crest",
     "pais": "United States",
-    "porque": "They’re not flamingos. They’re two great white herons, back to back like sentries, and their legs form an M. Between them is an eclipse with seven rays, the shirt number of David Beckham, one of the club’s owners. Doubleday & Cartwright went through nearly a thousand sketches to get here, with Max Amato leading the design. The typeface, Euclid, was adjusted with Swiss Typefaces to bring in the city’s Art Deco, and MMXX marks the first season, in 2020. The pink is muted and the black holds it all together. It feels more like a Miami Beach hotel than a soccer team, and that’s a compliment."
+    "porque": "They’re not flamingos. They’re two great white herons, back to back like sentries, and their legs form an M. Between them is an eclipse with seven rays, the shirt number of David Beckham, one of the club’s owners. Doubleday & Cartwright went through nearly a thousand sketches to get here, with Max Amato leading the design. The typeface, Euclid, was adjusted with Swiss Typefaces to bring in the city’s Art Deco, and MMXX marks the first season, in 2020. The pink is muted and the black holds it all together. It feels more like a Miami Beach hotel than a soccer team, and that’s a compliment.",
+    "resumo": "On the Inter Miami crest, two great white herons, not flamingos, form an M with their legs. Between them is an eclipse with seven rays."
   },
   "fc-nordsjaelland": {
     "titulo": "FC Nordsjælland redesign",
     "pais": "Denmark",
-    "porque": "The Danish club goes by Tigrene, the tigers, and the old crest showed a full-body tiger with one paw on the ball, over a black band. In 2019, Pupila, from Costa Rica, swapped all of it for a tiger’s head built from straight lines, in red and yellow only. The drawing crosses Scandinavian geometry with African patterns, because the club is tied to Right to Dream, a soccer academy born in Ghana, and the research spent weeks in both countries. The star-shaped person on top is the academy’s symbol. Some of the fans complained when it came out."
+    "porque": "The Danish club goes by Tigrene, the tigers, and the old crest showed a full-body tiger with one paw on the ball, over a black band. In 2019, Pupila, from Costa Rica, swapped all of it for a tiger’s head built from straight lines, in red and yellow only. The drawing crosses Scandinavian geometry with African patterns, because the club is tied to Right to Dream, a soccer academy born in Ghana, and the research spent weeks in both countries. The star-shaped person on top is the academy’s symbol. Some of the fans complained when it came out.",
+    "resumo": "In 2019, Pupila, from Costa Rica, redrew the FC Nordsjælland crest: a tiger’s head in straight lines, in nothing but red and yellow."
   },
   "embraer": {
     "titulo": "Embraer logo",
     "pais": "Brazil",
-    "porque": "A plane in flight that’s also the letter E, for Embraer. José Maria Ramis Melquizo, a Spanish artist who became a Brazilian citizen, drew it in 1969, the year the aircraft maker was founded. He knew the subject from the inside: since 1967 he’d been working on the industrial design of the Bandeirante, the plane Embraer was created to build. Two wings, one body and no details, so it holds up at any size. Some people see a bird, and the company is fine with both readings. In 2007 the name beside it doubled in size, and the symbol stayed as it was. The image shows the earlier proportions, with the smaller name."
+    "porque": "A plane in flight that’s also the letter E, for Embraer. José Maria Ramis Melquizo, a Spanish artist who became a Brazilian citizen, drew it in 1969, the year the aircraft maker was founded. He knew the subject from the inside: since 1967 he’d been working on the industrial design of the Bandeirante, the plane Embraer was created to build. Two wings, one body and no details, so it holds up at any size. Some people see a bird, and the company is fine with both readings. In 2007 the name beside it doubled in size, and the symbol stayed as it was. The image shows the earlier proportions, with the smaller name.",
+    "resumo": "The Embraer logo, by José Maria Ramis Melquizo, is a plane in flight that’s also a letter E. It dates from 1969, the year the company was founded."
   },
   "nexo-jornal": {
     "titulo": "Nexo Jornal",
@@ -1446,12 +1532,14 @@
   "bar-clandestino": {
     "titulo": "Bar Clandestino",
     "pais": "Brazil",
-    "porque": "This bar opened in the garage of a design studio, Miligrama, in Fortaleza, Brazil, and took its logic from Prohibition speakeasies: good things stay good when they stay secret, and that includes the logo. So the name comes crossed out by a black bar, like a redacted word in an official file, and the plan was to thicken the bar every six months until nobody could read a thing. Red and black hold it all together, from the menu to the posters. The rest came out of the garage: drink tokens are nuts, the kind that go with bolts, and coasters are floppy disks. Rodrigo Gondim and Rebeca Prado led the creative direction, with design by Zé Victor Férrer and Lívia Perdigão."
+    "porque": "This bar opened in the garage of a design studio, Miligrama, in Fortaleza, Brazil, and took its logic from Prohibition speakeasies: good things stay good when they stay secret, and that includes the logo. So the name comes crossed out by a black bar, like a redacted word in an official file, and the plan was to thicken the bar every six months until nobody could read a thing. Red and black hold it all together, from the menu to the posters. The rest came out of the garage: drink tokens are nuts, the kind that go with bolts, and coasters are floppy disks. Rodrigo Gondim and Rebeca Prado led the creative direction, with design by Zé Victor Férrer and Lívia Perdigão.",
+    "resumo": "The identity of Clandestino, a bar that opened in the garage of the studio Miligrama Design, in Fortaleza, Brazil, in the spirit of speakeasies."
   },
   "icon-aviation": {
     "titulo": "Icon Aviation logo",
     "pais": "Brazil",
-    "porque": "In December 2016 two Brazilian executive aviation companies, CB Air and Global Aviation, became one. The name and the logo came from Oz Estratégia + Design, after a five-month process that included interviews with clients, board members and staff. The symbol is a plane seen from above, nose up, built from just two sharp pieces. A small star links it to the name, and the serifs taper to points as fine as the wingtips. The two blues stand for calm, for safety and for what Brazilians call a brigadier’s sky: no haze, perfect for flying. Voar Aviation bought Icon in January 2021, and today the company flies under that name."
+    "porque": "In December 2016 two Brazilian executive aviation companies, CB Air and Global Aviation, became one. The name and the logo came from Oz Estratégia + Design, after a five-month process that included interviews with clients, board members and staff. The symbol is a plane seen from above, nose up, built from just two sharp pieces. A small star links it to the name, and the serifs taper to points as fine as the wingtips. The two blues stand for calm, for safety and for what Brazilians call a brigadier’s sky: no haze, perfect for flying. Voar Aviation bought Icon in January 2021, and today the company flies under that name.",
+    "resumo": "The Icon Aviation symbol is a plane seen from above, made of just two pointed pieces. Name and identity are by Oz Estratégia + Design."
   },
   "sesc-melhores-filmes": {
     "titulo": "44th Sesc Melhores Filmes Festival",
@@ -1487,17 +1575,20 @@
   "seres": {
     "titulo": "Seres",
     "pais": "Brazil",
-    "porque": "Read it backwards and nothing changes. Seres, Portuguese for “beings,” is a palindrome, a name Sarah Oliveira came up with at FutureBrand for the veterinary centers of the pet store chain Petz. It had to make room for dogs, cats and the other species they treat, and the logo takes that literally. Five letters, five animals, each one shaped by the white space inside the letter: a dog in the first s, a rabbit at full speed in the e, a parrot in the second e, a cat in the last s. The long one in the r looks very much like a ferret. The plump, round letters are good company in a waiting room, whichever end of the leash you’re on. The tagline translates as “Caring is our instinct.” The brand launched in early 2019."
+    "porque": "Read it backwards and nothing changes. Seres, Portuguese for “beings,” is a palindrome, a name Sarah Oliveira came up with at FutureBrand for the veterinary centers of the pet store chain Petz. It had to make room for dogs, cats and the other species they treat, and the logo takes that literally. Five letters, five animals, each one shaped by the white space inside the letter: a dog in the first s, a rabbit at full speed in the e, a parrot in the second e, a cat in the last s. The long one in the r looks very much like a ferret. The plump, round letters are good company in a waiting room, whichever end of the leash you’re on. The tagline translates as “Caring is our instinct.” The brand launched in early 2019.",
+    "resumo": "The name of Seres, the veterinary centers of pet store chain Petz, reads the same backwards. Sarah Oliveira came up with it at FutureBrand."
   },
   "ekos-type": {
     "titulo": "Ekos Type",
     "pais": "Brazil",
-    "porque": "The logo of Natura Ekos, a Brazilian cosmetics line, had four letters. Daniel Sabino of Blackletra took his cue from them and drew the whole alphabet, with art direction by Tátil. It’s capitals only, in two optical sizes, with full stems and crossbars as thin as thread. Anyone who has stacked words in Portuguese knows the problem: accents on one line crash into the line above. So Ekos Type has accented letters that fit within the height of the plain ones, and lines can sit very close together. Look at the Ô in the picture. It shrank so that letter and hat, together, stand as tall as the Z. A, M, V and W have alternate shapes too, for headlines that need a change of rhythm. The font was made for the brand alone."
+    "porque": "The logo of Natura Ekos, a Brazilian cosmetics line, had four letters. Daniel Sabino of Blackletra took his cue from them and drew the whole alphabet, with art direction by Tátil. It’s capitals only, in two optical sizes, with full stems and crossbars as thin as thread. Anyone who has stacked words in Portuguese knows the problem: accents on one line crash into the line above. So Ekos Type has accented letters that fit within the height of the plain ones, and lines can sit very close together. Look at the Ô in the picture. It shrank so that letter and hat, together, stand as tall as the Z. A, M, V and W have alternate shapes too, for headlines that need a change of rhythm. The font was made for the brand alone.",
+    "resumo": "The four letters of the Natura Ekos logo grew into a whole alphabet, drawn by Daniel Sabino, of Blackletra, with art direction by Tátil."
   },
   "pomar-match": {
     "titulo": "Pomar Match",
     "pais": "Brazil",
-    "porque": "Every flavor started with a brush, some water and a sheet of paper. Abracadabra, a studio from Fortaleza, painted the blends of the Match line in watercolor for Pomar, a fruit pulp brand whose name means “orchard,” and let the white of the pouch stand in for the paper. The paint runs, pools at the edges and wanders into its neighbor, and that’s how it went to print: purple for açaí and grape, green for apple and mint, yellow for pineapple. The ingredients are written right over the paint, joined by plus signs. The lettering belongs to the brand too, and it takes after the old logo. The line reached stores in Ceará in 2019, along with the new identity, and won bronze for packaging at that year’s Brasil Design Awards."
+    "porque": "Every flavor started with a brush, some water and a sheet of paper. Abracadabra, a studio from Fortaleza, painted the blends of the Match line in watercolor for Pomar, a fruit pulp brand whose name means “orchard,” and let the white of the pouch stand in for the paper. The paint runs, pools at the edges and wanders into its neighbor, and that’s how it went to print: purple for açaí and grape, green for apple and mint, yellow for pineapple. The ingredients are written right over the paint, joined by plus signs. The lettering belongs to the brand too, and it takes after the old logo. The line reached stores in Ceará in 2019, along with the new identity, and won bronze for packaging at that year’s Brasil Design Awards.",
+    "resumo": "Abracadabra, a studio from Fortaleza, painted every flavor of Pomar’s Match line in watercolor and let the white of the pouch be the paper."
   },
   "una-chaise-longue": {
     "titulo": "Una",
@@ -1507,17 +1598,20 @@
   "uma-travessia-perigosa": {
     "titulo": "Uma travessia perigosa",
     "pais": "Brazil",
-    "porque": "In this book, the gutter is a border. Jane Mitchell’s novel, whose Brazilian title means “a dangerous crossing,” follows Ghalib’s family as they leave Kobani, in Syria, and head for Europe. Rafael Nobre, who designed and illustrated the edition, ran barbed wire down the fold, right where the line between Syria and Turkey would be. A landscape stretches along the foot of the pages and changes little by little: clouds, buildings and people shift with every turn, like a flipbook, because the layers were moved spread by spread. In the picture, a small group rests just short of the wire, and the sea shows up far off, on the opposite page. The text is set in Zarid Serif, from 29LT, a studio that specializes in Arabic and multilingual type, and a map of the route closes the book. It won bronze for book design at the 2019 Brasil Design Awards."
+    "porque": "In this book, the gutter is a border. Jane Mitchell’s novel, whose Brazilian title means “a dangerous crossing,” follows Ghalib’s family as they leave Kobani, in Syria, and head for Europe. Rafael Nobre, who designed and illustrated the edition, ran barbed wire down the fold, right where the line between Syria and Turkey would be. A landscape stretches along the foot of the pages and changes little by little: clouds, buildings and people shift with every turn, like a flipbook, because the layers were moved spread by spread. In the picture, a small group rests just short of the wire, and the sea shows up far off, on the opposite page. The text is set in Zarid Serif, from 29LT, a studio that specializes in Arabic and multilingual type, and a map of the route closes the book. It won bronze for book design at the 2019 Brasil Design Awards.",
+    "resumo": "In this book, the gutter is a border: Rafael Nobre ran barbed wire down the fold, right where the line between Syria and Turkey would be."
   },
   "chaise-longue-machina-manus": {
     "titulo": "Chaise Longue Machina&Manus",
     "pais": "Brazil",
-    "porque": "A backrest usually starts at the seat. This chaise draws the line the other way: the seat runs down to the floor, loops around and climbs up from behind to hold the backrest. The curve isn’t there for show, because it’s what carries you. Guto Indio da Costa spent months refining that line and describes the result as the sum of Brazilian sensuality and Swiss precision. Designed with Marcus Ribeiro, the piece belongs to San German’s Machina&Manus collection and does what the name says: digital manufacturing, finished by hand. It has been shown at ICFF, in New York, and at Design Miami. Months of hard work, all so somebody else can lie down."
+    "porque": "A backrest usually starts at the seat. This chaise draws the line the other way: the seat runs down to the floor, loops around and climbs up from behind to hold the backrest. The curve isn’t there for show, because it’s what carries you. Guto Indio da Costa spent months refining that line and describes the result as the sum of Brazilian sensuality and Swiss precision. Designed with Marcus Ribeiro, the piece belongs to San German’s Machina&Manus collection and does what the name says: digital manufacturing, finished by hand. It has been shown at ICFF, in New York, and at Design Miami. Months of hard work, all so somebody else can lie down.",
+    "resumo": "The seat of this chaise runs down to the floor, loops around and climbs up from behind to hold the backrest."
   },
   "descomplica": {
     "titulo": "Descomplica Brand Expression",
     "pais": "Brazil",
-    "porque": "Every Brazilian who has studied for the Enem, the national college entrance exam, knows the scene: equations on one side, philosophers on the other, and the test getting closer. Descomplica, an online education company, wanted that desk to be more fun. Victor Sahate joined in 2015 as creative director and refreshed the brand with two studios, Relâmpago and Cajamanga, from the logo and the typography to the lessons themselves. In the picture, slanted letters with a hand-drawn swing give the formula and the list of thinkers the same beat, on top of cutouts that look like strips of tape. The goal was to make studying an epic experience. Durkheim has never looked this ready for a Monday."
+    "porque": "Every Brazilian who has studied for the Enem, the national college entrance exam, knows the scene: equations on one side, philosophers on the other, and the test getting closer. Descomplica, an online education company, wanted that desk to be more fun. Victor Sahate joined in 2015 as creative director and refreshed the brand with two studios, Relâmpago and Cajamanga, from the logo and the typography to the lessons themselves. In the picture, slanted letters with a hand-drawn swing give the formula and the list of thinkers the same beat, on top of cutouts that look like strips of tape. The goal was to make studying an epic experience. Durkheim has never looked this ready for a Monday.",
+    "resumo": "Descomplica, a Brazilian online education company, wanted a more fun desk. Victor Sahate refreshed the brand with Relâmpago and Cajamanga."
   },
   "grin-scooters": {
     "titulo": "Grin Scooters",
@@ -1537,7 +1631,8 @@
   "cuia": {
     "titulo": "Cuia",
     "pais": "Brazil",
-    "porque": "A cuia is a bowl made from the shell of a fruit, an Indigenous inheritance used for eating, drinking and bathing. It’s also the name of the café and restaurant that chef Bel Coelho opened in 2020 inside the Megafauna bookstore, in São Paulo’s Copan building. REBU did the name and the identity, and took both from the same object. In the logo, the letters are open arcs, like pieces of a bowl turned different ways. On the menus, the bowls become solid shapes stacked on top of each other, some well behaved, some about to fall. No pile of dishes has ever been this welcome."
+    "porque": "A cuia is a bowl made from the shell of a fruit, an Indigenous inheritance used for eating, drinking and bathing. It’s also the name of the café and restaurant that chef Bel Coelho opened in 2020 inside the Megafauna bookstore, in São Paulo’s Copan building. REBU did the name and the identity, and took both from the same object. In the logo, the letters are open arcs, like pieces of a bowl turned different ways. On the menus, the bowls become solid shapes stacked on top of each other, some well behaved, some about to fall. No pile of dishes has ever been this welcome.",
+    "resumo": "The letters of Cuia, Bel Coelho’s café and restaurant in São Paulo, are open arcs, like pieces of a bowl. Name and identity by REBU."
   },
   "nude": {
     "titulo": "Nude",
@@ -1547,7 +1642,8 @@
   "valo-hyperfoil": {
     "titulo": "Valo Hyperfoil",
     "pais": "United States",
-    "porque": "The machine needed a name, and so did the category. Boundary Layer Technologies, from the US, designed an electric watercraft that lifts its hull out of the water and rides on submerged wings, and REBU named both: Valo for the product, Hyperfoil for the kind of thing it is. The logo matches the craft. The letters are wide and low, in a stroke of even thickness that cuts its corners on the diagonal, like the edges of the hull. The company unveiled the project in November 2022 and promised up to 58 miles per hour. It flies over water, and we stood there staring at the business card."
+    "porque": "The machine needed a name, and so did the category. Boundary Layer Technologies, from the US, designed an electric watercraft that lifts its hull out of the water and rides on submerged wings, and REBU named both: Valo for the product, Hyperfoil for the kind of thing it is. The logo matches the craft. The letters are wide and low, in a stroke of even thickness that cuts its corners on the diagonal, like the edges of the hull. The company unveiled the project in November 2022 and promised up to 58 miles per hour. It flies over water, and we stood there staring at the business card.",
+    "resumo": "An electric watercraft that rides on submerged wings needed a name. REBU came up with two: Valo for the product, Hyperfoil for the category."
   },
   "pley-by-ney": {
     "titulo": "Pley by Ney",
@@ -1558,7 +1654,8 @@
   "voris": {
     "titulo": "Voris redesign",
     "pais": "Brazil",
-    "porque": "M&I Assessoria Empresarial, or “M&I Business Advisory,” was a name that explained the service, like many accounting firms’ names do. Skave changed the name and the brand in one go. Voris comes from vor, a Germanic root that means before, and it suits a consultancy from southern Brazil that would rather get there ahead of the problem. The symbol folds four ideas into one shape: growth, the letter V, movement and collaboration. Navy blue and serif capitals went out, and a lime green you can see from across the street came in. Mateus Ritter directed, Iara Librelon found the name and Ítalo Micael designed the identity. Tax season has never been this bright."
+    "porque": "M&I Assessoria Empresarial, or “M&I Business Advisory,” was a name that explained the service, like many accounting firms’ names do. Skave changed the name and the brand in one go. Voris comes from vor, a Germanic root that means before, and it suits a consultancy from southern Brazil that would rather get there ahead of the problem. The symbol folds four ideas into one shape: growth, the letter V, movement and collaboration. Navy blue and serif capitals went out, and a lime green you can see from across the street came in. Mateus Ritter directed, Iara Librelon found the name and Ítalo Micael designed the identity. Tax season has never been this bright.",
+    "resumo": "M&I Assessoria Empresarial, a Brazilian consultancy, became Voris. Skave changed the name and the brand, and navy blue gave way to lime green."
   },
   "kelpi": {
     "titulo": "Kelpi",
@@ -1578,12 +1675,14 @@
   "dogueiros": {
     "titulo": "Dogueiros",
     "pais": "Brazil",
-    "porque": "The hero of these bags is a hug. On the front of each one, somebody holds a dog with both arms, and the color tells you who the food is for: orange for small dogs, green for medium and large ones. Valkiria IC wanted to get away from the usual look of the category and ended up renewing the whole visual language of Dogueiros, a Brazilian natural dog food brand. The leaves in the background are huge, the information has a new order, and the logo fits a D and a snout into the same line. Even the tear line has manners, with tiny scissors and a “Cut here!” On the green bag, the dog is nearly as big as the person doing the carrying. This is not a lap dog, and nobody plans to break the news."
+    "porque": "The hero of these bags is a hug. On the front of each one, somebody holds a dog with both arms, and the color tells you who the food is for: orange for small dogs, green for medium and large ones. Valkiria IC wanted to get away from the usual look of the category and ended up renewing the whole visual language of Dogueiros, a Brazilian natural dog food brand. The leaves in the background are huge, the information has a new order, and the logo fits a D and a snout into the same line. Even the tear line has manners, with tiny scissors and a “Cut here!” On the green bag, the dog is nearly as big as the person doing the carrying. This is not a lap dog, and nobody plans to break the news.",
+    "resumo": "On every Dogueiros dog food bag, somebody hugs a dog, and the color tells you the size: orange for small dogs, green for medium and large ones."
   },
   "astan-bike": {
     "titulo": "Astan Bike",
     "pais": "Brazil",
-    "porque": "This bike’s frame has more gaps than wood, and that’s the idea. The lattice looks like a butterfly wing, roots or a pair of lungs, depending on who you ask, and weighs a little over four kilos, about nine pounds. RutzPell, the studio of Guilherme Pella and Nicolas Rutzen, laser-cuts the parts along the grain, glues them with a plant-based resin and finishes them with automotive varnish. The wood is reforested, and the offcuts become lamps and boards. The idea dates from 2014, in the Brazilian state of Espírito Santo, and the first one to leave the country, in 2018, was custom-made for the architect Norman Foster. In the photo, leaning on a wooden bench, it seems to be visiting relatives."
+    "porque": "This bike’s frame has more gaps than wood, and that’s the idea. The lattice looks like a butterfly wing, roots or a pair of lungs, depending on who you ask, and weighs a little over four kilos, about nine pounds. RutzPell, the studio of Guilherme Pella and Nicolas Rutzen, laser-cuts the parts along the grain, glues them with a plant-based resin and finishes them with automotive varnish. The wood is reforested, and the offcuts become lamps and boards. The idea dates from 2014, in the Brazilian state of Espírito Santo, and the first one to leave the country, in 2018, was custom-made for the architect Norman Foster. In the photo, leaning on a wooden bench, it seems to be visiting relatives.",
+    "resumo": "The Astan Bike’s frame has more gaps than wood: a lattice like a butterfly wing, roots or a pair of lungs, at a little over four kilos."
   },
   "mascotes-educate": {
     "titulo": "Educate mascots",
@@ -1593,7 +1692,8 @@
   "netflix-tudum": {
     "titulo": "Almanaque Tudum",
     "pais": "Brazil",
-    "porque": "The spine reads “2019+1,” a polite way of not saying 2020 out loud. That year Tudum, Netflix’s fan festival in Brazil, had to go digital, and part of the party moved to paper: an almanac full of quizzes, interviews and puzzles, sent to fans for free. PORTO ROCHA designed it, Trip handled the editorial side, and Tátil directed the illustrations. The cover is as crowded as a school binder in the last week of class, with stickers, cutouts, a pencil, hearts and fat condensed letters squeezed into whatever space was left. Inside, headlines are in Agipo and text is in Grenette. The studio says it reached more than 200,000 fans, and we suspect most of them did the quizzes in pen."
+    "porque": "The spine reads “2019+1,” a polite way of not saying 2020 out loud. That year Tudum, Netflix’s fan festival in Brazil, had to go digital, and part of the party moved to paper: an almanac full of quizzes, interviews and puzzles, sent to fans for free. PORTO ROCHA designed it, Trip handled the editorial side, and Tátil directed the illustrations. The cover is as crowded as a school binder in the last week of class, with stickers, cutouts, a pencil, hearts and fat condensed letters squeezed into whatever space was left. Inside, headlines are in Agipo and text is in Grenette. The studio says it reached more than 200,000 fans, and we suspect most of them did the quizzes in pen.",
+    "resumo": "The Netflix party that moved to paper: an almanac full of quizzes, interviews and puzzles, sent for free to fans of Tudum, in Brazil, in 2020."
   },
   "covidesigners": {
     "titulo": "Covidesigners",
@@ -1609,7 +1709,8 @@
   "faces-of-assassination": {
     "titulo": "Faces of Assassination",
     "pais": "Switzerland",
-    "porque": "The faces come in strips, like torn paper. They belong to people who were murdered for standing up to organized crime, among them Marielle Franco and Daphne Caruana Galizia, and their names repeat across the background, line after line. The project began as a book by the Global Initiative and became a website in the hands of Café.art.br and Disarme Gráfico. The hatching in the portraits recalls the engraving on a banknote, because money, the authors say, is the main motive for these crimes. It also solves a practical problem: the photos found in the research varied a lot in quality, and the shared line brings them together. The navigation moves in on each face and then becomes a page for reading, without sensationalism. It won gold at the 2021 Indigo Design Award, among websites designed for social change."
+    "porque": "The faces come in strips, like torn paper. They belong to people who were murdered for standing up to organized crime, among them Marielle Franco and Daphne Caruana Galizia, and their names repeat across the background, line after line. The project began as a book by the Global Initiative and became a website in the hands of Café.art.br and Disarme Gráfico. The hatching in the portraits recalls the engraving on a banknote, because money, the authors say, is the main motive for these crimes. It also solves a practical problem: the photos found in the research varied a lot in quality, and the shared line brings them together. The navigation moves in on each face and then becomes a page for reading, without sensationalism. It won gold at the 2021 Indigo Design Award, among websites designed for social change.",
+    "resumo": "Portraits in strips, like torn paper, remember people murdered for standing up to organized crime, among them Daphne Caruana Galizia."
   },
   "a301": {
     "titulo": "A301",
@@ -1639,7 +1740,8 @@
   "super-vegan": {
     "titulo": "Super Vegan redesign",
     "pais": "Brazil",
-    "porque": "The little fox was already there, cape and all, on the old wrapper. Carinhas called for backup: a monkey, a squirrel and a cat complete the league of superheroes behind this cruelty-free chocolate from São Paulo. They all wear a heart on their chest, and the bolts around them and the logo take care of the energy. The old bars had bright chocolate dripping down a white wrapper. Now each flavor has its own background, leaves, ingredients and a hero on duty. The name became a piece of wonky lettering that sits on the box like the title of a comic. It won bronze in packaging at the 2021 Brasil Design Awards. The founder said the team spent a whole afternoon drooling over the project. There was chocolate involved, so we understand."
+    "porque": "The little fox was already there, cape and all, on the old wrapper. Carinhas called for backup: a monkey, a squirrel and a cat complete the league of superheroes behind this cruelty-free chocolate from São Paulo. They all wear a heart on their chest, and the bolts around them and the logo take care of the energy. The old bars had bright chocolate dripping down a white wrapper. Now each flavor has its own background, leaves, ingredients and a hero on duty. The name became a piece of wonky lettering that sits on the box like the title of a comic. It won bronze in packaging at the 2021 Brasil Design Awards. The founder said the team spent a whole afternoon drooling over the project. There was chocolate involved, so we understand.",
+    "resumo": "The caped fox on the Super Vegan chocolate bar got backup in the redesign: a monkey, a squirrel and a cat complete the superhero league."
   },
   "mar-dry-gin": {
     "titulo": "MAR Dry Gin",
@@ -1649,12 +1751,14 @@
   "todes-telecom": {
     "titulo": "Todes Telecom",
     "pais": "Brazil",
-    "porque": "The name already explains the company. Todes is the gender-neutral form of “everyone” in Portuguese, and the brand set out to treat well the customers other carriers treated badly, introducing itself as Brazil’s first LGBTQIA+ mobile operator. In 45 days of naming, Ismo gathered more than 300 options before settling on this one. The logo follows the same idea: each letter has a shape of its own, and together they spell one word. The colors come from the movement’s 28 flags, and the posters are clear and kind: “Turn up your voice,” “What would you like to be called?” It won bronze in naming at the 2021 Brasil Design Awards. Our thoughts are with whoever kept the spreadsheet of 300 names tidy."
+    "porque": "The name already explains the company. Todes is the gender-neutral form of “everyone” in Portuguese, and the brand set out to treat well the customers other carriers treated badly, introducing itself as Brazil’s first LGBTQIA+ mobile operator. In 45 days of naming, Ismo gathered more than 300 options before settling on this one. The logo follows the same idea: each letter has a shape of its own, and together they spell one word. The colors come from the movement’s 28 flags, and the posters are clear and kind: “Turn up your voice,” “What would you like to be called?” It won bronze in naming at the 2021 Brasil Design Awards. Our thoughts are with whoever kept the spreadsheet of 300 names tidy.",
+    "resumo": "Todes Telecom introduced itself as Brazil’s first LGBTQIA+ mobile operator. Its name is the gender-neutral form of “everyone” in Portuguese."
   },
   "abastece-ai": {
     "titulo": "The voice of abastece-aí",
     "pais": "Brazil",
-    "porque": "Go, come, return, arrive. The vocabulary of abastece-aí (roughly, “fill it up”), the rewards app of the Brazilian gas station chain Ipiranga, fits on one screen, and nearly every word in it is on the move. Pharus Bright Design went deep into the world of cars to find a voice that is close and uncomplicated, and that talks about what you get before it talks about the app. Between the words there are colored dots, triangles and diamonds, like punctuation that hit the road. The notifications read like messages from a person: “Good morning, with cashback,” “Busy day?”, “Stop by on your way back.” It won bronze in brand voice at the 2021 Brasil Design Awards. Notice that nobody wrote “complete solution.” Somewhere, a copywriter is finally resting."
+    "porque": "Go, come, return, arrive. The vocabulary of abastece-aí (roughly, “fill it up”), the rewards app of the Brazilian gas station chain Ipiranga, fits on one screen, and nearly every word in it is on the move. Pharus Bright Design went deep into the world of cars to find a voice that is close and uncomplicated, and that talks about what you get before it talks about the app. Between the words there are colored dots, triangles and diamonds, like punctuation that hit the road. The notifications read like messages from a person: “Good morning, with cashback,” “Busy day?”, “Stop by on your way back.” It won bronze in brand voice at the 2021 Brasil Design Awards. Notice that nobody wrote “complete solution.” Somewhere, a copywriter is finally resting.",
+    "resumo": "Go, come, return, arrive: the vocabulary of abastece-aí, the rewards app of Brazilian gas station chain Ipiranga, fits on one screen."
   },
   "caju": {
     "titulo": "CAJU",
@@ -1685,12 +1789,14 @@
   "nasce-um-pais": {
     "titulo": "Nasce um país",
     "pais": "Brazil",
-    "porque": "The whole text was written by advertisements. Gustavo Piqueira went through Brazilian magazines from 1889 to 1910, the first two decades of the Republic, cut out phrases, letters and figures, and built a story with them that the book itself calls comic, if it weren’t so tragic. The title means “a country is born,” and the subject is progress as it was sold to the reading elite of the time: long johns, telephones, “purely English” fabric. Black and a nearly fluorescent green pull the clippings out of the museum and set them all shouting at once, on pages that look like a poster one minute and the classifieds the next. It’s a free download from the University of São Paulo. And it proves that “unceasing success” was already ad copy more than a century ago."
+    "porque": "The whole text was written by advertisements. Gustavo Piqueira went through Brazilian magazines from 1889 to 1910, the first two decades of the Republic, cut out phrases, letters and figures, and built a story with them that the book itself calls comic, if it weren’t so tragic. The title means “a country is born,” and the subject is progress as it was sold to the reading elite of the time: long johns, telephones, “purely English” fabric. Black and a nearly fluorescent green pull the clippings out of the museum and set them all shouting at once, on pages that look like a poster one minute and the classifieds the next. It’s a free download from the University of São Paulo. And it proves that “unceasing success” was already ad copy more than a century ago.",
+    "resumo": "A book written entirely by advertisements: Gustavo Piqueira cut phrases and figures from Brazilian magazines published from 1889 to 1910."
   },
   "fer-snacks": {
     "titulo": "Fer Snacks",
     "pais": "Brazil",
-    "porque": "The snack breaks and turns into a pattern. Fer Alimentos, a Brazilian food brand, was new to savory snacks, and Céu Design needed a bag that said Fer at first glance without looking like more of the same. The logo grew until it took over half the front, and pieces of the product scatter around it at an angle, as if somebody had opened the bag with a little too much enthusiasm. Two colors, two flavors: green for sesame, peach for flaxseed. The “zero gluten, lactose” note comes in thin letters and lets the logo do the work. From far away you already know the brand and the flavor. Up close too, although by then the contents rarely make it to the end of the briefing."
+    "porque": "The snack breaks and turns into a pattern. Fer Alimentos, a Brazilian food brand, was new to savory snacks, and Céu Design needed a bag that said Fer at first glance without looking like more of the same. The logo grew until it took over half the front, and pieces of the product scatter around it at an angle, as if somebody had opened the bag with a little too much enthusiasm. Two colors, two flavors: green for sesame, peach for flaxseed. The “zero gluten, lactose” note comes in thin letters and lets the logo do the work. From far away you already know the brand and the flavor. Up close too, although by then the contents rarely make it to the end of the briefing.",
+    "resumo": "The snack breaks and turns into a pattern on the bags of Fer Alimentos, a Brazilian food brand new to savory snacks. Designed by Céu Design."
   },
   "bloom-coffee-house": {
     "titulo": "Bloom Coffee House",
@@ -1706,7 +1812,8 @@
   "oscarina": {
     "titulo": "Oscarina Chair",
     "pais": "Brazil",
-    "porque": "Two materials and no urge to show off: wood and woven cane. Linda Martins designed Oscarina while looking at Brazilian modernist furniture, from Lina Bo Bardi to Joaquim Tenreiro, and at the lines of the Cathedral of Brasília, by Oscar Niemeyer, who ended up in the name. The legs taper down to the floor, the frame curves from seat to back without a corner, and two turned spheres close the top like full stops. Each chair is made by hand, one at a time, with the help of a lathe, and the cane is fixed into channels cut in the wood. It won bronze for furniture at the 2021 A’ Design Awards. It’s the kind of chair nobody dares to throw a coat on. In a design studio, there is no higher praise."
+    "porque": "Two materials and no urge to show off: wood and woven cane. Linda Martins designed Oscarina while looking at Brazilian modernist furniture, from Lina Bo Bardi to Joaquim Tenreiro, and at the lines of the Cathedral of Brasília, by Oscar Niemeyer, who ended up in the name. The legs taper down to the floor, the frame curves from seat to back without a corner, and two turned spheres close the top like full stops. Each chair is made by hand, one at a time, with the help of a lathe, and the cane is fixed into channels cut in the wood. It won bronze for furniture at the 2021 A’ Design Awards. It’s the kind of chair nobody dares to throw a coat on. In a design studio, there is no higher praise.",
+    "resumo": "Wood, woven cane and no urge to show off: the Oscarina chair, by Linda Martins, looks at Brazilian modernist furniture and at Niemeyer’s lines."
   },
   "criacura": {
     "titulo": "Criacura",
@@ -1717,7 +1824,8 @@
   "eletromidia": {
     "titulo": "Eletromidia redesign",
     "pais": "Brazil",
-    "porque": "In the old logo, the letter O was a map pin. In the new one, the brand became the map: an E stacked on an M, in wide strokes that read like streets seen from above. The change came with the purchase of Elemidia in 2020, which joined two of Brazil’s leading outdoor media companies. The agency Ana Couto found the rest at street level: the pattern of bars comes from the crosswalk, the pattern of circles from the traffic light. Gabriel M. Ramos, who had designed the 2017 logo, also signs the new one, with Fernanda Salgado. The whole process happened remotely, with everybody in the same Zoom room. The case study doesn’t say how many times somebody had to be told they were on mute."
+    "porque": "In the old logo, the letter O was a map pin. In the new one, the brand became the map: an E stacked on an M, in wide strokes that read like streets seen from above. The change came with the purchase of Elemidia in 2020, which joined two of Brazil’s leading outdoor media companies. The agency Ana Couto found the rest at street level: the pattern of bars comes from the crosswalk, the pattern of circles from the traffic light. Gabriel M. Ramos, who had designed the 2017 logo, also signs the new one, with Fernanda Salgado. The whole process happened remotely, with everybody in the same Zoom room. The case study doesn’t say how many times somebody had to be told they were on mute.",
+    "resumo": "In the Eletromidia redesign, the brand became the map: an E stacked on an M, in wide strokes that read like streets seen from above."
   },
   "george-orwell": {
     "titulo": "George Orwell box set",
@@ -1727,7 +1835,8 @@
   "petra": {
     "titulo": "Petra redesign",
     "pais": "Brazil",
-    "porque": "On the old can, the mountains and the sun shared the label, drawn like a woodcut. On the new one they fit in a single mark: the sun is in the rays, and the mountains of Petrópolis are in the empty space underneath. The agency Ana Couto redesigned the Brazilian beer in 2026, with Rafael Torres and Fernanda Casas leading the design, and let that idea run down the can. The bands of color roll like the hills, copper leads a palette of dark blue and off-white, and the letters of the name are sturdier, refined by the type foundry Fábio Haag Type. The sun was already part of the brand, so the change is big and still feels like the same beer. Some people will take years to spot the mountains. You just lost that option."
+    "porque": "On the old can, the mountains and the sun shared the label, drawn like a woodcut. On the new one they fit in a single mark: the sun is in the rays, and the mountains of Petrópolis are in the empty space underneath. The agency Ana Couto redesigned the Brazilian beer in 2026, with Rafael Torres and Fernanda Casas leading the design, and let that idea run down the can. The bands of color roll like the hills, copper leads a palette of dark blue and off-white, and the letters of the name are sturdier, refined by the type foundry Fábio Haag Type. The sun was already part of the brand, so the change is big and still feels like the same beer. Some people will take years to spot the mountains. You just lost that option.",
+    "resumo": "On the new Petra beer can, the sun and the Petrópolis mountains share one sign: the mountains sit in the gap the rays leave. By Ana Couto."
   },
   "amassa": {
     "titulo": "Amassa identity",
@@ -1737,7 +1846,8 @@
   "lyka": {
     "titulo": "Lyka identity",
     "pais": "Australia",
-    "porque": "Lyka is the name of Anna Podolsky’s dog. Podolsky started cooking for her and ended up founding a fresh dog food company in Australia. The Sydney studio Made Together relaunched the brand around 2021, with new strategy, identity and packaging. The positioning fits in one line: For puppers living their best life. The rest speaks the same language. The box announces that it’s chow time, the welcome booklet says hey pupper and invites you into the pack, and the green pattern of fine lines looks like fur seen from very close. A deep green keeps the tone in check, so the fun never turns into a mess. In the project photo, a dog sniffs the box with full attention. Client approval rarely goes this smoothly."
+    "porque": "Lyka is the name of Anna Podolsky’s dog. Podolsky started cooking for her and ended up founding a fresh dog food company in Australia. The Sydney studio Made Together relaunched the brand around 2021, with new strategy, identity and packaging. The positioning fits in one line: For puppers living their best life. The rest speaks the same language. The box announces that it’s chow time, the welcome booklet says hey pupper and invites you into the pack, and the green pattern of fine lines looks like fur seen from very close. A deep green keeps the tone in check, so the fun never turns into a mess. In the project photo, a dog sniffs the box with full attention. Client approval rarely goes this smoothly.",
+    "resumo": "Lyka, an Australian fresh dog food company named after its founder’s dog, got its strategy, identity and packaging from Made Together."
   },
   "banco-neon": {
     "titulo": "Neon bank logo",
@@ -1770,7 +1880,8 @@
   "gato-pingado": {
     "titulo": "Gato Pingado",
     "pais": "Brazil",
-    "porque": "In Brazil, a pingado is a classic order at the bakery counter, and gatos pingados, literally dripped cats, are the handful of people who show up when you expected a crowd. The name came with the joke built in. Gato Pingado opened in São Paulo in 2022, with coffee on one side and, on the other, cats from the SOS Gatinhos shelter waiting for a home. By June 2024, more than 150 had been adopted. The studio Petrikór, from Londrina, created the strategy, name, identity and packaging, with Gabriel Macohin as creative director. With Paulo Doi, it also designed the products: mugs, socks and a ceramic bowl that stands a little taller, so a cat can eat in comfort. At the 2023 Brasil Design Awards it won gold for strategy, silver for naming and bronze for brand design. The catchphrase is ok, human. No cat has ever been more generous."
+    "porque": "In Brazil, a pingado is a classic order at the bakery counter, and gatos pingados, literally dripped cats, are the handful of people who show up when you expected a crowd. The name came with the joke built in. Gato Pingado opened in São Paulo in 2022, with coffee on one side and, on the other, cats from the SOS Gatinhos shelter waiting for a home. By June 2024, more than 150 had been adopted. The studio Petrikór, from Londrina, created the strategy, name, identity and packaging, with Gabriel Macohin as creative director. With Paulo Doi, it also designed the products: mugs, socks and a ceramic bowl that stands a little taller, so a cat can eat in comfort. At the 2023 Brasil Design Awards it won gold for strategy, silver for naming and bronze for brand design. The catchphrase is ok, human. No cat has ever been more generous.",
+    "resumo": "The identity of Gato Pingado, a São Paulo coffee shop with shelter cats waiting for a home, created by the studio Petrikór, from Londrina."
   },
   "sp-invisivel": {
     "titulo": "SP Invisível redesign",
@@ -1781,7 +1892,8 @@
     "titulo": "Cabulosa",
     "pais": "Brazil",
     "cliente": "Habib’s Group",
-    "porque": "Look up cabuloso in a Portuguese dictionary and you get bad luck, dread and boredom. In Brazilian slang, it’s high praise. Interbrand went with the slang for this pizza delivery brand from the Habib’s fast food group, launched in 2023, with Leandro Strobel as creative director and Carlos Hakim on the visual identity. The letters were drawn from scratch, with high contrast and a bit of swing. The C is a big smile, and a small detail in the U is there to remind you that no two slices are alike. The yellow asterisks on the box show the ways to cut it, depending on how many friends turn up. The name, by Isabel Lacerda and Ingrid Taveira, won bronze at the 2023 Brasil Design Awards. In most contracts, the asterisk is where the trouble starts. On this box, it tells you how many people are eating."
+    "porque": "Look up cabuloso in a Portuguese dictionary and you get bad luck, dread and boredom. In Brazilian slang, it’s high praise. Interbrand went with the slang for this pizza delivery brand from the Habib’s fast food group, launched in 2023, with Leandro Strobel as creative director and Carlos Hakim on the visual identity. The letters were drawn from scratch, with high contrast and a bit of swing. The C is a big smile, and a small detail in the U is there to remind you that no two slices are alike. The yellow asterisks on the box show the ways to cut it, depending on how many friends turn up. The name, by Isabel Lacerda and Ingrid Taveira, won bronze at the 2023 Brasil Design Awards. In most contracts, the asterisk is where the trouble starts. On this box, it tells you how many people are eating.",
+    "resumo": "Cabulosa, a Brazilian pizza delivery brand, has letters with swing and a C that smiles. By Interbrand São Paulo, in 2023."
   },
   "naveia": {
     "titulo": "Naveia",
@@ -1791,7 +1903,8 @@
   "curitiba-jazz-sessions": {
     "titulo": "Curitiba Jazz Sessions redesign",
     "pais": "Brazil",
-    "porque": "The old logo already had three half-moons on the J, like the keys of an instrument. The studio Smart Diseños kept them and tilted the whole word, and now the J looks a lot like a saxophone. Curitiba Jazz Sessions brings contemporary jazz to the Ópera de Arame, a theater in the south of Brazil, with a different artist every night, and the new identity is built for that. The base is neutral: black, white and sand. Each artist gets a pair of colors of their own, which runs through the diamonds, the wristbands, the tickets and the collage posters. The work is by Guilherme Lepca, Stephani Heuczuk, Jay Medeiros and team, presented in September 2024. It won two bronzes at that year’s Brasil Design Awards, for branding and for digital design. The musicians get to improvise. The grid had to rehearse."
+    "porque": "The old logo already had three half-moons on the J, like the keys of an instrument. The studio Smart Diseños kept them and tilted the whole word, and now the J looks a lot like a saxophone. Curitiba Jazz Sessions brings contemporary jazz to the Ópera de Arame, a theater in the south of Brazil, with a different artist every night, and the new identity is built for that. The base is neutral: black, white and sand. Each artist gets a pair of colors of their own, which runs through the diamonds, the wristbands, the tickets and the collage posters. The work is by Guilherme Lepca, Stephani Heuczuk, Jay Medeiros and team, presented in September 2024. It won two bronzes at that year’s Brasil Design Awards, for branding and for digital design. The musicians get to improvise. The grid had to rehearse.",
+    "resumo": "Smart Diseños slanted the whole word, and the J in Curitiba Jazz Sessions started to look like a saxophone. Each artist gets a pair of colors."
   },
   "asia": {
     "titulo": "Asia website",
@@ -1811,7 +1924,8 @@
   "roof-studio": {
     "titulo": "Roof Studio website",
     "pais": "Brazil",
-    "porque": "An animation studio could hardly have a website that sits still. On the one for Roof, in New York, the logo starts out as wide as the screen and shrinks as you scroll, until it tucks into the corner of the menu. Behind it, blurry patches of peach, lilac and mustard slowly change shape, like paint that hasn’t made up its mind. The type switches between sans serif capitals and a serif italic, and the italic gets the words that matter: powerful, exceptional, meaningful. When the films come in, the background goes dark and leaves the color to them. The design is by Brazil’s Céu Design, with Vítor Scarpato as creative director, and the code is by Programatório. Launched in 2026, it won silver at the Brasil Design Awards and an honorable mention on Awwwards. A client signed off on a smaller logo. It can be done."
+    "porque": "An animation studio could hardly have a website that sits still. On the one for Roof, in New York, the logo starts out as wide as the screen and shrinks as you scroll, until it tucks into the corner of the menu. Behind it, blurry patches of peach, lilac and mustard slowly change shape, like paint that hasn’t made up its mind. The type switches between sans serif capitals and a serif italic, and the italic gets the words that matter: powerful, exceptional, meaningful. When the films come in, the background goes dark and leaves the color to them. The design is by Brazil’s Céu Design, with Vítor Scarpato as creative director, and the code is by Programatório. Launched in 2026, it won silver at the Brasil Design Awards and an honorable mention on Awwwards. A client signed off on a smaller logo. It can be done.",
+    "resumo": "On the site for Roof, an animation studio in New York, the logo starts as wide as the screen and shrinks until it tucks into the menu."
   },
   "pacific": {
     "titulo": "Pacific website",
@@ -1831,7 +1945,8 @@
   "mama-irene": {
     "titulo": "Mama Irene redesign",
     "pais": "Brazil",
-    "porque": "Mama Irene kept winning awards, and the package kept growing stickers. Add the certifications and a Greek flag, and the front of the bag had turned into a fridge door. The Greek brand makes artisanal pasta that sells at Galeries Lafayette in Paris, and it hired the Brazilian studio MELT Design to tidy up. The name goes first, then the flavor on a bright panel, then the seals in a neat row. All those awards now share one small crest, which sends you to the back of the pack for the details. Navy is for the traditional line and white for the organic one, the blue comes from the Greek flag, and the Italian clichés didn’t get an invitation. Raquel Silveira’s illustrations have the fun, with fusilli as curly hair and children sliding down a tagliatelle. Juliana Zarattini, Marjorye Cavazotto and Giovana Franciscon led the creative direction. At the 2025 Brasil Design Awards it won gold for brand design and bronze for packaging redesign."
+    "porque": "Mama Irene kept winning awards, and the package kept growing stickers. Add the certifications and a Greek flag, and the front of the bag had turned into a fridge door. The Greek brand makes artisanal pasta that sells at Galeries Lafayette in Paris, and it hired the Brazilian studio MELT Design to tidy up. The name goes first, then the flavor on a bright panel, then the seals in a neat row. All those awards now share one small crest, which sends you to the back of the pack for the details. Navy is for the traditional line and white for the organic one, the blue comes from the Greek flag, and the Italian clichés didn’t get an invitation. Raquel Silveira’s illustrations have the fun, with fusilli as curly hair and children sliding down a tagliatelle. Juliana Zarattini, Marjorye Cavazotto and Giovana Franciscon led the creative direction. At the 2025 Brasil Design Awards it won gold for brand design and bronze for packaging redesign.",
+    "resumo": "Mama Irene, a Greek pasta brand, traded a wall of stickers for order: first the name, then the flavor. The redesign is by MELT Design."
   },
   "banana-milk": {
     "titulo": "Banana Milk",
@@ -1841,7 +1956,8 @@
   "wigow": {
     "titulo": "Wigow",
     "pais": "Brazil",
-    "porque": "The last W in the logo has a tail, and you’d swear it was wagging. The name comes from wiggle, sounds a little like we go, and stops at two syllables so that dogs can recognize it too. Wigow makes supplements for dogs, a shelf that tends to look like a pharmacy. The Brazilian studio Sweety & Co. painted it orange and cast a different star for each formula: a dachshund leaps with a frisbee for mobility, a terrier naps on a pillow for calm, a bulldog bites down on a dumbbell for the multivitamin. The clean grid and the seals stay serious, to reassure whoever is paying. The photos were made with help from AI, which the studio says on its own page, so no animal had to go through the stress of a shoot. Isabela Rodrigues was creative director, with design by Arthur Martin and copy by Júlia Rebelo. It won two bronzes at the 2025 Brasil Design Awards, for naming and packaging, and another at the 2026 Latin American Design Awards."
+    "porque": "The last W in the logo has a tail, and you’d swear it was wagging. The name comes from wiggle, sounds a little like we go, and stops at two syllables so that dogs can recognize it too. Wigow makes supplements for dogs, a shelf that tends to look like a pharmacy. The Brazilian studio Sweety & Co. painted it orange and cast a different star for each formula: a dachshund leaps with a frisbee for mobility, a terrier naps on a pillow for calm, a bulldog bites down on a dumbbell for the multivitamin. The clean grid and the seals stay serious, to reassure whoever is paying. The photos were made with help from AI, which the studio says on its own page, so no animal had to go through the stress of a shoot. Isabela Rodrigues was creative director, with design by Arthur Martin and copy by Júlia Rebelo. It won two bronzes at the 2025 Brasil Design Awards, for naming and packaging, and another at the 2026 Latin American Design Awards.",
+    "resumo": "The last W in the Wigow logo has a tail, and you’d swear it was wagging. The name comes from wiggle, in two syllables dogs can recognize."
   },
   "gira": {
     "titulo": "Gira",
@@ -1866,7 +1982,8 @@
   "kaya": {
     "titulo": "Kaya redesign",
     "pais": "Brazil",
-    "porque": "Look at the K. Its arms fan out into blades, and there’s your leaf. Colletivo drew it for Kaya, a Brazilian company that does market intelligence for medical cannabis, founded in São Paulo in 2020. It used to go by Kaya Mind, and the old logo paired thin letters with a face built from leaves and dots, lovely up close and full of small parts. The new one is shorter, heavier and cut at sharp angles, with green doing most of the talking. Kaya Mind, Kaya Doc and Kaya Biz, the three sides of the business, now live under one roof and share a custom set of icons. Marcelo Roncatti was creative director and Vinícius Liberal art director, with typography by Danilo Schunck and design by Fernando Chiara and Artêmio Neto. The leaf is still in there. It just has an office job now."
+    "porque": "Look at the K. Its arms fan out into blades, and there’s your leaf. Colletivo drew it for Kaya, a Brazilian company that does market intelligence for medical cannabis, founded in São Paulo in 2020. It used to go by Kaya Mind, and the old logo paired thin letters with a face built from leaves and dots, lovely up close and full of small parts. The new one is shorter, heavier and cut at sharp angles, with green doing most of the talking. Kaya Mind, Kaya Doc and Kaya Biz, the three sides of the business, now live under one roof and share a custom set of icons. Marcelo Roncatti was creative director and Vinícius Liberal art director, with typography by Danilo Schunck and design by Fernando Chiara and Artêmio Neto. The leaf is still in there. It just has an office job now.",
+    "resumo": "In the logo of Kaya, a market intelligence company for medical cannabis, the arms of the K become a leaf. The redesign is by Colletivo."
   },
   "colletivo": {
     "titulo": "Colletivo redesign",
@@ -1902,7 +2019,8 @@
   "bar-alto": {
     "titulo": "Bar Alto",
     "pais": "Brazil",
-    "porque": "At Bar Alto, whoever mixes the drinks also mixes the colors. The bar and live music venue in Pinheiros, São Paulo, was opened by Grupo Tokyo with the Popload festival and the Balaclava label, and Estúdio Caxa gave it an identity that changes every night. The grid on the poster stays put, while the palette comes from the recipe of the drink of the evening. The patterns imitate sound frequencies, in dots that swell and shrink until the picture starts to hum. The logo stretches upward, because alto is Portuguese for both high and loud. It works for any act on the calendar, and no two posters come out alike. Most brand guidelines define their colors in Pantone. This one does it in ounces."
+    "porque": "At Bar Alto, whoever mixes the drinks also mixes the colors. The bar and live music venue in Pinheiros, São Paulo, was opened by Grupo Tokyo with the Popload festival and the Balaclava label, and Estúdio Caxa gave it an identity that changes every night. The grid on the poster stays put, while the palette comes from the recipe of the drink of the evening. The patterns imitate sound frequencies, in dots that swell and shrink until the picture starts to hum. The logo stretches upward, because alto is Portuguese for both high and loud. It works for any act on the calendar, and no two posters come out alike. Most brand guidelines define their colors in Pantone. This one does it in ounces.",
+    "resumo": "The palette of Bar Alto, a bar and live music venue in São Paulo, comes from the cocktail shaker, and the identity changes every night."
   },
   "ephigenia": {
     "titulo": "Ephigenia",
@@ -1912,7 +2030,8 @@
   "tropico-bar": {
     "titulo": "Trópico Bar",
     "pais": "Brazil",
-    "porque": "There isn’t a palm tree in sight. No macaws and no surfboards either. The bar is called Trópico, and Estúdio Caxa handled the whole subject with sun, heat and geometry. The name comes from the tropics of Cancer and Capricorn, the food and the drinks follow that strip of the map, and the address is in Vila Buarque, São Paulo. The illustrations are abstract, with spheres that could be sunsets, mountains, arches and waves, built as modules that fit together in many ways and softened by a fine grain. In the logo, one of the Os is a sun, and the typeface is Tenez, by Plau. You can shuffle the panel as often as you like, and the forecast stays the same: hot, with a chance of dessert."
+    "porque": "There isn’t a palm tree in sight. No macaws and no surfboards either. The bar is called Trópico, and Estúdio Caxa handled the whole subject with sun, heat and geometry. The name comes from the tropics of Cancer and Capricorn, the food and the drinks follow that strip of the map, and the address is in Vila Buarque, São Paulo. The illustrations are abstract, with spheres that could be sunsets, mountains, arches and waves, built as modules that fit together in many ways and softened by a fine grain. In the logo, one of the Os is a sun, and the typeface is Tenez, by Plau. You can shuffle the panel as often as you like, and the forecast stays the same: hot, with a chance of dessert.",
+    "resumo": "No palm trees, no macaws, no surfboards: Estúdio Caxa handled Trópico Bar, in São Paulo, with sun, heat and geometry."
   },
   "bluey": {
     "titulo": "Bluey redesign",
@@ -1927,7 +2046,8 @@
   "yorgus-kyds": {
     "titulo": "Yorgus Kyds monsters",
     "pais": "Brazil",
-    "porque": "Get close and look for the fingerprints. The monsters of Yorgus Kyds are built in 3D, but the surface imitates modeling clay, right down to the marks of whoever squeezed it last. Each one is a flavor in a Brazilian children’s range: Baunily is a vanilla flower with a walking stick, Manany grows an apple and a banana from the same tree trunk, Moranguynho is a strawberry with open arms, and Uvynha balances one grape on top of another. HardCuore started from ideas by the children of the brand’s founder, which explains a lot. Breno Pineschi and Rafael Cazes led the project, with a team that includes Fernanda Rodrigues, Gabriela Barbosa, Maria Clara Rigon, Priscila Czuka and Studio Birdo. It won silver for illustration and bronze for packaging at the 2026 Brasil Design Awards. Monsters under the bed are old news. These wait in the fridge, and they’re the ones who should be nervous."
+    "porque": "Get close and look for the fingerprints. The monsters of Yorgus Kyds are built in 3D, but the surface imitates modeling clay, right down to the marks of whoever squeezed it last. Each one is a flavor in a Brazilian children’s range: Baunily is a vanilla flower with a walking stick, Manany grows an apple and a banana from the same tree trunk, Moranguynho is a strawberry with open arms, and Uvynha balances one grape on top of another. HardCuore started from ideas by the children of the brand’s founder, which explains a lot. Breno Pineschi and Rafael Cazes led the project, with a team that includes Fernanda Rodrigues, Gabriela Barbosa, Maria Clara Rigon, Priscila Czuka and Studio Birdo. It won silver for illustration and bronze for packaging at the 2026 Brasil Design Awards. Monsters under the bed are old news. These wait in the fridge, and they’re the ones who should be nervous.",
+    "resumo": "The monsters of Yorgus Kyds are built in 3D, but the surface imitates modeling clay, right down to the fingerprints."
   },
   "papelito": {
     "titulo": "Papelito redesign",
@@ -1943,17 +2063,20 @@
   "banco-da-amazonia": {
     "titulo": "Banco da Amazônia typeface",
     "pais": "Brazil",
-    "porque": "There’s a river in these letters. The strokes meet in deep cuts, the points of the diagonals are rounded and the curves move as if they were following a riverbed. The typeface of Banco da Amazônia, a bank that serves the Brazilian Amazon, comes in 28 exclusive fonts, made by Fábio Haag Type with FutureBrand for the identity the bank launched in July 2025, on its 83rd anniversary. The idea was to bring nature and technology into one drawing. In headlines the shapes go all out. In the text version the spacing loosens and the B, the g and the 3 settle down, because nobody wants a plot twist in the middle of a contract. Sofia Mohr, Henrique Beier, Ana Laydner, Eduilson Coan and Fabio Haag worked on it, with Felipe Luz, Rodrigo Valdevite and Victor Silva at FutureBrand. It won bronze at the 2026 Brasil Design Awards. The brand website has a box where you can try the letters, and the prompt asks for something beautiful. Not many banks do."
+    "porque": "There’s a river in these letters. The strokes meet in deep cuts, the points of the diagonals are rounded and the curves move as if they were following a riverbed. The typeface of Banco da Amazônia, a bank that serves the Brazilian Amazon, comes in 28 exclusive fonts, made by Fábio Haag Type with FutureBrand for the identity the bank launched in July 2025, on its 83rd anniversary. The idea was to bring nature and technology into one drawing. In headlines the shapes go all out. In the text version the spacing loosens and the B, the g and the 3 settle down, because nobody wants a plot twist in the middle of a contract. Sofia Mohr, Henrique Beier, Ana Laydner, Eduilson Coan and Fabio Haag worked on it, with Felipe Luz, Rodrigo Valdevite and Victor Silva at FutureBrand. It won bronze at the 2026 Brasil Design Awards. The brand website has a box where you can try the letters, and the prompt asks for something beautiful. Not many banks do.",
+    "resumo": "There’s a river in the letters of Banco da Amazônia: 28 exclusive fonts by Fábio Haag Type, with deep cuts and curves like a riverbed."
   },
   "brizza": {
     "titulo": "Brizza",
     "pais": "Brazil",
-    "porque": "Store upright, next to your records. The frozen pizza box from Brizza has a spine, a title down the side and a cover that belongs on vinyl, and the flavors read like a track list, with Purple Haze sitting next to jokes that only work in Portuguese, like Nicolas Queijo, a cheesy Nicolas Cage. Brizza Forneria has been baking in the south of Brazil since 2017, and Bendito Design, in Porto Alegre, prepared its debut in supermarkets. Each flavor has its own color and geometric pattern, and the yellow logo is big enough to read from the far end of the store. Marcia Faria and Titha Kraemer led the creative direction, with creation by Helena Hennemann and strategy by Laura Amaral and Patricia Prado. It won bronze at the 2026 Brasil Design Awards and, according to the studio, gold at Pentawards and at Brazil’s ABRE packaging awards that year. Side A is dinner. Side B is cold pizza for breakfast."
+    "porque": "Store upright, next to your records. The frozen pizza box from Brizza has a spine, a title down the side and a cover that belongs on vinyl, and the flavors read like a track list, with Purple Haze sitting next to jokes that only work in Portuguese, like Nicolas Queijo, a cheesy Nicolas Cage. Brizza Forneria has been baking in the south of Brazil since 2017, and Bendito Design, in Porto Alegre, prepared its debut in supermarkets. Each flavor has its own color and geometric pattern, and the yellow logo is big enough to read from the far end of the store. Marcia Faria and Titha Kraemer led the creative direction, with creation by Helena Hennemann and strategy by Laura Amaral and Patricia Prado. It won bronze at the 2026 Brasil Design Awards and, according to the studio, gold at Pentawards and at Brazil’s ABRE packaging awards that year. Side A is dinner. Side B is cold pizza for breakfast.",
+    "resumo": "The frozen pizza box from Brizza has a spine and a cover that belongs on vinyl, and the flavors read like a track list."
   },
   "queijos-cremosos": {
     "titulo": "Queijos Cremosos redesign",
     "pais": "Brazil",
-    "porque": "Cremosão has a soft body, a visor and dark glasses, and on every tube he finds something to do: fix a sandwich, fry something or just dance with the tube in his hand. The studio Molde, in Blumenau, invented him for the creamy range of Queijos Pomerode, a company in the south of Brazil that has made its Kraeuterkaese since 1948. Molde kept the one thing nobody else had, the 90 gram aluminum tube, and changed everything around it. Each flavor now gets a full coat of color, the drawing is a single line, and the slogan comes from the gesture itself, since apertar is Portuguese both for squeezing and for a craving that gets serious. Robson Stédile worked on strategy, Guilherme N. Hack on creative direction, Alexandre Kumm on art direction and Gabriella Prussak on illustration. It won gold for brand strategy and bronze for packaging redesign at the 2026 Brasil Design Awards. The tube is the same as ever, so getting the last bit out is still your problem."
+    "porque": "Cremosão has a soft body, a visor and dark glasses, and on every tube he finds something to do: fix a sandwich, fry something or just dance with the tube in his hand. The studio Molde, in Blumenau, invented him for the creamy range of Queijos Pomerode, a company in the south of Brazil that has made its Kraeuterkaese since 1948. Molde kept the one thing nobody else had, the 90 gram aluminum tube, and changed everything around it. Each flavor now gets a full coat of color, the drawing is a single line, and the slogan comes from the gesture itself, since apertar is Portuguese both for squeezing and for a craving that gets serious. Robson Stédile worked on strategy, Guilherme N. Hack on creative direction, Alexandre Kumm on art direction and Gabriella Prussak on illustration. It won gold for brand strategy and bronze for packaging redesign at the 2026 Brasil Design Awards. The tube is the same as ever, so getting the last bit out is still your problem.",
+    "resumo": "Cremosão has a soft body, a visor and dark glasses, and on every tube he finds something to do. The studio Molde invented the mascot."
   },
   "pubblico": {
     "titulo": "Pubblico",
@@ -1990,18 +2113,21 @@
   "westpac": {
     "titulo": "Westpac redesign",
     "pais": "Australia",
-    "porque": "The old crest had a kangaroo, an emu, a black swan, a rising sun, a ship, wheat, wool, a bull, a spade, a pickaxe and a line in Latin about Etruria. Pieter Huveneers replaced the whole list with a W. The bank was called Bank of New South Wales, but people just said The Wales, so three red bars were enough to spell the nickname. Huveneers was born in the Netherlands, worked for Philips and landed in Sydney in 1968, where he also designed the identities of Australia Post and Telecom. The W came out in 1974, although the design archive re:collection dates the drawing to 1972, and it was on the cover of that year’s annual report. In 1982 the bank merged with another one and needed a new name. Huveneers got the call again and came up with Westpac, from Western Pacific, so the W could stay right where it was. The logo was finished eight years before the name. We don’t recommend quoting it that way."
+    "porque": "The old crest had a kangaroo, an emu, a black swan, a rising sun, a ship, wheat, wool, a bull, a spade, a pickaxe and a line in Latin about Etruria. Pieter Huveneers replaced the whole list with a W. The bank was called Bank of New South Wales, but people just said The Wales, so three red bars were enough to spell the nickname. Huveneers was born in the Netherlands, worked for Philips and landed in Sydney in 1968, where he also designed the identities of Australia Post and Telecom. The W came out in 1974, although the design archive re:collection dates the drawing to 1972, and it was on the cover of that year’s annual report. In 1982 the bank merged with another one and needed a new name. Huveneers got the call again and came up with Westpac, from Western Pacific, so the W could stay right where it was. The logo was finished eight years before the name. We don’t recommend quoting it that way.",
+    "resumo": "Pieter Huveneers traded a crest with a kangaroo, an emu and a ship for a W in three red bars. It dates from 1974, eight years before the name."
   },
   "quiksilver": {
     "titulo": "Quiksilver redesign",
     "pais": "Australia",
-    "porque": "It started with a duck. The first boardshorts from Quiksilver, in Torquay, Australia, went out with a stock label of a swan that, to founder Alan Green, looked a lot like a duck. In 1973 he sat down and drew something better: a wave throwing off foam with a snowy peak under it, after Hokusai’s Great Wave. It was loose and a bit like a comic. In 1983 the designer Ray Smith took the same idea to the drafting table. The wave became a solid black shape with a precise curve, the mountain locked into it, and the bubbles were let go. Sources disagree on the details: some credit the 1973 drawing to John Law as well, and at least one dates Smith’s version to 1981. The mountain is there because local surfers went skiing a few weekends a year. Smith says the lettering was the real job and the symbol came second. The lettering has been replaced several times since. Second place is still on the shorts."
+    "porque": "It started with a duck. The first boardshorts from Quiksilver, in Torquay, Australia, went out with a stock label of a swan that, to founder Alan Green, looked a lot like a duck. In 1973 he sat down and drew something better: a wave throwing off foam with a snowy peak under it, after Hokusai’s Great Wave. It was loose and a bit like a comic. In 1983 the designer Ray Smith took the same idea to the drafting table. The wave became a solid black shape with a precise curve, the mountain locked into it, and the bubbles were let go. Sources disagree on the details: some credit the 1973 drawing to John Law as well, and at least one dates Smith’s version to 1981. The mountain is there because local surfers went skiing a few weekends a year. Smith says the lettering was the real job and the symbol came second. The lettering has been replaced several times since. Second place is still on the shorts.",
+    "resumo": "In 1983, Ray Smith gave the Quiksilver logo a ruler: the wave became a solid black shape with an exact curve, and the mountain sat inside it."
   },
   "australian-made": {
     "titulo": "Australian Made redesign",
     "pais": "Australia",
     "cliente": "Australian Government",
-    "porque": "The kangaroo is just passing through. The tail starts at the edge of the triangle, the leg ends at the base, and everything in between is a few gold strokes on green. The logo tells you a product was made in Australia, and you’ll find it on thousands of packages. There was another one before it, from 1961, created for a campaign called Operation Boomerang: a red boomerang on a blue circle, with the stars of the Southern Cross and the name of the manufacturers’ association running around the rim. In 1986 the government commissioned a new one from Ken Cato, a designer in Melbourne, and Prime Minister Bob Hawke launched it. Cato updated the drawing himself in 2007. It holds up on a billboard and on the label of a sock, and according to Roy Morgan research, 99% of Australians recognize it. The boomerang left in 1986 and, against all expectations, hasn’t come back."
+    "porque": "The kangaroo is just passing through. The tail starts at the edge of the triangle, the leg ends at the base, and everything in between is a few gold strokes on green. The logo tells you a product was made in Australia, and you’ll find it on thousands of packages. There was another one before it, from 1961, created for a campaign called Operation Boomerang: a red boomerang on a blue circle, with the stars of the Southern Cross and the name of the manufacturers’ association running around the rim. In 1986 the government commissioned a new one from Ken Cato, a designer in Melbourne, and Prime Minister Bob Hawke launched it. Cato updated the drawing himself in 2007. It holds up on a billboard and on the label of a sock, and according to Roy Morgan research, 99% of Australians recognize it. The boomerang left in 1986 and, against all expectations, hasn’t come back.",
+    "resumo": "A kangaroo in a few gold strokes on a green triangle tells you a product was made in Australia. Ken Cato redesigned the mark in 1986."
   },
   "extenda": {
     "titulo": "Extenda",
@@ -2019,7 +2145,8 @@
     "titulo": "Offwall",
     "pais": "Indonesia",
     "porque": "Look at the end of the name. The second L is climbing out of the first, and that’s how Offwall behaves in general: an I gets tucked into an L, a pair of Os link up like rings, and a word turns into a drawing before you get around to reading it. It’s a display serif in a single style, designed by Fajar Ramadan for Eotype Studio in Bandung, Indonesia, and released in April 2026. The contrast is high, and a little thorn sticks out halfway up the stems, so everything looks ready to hang over a saloon door. The showcase went to a soccer game instead, with “More Than Matchday,” “Extra Time” and Manchester, Birmingham, Liverpool and Leeds stacked like a league table. It’s one style, so there’s no bold to hide behind. With letters that hold on to each other this tightly, nobody was going to touch the kerning anyway.",
-    "cliente": "Self-initiated"
+    "cliente": "Self-initiated",
+    "resumo": "Offwall, by Eotype Studio, lives on ligatures: the second L climbs out of the first, an I tucks into an L and two Os link up like rings."
   },
   "rovekt": {
     "titulo": "Rovekt",
@@ -2057,7 +2184,8 @@
     "titulo": "Dope Sound",
     "pais": "Russia",
     "cliente": "Self-initiated",
-    "porque": "You can’t get into any of these shows, which is a shame. Dope Sound is a concept for a music label, identity and website included, published in March 2020 by Abstract Logic, in Moscow, and Oris Sheol, in Tula, Russia. It’s all black and white. It begins with a circle that gets sliced and repeated, like a sound wave seen up close, and that one move produces the patterns for tickets, posters, vinyl records and an app where album covers turn into circles too. Here, every ticket has a drawing of its own: triangles, grids, half-moons and stripes that start to vibrate when you try to stare them down. It’s op art with a start time and a barcode. The rule is short and the variations are many, so even a big pile of tickets looks like one family. Keep yours as a bookmark. It’s more reliable than the seat number."
+    "porque": "You can’t get into any of these shows, which is a shame. Dope Sound is a concept for a music label, identity and website included, published in March 2020 by Abstract Logic, in Moscow, and Oris Sheol, in Tula, Russia. It’s all black and white. It begins with a circle that gets sliced and repeated, like a sound wave seen up close, and that one move produces the patterns for tickets, posters, vinyl records and an app where album covers turn into circles too. Here, every ticket has a drawing of its own: triangles, grids, half-moons and stripes that start to vibrate when you try to stare them down. It’s op art with a start time and a barcode. The rule is short and the variations are many, so even a big pile of tickets looks like one family. Keep yours as a bookmark. It’s more reliable than the seat number.",
+    "resumo": "Dope Sound is a concept for a music label, identity and website included, by Abstract Logic, in Moscow, and Oris Sheol, in Tula, Russia."
   },
   "disney-nationality-archive": {
     "titulo": "Disney Nationality Archive",
@@ -2078,13 +2206,15 @@
   "chopped": {
     "titulo": "CHOPPED",
     "pais": "Germany",
-    "porque": "The cat has seen your order and has no comment. Black fur, half-closed eyes, zero enthusiasm: this is the face of CHOPPED, a vegan fries brand designed by Karina D., in Kiel, Germany. The box is the cat’s whole head, with ears cut into the cardboard and fries where the hair would go. Why would a carnivore sell vegan food? That’s exactly why. The project page says the contradiction is part of the humor, and that cats are what memes are made of. Published in November 2026, the identity speaks fluent internet, in yellow, black and a blue you can spot from across the street, with lettering that looks cut in a hurry and stickers like “Stupid good fries.” It won’t please everyone, and that’s the strategy: lose part of the crowd, get remembered by the rest. The mockups were made with help from AI, as the page states. The cat was informed, and blinked once."
+    "porque": "The cat has seen your order and has no comment. Black fur, half-closed eyes, zero enthusiasm: this is the face of CHOPPED, a vegan fries brand designed by Karina D., in Kiel, Germany. The box is the cat’s whole head, with ears cut into the cardboard and fries where the hair would go. Why would a carnivore sell vegan food? That’s exactly why. The project page says the contradiction is part of the humor, and that cats are what memes are made of. Published in November 2026, the identity speaks fluent internet, in yellow, black and a blue you can spot from across the street, with lettering that looks cut in a hurry and stickers like “Stupid good fries.” It won’t please everyone, and that’s the strategy: lose part of the crowd, get remembered by the rest. The mockups were made with help from AI, as the page states. The cat was informed, and blinked once.",
+    "resumo": "CHOPPED, a vegan fries brand designed by Karina D., has a black cat with half-closed eyes and zero enthusiasm for a face."
   },
   "home-is-a-feeling": {
     "titulo": "Home Is a Feeling",
     "pais": "Egypt",
     "cliente": "Self-initiated",
-    "porque": "You could take a nap on the E. Seen from above, IKEA is spelled out in blue furniture on a yellow oval, with a cabinet for the I, a sofa and three ottomans for the E, and two benches leaning into each other for the A. It opens Home Is a Feeling, a concept campaign that Abdelrahman Alhossany, in Sohag, Egypt, published in December 2026. IKEA wasn’t involved: the page says the project is independent, with no ties to the company, and that the visuals were created with AI-assisted tools. The other scenes take place in a world that’s entirely blue, with a single touch of yellow in each, a low camera and rooms that look like scale models, plus short lines in Arabic and English. Two colors do the job of the signature, and nobody has to ask whose it is. It’s also the rare flat pack that comes with no instructions and still makes perfect sense."
+    "porque": "You could take a nap on the E. Seen from above, IKEA is spelled out in blue furniture on a yellow oval, with a cabinet for the I, a sofa and three ottomans for the E, and two benches leaning into each other for the A. It opens Home Is a Feeling, a concept campaign that Abdelrahman Alhossany, in Sohag, Egypt, published in December 2026. IKEA wasn’t involved: the page says the project is independent, with no ties to the company, and that the visuals were created with AI-assisted tools. The other scenes take place in a world that’s entirely blue, with a single touch of yellow in each, a low camera and rooms that look like scale models, plus short lines in Arabic and English. Two colors do the job of the signature, and nobody has to ask whose it is. It’s also the rare flat pack that comes with no instructions and still makes perfect sense.",
+    "resumo": "Seen from above, IKEA is spelled out in blue furniture on a yellow oval, in a concept campaign by Abdelrahman Alhossany."
   },
   "nike-sports-bra": {
     "titulo": "Nike Sports Bra",
@@ -2100,13 +2230,15 @@
     "titulo": "Wicked Tales",
     "pais": "China",
     "cliente": "Self-initiated",
-    "porque": "Little Red Riding Hood brought an ax. That covers most of what you need to know about Wicked Tales, a character series by Tzeho Lai, from China, published in November 2026. Six familiar faces keep the one thing that identifies them and lose their manners. The hood stays red, Snow White still has the apple, and Pinocchio still has the nose. Everything around that changes: the clothes are worn and patched, the eyes are half closed, Peter Pan carries enormous scissors on one shoulder, and Alice walks with a staff that ends in the head of a flamingo. The project is organized like a proper introduction, with a poster for each character, then the objects on their own, then a few unlikely pairs, and finally the whole gang around a campfire. The outlines do a lot of the work, since you could name all six from the shape alone. The wolf isn’t in the cast, and probably asked to be left out."
+    "porque": "Little Red Riding Hood brought an ax. That covers most of what you need to know about Wicked Tales, a character series by Tzeho Lai, from China, published in November 2026. Six familiar faces keep the one thing that identifies them and lose their manners. The hood stays red, Snow White still has the apple, and Pinocchio still has the nose. Everything around that changes: the clothes are worn and patched, the eyes are half closed, Peter Pan carries enormous scissors on one shoulder, and Alice walks with a staff that ends in the head of a flamingo. The project is organized like a proper introduction, with a poster for each character, then the objects on their own, then a few unlikely pairs, and finally the whole gang around a campfire. The outlines do a lot of the work, since you could name all six from the shape alone. The wolf isn’t in the cast, and probably asked to be left out.",
+    "resumo": "Little Red Riding Hood brought an ax. Wicked Tales is a character series by Tzeho Lai, from China, published in November 2026."
   },
   "this-is-random-18": {
     "titulo": "This Is Random #18",
     "pais": "Argentina",
     "cliente": "The Washington Sun, Readings, Figma and others",
-    "porque": "In August 2026, about a thousand people went to a park in Washington to eat apples together. That is a true story, and Sebastian Cestaro illustrated it for The Washington Sun. Cestaro lives in Buenos Aires and gathers recent work in a series called This Is Random. Number 18 runs from August to November 2026, with pieces for the Figma blog, The Guardian, Bloomberg Businessweek and The New York Times, plus a self-portrait. The other picture here was made for Readings, an independent bookshop in Melbourne, and fits the whole shop into one hand for Father’s Day, which Australia celebrates in September. The subjects have nothing in common, but the style is easy to spot: grainy gradients, thin outlines and a playful sense of scale, with tiny people next to huge things or the other way around. Guests at the park were told to bring two apples each. Cestaro brought three, and good luck getting those on the Metro."
+    "porque": "In August 2026, about a thousand people went to a park in Washington to eat apples together. That is a true story, and Sebastian Cestaro illustrated it for The Washington Sun. Cestaro lives in Buenos Aires and gathers recent work in a series called This Is Random. Number 18 runs from August to November 2026, with pieces for the Figma blog, The Guardian, Bloomberg Businessweek and The New York Times, plus a self-portrait. The other picture here was made for Readings, an independent bookshop in Melbourne, and fits the whole shop into one hand for Father’s Day, which Australia celebrates in September. The subjects have nothing in common, but the style is easy to spot: grainy gradients, thin outlines and a playful sense of scale, with tiny people next to huge things or the other way around. Guests at the park were told to bring two apples each. Cestaro brought three, and good luck getting those on the Metro.",
+    "resumo": "This Is Random is the series in which Sebastian Cestaro, from Buenos Aires, gathers everything illustrated over the past few months."
   },
   "resystance": {
     "titulo": "Resystance",
@@ -2121,17 +2253,20 @@
   "grok": {
     "titulo": "Grok redesign",
     "pais": "United States",
-    "porque": "Can a black hole fit in a favicon? Jon Vio thought so. The mark drawn for Grok, the xAI chatbot, starts from the idea of a singularity: an open ring with a streak running through it, thin at both ends. One reference came from the xAI team itself, Gargantua, the black hole in Interstellar, and Dune and 2001: A Space Odyssey were on the table too. The logo it replaced, a monogram in a black square, had lasted less than three months. Drag the slider and watch the word: the letters stay put, because only the symbol changed. Vio also credits Ari Sawyers, who led product design at xAI. A black hole bends time, according to physics. So does a logo review that was booked for half an hour."
+    "porque": "Can a black hole fit in a favicon? Jon Vio thought so. The mark drawn for Grok, the xAI chatbot, starts from the idea of a singularity: an open ring with a streak running through it, thin at both ends. One reference came from the xAI team itself, Gargantua, the black hole in Interstellar, and Dune and 2001: A Space Odyssey were on the table too. The logo it replaced, a monogram in a black square, had lasted less than three months. Drag the slider and watch the word: the letters stay put, because only the symbol changed. Vio also credits Ari Sawyers, who led product design at xAI. A black hole bends time, according to physics. So does a logo review that was booked for half an hour.",
+    "resumo": "Can a black hole fit in a favicon? Jon Vio’s mark for Grok, the xAI chatbot, is an open ring with a streak running through it."
   },
   "artificial-analysis": {
     "titulo": "Artificial Analysis redesign",
     "pais": "United States",
-    "porque": "Artificial Analysis measures AI models for a living, so charts are the house language. In April 2026 the San Francisco company retired its triangle, which doubled as an A, for two lines that climb like ramps, each with a small square beside it. The animation in the announcement shows the whole trip: the triangle becomes a square, the square splits into two equal bars, the bars bend upward and there is the symbol. Sans serif letters gave way to a serif, and black and white got a bright purple for company. The announcement names no designer and doesn’t explain the shape. We see a chart going up. Slide seven of every pitch deck agrees."
+    "porque": "Artificial Analysis measures AI models for a living, so charts are the house language. In April 2026 the San Francisco company retired its triangle, which doubled as an A, for two lines that climb like ramps, each with a small square beside it. The animation in the announcement shows the whole trip: the triangle becomes a square, the square splits into two equal bars, the bars bend upward and there is the symbol. Sans serif letters gave way to a serif, and black and white got a bright purple for company. The announcement names no designer and doesn’t explain the shape. We see a chart going up. Slide seven of every pitch deck agrees.",
+    "resumo": "Artificial Analysis measures AI models and lives on charts. Its 2026 symbol is two strokes ramping up, each with a little square beside it."
   },
   "openrouter": {
     "titulo": "OpenRouter redesign",
     "pais": "United States",
-    "porque": "One square, three circles and a right triangle. Add them up and out comes an O holding on to an R. That is the sum OpenRouter uses to explain its mark from July 2026, and the company names Bauhaus philosophy as the root of it. OpenRouter sends requests to hundreds of AI models, and the old logo said so quite literally, with an arrow that splits in two. Chris Toffoli, working alongside Julian Thayn, the head of design at OpenRouter, traded the explanation for a signature. The name went lowercase, and the brand typeface is Gordita. The colors have names of their own: the lime is Volt and takes the dark backgrounds, the purple is Grape and takes the light ones. Somewhere a geometry teacher is reading this with a very calm smile."
+    "porque": "One square, three circles and a right triangle. Add them up and out comes an O holding on to an R. That is the sum OpenRouter uses to explain its mark from July 2026, and the company names Bauhaus philosophy as the root of it. OpenRouter sends requests to hundreds of AI models, and the old logo said so quite literally, with an arrow that splits in two. Chris Toffoli, working alongside Julian Thayn, the head of design at OpenRouter, traded the explanation for a signature. The name went lowercase, and the brand typeface is Gordita. The colors have names of their own: the lime is Volt and takes the dark backgrounds, the purple is Grape and takes the light ones. Somewhere a geometry teacher is reading this with a very calm smile.",
+    "resumo": "One square, three circles and a triangle add up to an O holding on to an R: the 2026 mark of OpenRouter, by Chris Toffoli and Julian Thayn."
   },
   "qodo": {
     "titulo": "Qodo redesign",

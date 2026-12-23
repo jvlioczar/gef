@@ -15,6 +15,9 @@ const caminhos = {
   privacidade: { en: '/privacy/', pt: '/pt/privacidade/' },
 };
 
+// As páginas fixas, para o mapa do site (src/pages/sitemap.xml.js).
+export const paginas = Object.keys(caminhos);
+
 // rota('en', 'glossario', 'rubber-hose') → /learn/glossary/rubber-hose/
 export function rota(lang, chave, slug) {
   const base = caminhos[chave][lang];

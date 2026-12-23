@@ -56,6 +56,8 @@ const Projeto = z.object({
   // Fontes da ficha, como o link do prêmio de um Premiado. Aparecem pelo nome do site.
   fontes: z.array(z.string().url()).optional(),
   porque: z.string().min(40),
+  // Descrição curta para o Google e a prévia dos links, só quando as primeiras frases do `porque` não servem (src/lib/resumo.js).
+  resumo: z.string().optional(),
 });
 
 // Na versão em inglês, só o que é texto. `slug` só quando o endereço em inglês é outro.
@@ -66,6 +68,7 @@ const ProjetoEn = z.object({
   cliente: z.string().min(1).optional(),
   pais: z.string().min(1),
   porque: z.string().min(40),
+  resumo: z.string().optional(),
 });
 
 const Verbete = z.object({
@@ -252,7 +255,7 @@ function montar(lang) {
   const projetosRota = rota(lang, 'projetos');
 
   const projetos = projetosBase.map((base) => {
-    const p = en ? { ...base, ...projetosEn[base.slug], slug: base.slug } : base;
+    const p = en ? { ...base, resumo: undefined, ...projetosEn[base.slug], slug: base.slug } : base;
     const principal = disciplinaPorSlug[p.disciplinas[0]];
     const url = urlProjeto(lang, p.slug);
     return {

@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import GradeObras from '../components/GradeObras.astro';
 import AntesDepois from '../islands/AntesDepois.jsx';
 import { dadosDe } from '../lib/dados.js';
+import { descricaoDe } from '../lib/resumo.js';
 import { paraIlha, versao, versaoOg } from '../lib/imagens.js';
 import { tintaSobre } from '../islands/cor.js';
 import { rota } from '../i18n/rotas.js';
@@ -32,7 +33,7 @@ const origem = obra.origemPrint ? new URL(obra.origemPrint).hostname.replace(/^w
 // Fontes (o prêmio de um Premiado, por exemplo) aparecem pelo nome do site, sem autor.
 const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 ---
-<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={obra.porque} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa} imagem={imagemOg} imagemAlt={tt.print.alt(obra.titulo, obra.autoriaTexto)}>
+<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={descricaoDe(obra, lang === 'pt' ? 'Por' : 'By')} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa} imagem={imagemOg} imagemAlt={tt.print.alt(obra.titulo, obra.autoriaTexto)}>
   <article class="margem pt-8">
     <nav aria-label={t.caminho} class="mono flex gap-2 text-grafite">
       <a href={rota(lang, 'projetos')} class="hover:text-papel">{tt.nav.projetos}</a><span aria-hidden="true">/</span>

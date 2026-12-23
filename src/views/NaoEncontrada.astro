@@ -10,6 +10,7 @@ const t = textos[lang].paginas.naoEncontrada;
 const outra = outroIdioma(lang);
 ---
 <Base lang={lang} titulo={t.titulo}>
+  <meta slot="head" name="robots" content="noindex" />
   <section class="margem @container pt-[clamp(60px,14vh,160px)]">
     <p class="mono text-grafite">404</p>
     <h1 class="titulo mt-4 max-w-[14ch]" style={caber(t.salvaComo, 'clamp(40px,7vw,120px)')}>{t.salvaComo}</h1>
