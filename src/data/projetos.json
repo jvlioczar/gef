@@ -204,6 +204,37 @@
     "porque": "O logo da New Man, marca francesa de roupas nascida em 1967, desenhado por Raymond Loewy. Vire de cabeça para baixo e ele continua dizendo New Man: é um ambigrama. O N gira e segue sendo N, o “e” vira “a” e o W vira M. Para a conta fechar, o nome mistura maiúsculas e minúsculas, e o traço tem uma espessura só, com as pontas redondas. As diagonais compridas do W e do M sobram uma para cada lado e equilibram as duas linhas. As fontes se dividem entre 1968 e 1969 para o ano do desenho."
   },
   {
+    "slug": "embraer",
+    "titulo": "Marca da Embraer",
+    "autoria": [
+      "José Maria Ramis Melquizo"
+    ],
+    "cliente": "Embraer",
+    "ano": 1969,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "corporativo"
+    ],
+    "selos": [
+      "classico",
+      "brasil"
+    ],
+    "link": "https://embraer.com/media-center/pt/?mediatype=NEWS&detail=31092",
+    "origemPrint": "https://logospng.org/logo-embraer/",
+    "cor": "#01449B",
+    "fontes": [
+      "https://embraer.com/media-center/pt/?mediatype=NEWS&detail=31092",
+      "https://www.embraerbrandcenter.com/wp-content/uploads/2024/10/embraer-brandbook.pdf",
+      "https://www.airway.com.br/jose-ramis-criador-da-logomarca-da-embraer-morre-aos-84-anos/",
+      "https://uspto.report/TM/73206449/"
+    ],
+    "porque": "Um avião em voo que também é a letra E, de Embraer. José Maria Ramis Melquizo, artista espanhol naturalizado brasileiro, desenhou a marca em 1969, ano em que a empresa foi criada. Ele conhecia o assunto por dentro: desde 1967 trabalhava no desenho industrial do Bandeirante, o avião que a Embraer nasceu para fabricar. São duas asas, um corpo e nenhum detalhe, e por isso o símbolo aguenta qualquer tamanho. Há quem veja um pássaro, e a empresa aceita as duas leituras. Em 2007, o nome ao lado dobrou de tamanho, e o símbolo ficou como estava. A imagem mostra a proporção anterior, com o nome menor."
+  },
+  {
     "slug": "kodak",
     "titulo": "Símbolo K da Kodak",
     "autoria": [
@@ -1153,6 +1184,41 @@
     "porque": "O cavalo da Team Liquid vem de um banner de fórum de 2001, inspirado numa pintura de Jim Warren com cavalos brancos. Em 2010, Suffeli, da equipe do site, desenhou a cabeça dentro de um escudo, com a crina partida em raios. A versão que ficou é de Nik Jeleniauskas, adotada em 2016: o escudo passou a ser simétrico, as sete mechas viraram seis e as curvas foram limpas uma a uma. O cavalo é feito do que não está lá. O fundo desenha o pescoço, o focinho e a orelha, e o azul só mostra onde bate a luz. É um refino, não uma revolução, e por isso entra aqui como marca."
   },
   {
+    "slug": "nexo-jornal",
+    "titulo": "Nexo Jornal",
+    "autoria": [
+      "Celso Longo",
+      "Daniel Trench",
+      "Renato de Almeida Prado",
+      "Luiza Peixe"
+    ],
+    "cliente": "Nexo Jornal",
+    "ano": 2016,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-digital",
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "flat-design",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.nexojornal.com.br/",
+    "origemPrint": "https://cldt.com.br/nexo/",
+    "cor": "#3DC1CF",
+    "fontes": [
+      "https://cldt.com.br/nexo/",
+      "https://cardume.art.br/portfolio/items/ux-do-nexo-jornal/",
+      "https://www.abi.org.br/nexo-vence-premio-de-melhor-publicacao-digital/",
+      "https://thiagoquadrosm.github.io/novahome.html",
+      "https://www.nexojornal.com.br/sobre/sobre-o-nexo"
+    ],
+    "porque": "O Nexo é um jornal digital que explica a notícia com contexto e dados, e o desenho trabalha do mesmo jeito. O logotipo de Celso Longo e Daniel Trench é montado com barras e meias-luas transparentes, que só viram palavra quando se encontram. A barra de ponta redonda sai do logotipo e entra na página, ao lado de cada manchete, com bastante branco em volta. Renato de Almeida Prado fez as interfaces com a dupla, e Luiza Peixe cuidou da arquitetura e da UX antes da estreia, em novembro de 2015. Um ano depois, o Nexo ganhou o ÑH, do capítulo espanhol da Society for News Design, como melhor publicação digital. A equipe do jornal refez a home em 2021, e as barras continuam lá."
+  },
+  {
     "slug": "cuphead",
     "titulo": "Cuphead",
     "autoria": [
@@ -1290,6 +1356,65 @@
       "https://en.wikipedia.org/wiki/Furia_Esports"
     ],
     "porque": "A pantera é de Brynner Caldas e acompanha a organização brasileira de esports desde a fundação, em 2017. É uma cabeça de perfil, de boca aberta, quase toda preta: um olho, os dentes e poucos cortes brancos dão o recado, e o pescoço termina numa curva que parece garra. Não tem escudo, não tem letra e não tem brilho metálico, três coisas que o meio adora. Por isso ela cabe do canto da transmissão ao peito da camisa sem perder nada. Em 2023, a identidade foi renovada em volta da cor preta, com o lema Future is Black, e a pantera ficou."
+  },
+  {
+    "slug": "icon-aviation",
+    "titulo": "Marca da Icon Aviation",
+    "autoria": [
+      "Oz Estratégia + Design"
+    ],
+    "cliente": "Icon Aviation",
+    "ano": 2017,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "corporativo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://acontecendoaqui.com.br/marketing/icon-aviation-e-nova-marca-resultante-da-fusao-entre-cb-air-e-global-aviation/",
+    "origemPrint": "https://www.institutoaviacao.org/download/Icon%20Aviation.pdf",
+    "cor": "#04487A",
+    "fontes": [
+      "https://acontecendoaqui.com.br/marketing/icon-aviation-e-nova-marca-resultante-da-fusao-entre-cb-air-e-global-aviation/",
+      "https://pluonline.blogspot.com/2017/05/icon-aviation-e-nova-marca-resultante.html",
+      "https://fusoesaquisicoes.com/acontece-no-setor/com-icon-voar-amplia-negocios-na-regiao-sudeste/",
+      "https://voar.aero"
+    ],
+    "porque": "Em dezembro de 2016, duas empresas de aviação executiva, a CB Air e a Global Aviation, viraram uma só. O nome e a marca vieram da Oz Estratégia + Design, depois de cinco meses de trabalho e de conversas com clientes, diretoria e equipe. O símbolo é um avião visto de cima, de nariz para o alto, feito com apenas duas peças pontudas. Uma estrela pequena faz a ponte até o nome, e as serifas terminam em pontas tão finas quanto as das asas. Os dois azuis falam de calma, de segurança e do céu de brigadeiro, aquele sem névoa, perfeito para voar. Em janeiro de 2021 a Voar Aviation comprou a Icon, e hoje a empresa voa com esse nome."
+  },
+  {
+    "slug": "oito-viagens-ao-brasil",
+    "titulo": "Oito viagens ao Brasil",
+    "autoria": [
+      "Gustavo Piqueira",
+      "Casa Rex"
+    ],
+    "cliente": "WMF Martins Fontes e Biblioteca Brasiliana Guita e José Mindlin",
+    "ano": 2017,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "maximalismo",
+      "colagem"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://casarex.com/projeto/oito-viagens-ao-brasil/",
+    "cor": "#D8352A",
+    "fontes": [
+      "https://casarex.com/projeto/oito-viagens-ao-brasil/",
+      "https://www.gustavopiqueira.com.br/oito-viagens-ao-brasil",
+      "https://jornal.usp.br/cultura/livro-conceitual-explora-a-historia-da-iconografia-brasileira/"
+    ],
+    "porque": "Um livro que são oito, dentro de uma caixa, e um deles já chega rasgado. Gustavo Piqueira partiu do relato de Hans Staden, alemão que passou nove meses preso pelos tupinambás e publicou a história em 1557, para mostrar como os livros da época ajudaram a criar a imagem do Brasil. Cada volume tem seu autor, muitas vezes inventado, e seu jeito: há ensaio, colagem com fotos oficiais de presidentes, uma Ubatuba nada turística e quadrinho amador de propósito. Os números das capas foram impressos à mão, com matrizes de MDF entalhadas, e as 57 páginas rasgadas foram rasgadas uma por uma. Na caixa, uma gravura antiga de canibalismo ganha rosa, vermelho e turquesa. O projeto levou o iF Design Award em 2018."
   },
   {
     "slug": "xbox-adaptive-controller",
@@ -1539,6 +1664,124 @@
       "https://en.wikipedia.org/wiki/Inter_Miami_CF"
     ],
     "porque": "Não são flamingos. São duas garças-brancas, de costas uma para a outra, como sentinelas, e as pernas delas formam um M. No meio há um eclipse com sete raios, o número da camisa de David Beckham, um dos donos do clube. A Doubleday & Cartwright fez perto de mil esboços até chegar aqui, com Max Amato à frente do desenho. A fonte, Euclid, foi ajustada com a Swiss Typefaces para puxar o art déco da cidade, e o MMXX marca a estreia, em 2020. O rosa é discreto e o preto segura tudo. Parece mais um hotel de Miami Beach que um time de futebol, e isso é elogio."
+  },
+  {
+    "slug": "bar-clandestino",
+    "titulo": "Bar Clandestino",
+    "autoria": [
+      "Miligrama Design",
+      "Rodrigo Gondim",
+      "Rebeca Prado",
+      "José Victor Férrer",
+      "Lívia Perdigão"
+    ],
+    "cliente": "Bar Clandestino",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "flash-direto"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/72011745/Bar-Clandestino",
+    "cor": "#FE0002",
+    "fontes": [
+      "https://www.behance.net/gallery/72011745/Bar-Clandestino"
+    ],
+    "porque": "O Clandestino nasceu na garagem da Miligrama Design, em Fortaleza, com o espírito dos bares secretos da Lei Seca americana: o que é bom se mantém em segredo, e isso vale até para a marca. O nome já vem riscado por uma tarja preta, como palavra censurada em documento oficial, e o plano era engrossar a tarja a cada seis meses, até ninguém conseguir ler mais nada. Vermelho e preto seguram tudo, do cardápio aos cartazes. O resto saiu da própria garagem: a ficha de bebida é uma porca de parafuso, e o porta-copos é um disquete. Rodrigo Gondim e Rebeca Prado dirigiram a criação, com design de José Victor Férrer e Lívia Perdigão."
+  },
+  {
+    "slug": "sesc-melhores-filmes",
+    "titulo": "44º Festival Sesc Melhores Filmes",
+    "autoria": [
+      "Daó",
+      "Giovani Castelucci",
+      "Giulia Fagundes",
+      "Guilherme Vieira",
+      "Pedro Veneziano"
+    ],
+    "cliente": "CineSesc",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "op-art",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.behance.net/gallery/70152367/44-Sesc-Melhores-Filmes",
+    "cor": "#5A8DE6",
+    "fontes": [
+      "https://www.behance.net/gallery/70152367/44-Sesc-Melhores-Filmes",
+      "https://estudiodao.com/trabalhos/44o-festival-sesc-melhores-filmes/"
+    ],
+    "porque": "Na 44ª edição do festival, tudo é feito com as mesmas 44 peças. O Sesc Melhores Filmes nasceu em 1974, durante a ditadura, é o festival de cinema mais antigo de São Paulo e escolhe os filmes pelo voto do público e da crítica. O estúdio Daó e Pedro Veneziano partiram do logotipo criado pelo Bloco Gráfico em 2016 e arrumaram as 44 tiras de vários jeitos: um leque, um cilindro, uma forma que parece girar. A ideia é que um filme também junta muitas partes, e cada pessoa monta o seu. Azul e salmão dão conta do catálogo, do guia de bolso e dos cartazes. O projeto foi premiado no LAD, no Brasil Design Award e na 13ª Bienal Brasileira de Design Gráfico."
+  },
+  {
+    "slug": "moca-light",
+    "titulo": "Latas colecionáveis Moça Light",
+    "autoria": [
+      "Estúdio Maquinário"
+    ],
+    "cliente": "Nestlé",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-embalagem"
+    ],
+    "esteticas": [
+      "ludico",
+      "vetorial"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://gkpb.com.br/28779/moca-light-recebe-edicao-limitada-de-latas-colecionaveis/",
+    "origemPrint": "https://gkpb.com.br/28779/moca-light-recebe-edicao-limitada-de-latas-colecionaveis/",
+    "cor": "#9F78D3",
+    "fontes": [
+      "https://gkpb.com.br/28779/moca-light-recebe-edicao-limitada-de-latas-colecionaveis/",
+      "https://embalagemmarca.com.br/leite-moca-light-apresenta-novas-embalagens-colecionaveis/"
+    ],
+    "porque": "Muita gente guarda a lata do leite condensado para usar de novo. O Estúdio Maquinário, de São Paulo, desenhou cinco latas já pensando nessa segunda vida, de porta-lápis ou de vaso. A estampa vinha escondida debaixo do rótulo de papel, e quem queria completar a coleção espiava a cor que aparecia perto da base. Cada frase mistura vários tipos de letra, da cursiva à de circo, com talheres e docinhos em volta. Em “Paz, amor e”, é o desenho do brigadeiro que termina a frase. E a frente nem traz o nome do produto: quem assina é só a mocinha da marca, bem pequena, lá no alto."
+  },
+  {
+    "slug": "machina-manus",
+    "titulo": "Coleção Machina&Manus",
+    "autoria": [
+      "Guto Indio da Costa"
+    ],
+    "cliente": "San German",
+    "ano": 2018,
+    "pais": "Brasil",
+    "disciplinas": [
+      "design-de-produto"
+    ],
+    "esteticas": [
+      "organico",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://indiodacosta.com/en/projetos/san-german-machinamanus-collection-2018/",
+    "origemPrint": "https://indiodacosta.com/en/projetos/san-german-machinamanus-collection-2018/",
+    "cor": "#A06A48",
+    "fontes": [
+      "https://indiodacosta.com/en/projetos/san-german-machinamanus-collection-2018/",
+      "https://www.sangerman.com.br/blog/show/32o-premio-museu-da-casa-brasileira-1",
+      "https://memobrasil.com/pt/collection/guto-indio-da-costa-ava-armchair-se-gi002"
+    ],
+    "porque": "Máquina e mão: o nome já conta como a coleção é feita. Guto Indio da Costa tinha anos de projetos para a indústria de larga escala, e esta foi a primeira linha dele com a madeira como material principal. As peças nascem em modelagem digital, são esculpidas por máquinas de controle numérico e contam com a marcenaria da San German, de Santa Catarina. Na poltrona Ava, a da imagem, a moldura escura sobe do chão, vira braço e desce como perna. O encosto de madeira clara encaixa a base nessa moldura e se abre solto, e tudo para em pé sobre três apoios. A Ava e a Lep, outra poltrona da linha, ganharam menção honrosa no 32º Prêmio Design Museu da Casa Brasileira, em 2018."
   },
   {
     "slug": "duolingo",
