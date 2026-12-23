@@ -9,7 +9,7 @@ import Manifesto from '../islands/Manifesto.jsx';
 import ListaDisciplinas from '../islands/ListaDisciplinas.jsx';
 import { dadosDe } from '../lib/dados.js';
 import { paraIlha, paraIlhas } from '../lib/imagens.js';
-import { piadas } from '../data/piadas.js';
+import { piadas, semPiada } from '../data/piadas.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 import Marca from '../components/Marca.astro';
@@ -18,23 +18,34 @@ const { lang } = Astro.props;
 const t = textos[lang];
 const { projetos, familias, disciplinas, esteticas, termos, obrasDaDisciplina, hrefDisciplina } = dadosDe(lang);
 
-// A mesa mostra só algumas obras, para a home abrir leve: as três com comentário do cliente
+// A mesa mostra só algumas obras, para a home abrir leve: três que ficam sempre
 // e as mais novas, no máximo quatro por disciplina. As outras ficam em Projetos.
 const NA_MESA = 25;
 const POR_DISCIPLINA = 4;
-const comentadas = projetos.filter((p) => piadas[lang].prancheta[p.slug]);
+const FIXAS = ['duolingo', 'monument-valley', 'cuphead'];
+const fixas = projetos.filter((p) => FIXAS.includes(p.slug));
 const porDisciplina = {};
 const mesa = [];
 for (const p of projetos) {
-  if (mesa.length === NA_MESA - comentadas.length) break;
+  if (mesa.length === NA_MESA - fixas.length) break;
   const d = p.disciplina.slug;
-  if (!p.print || comentadas.includes(p) || (porDisciplina[d] ?? 0) >= POR_DISCIPLINA) continue;
+  if (!p.print || fixas.includes(p) || (porDisciplina[d] ?? 0) >= POR_DISCIPLINA) continue;
   porDisciplina[d] = (porDisciplina[d] ?? 0) + 1;
   mesa.push(p);
 }
-// As comentadas entram espalhadas, uma delas já na primeira fileira.
-comentadas.forEach((p, i) => mesa.splice(2 + i * 8, 0, p));
+// As fixas entram espalhadas, uma delas já na primeira fileira.
+fixas.forEach((p, i) => mesa.splice(2 + i * 8, 0, p));
 const obras = await paraIlhas(mesa, 760);
+
+// Cada obra da mesa tem um comentário do cliente: o dela ou, na falta, um da reserva.
+// As de assunto sério ficam sem.
+const reserva = [...piadas[lang].pranchetaReserva];
+const comentarios = {};
+for (const p of mesa) {
+  if (semPiada.includes(p.slug) || p.disciplinas.some((d) => (d.slug ?? d) === 'impacto-social')) continue;
+  const texto = piadas[lang].prancheta[p.slug] ?? reserva.shift();
+  if (texto) comentarios[p.slug] = texto;
+}
 
 const familiasLista = await Promise.all(familias.map(async (f) => ({
   slug: f.slug,
@@ -95,7 +106,7 @@ const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
     </div>
   </section>
 
-  <Prancheta client:only="react" lang={lang} obras={obras} comentarios={piadas[lang].prancheta} hrefLista={rota(lang, 'projetos')} />
+  <Prancheta client:only="react" lang={lang} obras={obras} comentarios={comentarios} hrefLista={rota(lang, 'projetos')} />
 
   <section class="margem py-[clamp(96px,16vh,200px)]">
     <Manifesto client:visible texto={t.inicio.manifesto} />

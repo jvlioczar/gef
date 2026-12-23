@@ -1,14 +1,51 @@
 // Humor do site: rimos da vida de quem cria, nunca das obras.
 // Cada idioma tem as suas piadas, escritas nele (STRUCTURE.md §11): não são traduções.
 
+// Obras de assunto sério: na mesa da home, ficam sem comentário do cliente
+// (junto com tudo o que está na disciplina Impacto social).
+export const semPiada = ['elas-no-congresso', 'faces-of-assassination', 'sp-invisivel', 'todes-telecom', 'resystance', 'wwf-poachers'];
+
 export const piadas = {
   pt: {
-    // Comentários do cliente presos a obras da prancheta.
+    // Comentários do cliente nas obras da mesa da home, um por obra. A graça é o cliente, nunca a obra.
     prancheta: {
       duolingo: 'Dá pra ser menos passivo-agressivo?',
       'monument-valley': 'Pode deixar mais realista?',
       cuphead: 'Dá pra fazer em 3D?',
+      openrouter: 'Dá pra arredondar o quadrado?',
+      'artificial-analysis': 'Amei o roxo. Tem em outra cor?',
+      'this-is-random-18': 'Esse aqui eu já aprovei?',
+      'wicked-tales': 'Dá pra todo mundo sorrir na foto?',
+      'home-is-a-feeling': 'O sofá pode ir um pouquinho pra esquerda?',
+      chopped: 'O gato tá bravo comigo?',
+      dogvita: 'Adorei os cachorros. E se fossem gatos?',
+      'off-brief': 'Tem uma mosca na arte ou é na minha tela?',
+      rovekt: 'Linda essa fonte. Tem em Arial?',
+      offwall: 'Cabe o nosso telefone aí no meio?',
+      'revista-mote': 'Cabe mais uma chamada na capa? São só oito.',
+      obake: 'Não joga fora o antigo. Vai que…',
+      brizza: 'Testei na vitrola. Não tocou.',
+      grama: 'O meu time pode ganhar nessa arte?',
+      'yorgus-kyds': 'Faz um com a cara do meu filho?',
+      rupty: 'Troca pelo meu cachorro? Te mandei 47 fotos.',
+      'say-when': 'O jacaré pode usar a camisa da empresa?',
+      'outra-coisa': 'Aprovado! Só imaginei outra coisa.',
+      pacific: 'Esqueci a senha de novo.',
+      'roof-studio': 'Precisa rolar? Põe tudo no começo.',
+      petra: 'Dá pra deixar mais gelada?',
+      'chat-cafe': 'Qual dos três sou eu?',
     },
+    // Para as obras que entram na mesa sem comentário próprio: servem para qualquer uma.
+    pranchetaReserva: [
+      'Ficou ótimo. Agora faz mais cinco opções.',
+      'Mostrei aqui em casa e cada um quis uma coisa.',
+      'Dá pra ver em todas as cores?',
+      'Pode deixar assim. Depois eu mudo.',
+      'Amei. Quem fez?',
+      'Manda em Word?',
+      'Vou mostrar pro meu cunhado e já volto.',
+      'Dá pra dar um tchan?',
+    ],
     // Comentários que caem na tela no modo cliente.
     modoCliente: [
       'Aumenta o logo.',
@@ -36,7 +73,39 @@ export const piadas = {
       duolingo: 'Could it be a bit less passive-aggressive?',
       'monument-valley': 'Can you make it more realistic?',
       cuphead: 'Can we get it in 3D?',
+      openrouter: 'Can the square be a bit rounder?',
+      'artificial-analysis': 'Love the purple. Does it come in blue?',
+      'this-is-random-18': 'Did I already approve this one?',
+      'wicked-tales': 'Can everyone smile for this one?',
+      'home-is-a-feeling': 'Can the sofa go two inches to the left?',
+      chopped: 'Is the cat mad at me?',
+      dogvita: 'Love the dogs. Have we tried cats?',
+      'off-brief': 'Is that fly on my screen or in the file?',
+      rovekt: 'Gorgeous font. Do you have it in Arial?',
+      offwall: 'Can we fit the phone number in there?',
+      'revista-mote': 'Room for one more headline? Or eight?',
+      obake: 'Let’s keep the old one too. Just in case.',
+      brizza: 'Put it on my turntable. No sound.',
+      grama: 'Can my team win in this version?',
+      'yorgus-kyds': 'Can one of them look like my kid?',
+      rupty: 'Can we use my dog? Sending 47 photos.',
+      'say-when': 'Can the alligator wear our company polo?',
+      'outra-coisa': 'Approved! I just pictured something else.',
+      pacific: 'What was my password again?',
+      'roof-studio': 'Do people really have to scroll?',
+      petra: 'Can it look colder?',
+      'chat-cafe': 'Which one is me?',
     },
+    pranchetaReserva: [
+      'Perfect. Can I see five more options?',
+      'Showed it to my family. Everyone has notes.',
+      'Can I see it in every color?',
+      'Leave it like this. I’ll change it later.',
+      'Love it. Who made this?',
+      'Can you send it as a Word doc?',
+      'Let me run it by my neighbor.',
+      'Can you give it some oomph?',
+    ],
     modoCliente: [
       'Make the logo bigger.',
       'Can we add a gradient?',

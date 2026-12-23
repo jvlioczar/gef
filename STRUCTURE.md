@@ -478,7 +478,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
   - Os termos do ofício também entram, com o nome nos dois idiomas ("widow" acha Viúva).
   - Quem chega ao glossário por um #estética (pela busca ou pela ficha) encontra o item no meio da tela, dentro da caixa de seleção azul.
 - Antes/depois em Redesign
-- **Me surpreenda:** abre uma obra aleatória
+- **Me surpreenda:** na mesa da home, leva até uma obra sorteada e a seleciona, sem repetir a anterior; em Projetos, abre uma obra aleatória
 - **Modo cliente** (segredo, §11)
 - PT + EN
 
@@ -500,7 +500,7 @@ O site se comporta como a ferramenta que todo designer abre de manhã:
 - passar o mouse **seleciona**: contorno, quatro alças e uma etiqueta com o nome de arquivo da obra (`monument_valley_for_review`);
 - a busca é uma **paleta de comandos** (⌘K);
 - os filtros funcionam como **camadas**;
-- o humor entra como **comentários do cliente**: alfinetes amarelos espalhados pela prancheta ("dá pra deixar mais moderno?", "aumenta o logo?"), que se ligam e desligam.
+- o humor entra como **comentários do cliente**: alfinetes amarelos espalhados pela prancheta ("dá pra deixar mais realista?", "o gato tá bravo comigo?"), um por obra da mesa. O botão "Comentários do cliente" abre todos os balões de uma vez, e "Resolver todos" limpa a mesa.
 
 A caixa de seleção é a assinatura da marca: aparece no logotipo, no hover, no foco de teclado e no favicon. Quem já usou Figma, Illustrator ou Photoshop reconhece na hora, e ela não copia nenhum deles.
 
@@ -591,7 +591,8 @@ O rigor está na seleção; a graça está no jeito de falar. A diagramação im
 **Regras do humor**
 - Rir da vida de quem cria: cliente, prazo, arquivo final, kerning, "aumenta o logo". Nunca rir das obras nem de quem as fez.
 - O "por quê" de cada obra é preciso. A piada mora na interface, no glossário e nos estados vazios.
-- No máximo uma piada por tela, e nunca em cima do conteúdo.
+- No máximo uma piada por tela, e nunca em cima do conteúdo. A exceção, a pedido do Julio, são os comentários do cliente na mesa da home: ali cada obra tem o seu.
+- Obra de assunto sério não recebe comentário do cliente (`semPiada`, em `src/data/piadas.js`, mais tudo o que está em Impacto social).
 - PT e EN são escritos separadamente. Piada não se traduz; se reescreve.
 
 **Amostras de microcopy (PT)**
@@ -616,7 +617,8 @@ O rigor está na seleção; a graça está no jeito de falar. A diagramação im
 | Prancheta (25 obras) | Arrastar com inércia; roda ou pinça = zoom; paralaxe leve; prints entram a partir da cor dominante | Motion: drag + valores de movimento; só desenha o que está na tela |
 | Seleção (hover em qualquer card) | Contorno e alças aparecem; o painel azul com os dados desce do topo do bloco; na mesa da home, o fundo assume a cor da obra | Motion + variável CSS com transição |
 | Cursor contextual | Vira "Abrir ↗" e "Arrastar" | Só em mouse; some no toque |
-| Comentários do cliente | Alfinetes amarelos estalam na tela com mola; ao passar o mouse, abre o balão | Motion: spring + AnimatePresence |
+| Comentários do cliente | Alfinetes amarelos estalam na tela com mola; ao passar o mouse, abre o balão. O botão da barra abre todos em cascata; "Resolver todos" some com eles. Perto da borda direita, o balão recua e desce para caber na tela | Motion: spring + AnimatePresence |
+| Barra da mesa (home) | Três botões cheios no centro da mesa: amarelo (comentários), branco (surpresa) e azul (catálogo em grade). No hover, o botão sobe, o alfinete inclina e a seta anda | CSS (`.barra-mesa`, `.botao-mesa` em `global.css`) |
 | Filtros | Os cards se reorganizam sem pular; o contador anima | Motion: layout + AnimatePresence (popLayout) |
 | Card → ficha | O print voa do card para o lugar dele na ficha | View Transitions entre páginas (Astro); sem animação onde o navegador não suporta |
 | Rolagem | Títulos revelados por máscara; números de catálogo contam | CSS scroll-driven onde houver; Motion useInView como reserva |
@@ -1025,3 +1027,8 @@ gef/
   - **Grok:** o antes é o logo do começo de 2025, que durou menos de três meses, e não o de 2023. A palavra fica no mesmo lugar nos dois prints, porque as letras são as mesmas.
   - **Qodo:** o nome é de setembro de 2024 e o tamanduá é de fevereiro de 2025. O antes é o logo da CodiumAI, tirado do vídeo do anúncio.
   - **Artificial Analysis:** os dois prints saem da animação oficial, com o fundo estendido.
+- **2026-12-24, barra da mesa da home:** o Julio achou os três botões da mesa irrelevantes e difíceis de perceber. Eram cinza sobre cinza, pequenos e no canto. Viraram uma barra no centro, com botões cheios e grandes: amarelo, branco e azul. Em cima da barra, o cursor "arraste" some.
+  - **Mais comentários do cliente:** de 3 para 25, um para cada obra da mesa, escritos em separado em PT e em EN (`src/data/piadas.js`). Obra nova que entra na mesa sem comentário próprio pega um da reserva. As três obras que ficam sempre na mesa passaram para `FIXAS`, em `src/views/Inicio.astro`.
+  - **O botão agora faz algo que se vê:** abre os 25 balões em cascata e vira "Resolver todos", como nos comentários das ferramentas de design.
+  - **"Ver em grade" virou "Ver todos os projetos em grade"** ("See all projects in a grid").
+  - O aviso "25 obras na mesa" foi para o alto da mesa.

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { animate, AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react';
-import { LayoutGrid, Shuffle } from 'lucide-react';
+import { ArrowRight, Check, LayoutGrid, Shuffle } from 'lucide-react';
 import Print from './Print.jsx';
 import Painel from './Painel.jsx';
 import { tingir } from './cor.js';
@@ -42,7 +42,7 @@ function montar(obras, larguraTela, alturaTela) {
   return { larguraMesa, alturaMesa, margemX, margemY, itens };
 }
 
-function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, comentario, comentarios, arrastou, ordem }) {
+function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, arrastou, ordem }) {
   const px = useTransform(x, (v) => mod(item.x + v + mesa.margemX, mesa.larguraMesa) - mesa.margemX);
   const py = useTransform(y, (v) => mod(item.y + v + mesa.margemY, mesa.alturaMesa) - mesa.margemY);
   const { obra } = item;
@@ -68,34 +68,70 @@ function Obra({ item, x, y, mesa, ativa, aoAtivar, aoSair, comentario, comentari
         </div>
         <Painel obra={obra} titulo="p" aria-hidden="true" />
         {ativa && <span className="selecao" aria-hidden="true"><i /><i /><i /><i /></span>}
-        {comentario && comentarios && (
-          <span className="absolute -right-3 -top-3 z-30 flex items-start gap-2" aria-hidden="true">
-            <motion.span
-              className="alfinete"
-              initial={{ scale: 0 }}
-              animate={{ scale: 1 }}
-              transition={{ type: 'spring', stiffness: 500, damping: 18, delay: 1 + ordem * 0.04 }}
-            >
-              C
-            </motion.span>
-            <AnimatePresence>
-              {ativa && (
-                <motion.span
-                  className="balao w-max max-w-[220px]"
-                  initial={{ opacity: 0, scale: 0.7, x: -8 }}
-                  animate={{ opacity: 1, scale: 1, x: 0 }}
-                  exit={{ opacity: 0, scale: 0.8 }}
-                  transition={{ type: 'spring', stiffness: 520, damping: 26 }}
-                  style={{ transformOrigin: 'left top' }}
-                >
-                  {comentario}
-                </motion.span>
-              )}
-            </AnimatePresence>
-          </span>
-        )}
       </div>
     </motion.a>
+  );
+}
+
+// O comentário do cliente: um alfinete no canto da obra e o balão ao lado. Fica numa camada acima de todas
+// as obras, para nenhuma cobrir o texto. Perto da borda direita, o balão recua para caber na tela e desce
+// para baixo do alfinete; quando o alfinete sai de vez, o balão some com ele.
+const ALFINETE = 26;
+function Comentario({ item, x, y, mesa, larguraTela, texto, preso, aberto, emFila, ordem }) {
+  const larguraBalao = useMotionValue(200);
+  const px = useTransform(x, (v) => mod(item.x + v + mesa.margemX, mesa.larguraMesa) - mesa.margemX + item.w - ALFINETE / 2);
+  const py = useTransform(y, (v) => mod(item.y + v + mesa.margemY, mesa.alturaMesa) - mesa.margemY - ALFINETE / 2);
+  const recuo = useTransform([px, larguraBalao], ([a, l]) => {
+    const inicio = a + ALFINETE + 8;
+    return Math.min(0, Math.max(-(l + ALFINETE + 16), larguraTela - 12 - l - inicio));
+  });
+  const queda = useTransform(recuo, (r) => Math.min(ALFINETE + 6, -r));
+  const presenca = useTransform(px, (a) => Math.min(1, Math.max(0, (larguraTela - a) / ALFINETE)));
+  const atraso = emFila ? ordem * 0.035 : 0;
+  // As linhas se equilibram (nenhuma palavra sozinha) e o balão encolhe até a maior delas. A conta desfaz a
+  // escala da entrada, que ainda está em curso quando o balão é medido.
+  const medir = useCallback((el) => {
+    if (!el) return;
+    const texto = document.createRange();
+    texto.selectNodeContents(el);
+    const escala = el.getBoundingClientRect().width / el.offsetWidth || 1;
+    const estilo = getComputedStyle(el);
+    const largura = Math.ceil(texto.getBoundingClientRect().width / escala + parseFloat(estilo.paddingLeft) + parseFloat(estilo.paddingRight)) + 1;
+    el.style.width = `${Math.min(el.offsetWidth, largura)}px`;
+    larguraBalao.set(el.offsetWidth);
+  }, [larguraBalao]);
+  return (
+    <motion.span className="absolute left-0 top-0 flex items-start gap-2" style={{ x: px, y: py }}>
+      <AnimatePresence>
+        {preso && (
+          <motion.span
+            key="alfinete"
+            className="alfinete shrink-0"
+            initial={{ scale: 0 }}
+            animate={{ scale: 1, transition: { type: 'spring', stiffness: 500, damping: 18, delay: emFila ? atraso : 1 + ordem * 0.04 } }}
+            exit={{ scale: 0, transition: { duration: 0.18, delay: ordem * 0.015 } }}
+          >
+            C
+          </motion.span>
+        )}
+      </AnimatePresence>
+      <AnimatePresence>
+        {aberto && (
+          <motion.span key="balao" className="block" style={{ x: recuo, y: queda, opacity: presenca }}>
+            <motion.span
+              ref={medir}
+              className="balao block w-max max-w-[150px] text-balance text-[12.5px]! sm:max-w-[220px] sm:text-[14px]!"
+              initial={{ opacity: 0, scale: 0.6 }}
+              animate={{ opacity: 1, scale: 1, transition: { type: 'spring', stiffness: 520, damping: 24, delay: atraso } }}
+              exit={{ opacity: 0, scale: 0.7, transition: { duration: 0.14, delay: emFila ? 0 : ordem * 0.015 } }}
+              style={{ transformOrigin: 'left top' }}
+            >
+              {texto}
+            </motion.span>
+          </motion.span>
+        )}
+      </AnimatePresence>
+    </motion.span>
   );
 }
 
@@ -107,11 +143,17 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
   const mesa = useMemo(() => montar(obras, tela.w, tela.h), [obras, tela]);
   const [ativa, setAtiva] = useState(null);
   const [arrastando, setArrastando] = useState(false);
-  const [comentarios, setComentarios] = useState(true);
+  // Os comentários começam como alfinetes (o balão abre no hover). O botão abre todos de uma vez
+  // e, com eles abertos, "Resolver todos" tira tudo da mesa.
+  const [comentarios, setComentarios] = useState('alfinetes'); // 'alfinetes' | 'abertos' | 'resolvidos'
+  const [giro, setGiro] = useState(0);
+  const sorteada = useRef(null);
   const [cursorVisivel, setCursorVisivel] = useState(false);
   const arrastou = useRef(false);
   const gesto = useRef({ ligado: false });
   const inercia = useRef(0);
+  const voo = useRef([]); // as animações do "me surpreenda", para poder parar no meio
+  const chegada = useRef(0);
 
   // A mesa abre na primeira fileira, a das obras mais novas, que também ficam por cima na pilha.
   const x = useMotionValue(-20);
@@ -144,7 +186,14 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
     return () => el.removeEventListener('wheel', roda);
   }, [x]);
 
-  const pararInercia = () => cancelAnimationFrame(inercia.current);
+  useEffect(() => () => clearTimeout(chegada.current), []);
+
+  const pararInercia = () => {
+    cancelAnimationFrame(inercia.current);
+    clearTimeout(chegada.current);
+    voo.current.forEach((a) => a.stop());
+    voo.current = [];
+  };
 
   function aoApertar(e) {
     if (e.button !== 0 || e.target.closest('[data-barra]')) return;
@@ -212,9 +261,23 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
       return base + Math.round((atual - base) / total) * total;
     };
     const mola = reduzir ? { duration: 0 } : { type: 'spring', stiffness: 90, damping: 22 };
-    animate(x, alvo(item.x, item.w, mesa.larguraMesa, x.get(), tela.w), mola);
-    animate(y, alvo(item.y, item.h, mesa.alturaMesa, y.get(), tela.h), mola).then(() => setAtiva(slug));
+    voo.current = [
+      animate(x, alvo(item.x, item.w, mesa.larguraMesa, x.get(), tela.w), mola),
+      animate(y, alvo(item.y, item.h, mesa.alturaMesa, y.get(), tela.h), mola),
+    ];
+    // A mola ainda assenta por um tempo; a obra acende quando já está praticamente no lugar.
+    chegada.current = setTimeout(() => setAtiva(slug), reduzir ? 0 : 650);
   }, [mesa, tela, x, y, reduzir]);
+
+  // "Me surpreenda" nunca cai duas vezes seguidas na mesma obra.
+  function surpreender() {
+    const outras = obras.filter((o) => o.slug !== sorteada.current);
+    const { slug } = outras[Math.floor(Math.random() * outras.length)];
+    sorteada.current = slug;
+    setAtiva(null);
+    setGiro((g) => g + 180);
+    centralizar(slug);
+  }
 
   function teclas(e) {
     const passo = 220;
@@ -263,42 +326,65 @@ export default function Prancheta({ lang, obras, comentarios: piadas, hrefLista 
           ativa={ativa === item.obra.slug}
           aoAtivar={(slug) => !gesto.current.ligado && setAtiva(slug)}
           aoSair={() => setAtiva(null)}
-          comentario={piadas[item.obra.slug]}
-          comentarios={comentarios}
           arrastou={arrastou}
         />
       ))}
       </div>
+      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+        {mesa.itens.map((item, i) => piadas[item.obra.slug] && (
+          <Comentario
+            key={item.obra.slug}
+            item={item}
+            x={x}
+            y={y}
+            mesa={mesa}
+            larguraTela={tela.w}
+            texto={piadas[item.obra.slug]}
+            preso={comentarios !== 'resolvidos'}
+            aberto={comentarios === 'abertos' || (comentarios === 'alfinetes' && ativa === item.obra.slug)}
+            emFila={comentarios === 'abertos'}
+            ordem={i}
+          />
+        ))}
+      </div>
 
       <div className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-breu/70 to-transparent" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-breu/80 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-breu via-breu/60 to-transparent sm:h-40 sm:from-breu/85 sm:via-breu/45" />
 
-      <div data-barra className="margem absolute inset-x-0 bottom-5 z-30 flex flex-wrap items-center gap-2">
-        <span className="mono mr-2 text-grafite">{t.naMesa(obras.length)}</span>
-        <button
-          type="button"
-          onClick={() => setComentarios((c) => !c)}
-          aria-pressed={comentarios}
-          className="flex h-9 items-center gap-2 rounded-full bg-superficie/85 px-3 text-[13px] text-papel backdrop-blur transition-colors hover:bg-linha"
+      <p className="margem mono pointer-events-none absolute inset-x-0 top-5 text-papel">
+        <span className="inline-block whitespace-nowrap rounded-full bg-breu/85 px-2.5 py-1.5 text-[10.5px] sm:px-3 sm:text-[12px]">{t.naMesa(obras.length)}</span>
+      </p>
+
+      {/* A barra de ferramentas da mesa. Em cima dela o cursor da prancheta some: ali é botão. */}
+      <div className="margem pointer-events-none absolute inset-x-0 bottom-5 z-30 flex justify-center sm:bottom-7">
+        <div
+          data-barra
+          className="barra-mesa pointer-events-auto"
+          onPointerEnter={() => setCursorVisivel(false)}
+          onPointerLeave={(e) => e.pointerType === 'mouse' && setCursorVisivel(true)}
         >
-          <span className={`size-2.5 rounded-full transition-colors ${comentarios ? 'bg-postit' : 'bg-linha'}`} />
-          {t.comentarios}
-        </button>
-        <button
-          type="button"
-          onClick={() => centralizar(obras[Math.floor(Math.random() * obras.length)].slug)}
-          className="flex h-9 items-center gap-2 rounded-full bg-superficie/85 px-3 text-[13px] text-papel backdrop-blur transition-colors hover:bg-linha"
-        >
-          <Shuffle size={14} strokeWidth={1.75} aria-hidden="true" />
-          {t.surpreenda}
-        </button>
-        <a
-          href={hrefLista}
-          className="flex h-9 items-center gap-2 rounded-full bg-superficie/85 px-3 text-[13px] text-papel backdrop-blur transition-colors hover:bg-linha"
-        >
-          <LayoutGrid size={14} strokeWidth={1.75} aria-hidden="true" />
-          {t.verGrade}
-        </a>
+          <button type="button" className="botao-mesa botao-mesa-postit" onClick={() => setComentarios((c) => (c === 'abertos' ? 'resolvidos' : 'abertos'))}>
+            <span className="alfinete" aria-hidden="true">
+              {comentarios === 'abertos' ? <Check size={15} strokeWidth={3} /> : Object.keys(piadas).length}
+            </span>
+            {/* Os dois textos ocupam o mesmo lugar, para a barra não mudar de largura. */}
+            <span className="grid text-left *:[grid-area:1/1]">
+              <span className={comentarios === 'abertos' ? 'invisible' : ''}>{t.comentarios}</span>
+              <span className={comentarios === 'abertos' ? '' : 'invisible'}>{t.resolver}</span>
+            </span>
+          </button>
+          <button type="button" className="botao-mesa botao-mesa-papel" onClick={surpreender}>
+            <motion.span className="hidden sm:block" animate={{ rotate: reduzir ? 0 : giro }} transition={{ type: 'spring', stiffness: 260, damping: 16 }} aria-hidden="true">
+              <Shuffle size={19} strokeWidth={2.25} />
+            </motion.span>
+            {t.surpreenda}
+          </button>
+          <a href={hrefLista} className="botao-mesa botao-mesa-azul">
+            <LayoutGrid size={19} strokeWidth={2.25} aria-hidden="true" />
+            {t.verGrade}
+            <ArrowRight className="botao-mesa-seta" size={19} strokeWidth={2.25} aria-hidden="true" />
+          </a>
+        </div>
       </div>
 
       <AnimatePresence>

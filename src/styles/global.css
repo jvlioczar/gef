@@ -304,6 +304,50 @@
   .botao-primario:hover { background: #6483ff; }
   /* Sem contornos: controles são superfícies um tom acima do fundo. */
 
+  /* A barra de ferramentas da mesa da home: três botões cheios, cada um com a sua cor.
+     Amarelo é humor, branco é brincadeira, azul é o caminho para o catálogo inteiro. */
+  .barra-mesa { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; width: 100%; }
+  .botao-mesa {
+    display: inline-flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 48px;
+    padding-inline: 10px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1;
+    white-space: nowrap;
+    box-shadow: 0 10px 28px rgb(0 0 0 / 0.4);
+    transition: background-color 0.2s, transform 0.3s var(--ease-mola);
+  }
+  @media (max-width: 374px) { .botao-mesa { padding-inline: 8px; font-size: 13px; } }
+  .botao-mesa:hover { transform: translateY(-3px); }
+  .botao-mesa:active { transform: scale(0.97); }
+  .botao-mesa:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+  .botao-mesa-postit { background: var(--color-postit); color: var(--color-postit-tinta); }
+  .botao-mesa-postit:hover { background: #ffe58a; }
+  .botao-mesa-postit .alfinete { width: 24px; height: 24px; background: var(--color-postit-tinta); color: var(--color-postit); box-shadow: none; transition: transform 0.4s var(--ease-mola); }
+  .botao-mesa-postit:hover .alfinete { transform: rotate(-14deg) scale(1.12); }
+  .botao-mesa-papel { background: var(--color-papel); color: var(--color-breu); }
+  .botao-mesa-papel:hover { background: white; }
+  .botao-mesa-azul { background: var(--color-selecao); color: white; }
+  .botao-mesa-azul:hover { background: #6483ff; }
+  .botao-mesa-seta { transition: transform 0.3s var(--ease-mola); }
+  .botao-mesa-azul:hover .botao-mesa-seta { transform: translateX(4px); }
+  @media (min-width: 640px) {
+    .barra-mesa { gap: 8px; width: auto; padding: 8px; border-radius: 999px; background: rgb(18 18 18 / 0.9); box-shadow: 0 18px 50px rgb(0 0 0 / 0.5); }
+    .botao-mesa { flex: none; gap: 10px; height: 54px; padding-inline: 22px; font-size: 16px; box-shadow: none; }
+    .botao-mesa-postit .alfinete { width: 26px; height: 26px; }
+  }
+  @media (min-width: 640px) and (max-width: 860px) {
+    .barra-mesa { border-radius: 32px; gap: 6px; }
+    .botao-mesa { height: 48px; padding-inline: 14px; font-size: 14px; }
+    .botao-mesa-seta { display: none; }
+  }
+
   .chip {
     height: 34px;
     padding-inline: 14px;
