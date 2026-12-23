@@ -1989,5 +1989,88 @@
     "titulo": "Australian Made redesign",
     "pais": "Australia",
     "porque": "The kangaroo is just passing through. The tail starts at the edge of the triangle, the leg ends at the base, and everything in between is a few gold strokes on green. The logo tells you a product was made in Australia, and you’ll find it on thousands of packages. There was another one before it, from 1961, created for a campaign called Operation Boomerang: a red boomerang on a blue circle, with the stars of the Southern Cross and the name of the manufacturers’ association running around the rim. In 1986 the government commissioned a new one from Ken Cato, a designer in Melbourne, and Prime Minister Bob Hawke launched it. Cato updated the drawing himself in 2007. It holds up on a billboard and on the label of a sock, and according to Roy Morgan research, 99% of Australians recognize it. The boomerang left in 1986 and, against all expectations, hasn’t come back."
+  },
+  "extenda": {
+    "titulo": "Extenda",
+    "pais": "Italy",
+    "porque": "Stretching type is the first thing design school tells you not to do. Zetafonts, in Florence, went ahead and did it properly. Instead of going from light to bold, Extenda goes from narrow to wide, in 11 widths, with names like Nano, Mega and Yotta borrowed from the metric system. Francesco Canovaro designed it in 2018 with Andrea Tartarelli and Cosimo Lorenzo Pancini, and it covers the Latin, Cyrillic and Greek alphabets. The party trick is an extra style called Extendable, which changes the width of every letter as you type. That’s the one on this red poster, where “Unimaginatively” starts out huge, ends up squeezed and loses its “Un” along the way. A later subfamily, Extenda XS, gives the letters more room to breathe. Next time someone asks if the headline could be just a little wider, there’s a menu.",
+    "cliente": "Self-initiated"
+  },
+  "thunder": {
+    "titulo": "Thunder",
+    "pais": "India",
+    "porque": "The whole pitch is one word and three sliders: weight, contrast, italic. Rajesh Rajput, a designer in New Delhi, published Thunder in August 2021 as a condensed variable typeface, free to download, with the option to pay whatever you like. Keep the contrast low and it’s a solid wall of letters you can read from across the avenue. Push it up and the thick strokes hold their ground while the thin ones shrink to a hair, and the same word goes from concert poster to fashion cover. That adds up to 36 styles: nine weights, two levels of contrast, upright and italic. Pimp my Type, which recommended it in 2022, adds a note of caution: it does its best work in capitals and at large sizes, and the spacing needs some fixing by hand. In Black, it earns the name. In Thin, it’s more of a drizzle.",
+    "cliente": "Self-initiated"
+  },
+  "offwall": {
+    "titulo": "Offwall",
+    "pais": "Indonesia",
+    "porque": "Look at the end of the name. The second L is climbing out of the first, and that’s how Offwall behaves in general: an I gets tucked into an L, a pair of Os link up like rings, and a word turns into a drawing before you get around to reading it. It’s a display serif in a single style, designed by Fajar Ramadan for Eotype Studio in Bandung, Indonesia, and released in April 2026. The contrast is high, and a little thorn sticks out halfway up the stems, so everything looks ready to hang over a saloon door. The showcase went to a soccer game instead, with “More Than Matchday,” “Extra Time” and Manchester, Birmingham, Liverpool and Leeds stacked like a league table. It’s one style, so there’s no bold to hide behind. With letters that hold on to each other this tightly, nobody was going to touch the kerning anyway.",
+    "cliente": "Self-initiated"
+  },
+  "rovekt": {
+    "titulo": "Rovekt",
+    "pais": "Indonesia",
+    "porque": "Some of these letters are standing in line, and the rest heard the chorus start. The F, E, N and T in Rovekt stay perfectly upright, while the O and the C lean into it. It’s a display sans by Identitype, a type foundry in Banda Aceh, Indonesia, published on November 30, 2026, with Aulia Showup also signing the project page. Six capitals come with a looser second version, and 17 ligatures fuse groups like ra, ft and ty into a single shape. The showcase sticks to black, cream and one blue, plus short lines like “Off centre,” which is a fair description of where the curves sit, and “Make some noise,” which is a fair description of the rest. It comes in Regular only. If the client wants to see it in semibold, another line in the showcase has the answer: “Stay curious.”",
+    "cliente": "Self-initiated"
+  },
+  "sao-paulino": {
+    "titulo": "Before Anything Else, São-Paulino",
+    "pais": "Brazil",
+    "porque": "The jersey was under his skin all along. A fan screams, tears his own chest open, and instead of blood you get the crest of São Paulo FC. In a second ad he turns his back, and out comes the number 10. The idea came from Young & Rubicam São Paulo, for the Brazilian soccer club’s membership program, and Ars Thanea, in Warsaw, made the image in 2013, with art direction by Karol Kolodzinski, photography by Szymon Swietochowski and digital art by Karol Klonowski. The trick starts on set. The model ripped a skin-colored T-shirt worn over a white one, then posed again with no shirt and a strip of tape to pull on, and Photoshop did the stitching. The club’s own historical archive lists it as a campaign requested by the marketing department and never approved. Every designer has a folder of rejected ideas. Very few of them scream this loud."
+  },
+  "lego-build-the-future": {
+    "titulo": "Build the Future",
+    "pais": "Thailand",
+    "porque": "Look at who’s doing the building. Inside the LEGO firefighter there’s a kid putting the bricks in place, and the same goes for the astronaut and the rock star. Each of them is assembling, at full size and from the inside, the grown-up they plan to be. It’s a 2017 print campaign by Ogilvy in Thailand, with images by Illusion CGI Studio, in Bangkok, which made every brick pass for a photograph. The figures are still half done, with ragged stair-step edges, and the backgrounds are nothing but light and color, so the idea has the room to itself. The tagline takes three words: “Build the future.” At Cannes that year the series won three Silver Lions and a Bronze, and at Spikes Asia it took the Grand Prix in Print & Publishing. Career advice usually runs longer than this and comes with far fewer bricks."
+  },
+  "mastercard-priceless": {
+    "titulo": "Mastercard Priceless",
+    "pais": "Colombia",
+    "porque": "Two beach hats sit side by side, one red, one yellow. Where they overlap it turns orange, and you’ve just read a logo. McCann Colombia made eight of these ads in 2019 and swapped the objects each time: hats, dinner plates, parachutes, passport stamps from Paris and London. The line sticks to one pattern, as in “Exploring is priceless” or “Living is priceless.” Andrés Salamanca was the creative director, with art direction by Felipe Álvarez and Andrés V. De la Hoz, photography by Wernersam Studio and post-production by Latina Studio. The official symbol sits small in the corner, almost like a receipt, because the picture has already said the name. It takes a very simple mark to survive being served with pasta. There’s one side effect. Once you’ve seen the series, every pair of round things on a table starts looking sponsored."
+  },
+  "paris-2024-grapheine": {
+    "titulo": "Paris 2024 (unofficial proposal)",
+    "pais": "France",
+    "cliente": "Proposal, not selected",
+    "porque": "This isn’t the Paris 2024 logo. It’s one that was turned down, and it’s worth the visit anyway. Graphéine, an agency in Paris, had three weeks to answer, no payment for the proposal, and gave its team 48 hours to come up with an idea. Here’s the idea: five colored stripes rise like the lanes of a running track and, from a distance, turn into the Eiffel Tower. Look at the same shape from another angle and you get the emblem for the Paralympic Games. Then the stripes come loose and become a ribbon that ties athletes, posters, banners and staff badges together. The official emblem, unveiled in October 2019, took a different road, with a medal, a flame and Marianne. Graphéine admits these are the very conditions it usually speaks out against, and signs off by saying the important thing is to participate. Out of three weeks, 48 hours. Some sprints happen before the Games."
+  },
+  "descript": {
+    "titulo": "Descript",
+    "pais": "United States",
+    "porque": "It’s a D, until you look closer. Then it’s a sound wave, then a few lines of text, and once it starts moving, a loading animation. Descript lets people edit audio the way they’d edit a document, by changing the transcript, and Ramotion, in San Francisco, had to squeeze that whole idea into one symbol. The project page shows the long way there, with dozens of sketches before the little bars won. The identity came out in 2018 along with the marketing website, in bright blue and navy, and the same bars, blown up, became the pattern on folders and envelopes. On the client side was Andrew Mason, who founded Groupon, and the studio is generous about it: by Ramotion’s count, at least 40% of a project’s success depends on decisions made by the product owner. The other 60% would like to be copied on that email."
+  },
+  "dope-sound": {
+    "titulo": "Dope Sound",
+    "pais": "Russia",
+    "cliente": "Self-initiated",
+    "porque": "You can’t get into any of these shows, which is a shame. Dope Sound is a concept for a music label, identity and website included, published in March 2020 by Abstract Logic, in Moscow, and Oris Sheol, in Tula, Russia. It’s all black and white. It begins with a circle that gets sliced and repeated, like a sound wave seen up close, and that one move produces the patterns for tickets, posters, vinyl records and an app where album covers turn into circles too. Here, every ticket has a drawing of its own: triangles, grids, half-moons and stripes that start to vibrate when you try to stare them down. It’s op art with a start time and a barcode. The rule is short and the variations are many, so even a big pile of tickets looks like one family. Keep yours as a bookmark. It’s more reliable than the seat number."
+  },
+  "disney-nationality-archive": {
+    "titulo": "Disney Nationality Archive",
+    "pais": "Mexico",
+    "cliente": "Nuevos Talentos contest, El Ojo de Iberoamérica",
+    "porque": "According to the lab, Snow White is 58.4% German, 27.6% French and 14% Scandinavian. According to the authors, the lab doesn’t exist. They made up an archive that scans Disney characters for their nationality, in order to point at the countries that haven’t shown up there yet. This is a contest entry, so it never ran as a campaign. Alejandro Navaja, Nicolás Téllez Cárdenas and Miguel Ángel Ojeda were answering a brief set by Disney and Argentina’s advertising council, and won among the young professionals at Nuevos Talentos, a contest held by El Ojo de Iberoamérica, in 2025. The look is half medical report, half video game, with a wireframe face, two shades of blue and a progress bar for each country. A fair warning: nobody’s nationality shows on their face, and the percentages are storytelling, not science. Stitch’s test, for the record, came back as three question marks."
+  },
+  "off-brief": {
+    "titulo": "OFFBRiEF",
+    "pais": "Argentina",
+    "porque": "The presentation explains that the whole brand revolves around a sarcastic fly. Right below, someone scribbled: wait, what? OFFBRiEF is a coffee house in the JAX District, in Riyadh, and its name is the thing every creative has been accused of at least once. Pánico Estudio, in Buenos Aires, designed the identity with people in Ecuador, Italy and Saudi Arabia, and published it in March 2026. The letters are thick, red and nearly square, with one lowercase i standing among the capitals like it owns the place. Around them live the hand-drawn characters: a rooster coming out of a coffee pot, a wizard who won’t break eye contact, and six portraits labeled with six different moods and the very same face. It looks improvised, but the palette never wanders: red, cream, dark brown and gold. This may be the only café where finding a fly means the brand guidelines are being followed."
+  },
+  "dogvita": {
+    "titulo": "Dogvita",
+    "pais": "Brazil",
+    "porque": "The mascot wears a helmet, and for good reason. In Dogvita’s advertising, the walk happens on a cargo bike, with four passengers in the front box. The company has been walking and boarding dogs in New York since 2013, and its identity was designed in Brazil, by Gustavo Estevão, in Juiz de Fora, with Meia Volta Studio. The dog is all line, with no shading, and has a bandana around the neck. In another version, the same character rides a cargo trike while flashing a peace sign. The drawing is simple enough to work as an app icon and still holds up on the side of the bike. Around it there’s deep green, cream and soft pastels, plus a wordmark with chunky serif letters. Technically, nobody in that front box is getting any exercise. Nobody in that front box seems to mind."
+  },
+  "chopped": {
+    "titulo": "CHOPPED",
+    "pais": "Germany",
+    "porque": "The cat has seen your order and has no comment. Black fur, half-closed eyes, zero enthusiasm: this is the face of CHOPPED, a vegan fries brand designed by Karina D., in Kiel, Germany. The box is the cat’s whole head, with ears cut into the cardboard and fries where the hair would go. Why would a carnivore sell vegan food? That’s exactly why. The project page says the contradiction is part of the humor, and that cats are what memes are made of. Published in November 2026, the identity speaks fluent internet, in yellow, black and a blue you can spot from across the street, with lettering that looks cut in a hurry and stickers like “Stupid good fries.” It won’t please everyone, and that’s the strategy: lose part of the crowd, get remembered by the rest. The mockups were made with help from AI, as the page states. The cat was informed, and blinked once."
+  },
+  "home-is-a-feeling": {
+    "titulo": "Home Is a Feeling",
+    "pais": "Egypt",
+    "cliente": "Self-initiated",
+    "porque": "You could take a nap on the E. Seen from above, IKEA is spelled out in blue furniture on a yellow oval, with a cabinet for the I, a sofa and three ottomans for the E, and two benches leaning into each other for the A. It opens Home Is a Feeling, a concept campaign that Abdelrahman Alhossany, in Sohag, Egypt, published in December 2026. IKEA wasn’t involved: the page says the project is independent, with no ties to the company, and that the visuals were created with AI-assisted tools. The other scenes take place in a world that’s entirely blue, with a single touch of yellow in each, a low camera and rooms that look like scale models, plus short lines in Arabic and English. Two colors do the job of the signature, and nobody has to ask whose it is. It’s also the rare flat pack that comes with no instructions and still makes perfect sense."
   }
 }
