@@ -54,6 +54,16 @@
     "nota": "One classic canon makes it twice as wide as the inner margin: when the book is open, the two inner ones add up in the middle and even things out. In CSS, the outer space is margin, which keeps an element away from its neighbors.",
     "piada": "Home to thumbs, coffee rings and strong opinions in pencil."
   },
+  "medianiz": {
+    "definicao": "The vertical gap between two columns of text, or between two facing pages, where the fold is.",
+    "nota": "It keeps the eye from jumping into the next column halfway through a line. Between pages, it’s made of the two inner margins, and the binding hides part of it. In CSS, the gap property sets it.",
+    "piada": "Great on a page, terrible in bowling."
+  },
+  "imagem-sangrada": {
+    "definicao": "An image that runs all the way to the edge of the paper, with no margin around it. It can bleed off one side or all four.",
+    "nota": "You’ll also hear bleeding image. In the file, the picture has to run past the trim line and into the bleed, or a white sliver may show up after the cut. On screen, the closest idea is a photo that fills the window from side to side.",
+    "piada": "It’s bleeding. Don’t call anyone, it’s supposed to."
+  },
   "numeracao-de-pagina": {
     "definicao": "The number that tells you which page you’re on. In publishing, it’s called the folio.",
     "nota": "In books that read left to right, right-hand pages are odd and left-hand pages are even. Front matter counts too, but often carries no number or uses lowercase Roman numerals.",

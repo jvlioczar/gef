@@ -43,6 +43,8 @@ const Projeto = z.object({
   autoria: z.array(z.string().min(1)).min(1),
   cliente: z.string().min(1),
   ano: z.number().int(),
+  // Só a década é conhecida: `ano` guarda o começo dela (1960) e o site mostra "anos 1960".
+  decada: z.literal(true).optional(),
   pais: z.string().min(1),
   disciplinas: z.array(z.enum(slugsDisciplina)).min(1),
   esteticas: z.array(z.enum(slugsEstetica)).min(1).max(3),
@@ -260,6 +262,7 @@ function montar(lang) {
     const url = urlProjeto(lang, p.slug);
     return {
       ...p,
+      ano: p.decada ? (en ? `${p.ano}s` : `anos ${p.ano}`) : p.ano,
       lang,
       url,
       // Projetos não têm número (pedido do Julio em 2026-12-12). A etiqueta azul da seleção

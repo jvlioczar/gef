@@ -281,6 +281,7 @@ Projetos e Pessoas não mostram número (desde 2026-12-12). A etiqueta azul da s
   "link": "https://…",                   // de preferência a página de quem fez
   "print": "mastercard-2016.png",
   "print_antes": "mastercard-2016-antes.png", // só em redesign
+  "decada": true,                         // opcional: `ano` é o começo da década e o site mostra "anos 1960"
   "origemPrint": "https://…",            // opcional: de onde veio a imagem, quando não é print do link; a legenda usa o domínio dela
   "alt": { "pt": "…", "en": "…" },
   "foco": "50% 40%",                     // ponto focal do recorte nas grades
@@ -1056,3 +1057,11 @@ gef/
   - **JSON-LD:** `src/lib/ld.js` monta os dados (site, listas, obras, livros, verbetes, termos, disciplinas e o caminho até a página) e `src/layouts/Base.astro` escreve o `<script>`. Página nova passa `ld` e `passos` ao Base. O post do Blog e o Sobre continuam com o próprio bloco.
   - **404:** leva `noindex` e não tem mais endereço canônico.
   - **Dados:** o site de Clément Cases é de 2024 (página de Axel Durand). POV Budapest aponta para a página do projeto no estúdio COMET, porque o domínio da conferência saiu do ar.
+- **2026-12-24, 55 logos do Logobook, glossário e links:** a pedido do Julio, o catálogo vai a 451.
+  - **Logos:** 55 marcas em preto e branco, de 1950 a 2011, com o desenho que está no logobook.com (`origemPrint` aponta para a página de cada uma). O print segue o padrão dos logos: 1600 por 1000, fundo claro, desenho no centro. Todas em Branding e Design de logotipo; RCA e Shell também em Redesign, com "antes".
+  - **Origem dos "antes":** RCA é o monograma do raio, do Wikimedia Commons (domínio público); Shell é a versão de 1961, do quadro de evolução do logohistories.com.
+  - **Sem "antes":** Yellow Pages (não achamos quem usou a versão de David Airey) e Invesco (só há o logo da Amvescap em 181 px) ficam fora de Redesign.
+  - **Nomes corrigidos em relação ao Logobook:** Square Kojimachi (lá, Sukuwall), Lof der Zoetheid (lá, Zoetheld) e Lippincott & Margulies como estúdio da RCA. Quando as fontes discordam do ano ou do cliente, a ficha diz.
+  - **Campo novo `decada`:** com `"decada": true`, `ano` guarda o começo da década (1960) e o site mostra "anos 1960" ou "1960s". O JSON-LD não leva data nesse caso.
+  - **Glossário:** entram Medianiz (Gutter) e Imagem sangrada (Full-bleed image), com figura; Sangria passa para Página e layout, ao lado de Margem. São 98 termos.
+  - **Links externos:** links mortos ou errados de obras, fontes e dois livros trocados por páginas que abrem e dizem o que a ficha diz.

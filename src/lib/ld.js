@@ -46,7 +46,7 @@ export const paginaDaObra = ({ lang, obra, descricao, imagem, origem }) => {
       '@type': 'CreativeWork',
       name: obra.titulo,
       url: obra.link,
-      dateCreated: String(obra.ano),
+      ...(!obra.decada && { dateCreated: String(obra.ano) }),
       genre: obra.disciplinasObj.map((d) => d.nome),
       ...(quem.length && { creator: quem }),
     },

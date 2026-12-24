@@ -307,12 +307,12 @@ export const esteticas = gruposBrutos.flatMap(([grupo, , lista]) =>
 );
 
 // Termos do glossário (src/data/termos.json), em dez grupos: o vocabulário do ofício, que não é estética.
-// `tambem`: estéticas e disciplinas que também são técnica, processo ou gênero e já têm página própria.
+// `tambem`: estéticas, disciplinas e termos de outro grupo que também são daqui e já têm página própria.
 export const gruposTermos = [
   { slug: 'layout', nome: 'Página e layout', en: 'Page & layout', tambem: [] },
   { slug: 'tipografia', nome: 'Tipografia e texto', en: 'Type & text', tambem: [] },
   { slug: 'redacao', nome: 'Redação e edição', en: 'Newsroom & editing', tambem: [] },
-  { slug: 'fechamento', nome: 'Fechamento de arquivo', en: 'File prep', tambem: [] },
+  { slug: 'fechamento', nome: 'Fechamento de arquivo', en: 'File prep', tambem: ['sangria'] },
   { slug: 'impressao', nome: 'Impressão e acabamento', en: 'Printing & finishing', tambem: ['serigrafia', 'letterpress', 'risografia', 'reticula-halftone', 'xerox'] },
   { slug: 'tecnicas', nome: 'Técnicas artísticas', en: 'Art techniques', tambem: ['pintura-digital', 'aquarela', 'guache', 'colagem', 'overpainting', 'papercraft', 'grafite-e-hip-hop', 'estencil', 'linogravura', 'mosaico', 'vitral', 'tecnica-mista', 'ilustracao-3d', 'sintografia'] },
   { slug: 'generos', nome: 'Gêneros de ilustração', en: 'Illustration genres', tambem: ['ilustracao-botanica-e-cientifica', 'vetorial', 'vexel', 'cartoon-classico', 'quadrinhos', 'manga-anime', 'concept-art'] },

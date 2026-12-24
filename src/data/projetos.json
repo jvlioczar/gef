@@ -65,6 +65,33 @@
     "porque": "Em 1942, dois clubes do Rio que dividiam o nome Botafogo, um de remo e um de futebol, viraram um só, e o escudo contou a fusão sem escrever nada. Do futebol ficou a forma, de inspiração suíça, que Basílio Viana Júnior desenhou a nanquim em 1904. O monograma BFC saiu, e no lugar dele entrou a estrela do clube de remo, branca sobre preto. Sem nome, sem data e sem bola. O contorno foi ajustado várias vezes desde então, mas a ideia continua a mesma. Em 1998, o escudo esteve entre os cinquenta projetos brasileiros escolhidos para a Bienal de Design Gráfico. Não encontramos registro de quem desenhou a versão de 1942."
   },
   {
+    "slug": "lebensversicherungen",
+    "titulo": "Logo de seguros de vida",
+    "autoria": [
+      "Heinz Schwabe"
+    ],
+    "cliente": "Lebensversicherungen",
+    "ano": 1950,
+    "decada": true,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/lebensversicherungen/",
+    "origemPrint": "https://logobook.com/logo/lebensversicherungen/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/lebensversicherungen/"
+    ],
+    "porque": "Uma mão em concha protege a chama de uma vela, e pronto, está explicado o que é um seguro de vida. Heinz Schwabe resolveu tudo em preto e branco: a mão é uma mancha só, e a vela é o papel que sobra dentro dela, com cera escorrendo e tudo. Lebensversicherungen, o nome que aparece no Logobook, quer dizer seguros de vida em alemão. A empresa que encomendou o desenho continua sem identificação."
+  },
+  {
     "slug": "cbs",
     "titulo": "Olho da CBS",
     "autoria": [
@@ -128,6 +155,60 @@
     "porque": "O coelho de gravata-borboleta que Art Paul, primeiro diretor de arte da Playboy, desenhou em 1953 para a segunda edição da revista. A ideia era modesta: um sinal pequeno para marcar o fim dos artigos. Paul contava que fez o esboço em cerca de uma hora. É uma silhueta de perfil, com uma orelha dobrada, um olho e a gravata, e nenhum traço a mais, por isso funciona do tamanho de uma letra ao de uma fachada. Quase foi outro bicho: a revista ia se chamar Stag Party e tinha um cervo como mascote."
   },
   {
+    "slug": "rakennustaiteen-seura",
+    "titulo": "Logo da Rakennustaiteen Seura",
+    "autoria": [
+      "Jukka Pellinen"
+    ],
+    "cliente": "Rakennustaiteen Seura",
+    "ano": 1956,
+    "pais": "Finlândia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "monoline"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/rakennustaiteen-seura/",
+    "origemPrint": "https://logobook.com/logo/rakennustaiteen-seura/",
+    "cor": "#111111",
+    "fontes": [
+      "https://rakennustaiteenseura.fi/tietoa/",
+      "https://logobook.com/logo/rakennustaiteen-seura/"
+    ],
+    "porque": "Uma linha branca entra no quadrado pela esquerda, dá a volta de um R e sai pela direita. À primeira vista é uma onda; na segunda, a letra aparece. O R é de Rakennustaiteen Seura, a sociedade finlandesa de arquitetura, criada em 1955, junto com os primeiros passos do museu de arquitetura do país. O símbolo de Jukka Pellinen chegou no ano seguinte. Como a linha encosta nas duas bordas, dá para imaginar o desenho se repetindo de um quadrado para o outro, sem fim."
+  },
+  {
+    "slug": "reklama",
+    "titulo": "Logo da Reklama",
+    "autoria": [
+      "Stefan Kanchev"
+    ],
+    "cliente": "Reklama",
+    "ano": 1958,
+    "pais": "Bulgária",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://stefankanchev.com/en/logo/reklama-1958-spisanie-sofiya/",
+    "origemPrint": "https://logobook.com/logo/reklama/",
+    "cor": "#111111",
+    "fontes": [
+      "https://stefankanchev.com/en/logo/reklama-1958-spisanie-sofiya/",
+      "https://logobook.com/logo/reklama/"
+    ],
+    "porque": "O galo da Reklama tem uma asa no lugar da crista e a inicial do nome em volta do olho. Parece um P, mas em búlgaro é um R: no alfabeto cirílico, Reklama começa com Р. A letra desce e divide o pescoço em dois, sem gastar uma linha a mais. Reklama quer dizer publicidade, e quem melhor para a vaga do que o galo, que anuncia o dia para todo mundo, inclusive para quem não pediu. O arquivo de Stefan Kanchev diz que o desenho era para uma revista de Sófia. O Logobook fala em agência de publicidade."
+  },
+  {
     "slug": "anatomia-de-um-crime",
     "titulo": "Abertura de Anatomia de um Crime",
     "autoria": [
@@ -171,7 +252,7 @@
     "selos": [
       "classico"
     ],
-    "link": "https://www.wipo.int/pressroom/en/stories/barbie-2023.html",
+    "link": "https://www.creativebloq.com/news/barbie-logo-history",
     "origemPrint": "https://commons.wikimedia.org/wiki/File:Barbie_Logo.svg",
     "cor": "#EE4399",
     "fontes": [
@@ -179,6 +260,488 @@
       "https://www.creativebloq.com/news/barbie-logo-history"
     ],
     "porque": "A assinatura cor-de-rosa da Barbie, de 1959, o ano da boneca. O nome parece escrito à mão, com o B maiúsculo mais baixo que o resto da palavra. Ficou até 1975. Depois vieram letras com sombra, versões inclinadas e até uma flor no lugar do pingo do i, e em 2009 a Mattel voltou ao desenho original, usado até hoje num rosa um pouco diferente. O logo do filme de 2023 se inspira no segundo, de 1975. As fontes não concordam sobre quem desenhou o primeiro, por isso o crédito fica com a Mattel."
+  },
+  {
+    "slug": "allegheny-power-system",
+    "titulo": "Logo da Allegheny Power System",
+    "autoria": [
+      "Ad Tolhuis"
+    ],
+    "cliente": "Allegheny Power System",
+    "ano": 1960,
+    "decada": true,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "corporativo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/allegheny-power-system/",
+    "origemPrint": "https://logobook.com/logo/allegheny-power-system/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.fundinguniverse.com/company-histories/allegheny-energy-inc-history/",
+      "https://logobook.com/logo/allegheny-power-system/"
+    ],
+    "porque": "Um raio ocupa a perna esquerda do A e explica o negócio: energia elétrica. A outra perna é uma barra lisa e pesada, que segura a letra enquanto a primeira descarrega. No encontro das duas sobra um triângulo branco, e é ele que faz o A continuar sendo um A. Ad Tolhuis fez o logo para a Allegheny Power System, holding americana que adotou esse nome em 1960 e virou Allegheny Energy em 1997."
+  },
+  {
+    "slug": "papierfabrik-seetal",
+    "titulo": "Logo da Papierfabrik Seetal",
+    "autoria": [
+      "Hans Weber"
+    ],
+    "cliente": "Papierfabrik Seetal",
+    "ano": 1960,
+    "decada": true,
+    "pais": "Suíça",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/papierfabrik-seetal/",
+    "origemPrint": "https://logobook.com/logo/papierfabrik-seetal/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/papierfabrik-seetal/"
+    ],
+    "porque": "Dois peixes nadam em sentidos opostos e, no espaço entre eles, aparece um S. Os dois juntos ainda formam um olho, com duas pupilas. A cliente era uma fábrica de papel suíça, e os peixes combinam com o nome: Seetal quer dizer vale do lago. Hans Weber usou uma linha de espessura única e virou o mesmo peixe de ponta-cabeça para fazer o segundo. Desenhou metade do logo e ganhou o resto de graça."
+  },
+  {
+    "slug": "teatro-de-marionetes-de-sofia",
+    "titulo": "Logo do Teatro de Marionetes de Sófia",
+    "autoria": [
+      "Stefan Kanchev"
+    ],
+    "cliente": "Teatro Central de Marionetes de Sófia",
+    "ano": 1963,
+    "pais": "Bulgária",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "ludico",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://stefankanchev.com/en/logo/czentralen-kuklen-teatar-sofiya/",
+    "origemPrint": "https://logobook.com/logo/central-puppet-theater-sofia/",
+    "cor": "#111111",
+    "fontes": [
+      "https://stefankanchev.com/en/logo/czentralen-kuklen-teatar-sofiya/",
+      "https://www.sofiapuppet.com/",
+      "https://logobook.com/logo/central-puppet-theater-sofia/"
+    ],
+    "porque": "A mão que mexe o boneco virou o próprio boneco. Os dedos são o cabelo, o polegar é o nariz, e um olho e um sorriso na palma fazem o resto. Stefan Kanchev criou o símbolo para o teatro central de marionetes de Sófia, fundado em 1946 pela atriz Mara Penkova. O teatro continua em cartaz, com outro nome. O ano, 1963, vem do Logobook; o arquivo do designer traz a marca sem data."
+  },
+  {
+    "slug": "weir-group",
+    "titulo": "Logo do Weir Group",
+    "autoria": [
+      "Ken Garland"
+    ],
+    "cliente": "Weir Group",
+    "ano": 1963,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "estilo-internacional-suico"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/weir-group-of-companies/",
+    "origemPrint": "https://logobook.com/logo/weir-group-of-companies/",
+    "cor": "#111111",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/First_Things_First_1964_manifesto",
+      "https://logobook.com/logo/weir-group-of-companies/"
+    ],
+    "porque": "Dois triângulos pretos, colados no alto, formam o W do Weir Group com o mínimo de peças. As pontas de baixo são levemente arredondadas, e o corte entre elas é uma cunha, forma que combina com um grupo de engenharia. O W parece inclinado para a frente, já saindo do lugar. O desenho é de Ken Garland e de 1963, o mesmo ano em que ele escreveu o manifesto First Things First, um pedido para que os designers gastassem menos talento com propaganda."
+  },
+  {
+    "slug": "petrol",
+    "titulo": "Logo da Petrol",
+    "autoria": [
+      "Stefan Kanchev"
+    ],
+    "cliente": "Petrol",
+    "ano": 1964,
+    "pais": "Bulgária",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://stefankanchev.com/en/logo/petrol-petrolna-kompaniya-1964/",
+    "origemPrint": "https://logobook.com/logo/petrol-2/",
+    "cor": "#111111",
+    "fontes": [
+      "https://stefankanchev.com/en/logo/petrol-petrolna-kompaniya-1964/",
+      "https://stefankanchev.com/biography/",
+      "https://www.petrol.bg/za-nas/",
+      "https://logobook.com/logo/petrol-2/"
+    ],
+    "porque": "As seis letras de Petrol se encaixam como peças de um motor, cada uma apoiada na vizinha. O E entra por baixo do P, o t atravessa o E, e o r passa por cima do o. Elas sobem e descem, sem linha de base comum, e mesmo assim a palavra se lê de primeira. Stefan Kanchev fez o desenho para a distribuidora búlgara de combustíveis, fundada em 1932 e ainda em atividade. Segundo a biografia dele, o logo da Petrol foi o destaque entre as 23 marcas que mostrou na exposição da AIGA em 1967, sem dizer qual versão."
+  },
+  {
+    "slug": "unibanco",
+    "titulo": "Símbolo do Unibanco",
+    "autoria": [
+      "Aloisio Magalhães",
+      "PVDI"
+    ],
+    "cliente": "Unibanco",
+    "ano": 1964,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "corporativo"
+    ],
+    "selos": [
+      "classico",
+      "brasil"
+    ],
+    "link": "https://logobook.com/logo/unibanco/",
+    "origemPrint": "https://logobook.com/logo/unibanco/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.pvdi.com.br/historia/",
+      "https://pt.wikipedia.org/wiki/Unibanco",
+      "https://logobook.com/logo/unibanco/"
+    ],
+    "porque": "Três voltas se cruzam, e nenhuma fica sempre por cima: cada uma passa na frente de uma vizinha e atrás da outra. O nó só se sustenta porque as três estão ali. Saiu do escritório carioca de Aloisio Magalhães, a PVDI, e as datas não batem. O Logobook diz 1964, quando o banco ainda se chamava Moreira Salles, e outras fontes falam em 1962 e 1965. O nome União de Bancos Brasileiros veio em 1967, e Unibanco, para o grupo todo, em 1975. A marca saiu de cena depois da fusão com o Itaú."
+  },
+  {
+    "slug": "elegancja",
+    "titulo": "Logo da Elegancja",
+    "autoria": [
+      "Karol Śliwka"
+    ],
+    "cliente": "Elegancja",
+    "ano": 1964,
+    "pais": "Polônia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "line-art"
+    ],
+    "selos": [],
+    "link": "https://karolsliwka.pl/archiwum/spoldzielnia-pracy-krawieckiej-elegancja-tmv",
+    "origemPrint": "https://logobook.com/logo/elegancja/",
+    "cor": "#111111",
+    "fontes": [
+      "https://karolsliwka.pl/archiwum/spoldzielnia-pracy-krawieckiej-elegancja-tmv",
+      "https://logobook.com/logo/elegancja/"
+    ],
+    "porque": "Uma agulha em pé e uma linha que passa por ela escrevem o E da Elegancja. A linha sai do buraco, faz a primeira curva, cruza a agulha no meio e faz a segunda. O círculo preto por trás funciona como botão, ou como o pedaço de tecido que está sendo costurado. A cliente era uma cooperativa polonesa de costura, e o nome quer dizer elegância. Karol Śliwka cumpriu a promessa com dois objetos que toda costureira já tinha na mesa."
+  },
+  {
+    "slug": "yosun-reklamcilik",
+    "titulo": "Logo da Yosun Reklamcılık",
+    "autoria": [
+      "Sait Maden"
+    ],
+    "cliente": "Yosun Reklamcılık",
+    "ano": 1965,
+    "pais": "Turquia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "organico",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/yosun-reklamcilik/",
+    "origemPrint": "https://logobook.com/logo/yosun-reklamcilik/",
+    "cor": "#111111",
+    "fontes": [
+      "https://en.wiktionary.org/wiki/yosun",
+      "https://logobook.com/logo/yosun-reklamcilik/"
+    ],
+    "porque": "Um cavalo-marinho de cauda enrolada representa a Yosun, uma agência de publicidade turca. Faz sentido: yosun é musgo em turco, e também alga, que é onde esse bicho costuma morar. Sait Maden resolveu o corpo com um S grosso, transformou a barbatana em três listras e deixou a cauda terminar numa espiral perfeita. O lado de cima acaba num corte reto, como se o desenho tivesse saído de um carimbo."
+  },
+  {
+    "slug": "rodopa",
+    "titulo": "Logo da Rodopa",
+    "autoria": [
+      "Stefan Kanchev"
+    ],
+    "cliente": "Rodopa",
+    "ano": 1965,
+    "pais": "Bulgária",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "mid-century-modern",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://stefankanchev.com/en/logo/rodopa-mesokombinat-1965/",
+    "origemPrint": "https://logobook.com/logo/rodopa/",
+    "cor": "#111111",
+    "fontes": [
+      "https://stefankanchev.com/en/logo/rodopa-mesokombinat-1965/",
+      "https://logobook.com/logo/rodopa/"
+    ],
+    "porque": "O R da Rodopa tem olho, focinho e um chifre que dá a volta e fecha a curva da letra. As hastes são as patas, abertas e firmes no chão. Stefan Kanchev desenhou o símbolo em 1965 para um frigorífico búlgaro, e a letra e o animal são a mesma mancha preta: dois furos brancos, um grande e um mínimo, separam uma coisa da outra. Tire o furo pequeno, e sobra só um R."
+  },
+  {
+    "slug": "wirkmaschinenbau-apolda",
+    "titulo": "Logo da Wirkmaschinenbau Apolda",
+    "autoria": [
+      "Fritz Deutschendorf"
+    ],
+    "cliente": "Wirkmaschinenbau Apolda",
+    "ano": 1965,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "monoline",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/wirkmaschinenbau-apolda/",
+    "origemPrint": "https://logobook.com/logo/wirkmaschinenbau-apolda/",
+    "cor": "#111111",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Apolda",
+      "https://logobook.com/logo/wirkmaschinenbau-apolda/"
+    ],
+    "porque": "Um fio dá três laçadas dentro do círculo e escreve um W, como se fosse um ponto de malha. É o W de Wirkmaschinenbau, que quer dizer fabricação de máquinas de malharia. A empresa ficava em Apolda, cidade da Turíngia onde a malha é assunto sério desde cerca de 1700 e que, em 1965, fazia parte da Alemanha Oriental. Fritz Deutschendorf explicou letra, produto e cidade com um fio só."
+  },
+  {
+    "slug": "copp-clark",
+    "titulo": "Logo da Copp Clark",
+    "autoria": [
+      "Hans Kleefeld",
+      "Stewart & Morrison"
+    ],
+    "cliente": "Copp Clark",
+    "ano": 1965,
+    "pais": "Canadá",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/copp-clark/",
+    "origemPrint": "https://logobook.com/logo/copp-clark/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/copp-clark/"
+    ],
+    "porque": "Páginas abertas em leque dão quase a volta inteira e completam um círculo. As linhas brancas que as separam nascem finas, todas no mesmo ponto, e engrossam até a borda, como folhas que se soltam da lombada. No alto elas ficam em pé; dos lados, tombam. Hans Kleefeld, do escritório Stewart & Morrison, fez o símbolo para a canadense Copp Clark, e ele ainda pode ser lido como árvore, concha ou um livro que alguém abriu com pressa.",
+    "resumo": "Páginas abertas em leque completam um círculo no símbolo da canadense Copp Clark, desenhado em 1965."
+  },
+  {
+    "slug": "eucatex",
+    "titulo": "Logo da Eucatex",
+    "autoria": [
+      "Alexandre Wollner"
+    ],
+    "cliente": "Eucatex",
+    "ano": 1967,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "monoline"
+    ],
+    "selos": [
+      "classico",
+      "brasil"
+    ],
+    "link": "https://www.logohistories.com/p/eucatex-logo-1968-alexandre-wollner",
+    "origemPrint": "https://logobook.com/logo/eucatex/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.logohistories.com/p/eucatex-logo-1968-alexandre-wollner",
+      "https://logobook.com/logo/eucatex/"
+    ],
+    "porque": "O símbolo da Eucatex é um “e” minúsculo feito de um traço só, enrolado como uma espiral. E é também uma orelha. A empresa fazia forros e chapas de isolamento acústico com fibra de eucalipto, e Alexandre Wollner foi estudar como a gente escuta: o som entra pela orelha, que é uma espiral, e chega à cóclea, que é outra. Ele testou o desenho em grades de oito, nove e dez módulos, prendeu cada arco num quadriculado e tirou da mesma geometria um alfabeto inteiro para a marca. O Logobook data o logo de 1967, e o Logo Histories, de 1968."
+  },
+  {
+    "slug": "lelefante",
+    "titulo": "Logo da L’Elefante",
+    "autoria": [
+      "Bob Noorda",
+      "Unimark International"
+    ],
+    "cliente": "L’Elefante",
+    "ano": 1967,
+    "pais": "Itália",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "ludico",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/lelefante/",
+    "origemPrint": "https://logobook.com/logo/lelefante/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/lelefante/"
+    ],
+    "porque": "Um elefante quase quadrado, de tromba erguida em S, para uma empresa italiana de móveis. O corpo é um bloco com um arco embaixo, e dá para imaginar o desenho virando mesa, banco ou estante. Um único risco branco, na lateral da cabeça, basta para sugerir a presa. Bob Noorda, da Unimark International, dispensou olho e orelha, e mesmo assim ninguém pergunta que bicho é."
+  },
+  {
+    "slug": "rca",
+    "titulo": "Redesign da RCA",
+    "autoria": [
+      "Lippincott & Margulies"
+    ],
+    "cliente": "RCA",
+    "ano": 1968,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "corporativo",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.logohistories.com/p/classic-logo-rca-1967",
+    "origemPrint": "https://logobook.com/logo/radio-corporation-of-america/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.logohistories.com/p/classic-logo-rca-1967",
+      "https://en.wikipedia.org/wiki/RCA_Corporation",
+      "https://commons.wikimedia.org/wiki/File:RCA_Records_logo.svg",
+      "https://logobook.com/logo/radio-corporation-of-america/"
+    ],
+    "porque": "Três letras pesadas, com as pernas do R e do A espelhadas e um A que dispensou a barra do meio. O logo anterior tinha um raio e um círculo, lembrança dos anos 1920, quando a RCA vivia do rádio sem fio. Nos anos 1960 ela vendia mais de 12 mil produtos e serviços, e a comunicação sem fio rendia só 2% do total. A Lippincott & Margulies estudou a empresa, aposentou o raio e deixou o nome trabalhar sozinho. O logo estreou no fim de 1968, segundo a Wikipédia; o Logo Histories data o desenho de 1967."
+  },
+  {
+    "slug": "nova-america",
+    "titulo": "Logo da Nova América",
+    "autoria": [
+      "Joaquim Redig"
+    ],
+    "cliente": "Companhia Nacional de Tecidos Nova América",
+    "ano": 1968,
+    "pais": "Brasil",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "monoline",
+      "minimalismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://logobook.com/logo/companhia-nacional-de-tecidos-nova-america/",
+    "origemPrint": "https://logobook.com/logo/companhia-nacional-de-tecidos-nova-america/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.novaamerica.com.br/shopping-nova-america",
+      "https://www.pvdi.com.br/historia/",
+      "https://logobook.com/logo/companhia-nacional-de-tecidos-nova-america/"
+    ],
+    "porque": "Uma linha só vai e volta como tecido dobrado no balcão da loja e, no fim, se abre em flor. Joaquim Redig não usou letra nem tesoura: a dobra já diz que a Nova América faz pano. A fábrica abriu em 1925 em Del Castilho, no Rio, e parou em 1991. O prédio continua lá e virou o Shopping Nova América, em 1995, onde dá para comprar roupa feita em outro lugar. Redig depois foi sócio da PVDI, o escritório de Aloisio Magalhães."
+  },
+  {
+    "slug": "a-tarlisio",
+    "titulo": "Logo da A. Tarlisio",
+    "autoria": [
+      "Silvio Coppola"
+    ],
+    "cliente": "A. Tarlisio",
+    "ano": 1968,
+    "pais": "Itália",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/a-tarlisio/",
+    "origemPrint": "https://logobook.com/logo/a-tarlisio/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/a-tarlisio/"
+    ],
+    "porque": "O “a” e o “t” dividem a mesma haste e viram uma letra que não existe em alfabeto nenhum. De longe parece um æ, mas a barra que sai para a direita entrega o t. Silvio Coppola fez a ligadura para a A. Tarlisio, empresa italiana de móveis, e a tratou como um bom marceneiro trata duas peças de madeira: o encaixe fica à mostra porque é a parte mais bonita. A barriga do “a” e a curva do “t” repetem o mesmo arco."
+  },
+  {
+    "slug": "tundra-books",
+    "titulo": "Logo da Tundra Books",
+    "autoria": [
+      "Rolf Harder",
+      "Design Collaborative"
+    ],
+    "cliente": "Tundra Books",
+    "ano": 1968,
+    "pais": "Canadá",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/tundra-books/",
+    "origemPrint": "https://logobook.com/logo/tundra-books/",
+    "cor": "#111111",
+    "fontes": [
+      "https://tundrabooks.com/about/",
+      "https://logobook.com/logo/tundra-books/"
+    ],
+    "porque": "O sol encosta no horizonte da tundra, e tudo o que existe na página são listras. Onde elas afinam, aparece a luz; onde engrossam, aparecem a terra e o céu. O disco do sol nem foi desenhado: são as linhas que recuam para dar passagem a ele. Rolf Harder, da Design Collaborative, fez o símbolo para a Tundra Books, editora canadense de livros infantis que completou 50 anos em 2017. Uma paisagem inteira, e nenhuma ilustração."
   },
   {
     "slug": "new-man",
@@ -243,6 +806,148 @@
     "resumo": "O logo da Embraer, de José Maria Ramis Melquizo, é um avião em voo que também é a letra E. É de 1969, o ano em que a empresa foi criada."
   },
   {
+    "slug": "cosmetics",
+    "titulo": "Cisne de Karol Śliwka",
+    "autoria": [
+      "Karol Śliwka"
+    ],
+    "cliente": "Marca de cosméticos",
+    "ano": 1969,
+    "pais": "Polônia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/cosmetics/",
+    "origemPrint": "https://logobook.com/logo/cosmetics/",
+    "cor": "#111111",
+    "fontes": [
+      "https://karolsliwka.pl/",
+      "https://logobook.com/logo/cosmetics/"
+    ],
+    "porque": "O pescoço branco de um cisne corta um círculo preto de cima a baixo. Karol Śliwka não desenhou o corpo, nem a água, nem a asa: a curva em S basta, e o preto em volta faz o resto. O bico é uma lasca fina que aponta para baixo. O Logobook chama o logo só de Cosmetics, sem dizer de quem era. O designer polonês fez marcas para a fábrica de cosméticos Uroda na mesma década, mas não achamos prova de que esta seja uma delas.",
+    "resumo": "O pescoço branco de um cisne corta um círculo preto de cima a baixo, e a curva em S dispensa o resto do corpo."
+  },
+  {
+    "slug": "maui-surf-hotel",
+    "titulo": "Logo do Maui Surf Hotel",
+    "autoria": [
+      "Clarence Lee"
+    ],
+    "cliente": "Maui Surf Hotel",
+    "ano": 1969,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "organico",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/maui-surf-hotel/",
+    "origemPrint": "https://logobook.com/logo/maui-surf-hotel/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.flickr.com/photos/142867501@N08/50153630961",
+      "https://clarencelee.com/about-us/",
+      "https://logobook.com/logo/maui-surf-hotel/"
+    ],
+    "porque": "Uma baleia branca ocupa o círculo quase inteiro, com o olho embaixo, à direita, e a cauda subindo do outro lado. O preto em volta é o mar, que no alto quebra como a onda prometida no nome do hotel. Clarence Lee, pioneiro do design no Havaí, desenhou o símbolo para o Maui Surf, em Kaanapali. O hotel mudou de nome e hoje é o Westin Maui. A baleia, uma das melhores hóspedes que a praia já teve, ficou no logo antigo."
+  },
+  {
+    "slug": "sangetsu",
+    "titulo": "Símbolo da Sangetsu",
+    "autoria": [
+      "Yusaku Kamekura"
+    ],
+    "cliente": "Sangetsu",
+    "ano": 1969,
+    "pais": "Japão",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/sangetsu/",
+    "origemPrint": "https://logobook.com/logo/sangetsu/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.sangetsu.co.jp/company/companyprofile/history.html",
+      "https://www.logohistories.com/p/tokyo-1964-logo-olympics-kamekura-design",
+      "https://logobook.com/logo/sangetsu/"
+    ],
+    "porque": "Folhas dobradas saem de um mesmo ponto e se abrem para baixo, como um mostruário de papel de parede. A Sangetsu vende justamente isso no Japão, e a história dela começa em 1849, com um artesão que montava biombos e rolos de papel. Em 1970 a empresa trocou o nome antigo, Sangetsudo, por Sangetsu, e renovou o símbolo na mesma virada; o Logobook data o desenho de 1969. O autor é Yusaku Kamekura, o mesmo da marca dos Jogos Olímpicos de Tóquio, de 1964."
+  },
+  {
+    "slug": "suomen-akateeminen-urheiluliitto",
+    "titulo": "Logo da Suomen Akateeminen Urheiluliitto",
+    "autoria": [
+      "Antti Laiho",
+      "Jukka Veistola",
+      "Tapio Korpisaari",
+      "Sok"
+    ],
+    "cliente": "Suomen Akateeminen Urheiluliitto",
+    "ano": 1969,
+    "pais": "Finlândia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "monoline",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/suomen-akateeminen-urheiluliitto/",
+    "origemPrint": "https://logobook.com/logo/suomen-akateeminen-urheiluliitto/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.oll.fi/oll/historia/",
+      "https://logobook.com/logo/fenchurch-fashion/",
+      "https://logobook.com/logo/suomen-akateeminen-urheiluliitto/"
+    ],
+    "porque": "Três faixas de cada lado se cruzam no alto e descem juntas como as colunas de uma catedral. No cruzamento sobra um losango branco, e é nele que o olho para. O símbolo era da federação finlandesa de esporte universitário, fundada em 1924 e chamada OLL desde 1971. Três designers assinam o trabalho, feito com a Sok. Uns trinta anos depois, a marca britânica Fenchurch chegaria a um logo muito parecido, que também está no catálogo. Não achamos nada que ligue um ao outro."
+  },
+  {
+    "slug": "ansbacher-siegel",
+    "titulo": "Logo da Ansbacher Siegel",
+    "autoria": [
+      "Robert Hagenhofer"
+    ],
+    "cliente": "Ansbacher Siegel",
+    "ano": 1970,
+    "decada": true,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "monoline",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/ansbacher-siegel/",
+    "origemPrint": "https://logobook.com/logo/ansbacher-siegel/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/ansbacher-siegel/"
+    ],
+    "porque": "Uma linha branca atravessa um quadrado preto e escreve “a” e “s” quase sem levantar a caneta. Ela entra pela esquerda, desce fazendo a haste do “a”, dá a volta embaixo e sobe desenhando o “s” até sair pela direita. Só o círculo do “a” ficou de fora do passeio. Robert Hagenhofer fez o monograma para a Ansbacher Siegel, empresa americana do ramo gráfico, e o quadrado trabalha como uma chapa de impressão com o desenho gravado."
+  },
+  {
     "slug": "kodak",
     "titulo": "Símbolo K da Kodak",
     "autoria": [
@@ -262,7 +967,7 @@
     "selos": [
       "classico"
     ],
-    "link": "https://www.kodak.com/en/company/page/milestones/",
+    "link": "https://www.logodesignlove.com/kodak-logo",
     "cor": "#FAB617",
     "fontes": [
       "https://www.kodak.com/en/company/page/milestones/",
@@ -303,6 +1008,90 @@
     "porque": "O primeiro logo da Nike, de 1971, desenhado por Carolyn Davidson quando estudava design na Portland State. A Blue Ribbon Sports, que revendia tênis japoneses, ia lançar um calçado próprio, uma chuteira, e Phil Knight precisava de uma faixa para a lateral. Davidson mandou uma nota de 35 dólares. Knight escolheu sem entusiasmo: não amava, mas ia acabar gostando. O Swoosh nasceu em contorno, com o nome em minúsculas cursivas por cima. As letras mudaram e depois quase sempre saíram de cena; a curva ficou, com poucos ajustes."
   },
   {
+    "slug": "shell",
+    "titulo": "Redesign da Shell",
+    "autoria": [
+      "Raymond Loewy"
+    ],
+    "cliente": "Shell",
+    "ano": 1971,
+    "pais": "Países Baixos",
+    "disciplinas": [
+      "redesign",
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "flat-design",
+      "minimalismo"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.logohistories.com/p/raymond-loewys-shell-logo-design-1971",
+    "origemPrint": "https://logobook.com/logo/shell-2/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.logohistories.com/p/raymond-loewys-shell-logo-design-1971",
+      "https://en.wikipedia.org/wiki/Shell_plc",
+      "https://logobook.com/logo/shell-2/"
+    ],
+    "porque": "Em 1971, Raymond Loewy tirou o nome de dentro da concha da Shell, engrossou o contorno e deixou só sete linhas. O primeiro logo da empresa, de 1900, era um mexilhão, trocado quatro anos depois por uma vieira que foi mudando aos poucos. Em 1964, a Shell convidou quatro designers para modernizar a imagem: Yusaku Kamekura, FHK Henrion, Karl Gerstner e Loewy. O pedido era que a concha fosse igual em qualquer lugar do mundo, do posto ao navio. A de Loewy levou seis anos para ficar pronta e dispensou o nome: hoje ela trabalha sozinha, em amarelo e vermelho."
+  },
+  {
+    "slug": "besiktas",
+    "titulo": "Águia do Beşiktaş",
+    "autoria": [
+      "Sait Maden"
+    ],
+    "cliente": "Beşiktaş",
+    "ano": 1972,
+    "pais": "Turquia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "mid-century-modern"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/bes%cc%a7iktas%cc%a7/",
+    "origemPrint": "https://logobook.com/logo/bes%cc%a7iktas%cc%a7/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.dogrula.org/dogrulamalar/besiktasin-renkleri-ve-sembolu-ile-ilgili-iddialar/",
+      "https://logobook.com/logo/bes%cc%a7iktas%cc%a7/"
+    ],
+    "porque": "Uma águia de asas abertas, com as penas separadas por fendas que se espalham como um leque. O corpo é quase uma coluna, reta até a cauda, e só as garras têm traço fino. O Logobook põe o desenho de Sait Maden em esportes e ginástica, o que aponta para o Beşiktaş Jimnastik Kulübü, de Istambul: o clube tem ginástica no nome e a águia-negra como símbolo desde 1941, quando um torcedor gritou “ataquem, águias-negras”. Não achamos registro de que o clube tenha adotado este logo."
+  },
+  {
+    "slug": "kanbe",
+    "titulo": "Logo da Kanbe",
+    "autoria": [
+      "Akisato Ueda"
+    ],
+    "cliente": "Kanbe",
+    "ano": 1973,
+    "pais": "Japão",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "op-art"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/kanbe/",
+    "origemPrint": "https://logobook.com/logo/kanbe/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/kanbe/"
+    ],
+    "porque": "O K da Kanbe se repete em faixas que vão se abrindo, como um tecido pregueado em movimento. A primeira faixa é uma haste reta; as outras dobram no mesmo ponto, no meio da altura, e cada uma abre um pouco mais que a anterior. Na última, o K está completo. Akisato Ueda fez o desenho para a empresa japonesa do ramo têxtil, e a letra parece ter sido filmada em câmera lenta, com todos os quadros à mostra."
+  },
+  {
     "slug": "abc-australia",
     "titulo": "Redesign da ABC australiana",
     "autoria": [
@@ -324,7 +1113,7 @@
     "selos": [
       "classico"
     ],
-    "link": "https://recollection.com.au/biographies/bill-kennard",
+    "link": "https://logobook.com/logo/australian-broadcasting-corporation/",
     "origemPrint": "https://commons.wikimedia.org/wiki/File:Australian_Broadcasting_Corporation_logo_(1974-).svg",
     "cor": "#000000",
     "fontes": [
@@ -368,6 +1157,249 @@
     "resumo": "Pieter Huveneers trocou um brasão com canguru, emu e navio por um W de três barras vermelhas. É de 1974, oito anos antes do nome Westpac."
   },
   {
+    "slug": "first-los-angeles-bank",
+    "titulo": "Logo do First Los Angeles Bank",
+    "autoria": [
+      "Lou Frimkess",
+      "Thomas Ohmer"
+    ],
+    "cliente": "First Los Angeles Bank",
+    "ano": 1975,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "corporativo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/first-los-angeles-bank-2/",
+    "origemPrint": "https://logobook.com/logo/first-los-angeles-bank-2/",
+    "cor": "#111111",
+    "fontes": [
+      "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/21212",
+      "https://logobook.com/logo/first-los-angeles-bank-2/"
+    ],
+    "porque": "O número 1 estica o pé e vira também um L. Ao lado dele, um A sem a barra do meio completa a conta: 1, L, A, ou First Los Angeles. São dois blocos pretos, com as laterais retas de um lado e inclinadas do outro, pesados como a porta de um cofre. O banco abriu em 1973, ganhou o logo de Lou Frimkess e Thomas Ohmer em 1975 e foi incorporado pelo City National Bank no último dia de 1995."
+  },
+  {
+    "slug": "ozlem-yayinlari",
+    "titulo": "Logo da Özlem Yayınları",
+    "autoria": [
+      "Sait Maden"
+    ],
+    "cliente": "Özlem Yayınları",
+    "ano": 1978,
+    "pais": "Turquia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "estilo-internacional-suico"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/ozlem-yayinlari/",
+    "origemPrint": "https://logobook.com/logo/ozlem-yayinlari/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.logohistories.com/p/sait-maden-logos-symbols-turkish-design",
+      "https://logobook.com/logo/ozlem-yayinlari/"
+    ],
+    "porque": "Um livro aberto, visto de frente, com as páginas transformadas em listras que descem até a lombada. As pontas de cima são cortadas em ângulo e dão a profundidade que o resto do desenho não precisou ter. É o símbolo da Özlem Yayınları, editora turca, feito por Sait Maden, que desenhou logos por mais de três décadas e juntou o que fez no livro Simgeler. Ali ele conta que uns nove em cada dez clientes fecharam as portas em poucos anos. Os símbolos ficaram."
+  },
+  {
+    "slug": "banque-nationale-du-canada",
+    "titulo": "Logo da Banque Nationale du Canada",
+    "autoria": [
+      "André Coutu"
+    ],
+    "cliente": "Banque Nationale du Canada",
+    "ano": 1978,
+    "pais": "Canadá",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "corporativo",
+      "estilo-internacional-suico"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/banque-nationale-du-canada/",
+    "origemPrint": "https://logobook.com/logo/banque-nationale-du-canada/",
+    "cor": "#111111",
+    "fontes": [
+      "https://vascodesign.com/en/portfolio/national-bank-of-canada/",
+      "https://www.nbc.ca/about-us.html",
+      "https://logobook.com/logo/national-bank-of-canada/",
+      "https://logobook.com/logo/banque-nationale-du-canada/"
+    ],
+    "porque": "Duas peças iguais, uma de cabeça para baixo, se encaixam e deixam um N no meio. A letra não foi desenhada: são os cortes brancos entre uma peça e outra. A história tem um nó, e não é o do desenho. O Logobook credita o símbolo a André Coutu e data de 1978, mas o banco com esse nome só surgiu da fusão de 1979. O N que ele adotou é outro, uma bandeira ao vento criada por Vasco Ceccon. Não achamos quem explique onde este entrou."
+  },
+  {
+    "slug": "ambra-domestic",
+    "titulo": "Logo da Ambra Domestic",
+    "autoria": [
+      "Armando Milani",
+      "Maurizio Milani"
+    ],
+    "cliente": "Ambra Domestic",
+    "ano": 1979,
+    "pais": "Itália",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "monoline",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/ambra-domestic/",
+    "origemPrint": "https://logobook.com/logo/ambra-domestic/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/ambra-domestic/"
+    ],
+    "porque": "Uma linha grossa sobe, desce e encolhe a cada dobra, sem nunca levantar do papel. O Logobook lê ali um A, a inicial da Ambra Domestic, empresa italiana de eletrônicos. Armando e Maurizio Milani deram à linha pontas redondas e um fio branco finíssimo entre as dobras, e o desenho fica com cara de mola, de resistência ou de cabo bem guardado. Visto da esquerda para a direita, é também o gráfico que todo mundo queria ver na conta de luz."
+  },
+  {
+    "slug": "aoki-printing",
+    "titulo": "Logo da Aoki Printing",
+    "autoria": [
+      "Yoshikatsu Tami"
+    ],
+    "cliente": "Aoki Printing",
+    "ano": 1979,
+    "pais": "Japão",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/aoki-printing/",
+    "origemPrint": "https://logobook.com/logo/aoki-printing/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/aoki-printing/"
+    ],
+    "porque": "Um círculo aberto por uma linha branca vira um A, com um ponto bem no lugar da barra. O ponto é a menor coisa que uma gráfica imprime, e aqui ele ocupa o centro. A linha sobe por um lado, faz a curva no topo e desce pelo outro, e as duas metades de fora se abrem como a capa de um livro. Yoshikatsu Tami fez o símbolo para a Aoki, uma gráfica japonesa."
+  },
+  {
+    "slug": "glassworks",
+    "titulo": "Logo da Glassworks",
+    "autoria": [
+      "Burton Kramer"
+    ],
+    "cliente": "Glassworks",
+    "ano": 1980,
+    "pais": "Canadá",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "monoline",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/glassworks/",
+    "origemPrint": "https://logobook.com/logo/glassworks/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.logohistories.com/p/burton-kramer-associates-design-history",
+      "https://logobook.com/logo/glassworks/"
+    ],
+    "porque": "Uma linha grossa vai e volta, sempre com a ponta arredondada, até formar o G da Glassworks. Entre uma volta e outra sobra só um fio branco, e o conjunto lembra um tubo de vidro que alguém aqueceu e dobrou com muita paciência. Burton Kramer, o autor, é o mesmo do logo da CBC, a TV pública canadense, de 1974. Lá ele também partiu de uma letra só, o C, e a repetiu para todos os lados."
+  },
+  {
+    "slug": "shigeto-insatsu",
+    "titulo": "Logo da Shigeto Insatsu",
+    "autoria": [
+      "Masahiro Shimizu"
+    ],
+    "cliente": "Shigeto Insatsu",
+    "ano": 1981,
+    "pais": "Japão",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "corporativo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/shigeto-insatsu/",
+    "origemPrint": "https://logobook.com/logo/shigeto-insatsu/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/shigeto-insatsu/"
+    ],
+    "porque": "Três grupos de arcos se encontram no centro de um círculo, cada um voltado para um lado. Insatsu é impressão em japonês, e o desenho lembra os cilindros de uma impressora vistos de perfil, prontos para puxar o papel. Os arcos diminuem da borda interna para a externa, e o branco entre eles forma um Y de três braços iguais. Masahiro Shimizu usou uma peça só, repetida três vezes, para a gráfica Shigeto."
+  },
+  {
+    "slug": "biblo",
+    "titulo": "Logo da Biblo",
+    "autoria": [
+      "Paul Ibou"
+    ],
+    "cliente": "Biblo",
+    "ano": 1981,
+    "pais": "Bélgica",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "minimalismo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/biblo/",
+    "origemPrint": "https://logobook.com/logo/biblo/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/biblo/"
+    ],
+    "porque": "Páginas em degraus sobem da esquerda para a direita e, empilhadas, formam o B da Biblo. São quatro faixas pretas que se juntam na borda direita, duas a duas, e o branco entre elas termina em dois pequenos furos: é o que basta para a letra aparecer. Paul Ibou fez o símbolo para a editora belga, e ele serve de B, de pilha de livros e de folhas passando pela impressora."
+  },
+  {
+    "slug": "bank-fur-tirol-und-vorarlberg",
+    "titulo": "Logo do Bank für Tirol und Vorarlberg",
+    "autoria": [
+      "Othmar Motter"
+    ],
+    "cliente": "Bank für Tirol und Vorarlberg",
+    "ano": 1982,
+    "pais": "Áustria",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "estilo-internacional-suico",
+      "op-art"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/bank-fur-tirol-und-vorarlberg/",
+    "origemPrint": "https://logobook.com/logo/bank-fur-tirol-und-vorarlberg/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.btv.at/ueber-uns/unternehmensportrait/geschichte/",
+      "https://logobook.com/logo/bank-fur-tirol-und-vorarlberg/"
+    ],
+    "porque": "O B deste banco austríaco é feito de listras: as da esquerda descem retas, as da direita se abrem como raios de sol. As linhas dobram no meio do caminho, e é nessa dobra que a letra ganha a barriga. Othmar Motter não usou contorno, só o ritmo entre preto e branco. O Bank für Tirol und Vorarlberg nasceu em 1904, em Innsbruck, e desde 2025 se chama BTV Vier Länder Bank."
+  },
+  {
     "slug": "quiksilver",
     "titulo": "Redesign da Quiksilver",
     "autoria": [
@@ -400,6 +1432,61 @@
     ],
     "porque": "Tudo começou com um pato. As primeiras bermudas da Quiksilver, de Torquay, na Austrália, saíram com uma etiqueta pronta que mostrava um cisne, ou deveria mostrar, porque o fundador Alan Green só via um pato. Em 1973, ele resolveu desenhar algo melhor: uma onda com espuma e um pico nevado embaixo, inspirados na Grande Onda de Hokusai. Era um desenho solto, de quadrinho. Em 1983, o designer Ray Smith pegou a mesma ideia e passou a régua: a onda virou uma massa preta com curva exata, a montanha ficou presa dentro dela, e as bolhas foram embora. As fontes discordam em detalhes: algumas dão o desenho de 1973 também a John Law, e há quem date o de Smith de 1981. A montanha entrou porque os surfistas da cidade esquiavam alguns fins de semana por ano. Smith conta que o importante ali eram as letras, e o símbolo vinha em segundo lugar. As letras já mudaram várias vezes. O segundo lugar continua na etiqueta.",
     "resumo": "Em 1983, Ray Smith passou a régua no logo da Quiksilver: a onda virou uma massa preta com curva exata, e a montanha ficou presa dentro dela."
+  },
+  {
+    "slug": "trust-general-du-canada",
+    "titulo": "Logo do Trust Général du Canada",
+    "autoria": [
+      "Réal Séguin"
+    ],
+    "cliente": "Trust Général du Canada",
+    "ano": 1983,
+    "pais": "Canadá",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "corporativo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/trust-general-du-canada/",
+    "origemPrint": "https://logobook.com/logo/trust-general-du-canada/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/trust-general-du-canada/"
+    ],
+    "porque": "Um corte branco entra pelo lado do hexágono, dobra no centro e desce: aparece um G, e aparece também um cubo. Os dois dividem o mesmo contorno, e o olho fica trocando de um para o outro. Os cantos arredondados tiram a dureza da figura, e as pontas vivas de cima e do lado mantêm a forma em pé. Réal Séguin fez o símbolo para a Trust Général du Canada, uma empresa financeira canadense."
+  },
+  {
+    "slug": "rockefeller-center",
+    "titulo": "Símbolo do Rockefeller Center",
+    "autoria": [
+      "Chermayeff & Geismar"
+    ],
+    "cliente": "Rockefeller Center",
+    "ano": 1985,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "art-deco",
+      "monoline"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://cghnyc.com/work/project/rockefeller-center",
+    "origemPrint": "https://logobook.com/logo/rockefeller-center/",
+    "cor": "#111111",
+    "fontes": [
+      "https://cghnyc.com/work/project/rockefeller-center",
+      "https://logobook.com/logo/rockefeller-center/"
+    ],
+    "porque": "Linhas finas sobem como um arranha-céu art déco e atravessam o círculo que marca o lugar. O complexo de Nova York já era famoso pela arquitetura, mas não tinha uma identidade gráfica à altura. A Chermayeff & Geismar juntou três ideias: o art déco dos prédios e das obras de arte, a silhueta alta do edifício central, então da GE, e a noção de um centro dentro da cidade. O círculo se abre para a torre passar, e é isso que faz dela a dona do desenho."
   },
   {
     "slug": "wwf",
@@ -493,8 +1580,7 @@
     "cor": "#026546",
     "fontes": [
       "https://australianmade.com.au/why-buy-australian-made/history-of-australian-made/",
-      "https://en.wikipedia.org/wiki/Australian_Made_logo",
-      "https://recollection.com.au/biographies/ken-cato"
+      "https://en.wikipedia.org/wiki/Australian_Made_logo"
     ],
     "porque": "O canguru está de passagem. A cauda começa na borda do triângulo, a perna termina na base, e o resto se resolve em poucos traços dourados sobre o verde. O selo diz que um produto foi feito na Austrália e aparece em milhares de embalagens. Antes dele havia outro, de 1961, criado para uma campanha chamada Operation Boomerang: um bumerangue vermelho num círculo azul, com as estrelas do Cruzeiro do Sul e o nome da associação das indústrias dando a volta. Em 1986, o governo encomendou um novo a Ken Cato, designer de Melbourne, e o primeiro-ministro Bob Hawke fez o lançamento. O próprio Cato atualizou o desenho em 2007. Funciona do tamanho de um outdoor ao de uma etiqueta de meia, e, segundo uma pesquisa da Roy Morgan, 99% dos australianos reconhecem. O bumerangue foi embora em 1986 e, contra todas as expectativas, não voltou."
   },
@@ -561,6 +1647,65 @@
     "porque": "A silhueta de Michael Jordan no ar, com a bola na mão esquerda, estreou em 1988 no Air Jordan III. Dá para reconhecer uma pessoa sem rosto, sem número e sem uniforme, só pelo salto. Não é uma enterrada de jogo: a pose vem do grand jeté do balé e apareceu antes numa foto de Co Rentmeester para a revista Life, em 1984. A Nike refez a cena com Jordan, Rentmeester processou a empresa em 2015 e perdeu. As fontes divergem no crédito: umas dão o desenho a Peter Moore, outras a Tinker Hatfield, a partir de um esboço de Moore."
   },
   {
+    "slug": "square-kojimachi",
+    "titulo": "Logo do Square Kojimachi",
+    "autoria": [
+      "Shigeo Fukuda"
+    ],
+    "cliente": "Square Kojimachi",
+    "ano": 1988,
+    "pais": "Japão",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "alto-contraste",
+      "surrealismo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/sukuwall-kojimachi/",
+    "origemPrint": "https://logobook.com/logo/sukuwall-kojimachi/",
+    "cor": "#111111",
+    "fontes": [
+      "http://www.square.or.jp/",
+      "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E7%B9%81%E9%9B%84",
+      "https://logobook.com/logo/sukuwall-kojimachi/"
+    ],
+    "porque": "De longe, duas formas brancas dentro de um círculo preto. De perto, cada borda é uma fila de rostos de perfil, um embaixo do outro. Shigeo Fukuda, conhecido como o Escher japonês, fez carreira com imagens que mudam quando a gente olha de novo. O Logobook registra o cliente como Sukuwall Kojimachi, um hotel, que é como a palavra Square soa em japonês. Tudo indica que é o Square Kojimachi, na frente da estação Yotsuya, em Tóquio, hoje um espaço para festas e reuniões."
+  },
+  {
+    "slug": "uefa-champions-league",
+    "titulo": "Bola de estrelas da UEFA Champions League",
+    "autoria": [
+      "Phil Clements",
+      "Design Bridge"
+    ],
+    "cliente": "UEFA",
+    "ano": 1992,
+    "pais": "Suíça",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "vetorial",
+      "alto-contraste"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.independent.co.uk/sport/football/european/the-man-behind-the-stars-phil-clements-and-the-creation-of-the-champions-league-logo-9730328.html",
+    "origemPrint": "https://logobook.com/logo/uefa-champions-league/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.independent.co.uk/sport/football/european/the-man-behind-the-stars-phil-clements-and-the-creation-of-the-champions-league-logo-9730328.html",
+      "https://en.as.com/soccer/who-designed-the-champions-league-logo-and-why-did-he-choose-the-stars-n/",
+      "https://logobook.com/logo/uefa-champions-league/"
+    ],
+    "porque": "Oito estrelas pretas se encostam pelas pontas, e o branco entre elas vira uma bola de futebol. São oito porque o torneio novo da UEFA terminaria com oito times. Phil Clements, da Design Bridge, de Londres, disputou a vaga com outros 49 designers em 1992, e o desenho dele entrou na parede da reunião no último minuto. Quando vestiu uma bola de verdade com as estrelas, o chefe achou espalhafatoso. O protótipo foi parar numa reunião da UEFA, onde alguém cabeceou a bola pela janela. O teste de uso estava feito."
+  },
+  {
     "slug": "wired",
     "titulo": "Revista WIRED",
     "autoria": [
@@ -620,6 +1765,35 @@
     "porque": "O símbolo do PlayStation, de Manabu Sakamoto, criado em 1994 para o primeiro console da Sony. O P fica de pé e o S se deita no chão, como uma sombra: duas letras planas que juntas ganham profundidade. A novidade do aparelho eram os gráficos em 3D, e Sakamoto quis passar essa ideia sem dar espessura às letras, só com uma ilusão de ótica discreta. As cores são quatro que todo mundo sabe nomear: vermelho, amarelo, verde e azul. Antes desta, ele desenhou muitas outras versões."
   },
   {
+    "slug": "fh-daglarca",
+    "titulo": "Logo FH Dağlarca",
+    "autoria": [
+      "Sait Maden"
+    ],
+    "cliente": "FH Dağlarca",
+    "ano": 1995,
+    "pais": "Turquia",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "op-art",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/fh-dag%cc%86larca/",
+    "origemPrint": "https://logobook.com/logo/fh-dag%cc%86larca/",
+    "cor": "#111111",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Faz%C4%B1l_H%C3%BCsn%C3%BC_Da%C4%9Flarca",
+      "https://www.logohistories.com/p/sait-maden-logos-symbols-turkish-design",
+      "https://logobook.com/logo/fh-dag%cc%86larca/"
+    ],
+    "porque": "Faixas que nascem juntas na esquerda e se abrem em leque na direita formam um D. As iniciais e o sobrenome são os de Fazıl Hüsnü Dağlarca, poeta turco com mais de 60 livros publicados. O Logobook põe o logo em educação e não diz mais nada, então não dá para saber se era uma escola, um prêmio ou outra coisa com o nome dele. Sait Maden, o autor do desenho, também era poeta. As faixas engrossam à medida que se afastam, como uma voz projetada para o fundo da sala.",
+    "resumo": "Faixas que nascem juntas na esquerda e se abrem em leque na direita formam o D de Dağlarca."
+  },
+  {
     "slug": "vaio",
     "titulo": "Logo da Vaio",
     "autoria": [
@@ -651,6 +1825,117 @@
     "resumo": "O logo da Vaio, linha de computadores que a Sony lançou em 1996, desenhado por Teiyu Goto, que também cuidou do nome e dos primeiros aparelhos."
   },
   {
+    "slug": "thames-hudson",
+    "titulo": "Golfinhos da Thames & Hudson",
+    "autoria": [
+      "Graphics Werk",
+      "The Partners"
+    ],
+    "cliente": "Thames & Hudson",
+    "ano": 1999,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "organico",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://www.thamesandhudson.com/pages/about-us",
+    "origemPrint": "https://logobook.com/logo/thames-hudson/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.thamesandhudson.com/pages/about-us",
+      "https://logobook.com/logo/thames-hudson/"
+    ],
+    "porque": "Dois golfinhos giram um atrás do outro, um voltado para o leste e o outro para o oeste. A editora nasceu em 1949 com um pé em Londres e outro em Nova York, e o nome junta os rios das duas cidades, o Tâmisa e o Hudson. Os golfinhos, segundo ela, simbolizam amizade e inteligência e sugerem a ligação entre os dois lados do Atlântico. O Logobook credita esta versão à Graphics Werk e à The Partners, em 1999. Em muita estante de designer, eles estão em mais lombadas do que o dono consegue ler.",
+    "resumo": "Dois golfinhos giram um atrás do outro e ligam Londres a Nova York no logo da editora Thames & Hudson."
+  },
+  {
+    "slug": "fenchurch",
+    "titulo": "Logo da Fenchurch",
+    "autoria": [
+      "Slingshot"
+    ],
+    "cliente": "Fenchurch",
+    "ano": 2000,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "monoline",
+      "vetorial"
+    ],
+    "selos": [],
+    "link": "https://www.slingshot.co.uk/blog/projects/fenchurch-logo-design/",
+    "origemPrint": "https://logobook.com/logo/fenchurch-fashion/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.slingshot.co.uk/blog/projects/fenchurch-logo-design/",
+      "https://logobook.com/logo/suomen-akateeminen-urheiluliitto/",
+      "https://logobook.com/logo/fenchurch-fashion/"
+    ],
+    "porque": "Arcos de igreja, trilhos de trem e duas letras F espelhadas, tudo no mesmo desenho. A Fenchurch era uma marca britânica de roupas para quem anda de skate, e o nome vem da estação Fenchurch Street, em Londres, perto de um pico da turma. O estúdio Slingshot fez o logo antes do lançamento, em 2000. Vale olhar ao lado o da federação finlandesa de esporte universitário, de 1969, que chega a uma forma muito parecida por outro caminho. Não achamos nada que ligue um ao outro."
+  },
+  {
+    "slug": "oneunited-bank",
+    "titulo": "Logo do OneUnited Bank",
+    "autoria": [
+      "BrandEquity"
+    ],
+    "cliente": "OneUnited Bank",
+    "ano": 2000,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "vetorial",
+      "corporativo"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/one-united-bank/",
+    "origemPrint": "https://logobook.com/logo/one-united-bank/",
+    "cor": "#111111",
+    "fontes": [
+      "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/23966",
+      "https://logobook.com/logo/one-united-bank/"
+    ],
+    "porque": "Várias tiras se enrolam numa corda só, apertada como um nó de marinheiro. Vistas uma a uma, são faixas que passam por cima e por baixo; juntas, formam um volume que parece girar. É uma tradução direta do nome OneUnited, banco americano com sede em Boston. O Logobook data o desenho da BrandEquity de 2000, mas a troca de nome só aparece no registro oficial em dezembro de 2002. Até lá, o banco se chamava The Boston Bank of Commerce."
+  },
+  {
+    "slug": "icc",
+    "titulo": "Logo do ICC",
+    "autoria": [
+      "Minale Tattersfield"
+    ],
+    "cliente": "International Cricket Council",
+    "ano": 2000,
+    "pais": "Internacional",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "vetorial",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://minaletattersfield.com/en/post/152/how-zat-design/",
+    "origemPrint": "https://logobook.com/logo/icc-international-cricket-council/",
+    "cor": "#111111",
+    "fontes": [
+      "https://minaletattersfield.com/en/post/152/how-zat-design/",
+      "https://logobook.com/logo/icc-international-cricket-council/"
+    ],
+    "porque": "As três estacas que o arremessador tenta derrubar no críquete se curvam e formam uma bola. A ideia de partir do wicket, o conjunto das estacas, é explicada pelo próprio estúdio, o Minale Tattersfield. As falhas nas pontas lembram a costura da bola, e o conjunto ainda passa por um globo, o que cai bem num conselho internacional. Com o críquete em cada vez mais telas, o ICC queria deixar de ser só quem organiza jogos e virar marca. O estúdio fez também o manual para os grandes torneios."
+  },
+  {
     "slug": "prenda-me-se-for-capaz",
     "titulo": "Abertura de Prenda-me Se For Capaz",
     "autoria": [
@@ -673,6 +1958,60 @@
     "captura": "https://www.artofthetitle.com/title/catch-me-if-you-can/",
     "cor": "#2F6E8E",
     "porque": "Gato e rato em silhuetas e carimbos, ao som de John Williams. Uma homenagem declarada às aberturas de Saul Bass, feita quatro décadas depois."
+  },
+  {
+    "slug": "flight-series",
+    "titulo": "Logo Flight Series",
+    "autoria": [
+      "Satellite Design"
+    ],
+    "cliente": "Flight Series",
+    "ano": 2002,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "vetorial",
+      "futurista"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/flight-series/",
+    "origemPrint": "https://logobook.com/logo/flight-series/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.thenorthface.com/en-gb/c/men/collections/flight-series-371908",
+      "https://logobook.com/logo/flight-series/"
+    ],
+    "porque": "Um traço cruza o círculo e escapa pela borda, como um satélite que resolveu sair da órbita. O anel começa fino e engrossa na volta até virar a base de onde o traço decola. O Logobook põe o logo em lazer e esportes, e Flight Series é também o nome de uma linha da The North Face, mas não achamos confirmação de que seja a mesma. O estúdio se chama Satellite Design, e aí a órbita talvez não seja coincidência."
+  },
+  {
+    "slug": "charter-club",
+    "titulo": "Logo da Charter Club",
+    "autoria": [
+      "Wink"
+    ],
+    "cliente": "Charter Club",
+    "ano": 2005,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "organico"
+    ],
+    "selos": [],
+    "link": "https://wink-mpls.com/work/logos/",
+    "origemPrint": "https://logobook.com/logo/charter-club-macys/",
+    "cor": "#111111",
+    "fontes": [
+      "https://wink-mpls.com/work/logos/",
+      "https://logobook.com/logo/charter-club-macys/"
+    ],
+    "porque": "Uma fita dá quatro laços e fecha uma flor, ou um trevo, dependendo da sorte de quem olha. Cada laço se abre como um C, a inicial das duas palavras de Charter Club, marca de roupas da loja americana Macy’s. O traço engrossa por fora e afina até quase sumir no miolo, como fita de cetim que vira de lado. O estúdio Wink, de Minneapolis, deixou o centro vazio, e é esse vazio que amarra as quatro partes."
   },
   {
     "slug": "guild-of-food-writers",
@@ -707,6 +2046,201 @@
       "https://www.gfw.co.uk/"
     ],
     "porque": "O logo da Guild of Food Writers, a associação britânica de quem escreve sobre comida, fundada em 1984. É o bico de uma caneta-tinteiro, e o furo e a fenda do bico formam uma colher. A escrita e a comida cabem no mesmo desenho, sem um traço a mais. Do estúdio 300million, com Matt Baxter e Martin Lawless na direção de design e Katie Morgan e Natalie Turner no design. Ganhou um Wood Pencil do D&AD em 2006, e a associação ainda usa o desenho no topo do site."
+  },
+  {
+    "slug": "born-learning",
+    "titulo": "Logo da Born Learning",
+    "autoria": [
+      "Essex Two"
+    ],
+    "cliente": "Born Learning",
+    "ano": 2006,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "ludico",
+      "flat-design"
+    ],
+    "selos": [],
+    "link": "https://www.sx2.com/born-learning/",
+    "origemPrint": "https://logobook.com/logo/born-learning-chicago/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.sx2.com/born-learning/",
+      "https://logobook.com/logo/born-learning-chicago/"
+    ],
+    "porque": "Duas pessoas de braços abertos, uma grande e uma pequena, se encaixam e fecham um círculo. A Born Learning era uma campanha americana para ajudar pais, avós e cuidadores a transformar momentos do dia em aprendizado. O estúdio Essex Two, de Chicago, fez tudo, do nome aos materiais, e a iniciativa cresceu até virar parte importante da United Way. O desenho explica a campanha sem usar uma palavra: um só completa a volta com o outro. Nas peças do estúdio, a figura pequena é azul, e a grande, verde."
+  },
+  {
+    "slug": "jansky-architekturen",
+    "titulo": "Logo da Jansky Architekturen",
+    "autoria": [
+      "stapelberg&fritz"
+    ],
+    "cliente": "Jansky Architekturen",
+    "ano": 2007,
+    "pais": "Alemanha",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/jansky-architekturen/",
+    "origemPrint": "https://logobook.com/logo/jansky-architekturen/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.stapelbergundfritz.com/",
+      "https://logobook.com/logo/jansky-architekturen/"
+    ],
+    "porque": "Uma faixa dobrada escreve o J de Jansky e já parece uma parede fazendo a curva. O escritório é de arquitetura, e o desenho do estúdio alemão stapelberg&fritz trabalha como um arquiteto: com dois planos chapados, sem cinza nenhum, cria frente, fundo e sombra. O olho monta o volume sozinho. A linha branca entre as duas partes é a única dobra do papel, e basta."
+  },
+  {
+    "slug": "invesco",
+    "titulo": "Logo da Invesco",
+    "autoria": [
+      "Browns"
+    ],
+    "cliente": "Invesco",
+    "ano": 2007,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "low-poly",
+      "corporativo"
+    ],
+    "selos": [],
+    "link": "https://brownsdesign.com/invesco/",
+    "origemPrint": "https://logobook.com/logo/invesco-fund-managers-ltd/",
+    "cor": "#111111",
+    "fontes": [
+      "https://brownsdesign.com/invesco/",
+      "https://rebrandlog.com/rebrand/invesco-2007/",
+      "https://www.moneymarketing.co.uk/news/perpetual-mountain-logo-makes-its-return/",
+      "https://en.wikipedia.org/wiki/Ama_Dablam",
+      "https://logobook.com/logo/invesco-fund-managers-ltd/"
+    ],
+    "porque": "Uma montanha recortada em ângulos: um lado é sombra, o outro é a neve que sobra do papel. É o Ama Dablam, pico do Nepal no Himalaia. A montanha era da Perpetual, gestora britânica que usava o símbolo desde o começo dos anos 1980 e foi comprada pela Invesco no fim de 2000. Sumiu por uns anos, voltou, e em novembro de 2007 passou a representar o grupo inteiro, que acabara de trocar o nome Amvescap por Invesco. A versão da época é do estúdio londrino Browns."
+  },
+  {
+    "slug": "the-tower",
+    "titulo": "Logo The Tower",
+    "autoria": [
+      "Design Has No Name"
+    ],
+    "cliente": "The Tower",
+    "ano": 2007,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/the-tower/",
+    "origemPrint": "https://logobook.com/logo/the-tower/",
+    "cor": "#111111",
+    "fontes": [
+      "https://logobook.com/logo/the-tower/"
+    ],
+    "porque": "Lâminas pretas de alturas diferentes, um pouco mais largas embaixo, formam um arranha-céu visto da calçada. As pontas são cortadas em ângulo, e os vãos brancos fazem o papel da luz entre as colunas. O Logobook diz só que é um empreendimento imobiliário americano, sem contar qual. Com um prédio chamado The Tower e um estúdio chamado Design Has No Name, a reunião para escolher o nome deve ter sido a mais curta do projeto."
+  },
+  {
+    "slug": "yellow-pages",
+    "titulo": "Logo das Yellow Pages",
+    "autoria": [
+      "David Airey",
+      "Henry Alexander"
+    ],
+    "cliente": "Yellow Pages",
+    "ano": 2008,
+    "pais": "Canadá",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://www.davidairey.com/project/yellow-pages",
+    "origemPrint": "https://logobook.com/logo/yellow-pages/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.davidairey.com/project/yellow-pages",
+      "https://en.wikipedia.org/wiki/Yellow_pages",
+      "https://logobook.com/logo/yellow-pages/"
+    ],
+    "porque": "Dois dedos viram pernas e saem andando atrás de um telefone. São os dedos das páginas amarelas, que Henry Alexander desenhou em 1962 e que em um ano estavam nas listas dos Estados Unidos inteiros. Esta versão é de David Airey. Com a lista impressa em queda, ele tirou as páginas que ficavam debaixo dos dedos e deixou a mão mais macia, mais parecida com a de gente. O Logobook data o redesenho de 2008 e o coloca no Canadá. Não achamos registro de qual empresa usou esta versão. Quem nasceu depois das listas pode achar que é só um dedo rolando a tela, e continua funcionando.",
+    "resumo": "Os dedos que andam das páginas amarelas, redesenhados sem as páginas e com uma mão mais macia."
+  },
+  {
+    "slug": "lof-der-zoetheid",
+    "titulo": "Logo do Lof der Zoetheid",
+    "autoria": [
+      "Eva Lindeman"
+    ],
+    "cliente": "Lof der Zoetheid",
+    "ano": 2008,
+    "pais": "Países Baixos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "minimalismo",
+      "alto-contraste"
+    ],
+    "selos": [],
+    "link": "https://logobook.com/logo/lof-der-zoetheld/",
+    "origemPrint": "https://logobook.com/logo/lof-der-zoetheld/",
+    "cor": "#111111",
+    "fontes": [
+      "http://www.lofderzoetheid.com/",
+      "https://nl.wikipedia.org/wiki/Lof_der_zotheid",
+      "https://logobook.com/logo/lof-der-zoetheld/"
+    ],
+    "porque": "A cabeça de um urso de perfil, numa mancha só, com o pelo denunciado pela borda picada. Sem olho e sem detalhe, o bicho se resolve no focinho e nas duas orelhas. Era o logo de um café de doces em Roterdã, e o nome é um trocadilho: Lof der Zotheid é o Elogio da Loucura, do Erasmo de Roterdã, e, trocando uma letra de lugar e somando outra, vira o elogio da doçura. O Logobook escreve Zoetheld, com L. O café fechou depois de 14 anos."
+  },
+  {
+    "slug": "crane",
+    "titulo": "Monograma da Crane & Co.",
+    "autoria": [
+      "Louise Fili"
+    ],
+    "cliente": "Crane & Co.",
+    "ano": 2011,
+    "pais": "Estados Unidos",
+    "disciplinas": [
+      "branding",
+      "design-de-logotipo"
+    ],
+    "esteticas": [
+      "vintage-retro",
+      "line-art"
+    ],
+    "selos": [],
+    "link": "https://www.louisefili.com/crane",
+    "origemPrint": "https://logobook.com/logo/crane-co/",
+    "cor": "#111111",
+    "fontes": [
+      "https://www.louisefili.com/crane",
+      "https://logobook.com/logo/crane-co/"
+    ],
+    "porque": "Dois C, um dentro do outro, e um & no centro, tudo num fluxo que parece não ter começo. A inspiração foi um rio: o Housatonic, que passa por Dalton, em Massachusetts, onde a Crane fabrica papel há oito gerações. Louise Fili fez as letras correrem como a água, com pontas em gota e um traço que engrossa e afina. O & do meio também se lê como um 8, e quem quiser pode ver nele as oito gerações."
   },
   {
     "slug": "virtus-pro",
@@ -1392,7 +2926,7 @@
     "fontes": [
       "https://www.mlssoccer.com/news/us-soccer-unveils-new-crest-fan-centric-campaign-featuring-virtual-reality",
       "https://www.itsnicethat.com/news/us-soccer-crest-relaunch-nike-020316",
-      "https://news.sportslogos.net/2016/02/29",
+      "https://news.sportslogos.net/2016/02/29/us-soccer-officially-unveils-new-crest/soccer/",
       "https://typesupply.com/portfolio/90-minutes"
     ],
     "porque": "O escudo de 1995 das seleções americanas tinha bola voando, três estrelas, listras azuis e campo vermelho, as cores da bandeira ao contrário. Envelheceu junto com a década dele. A Nike trabalhou cerca de dois anos com a federação e, em fevereiro de 2016, mostrou o oposto: três letras em cima de treze listras, sete vermelhas e seis brancas, como na bandeira. Nem a bola ficou. A apresentação foi em realidade virtual, com óculos de papelão enviados a dez mil pessoas, entre sócios, atletas e amigos da federação. A fonte 90 Minutes, de Tal Leming, completa a identidade.",
@@ -1479,7 +3013,7 @@
       "artesanal-handmade"
     ],
     "selos": [],
-    "link": "https://www.1stdibs.com/furniture/seating/chaise-longues/una-articolo-indeterminativo-wood-chaise-longue/id-f_5558583/",
+    "link": "https://stefanomarollastudio.com/chaise-longue/",
     "origemPrint": "https://www.1stdibs.com/furniture/seating/chaise-longues/una-articolo-indeterminativo-wood-chaise-longue/id-f_5558583/",
     "cor": "#A8714F",
     "fontes": [
@@ -1508,7 +3042,7 @@
     "selos": [
       "brasil"
     ],
-    "link": "https://www.generalatlantic.com/media-article/neon-receives-investment-of-r-400-million-from-general-atlantic-and-banco-votorantim/",
+    "link": "https://exame.com/invest/minhas-financas/zero-anuidade-e-100-digital-banco-neon-vale-a-pena/",
     "origemPrint": "https://nexdin.com.br/melhores-bancos-digitais/",
     "cor": "#00B8E4",
     "fontes": [
@@ -2652,7 +4186,7 @@
     "selos": [
       "brasil"
     ],
-    "link": "https://www.1stdibs.com/furniture/seating/chaise-longues/contemporary-chaise-longue-wood-guto-indio-da-costa-brazil/id-f_14416911/",
+    "link": "https://thedesignedit.com/object-of-the-week/chaise-longue-2019/",
     "origemPrint": "https://www.1stdibs.com/furniture/seating/chaise-longues/contemporary-chaise-longue-wood-guto-indio-da-costa-brazil/id-f_14416911/",
     "cor": "#A4532A",
     "fontes": [
@@ -3495,7 +5029,7 @@
       "https://criacura.cc/",
       "https://www.thomascosin.com/",
       "https://hubrikka.com/en/criacura/",
-      "https://decorstyle.com.br/premio-brasil-design-award-revela-vencedores-de-2021-foram-mais-de-1-600-projetos-inscritos/"
+      "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2021.pdf#page=250"
     ],
     "porque": "O nome junta criar e curar, e o projeto faz as duas coisas. Thomas Cosin começou a Criacura em 2020 para abrir espaço para a cultura visual brasileira, com atenção a quem trabalha fora do eixo Rio-São Paulo. Na série 3Refs, cada profissional conta sua trajetória e indica três referências brasileiras, o que aos poucos forma um mapa de quem aprendeu com quem. A série levou medalha no Brasil Design Award de 2021. O site segue a mesma ideia de repartir a ferramenta: a foto de flores do fundo vira uma retícula de pontos, e quem visita troca as cores, mexe no tamanho do grão, põe uma imagem sua ou liga a câmera, e baixa o resultado. Dá para entrar atrás de referência e sair com foto de perfil nova.",
     "resumo": "A Criacura, de Thomas Cosin, abre espaço desde 2020 para a cultura visual brasileira, com atenção a quem trabalha fora do eixo Rio-São Paulo."
@@ -7744,7 +9278,7 @@
     "cor": "#2B2B2B",
     "fontes": [
       "https://235musicpublishing.com/about/",
-      "https://tristanpalmerstudio.com/"
+      "https://tps.world/news/a-new-digital-home-for-235-music-publishing"
     ],
     "porque": "Site da editora musical londrina 235 Music Publishing, que cuida de compositores e licenças de sincronização, feito pelo estúdio de marca TPS, também de Londres. O elenco gira numa roda de nomes em letras condensadas sobre um retrato escurecido, aqui uma mulher de vestido vermelho apoiada numa esfera de pedra, com Bess Atwell em destaque na roda.",
     "resumo": "O site da editora musical londrina 235 Music Publishing, feito pelo TPS: o elenco gira numa roda de nomes sobre um retrato escurecido."
@@ -7775,7 +9309,7 @@
     "cor": "#F7F5F1",
     "fontes": [
       "https://www.awwwards.com/sites/hannah-miles",
-      "https://extract.studio/"
+      "https://www.extract.studio/project/hannah-miles"
     ],
     "porque": "Portfólio de Hannah Miles, que fotografa moda masculina, retrato e publicidade em Londres, feito pelo estúdio Extract, também de Londres. Sobre off-white, uma grade de fotos se entrelaça com HANNAH MILES em letras condensadas altíssimas, que passam por trás de umas e pela frente de outras. Ganhou menção honrosa no Awwwards em 2025."
   },
@@ -9025,7 +10559,6 @@
     "cor": "#015DDA",
     "fontes": [
       "https://www.behance.net/gallery/224580765/Pizza-Branding",
-      "https://studiomoara.com/",
       "https://www.chefspencil.com/ladenia-greek-pizza/",
       "https://www.dimitrasdishes.com/ladenia-kimolou-ancient-greek-pizza/"
     ],
@@ -10887,8 +12420,7 @@
     "link": "https://worldbranddesign.com/embre-restaurant",
     "cor": "#DCD0BB",
     "fontes": [
-      "https://worldbranddesign.com/embre-restaurant",
-      "https://a4.design/about/"
+      "https://worldbranddesign.com/embre-restaurant"
     ],
     "porque": "Marca do Embré, restaurante de frango na brasa em Teerã, criada pela A4DH e publicada em 2026. O nome junta as palavras inglesas para brasa e âmbar, e os desenhos parecem feitos pelo chef com um pedaço de carvão, enquanto a comida não fica pronta. As figuras que dançam em roda partem de “A Dança”, de Matisse. O logo tem duas versões, uma lisa e outra áspera, e cada embalagem combina desenhos e frases diferentes: o pedido nunca chega igual."
   },
@@ -11280,8 +12812,7 @@
     "link": "https://www.behance.net/gallery/260260025/UBENUKI-Ube-Meets-Matcha-Caf-Branding",
     "cor": "#1E4A2C",
     "fontes": [
-      "https://www.behance.net/gallery/260260025/UBENUKI-Ube-Meets-Matcha-Caf-Branding",
-      "https://keitoto.com/"
+      "https://www.behance.net/gallery/260260025/UBENUKI-Ube-Meets-Matcha-Caf-Branding"
     ],
     "porque": "Marca de um café que junta o matcha do Japão ao ube, um inhame roxo do Sudeste Asiático. O nome faz a mesma mistura: ube com tanuki, o bicho que muda de forma no folclore japonês. O mascote Nuki põe uma folha de chá na cabeça para se transformar, e o matcha fica roxo. A cara dele é o pingo do i no logo. A paleta saiu da bebida, com dois verdes e dois roxos que podiam brigar e se entendem, porque o lilás faz as pazes. O Keitoto Studio levou o sistema a caixas, cardápio, cartão de fidelidade e quiosque, sempre com as letras gordinhas empilhadas do mesmo jeito."
   },

@@ -108,8 +108,8 @@
     "piada": "Coluna estreita, palavra comprida. Adivinha quem ganha.",
     "veja_tambem": [
       "grid",
-      "justificacao",
-      "caminho-de-rato"
+      "medianiz",
+      "justificacao"
     ],
     "fontes": [
       "https://en.wikipedia.org/wiki/Column_(typography)",
@@ -185,9 +185,9 @@
     "nota": "Também se chama medianiz. Quanto mais páginas o livro tem, maior ela precisa ser. Nas telas, a ideia mais próxima é o padding: o espaço entre o conteúdo e a borda do próprio elemento.",
     "piada": "Para ler o fim da linha, abra o livro até ele reclamar.",
     "veja_tambem": [
+      "medianiz",
       "margem-externa",
-      "pagina-espelhada",
-      "pagina-dupla"
+      "pagina-espelhada"
     ],
     "fontes": [
       "https://kdp.amazon.com/pt_BR/help/topic/G202145400",
@@ -214,6 +214,67 @@
       "https://kdp.amazon.com/pt_BR/help/topic/G202145400"
     ],
     "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "medianiz",
+    "nome": "Medianiz",
+    "en": "Gutter",
+    "para": "Gutters",
+    "grupo": "layout",
+    "definicao": "O espaço em branco entre duas páginas vizinhas, na altura da dobra. É formado pelas duas margens internas.",
+    "nota": "Em inglês é gutter, palavra que serve também para o vão entre duas colunas de texto. Esse vão impede o olho de pular para a coluna vizinha no meio da linha. No CSS, quem cuida dele é a propriedade gap.",
+    "piada": "Você vê a medianiz. O cliente vê espaço para mais uma coluna.",
+    "veja_tambem": [
+      "margem-interna",
+      "coluna",
+      "grid"
+    ],
+    "fontes": [
+      "https://dicionario.priberam.org/medianiz",
+      "https://en.wikipedia.org/wiki/Column_(typography)",
+      "https://developer.mozilla.org/pt-BR/docs/Web/CSS/gap"
+    ],
+    "verificado_em": "2026-12-24"
+  },
+  {
+    "slug": "sangria",
+    "nome": "Sangria",
+    "en": "Bleed",
+    "para": "Bleeds",
+    "grupo": "layout",
+    "definicao": "A sobra de imagem ou cor que passa da linha de corte, para não aparecer um filete branco na borda da peça pronta.",
+    "nota": "O papel se mexe um pouco na guilhotina, então a arte precisa continuar para fora. O comum são 3 mm de cada lado, e há gráfica que pede 5 mm. Só vai para a sangria o que pode ser cortado fora.",
+    "piada": "Três milímetros: a distância entre a paz e a reimpressão.",
+    "veja_tambem": [
+      "imagem-sangrada",
+      "margem-de-seguranca",
+      "marca-de-corte"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Bleed_(printing)",
+      "https://www.printi.com.br/assets/final/pdf/Guia-de-impressao.pdf"
+    ],
+    "verificado_em": "2026-12-19"
+  },
+  {
+    "slug": "imagem-sangrada",
+    "nome": "Imagem sangrada",
+    "en": "Full-bleed image",
+    "para": "Full-Bleed Images",
+    "grupo": "layout",
+    "definicao": "A imagem que vai até a borda do papel, sem margem em volta. Pode sangrar por um lado só ou pelos quatro.",
+    "nota": "Em inglês, full-bleed image ou bleeding image. No arquivo, ela precisa passar da linha de corte e entrar na sangria, para não sobrar um filete branco depois da guilhotina. Nas telas, a ideia mais próxima é a foto que ocupa a janela de ponta a ponta.",
+    "piada": "Sangra, mas passa bem.",
+    "veja_tambem": [
+      "sangria",
+      "marca-de-corte",
+      "pagina-dupla"
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Bleed_(printing)",
+      "https://www.printi.com.br/assets/final/pdf/Guia-de-impressao.pdf"
+    ],
+    "verificado_em": "2026-12-24"
   },
   {
     "slug": "numeracao-de-pagina",
@@ -346,7 +407,7 @@
       "estilo-de-caractere"
     ],
     "fontes": [
-      "https://en.wikipedia.org/wiki/Character_(symbol)",
+      "https://en.wikipedia.org/wiki/Character_(computing)",
       "https://en.wikipedia.org/wiki/Glyph"
     ],
     "verificado_em": "2026-12-19"
@@ -678,26 +739,6 @@
     "fontes": [
       "https://graficabarueri.com/producao-de-bonecos-de-revistas-catalogos-e-manuais/",
       "https://pdf.blucher.com.br/designproceedings/11ped/00362.pdf"
-    ],
-    "verificado_em": "2026-12-19"
-  },
-  {
-    "slug": "sangria",
-    "nome": "Sangria",
-    "en": "Bleed",
-    "para": "Bleeds",
-    "grupo": "fechamento",
-    "definicao": "A sobra de imagem ou cor que passa da linha de corte, para não aparecer um filete branco na borda da peça pronta.",
-    "nota": "O papel se mexe um pouco na guilhotina, então a arte precisa continuar para fora. O comum são 3 mm de cada lado, e há gráfica que pede 5 mm. Só vai para a sangria o que pode ser cortado fora.",
-    "piada": "Três milímetros: a distância entre a paz e a reimpressão.",
-    "veja_tambem": [
-      "margem-de-seguranca",
-      "marca-de-corte",
-      "preflight"
-    ],
-    "fontes": [
-      "https://en.wikipedia.org/wiki/Bleed_(printing)",
-      "https://www.printi.com.br/assets/final/pdf/Guia-de-impressao.pdf"
     ],
     "verificado_em": "2026-12-19"
   },

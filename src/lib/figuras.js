@@ -75,6 +75,11 @@ const figuras = {
     + ret(134, 52, 110, 12, TINTA) + barras(134, 78, 132, 16) + ret(134, 52, 132, 182, 'none', `stroke="${AZUL}" stroke-width="1.5"`),
   'margem-interna': (L) => dupla() + barras(66, 64, 106, 17) + barras(228, 64, 106, 17, { fim: 0.8 }) + ret(174, Y, 52, AP, VEU) + fio(174, Y, 174, Y + AP) + fio(226, Y, 226, Y + AP) + rot(200, 30, L('lombada', 'spine'), { a: 'middle' }),
   'margem-externa': (L) => dupla() + barras(88, 64, 92, 17) + barras(220, 64, 92, 17, { fim: 0.8 }) + ret(X, Y, 36, AP, VEU) + ret(314, Y, 36, AP, VEU) + fio(86, Y, 86, Y + AP) + fio(314, Y, 314, Y + AP) + rot(200, 30, L('lombada', 'spine'), { a: 'middle', c: CINZA }),
+  'medianiz': (L) => dupla() + [62, 131, 212, 281].map((x, i) => barras(x, 64, 57, 17, { fim: i === 3 ? 0.4 : 1 })).join('')
+    + ret(119, 58, 12, 178, VEU) + ret(269, 58, 12, 178, VEU) + ret(188, Y, 24, AP, VEU) + fio(188, Y, 188, Y + AP) + fio(212, Y, 212, Y + AP)
+    + rot(200, 30, L('entre páginas', 'between pages'), { a: 'middle' }) + fio(125, 240, 125, 262, PAPEL, 1) + fio(275, 240, 275, 262, PAPEL, 1) + rot(200, 280, L('entre colunas', 'between columns'), { a: 'middle' }),
+  'imagem-sangrada': (L) => ret(48, 44, 140, 196) + foto(62, 58, 112, 104) + barras(62, 176, 112, 5) + ret(212, 44, 140, 196) + foto(212, 44, 140, 126) + barras(226, 184, 112, 4)
+    + sel(212, 44, 140, 126) + rot(118, 266, L('com margem', 'with margins'), { a: 'middle', c: CINZA }) + rot(282, 266, L('sangrada', 'full bleed'), { a: 'middle' }),
   'numeracao-de-pagina': (L) => dupla() + barras(66, 64, 116, 14) + barras(218, 64, 116, 14, { fim: 0.7 }) + txt(66, 236, '48', { s: 16, f: MONO, p: 500 }) + txt(334, 236, '49', { s: 16, f: MONO, p: 500, a: 'end' })
     + sel(58, 218, 36, 26) + sel(306, 218, 36, 26) + rot(76, 272, L('par', 'even'), { a: 'middle' }) + rot(324, 272, L('ímpar', 'odd'), { a: 'middle' }),
   'hierarquia-visual': (L) => ret(64, 30, 292, 240) + txt(86, 110, L('Isto', 'This'), { s: 70 }) + txt(87, 158, L('depois isto', 'then this'), { s: 30, f: SANS, p: 600 }) + txt(87, 190, L('e, se sobrar tempo, isto.', 'and, if there’s time, this.'), { s: 15, f: SANS, p: 400 })
