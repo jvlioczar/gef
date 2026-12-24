@@ -6,6 +6,7 @@ import { dadosDe } from '../lib/dados.js';
 import { dadosPrevia } from '../lib/previa.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao } from '../lib/ld.js';
 
 const { lang } = Astro.props;
 const tt = textos[lang];
@@ -41,7 +42,7 @@ const previas = await dadosPrevia([
   ...disciplinas.map((d) => ({ slug: d.slug, campo: 'disciplinas', obras: obrasDaDisciplina(d.slug) })),
 ]);
 ---
-<Base lang={lang} titulo={t.titulo} atual="glossario" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'glossario')}>
+<Base lang={lang} titulo={t.titulo} atual="glossario" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'glossario')} passos={[[t.titulo, rota(lang, 'glossario')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'glossario'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite"><a href={rota(lang, 'aprender')} class="hover:text-papel">{tt.nav.aprender}</a> / {tt.paginas.aprender.entender}</p>
     <CabecalhoSecao titulo={t.titulo} icone="glossario" intro={t.intro(esteticas.length, termos.length, disciplinas.length)} class="mt-4" larguraIntro="max-w-[38ch]" />

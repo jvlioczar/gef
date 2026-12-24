@@ -10,6 +10,7 @@ import { iconesDaPessoa } from '../lib/iconesPessoa.js';
 import { caber } from '../lib/titulos.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao } from '../lib/ld.js';
 
 const { lang } = Astro.props;
 const tt = textos[lang];
@@ -20,7 +21,7 @@ const secoes = [
   { id: 'designers', nome: t.pessoas, linhas: pessoas.map((l) => ({ ...l, links: iconesDaPessoa(l.nome, lang, tt.paginas.pessoas.site) })) },
 ];
 ---
-<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'ranking')}>
+<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'ranking')} passos={[[textos[lang].nav.pessoas, rota(lang, 'pessoas')], [t.titulo, rota(lang, 'ranking')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'ranking'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite"><a href={rota(lang, 'pessoas')} class="hover:text-papel">{tt.nav.pessoas}</a> / {t.titulo}</p>
     <CabecalhoSecao titulo={t.titulo} icone="pessoas" intro={t.intro} class="mt-4" />

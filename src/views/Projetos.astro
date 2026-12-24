@@ -6,6 +6,7 @@ import { dadosDe } from '../lib/dados.js';
 import { paraIlhas } from '../lib/imagens.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao } from '../lib/ld.js';
 
 const { lang } = Astro.props;
 const t = textos[lang].paginas.projetos;
@@ -17,7 +18,7 @@ const esteticasUsadas = esteticas
   .filter((e) => e.total > 0)
   .sort((a, b) => a.nome.localeCompare(b.nome, locais[lang].ordem));
 ---
-<Base lang={lang} titulo={t.titulo} atual="projetos" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'projetos')}>
+<Base lang={lang} titulo={t.titulo} atual="projetos" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'projetos')} passos={[[t.titulo, rota(lang, 'projetos')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'projetos'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="projetos" intro={t.intro} class="mb-10" />
     <Catalogo client:load lang={lang} obras={obras} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} selos={selos} />

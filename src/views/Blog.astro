@@ -7,12 +7,13 @@ import { caber, tituloPost } from '../lib/titulos.js';
 import { postsDe } from '../lib/blog.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao } from '../lib/ld.js';
 
 const { lang } = Astro.props;
 const t = textos[lang].paginas.blog;
 const posts = postsDe(lang);
 ---
-<Base lang={lang} titulo={t.titulo} descricao={t.descricao} atual="blog" alternativa={rota(outroIdioma(lang), 'blog')}>
+<Base lang={lang} titulo={t.titulo} descricao={t.descricao} atual="blog" alternativa={rota(outroIdioma(lang), 'blog')} passos={[[t.titulo, rota(lang, 'blog')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'blog'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="blog" intro={t.intro} larguraIntro="max-w-[44ch]" />
     <ul class="mt-[clamp(48px,9vh,104px)] space-y-[clamp(56px,9vh,104px)]">

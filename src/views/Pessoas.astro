@@ -8,6 +8,7 @@ import { iconesDaPessoa } from '../lib/iconesPessoa.js';
 import { paraIlha } from '../lib/imagens.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao } from '../lib/ld.js';
 
 const { lang } = Astro.props;
 const t = textos[lang].paginas.pessoas;
@@ -52,7 +53,7 @@ const esteticasUsadas = esteticas
   .filter((e) => e.total > 0)
   .sort((a, b) => a.nome.localeCompare(b.nome, ordem));
 ---
-<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'pessoas')}>
+<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'pessoas')} passos={[[t.titulo, rota(lang, 'pessoas')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'pessoas'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="pessoas" intro={t.intro} class="mb-10" />
     <p class="mb-4">

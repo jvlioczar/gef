@@ -7,6 +7,7 @@ import Livro from '../components/Livro.astro';
 import { livrosDe } from '../lib/livros.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao, livro } from '../lib/ld.js';
 
 const { lang, tipo } = Astro.props;
 const tt = textos[lang];
@@ -16,7 +17,7 @@ const chave = { design: 'livrosDesign', arte: 'livrosArte' };
 const outro = tipo === 'design' ? 'arte' : 'design';
 const livros = livrosDe(lang).filter((l) => l.tipo === tipo);
 ---
-<Base lang={lang} titulo={pagina.titulo} atual="aprender" descricao={pagina.descricao} alternativa={rota(outroIdioma(lang), chave[tipo])}>
+<Base lang={lang} titulo={pagina.titulo} atual="aprender" descricao={pagina.descricao} alternativa={rota(outroIdioma(lang), chave[tipo])} passos={[[tt.nav.aprender, rota(lang, 'aprender')], [pagina.titulo, rota(lang, chave[tipo])]]} ld={[colecao({ lang, nome: pagina.titulo, descricao: pagina.descricao, url: rota(lang, chave[tipo]), origem: Astro.site, itens: livros.map(livro) })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite"><a href={rota(lang, 'aprender')} class="hover:text-papel">{tt.nav.aprender}</a> / {tt.paginas.aprender.grupos[0].nome}</p>
     <CabecalhoSecao titulo={pagina.titulo} icone="aprender" intro={pagina.intro} class="mt-4" />

@@ -3,12 +3,13 @@ import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao } from '../lib/ld.js';
 
 // O glossário não tem card aqui (pedido do Julio em 2026-12-12): ele tem lugar próprio no menu.
 const { lang } = Astro.props;
 const t = textos[lang].paginas.aprender;
 ---
-<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'aprender')}>
+<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'aprender')} passos={[[t.titulo, rota(lang, 'aprender')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'aprender'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="aprender" intro={t.intro} />
 

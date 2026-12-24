@@ -24,7 +24,7 @@ const ld = {
   publisher: { '@type': 'Organization', name: 'Good Eye For', url: new URL('/', Astro.site).href },
 };
 ---
-<Base lang={lang} titulo={post.titulo} descricao={post.descricao} atual="blog" alternativa={post.alternativa} artigo={post.data}>
+<Base lang={lang} titulo={post.titulo} descricao={post.descricao} atual="blog" alternativa={post.alternativa} artigo={post.data} passos={[[t.titulo, rota(lang, 'blog')], [post.titulo, post.href]]}>
   <script is:inline type="application/ld+json" slot="head" set:html={JSON.stringify(ld)} />
   <article class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite"><a href={rota(lang, 'blog')} class="hover:text-papel">{t.titulo}</a></p>

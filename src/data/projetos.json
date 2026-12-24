@@ -822,7 +822,7 @@
       "https://www.horizont.net/agenturen/nachrichten/-Peter-Schmidt-Group-ueberarbeitet-Corporate-Design-von-Continental-114624",
       "https://www.tyrepress.com/2013/06/tweaked-image-reflects-an-evolving-conti/",
       "https://de.wikipedia.org/wiki/Continental_AG",
-      "https://continental.com/en/company/history/150-years/historical-anniversary-publication/from-local-trademark-to-global-brand"
+      "https://www.continental.com/en/company/history/150-years/historical-anniversary-publication/from-local-trademark-to-global-brand"
     ],
     "porque": "O redesign da Continental, empresa alemã de pneus, feito pelo Peter Schmidt Group e mostrado na assembleia de acionistas de maio de 2013. O cavalo saiu do anel, que repetia o nome da marca duas vezes em letras miúdas, e agora fica solto ao lado da palavra. O presidente, Elmar Degenhart, dizia que a pose antiga era pouco natural, de quem cai, e que especialistas em cavalos concordavam. As letras mudaram pouco: ficaram as serifas e o C que abraça o O. O laranja passou das letras para o fundo. O cavalo é marca da empresa desde o século XIX, quando ela vendia protetores de borracha para cascos."
   },
@@ -5148,7 +5148,7 @@
     "captura": "https://www.nounagency.com/",
     "cor": "#000000",
     "fontes": [
-      "https://www.sanity.io/projects/noun"
+      "https://web.archive.org/web/20260612045233/https://www.sanity.io/projects/noun"
     ],
     "porque": "Agência de influenciadores de Nova York num site do estúdio View Source, do Brooklyn. Abre com uma grade que repete N, O, U, N em letras pretas enormes, alternadas com quadrados de fotos e vídeos de campanhas; o menu fixo embaixo ocupa a largura toda em caixa-alta, e os nomes dos projetos giram num cilindro 3D."
   },
@@ -5266,33 +5266,6 @@
     "porque": "Loja de produtos de cannabis e de casa em Asheville, num site do Midsummer Studio sobre a marca do estúdio Nature. Até a confirmação de idade é desenhada: um xadrez de creme e ocre com sóis e flores em espiral, o selo azul redondo da loja e letras pontilhadas. Dentro, ícones miúdos no meio das frases e adesivos ilustrados que giram na rolagem. Ganhou menção honrosa no Awwwards em 2024."
   },
   {
-    "slug": "clement-cases",
-    "titulo": "Site de Clément Cases",
-    "autoria": [
-      "Clément Cases",
-      "Axel Durand"
-    ],
-    "cliente": "Projeto autoral",
-    "ano": 2023,
-    "pais": "Reino Unido",
-    "disciplinas": [
-      "ui-ux-web"
-    ],
-    "esteticas": [
-      "minimalismo"
-    ],
-    "selos": [
-      "autoral"
-    ],
-    "link": "https://www.clementcases.com/",
-    "captura": "https://www.clementcases.com/",
-    "cor": "#000000",
-    "fontes": [
-      "https://axeldurand.eu/work/clement-cases"
-    ],
-    "porque": "O designer de tipos e diretor de arte francês, que trabalha em Londres, desenhou o próprio site, e Axel Durand o programou. Abre com o monograma CC em preto e branco e passa a duas colunas de imagens dos projetos, como as fontes e letterings que ele fez, que correm em sentidos opostos, sem fim; o texto é todo monoespaçado, e cruzes de linha fina fazem as vezes de botões."
-  },
-  {
     "slug": "motion-sickness",
     "titulo": "Motion Sickness",
     "autoria": [
@@ -5395,11 +5368,11 @@
       "flat-design"
     ],
     "selos": [],
-    "link": "https://koto.studio/work/bolt/",
+    "link": "https://koto.com/projects/bolt",
     "origemPrint": "https://www.behance.net/gallery/237706505/Bolt-Redesign-Brand-Guidelines-2024",
     "cor": "#E1FF00",
     "fontes": [
-      "https://koto.studio/work/bolt/",
+      "https://koto.com/projects/bolt",
       "https://www.itsnicethat.com/news/koto-bolt-graphic-design-230123",
       "https://www.creativeboom.com/work/bolt-gets-a-striking-new-identity-by-koto/",
       "https://www.behance.net/gallery/237706505/Bolt-Redesign-Brand-Guidelines-2024",
@@ -5847,8 +5820,9 @@
       "premiado",
       "autoral"
     ],
-    "link": "https://www.povbudapest.com/",
+    "link": "https://www.cometstudio.io/work/pov-budapest",
     "captura": "https://www.povbudapest.com/",
+    "origemPrint": "https://www.povbudapest.com/",
     "cor": "#FF451C",
     "fontes": [
       "https://www.awwwards.com/sites/pov-budapest",
@@ -7159,6 +7133,33 @@
       "https://bdapremiobrasileirodesign.com.br/assets/arquivos/2025.pdf#page=156"
     ],
     "porque": "Aconchego é difícil de explicar para quem não fala português. A Fábio Haag Type resolveu desenhar. A fonte é geométrica e sem serifa, feita de círculos e retas, só que as pontas foram para o lado mais gentil: o l e o t terminam numa curvinha, e o g se enrosca em si mesmo. Sofia Mohr liderou o desenho, com Henrique Beier e Fabio Haag. A família saiu em novembro de 2024 com nove pesos e uma versão para textos, e depois ganhou itálicos. A campanha de lançamento é do StudioBah, de Porto Alegre, com textos da Hunting Words, e leva a fonte para uma calculadora, uma passagem aérea e um pote de sorvete chamado Haägen-Typez. Foi essa campanha que ganhou bronze em design promocional no Brasil Design Award de 2025. No peso Black, é um abraço apertado. No Thin, é um aceno do outro lado da rua."
+  },
+  {
+    "slug": "clement-cases",
+    "titulo": "Site de Clément Cases",
+    "autoria": [
+      "Clément Cases",
+      "Axel Durand"
+    ],
+    "cliente": "Projeto autoral",
+    "ano": 2024,
+    "pais": "Reino Unido",
+    "disciplinas": [
+      "ui-ux-web"
+    ],
+    "esteticas": [
+      "minimalismo"
+    ],
+    "selos": [
+      "autoral"
+    ],
+    "link": "https://www.clementcases.com/",
+    "captura": "https://www.clementcases.com/",
+    "cor": "#000000",
+    "fontes": [
+      "https://axeldurand.eu/work/clement-cases"
+    ],
+    "porque": "O designer de tipos e diretor de arte francês, que trabalha em Londres, desenhou o próprio site, e Axel Durand o programou. Abre com o monograma CC em preto e branco e passa a duas colunas de imagens dos projetos, como as fontes e letterings que ele fez, que correm em sentidos opostos, sem fim; o texto é todo monoespaçado, e cruzes de linha fina fazem as vezes de botões."
   },
   {
     "slug": "visit-south-bank",
@@ -9434,7 +9435,7 @@
     "cor": "#E4332A",
     "fontes": [
       "https://www.awwwards.com/sites/daddy-yankee",
-      "https://www.yeschef.studio/works/daddy-yankee"
+      "https://www.yeschef.studio/work"
     ],
     "porque": "Feito para o álbum La Postal, o site é um cartão-postal mandado para casa: a carreira inteira vira uma linha do tempo que se percorre rolando, com contador de anos, recortes de retrato, letras enormes e uma cor por capítulo, em inglês e espanhol lado a lado. Foi Site do Dia no Awwwards em 2026.",
     "resumo": "O site do álbum La Postal, de Daddy Yankee, é um cartão-postal: a carreira vira uma linha do tempo que se percorre rolando."

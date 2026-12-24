@@ -13,12 +13,15 @@ import { dadosDe } from '../lib/dados.js';
 import { postsDe } from '../lib/blog.js';
 import { rota, outroIdioma, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { escrever, trilha } from '../lib/ld.js';
 
 // `para`: o que completa o logo ("Good Eye For …") quando a página é de uma categoria.
 // `alternativa`: o endereço desta mesma página no outro idioma.
 // `imagem`: a imagem de compartilhamento (1200 × 630); sem ela vale a do site, gerada por tools/og.mjs.
 // `artigo`: a data (AAAA-MM-DD) quando a página é um post do Blog.
-const { lang, titulo, descricao, atual = '', para = '', alternativa, imagem, imagemAlt, artigo } = Astro.props;
+// `ld`: os dados estruturados da página (src/lib/ld.js). `passos`: o caminho até ela, [[nome, endereço], …].
+// `semBusca`: página que não entra nos buscadores (o 404).
+const { lang, titulo, descricao, atual = '', para = '', alternativa, imagem, imagemAlt, artigo, ld = [], passos, semBusca = false } = Astro.props;
 const t = textos[lang];
 const outra = outroIdioma(lang);
 const { projetos, familias, disciplinas, esteticas, termos, gruposTermos, obrasComEstetica, hrefEstetica } = dadosDe(lang);
@@ -31,6 +34,7 @@ const versoes = alternativa ? { [lang]: canonico, [outra]: new URL(alternativa, 
 const tituloPagina = titulo ? `${titulo} · Good Eye For` : t.base.tituloInicio;
 const imagemOg = new URL(imagem ?? `/og/${lang}.jpg`, Astro.site).href;
 const imagemOgAlt = imagem ? imagemAlt : `Good Eye For · ${t.inicio.lema}`;
+const estruturados = [...ld, ...(passos ? [trilha({ passos, lang, origem: Astro.site })] : [])];
 
 const indiceBusca = {
   obras: projetos.map((p) => ({ titulo: p.titulo, autoria: p.autoriaTexto, disciplina: p.disciplina.nome, href: p.href })),
@@ -69,7 +73,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloPagina}</title>
     <meta name="description" content={descricaoPagina} />
-    <link rel="canonical" href={canonico} />
+    {semBusca ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonico} />}
     {versoes && (
       <>
         <link rel="alternate" hreflang="en" href={versoes.en} />
@@ -90,6 +94,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
     <meta property="og:image:height" content="630" />
     {imagemOgAlt && <meta property="og:image:alt" content={imagemOgAlt} />}
     <meta name="twitter:card" content="summary_large_image" />
+    {estruturados.length > 0 && <script is:inline type="application/ld+json" set:html={escrever(estruturados)} />}
     <slot name="head" />
     <meta name="theme-color" content="#121212" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

@@ -9,7 +9,7 @@ const { lang } = Astro.props;
 const t = textos[lang].paginas.naoEncontrada;
 const outra = outroIdioma(lang);
 ---
-<Base lang={lang} titulo={t.titulo}>
+<Base lang={lang} titulo={t.titulo} semBusca>
   <meta slot="head" name="robots" content="noindex" />
   <section class="margem @container pt-[clamp(60px,14vh,160px)]">
     <p class="mono text-grafite">404</p>

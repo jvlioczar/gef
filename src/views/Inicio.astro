@@ -12,6 +12,7 @@ import { paraIlha, paraIlhas } from '../lib/imagens.js';
 import { piadas, semPiada } from '../data/piadas.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { site } from '../lib/ld.js';
 import Marca from '../components/Marca.astro';
 
 const { lang } = Astro.props;
@@ -67,7 +68,7 @@ const portas = [
 // O espaço vira espaço fixo: num span inline-block, um espaço comum some.
 const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
 ---
-<Base lang={lang} alternativa={rota(outroIdioma(lang), 'inicio')}>
+<Base lang={lang} alternativa={rota(outroIdioma(lang), 'inicio')} ld={[{ ...site(Astro.site), description: t.base.descricao, inLanguage: ['en', 'pt-BR'] }]}>
   <section class="margem @container pb-14 pt-[clamp(48px,9vh,110px)]">
     <div class="relative">
       <!-- O olho da marca (sem a caixa de seleção) vem antes do nome; no hero não há cursor piscando.

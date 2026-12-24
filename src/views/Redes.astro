@@ -6,6 +6,7 @@ import Rede from '../components/Rede.astro';
 import { redesDe, gruposRedes } from '../lib/redes.js';
 import { rota, outroIdioma } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { colecao } from '../lib/ld.js';
 
 const { lang } = Astro.props;
 const tt = textos[lang];
@@ -13,7 +14,7 @@ const t = tt.paginas.redes;
 const redes = redesDe(lang);
 const grupos = gruposRedes.map((g) => ({ id: t.ancoras[g], nome: t.grupos[g], redes: redes.filter((r) => r.grupo === g) }));
 ---
-<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'redes')}>
+<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'redes')} passos={[[textos[lang].nav.aprender, rota(lang, 'aprender')], [t.titulo, rota(lang, 'redes')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'redes'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite"><a href={rota(lang, 'aprender')} class="hover:text-papel">{tt.nav.aprender}</a> / {tt.paginas.aprender.grupos[2].nome}</p>
     <CabecalhoSecao titulo={t.titulo} icone="aprender" intro={t.intro} class="mt-4" />

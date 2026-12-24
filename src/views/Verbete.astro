@@ -5,6 +5,7 @@ import GradeObras from '../components/GradeObras.astro';
 import { dadosDe } from '../lib/dados.js';
 import { rota, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { definicao } from '../lib/ld.js';
 
 const { lang, verbete } = Astro.props;
 const tt = textos[lang];
@@ -18,7 +19,7 @@ const vejaTambem = verbete.veja_tambem.map((s) => esteticas.find((e) => e.slug =
 const fontes = (verbete.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 const conferido = verbete.verificado_em && new Date(`${verbete.verificado_em}T12:00:00`).toLocaleDateString(locais[lang].datas, { month: 'long', year: 'numeric' });
 ---
-<Base lang={lang} titulo={verbete.nome} atual="glossario" descricao={verbete.definicao} para={verbete.para ?? verbete.en} alternativa={verbete.alternativa}>
+<Base lang={lang} titulo={verbete.nome} atual="glossario" descricao={verbete.definicao} para={verbete.para ?? verbete.en} alternativa={verbete.alternativa} passos={[[tt.nav.glossario, rota(lang, 'glossario')], [verbete.nome, verbete.href]]} ld={[definicao({ lang, nome: verbete.nome, outroNome: verbete.outroNome, texto: verbete.definicao, url: verbete.href, glossario: tt.nav.glossario, origem: Astro.site })]}>
   <article class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite">
       <a href={rota(lang, 'glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / {grupo.nome}

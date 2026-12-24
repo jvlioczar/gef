@@ -7,6 +7,7 @@ import { figura } from '../lib/figuras.js';
 import { dadosDe } from '../lib/dados.js';
 import { rota, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
+import { definicao } from '../lib/ld.js';
 
 const { lang, termo } = Astro.props;
 const tt = textos[lang];
@@ -22,7 +23,7 @@ const desenho = figura(termo.slug, lang, t.figura(termo.nome, termo.definicao));
 const fontes = termo.fontes.map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 const conferido = new Date(`${termo.verificado_em}T12:00:00`).toLocaleDateString(locais[lang].datas, { month: 'long', year: 'numeric' });
 ---
-<Base lang={lang} titulo={termo.nome} atual="glossario" descricao={termo.definicao} para={termo.para ?? termo.en} alternativa={termo.alternativa}>
+<Base lang={lang} titulo={termo.nome} atual="glossario" descricao={termo.definicao} para={termo.para ?? termo.en} alternativa={termo.alternativa} passos={[[tt.nav.glossario, rota(lang, 'glossario')], [termo.nome, termo.href]]} ld={[definicao({ lang, nome: termo.nome, outroNome: termo.outroNome, texto: termo.definicao, url: termo.href, glossario: tt.nav.glossario, origem: Astro.site })]}>
   <article class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite">
       <a href={rota(lang, 'glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / <a href={`${rota(lang, 'glossario')}#termos-${grupo.slug}`} class="hover:text-papel">{grupo.nome}</a>
