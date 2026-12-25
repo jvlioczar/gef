@@ -2554,5 +2554,117 @@
     "titulo": "Crane & Co. monogram",
     "pais": "United States",
     "porque": "Two Cs, one inside the other, and an ampersand at the center, all in a flow that doesn’t seem to start anywhere. The inspiration was a river: the Housatonic, which runs through Dalton, Massachusetts, where Crane has been making paper for eight generations. Louise Fili let the letters run like water, with teardrop ends and a line that swells and thins. The ampersand also reads as an 8, so feel free to count the generations there."
+  },
+  "murais-de-bonampak": {
+    "slug": "bonampak-murals",
+    "titulo": "Bonampak murals",
+    "autoria": [
+      "Maya artists"
+    ],
+    "cliente": "Court of Bonampak",
+    "epoca": "c. 790",
+    "pais": "Mexico",
+    "porque": "Three rooms with walls and vaults covered in paint, in Chiapas, Mexico, from around the year 790. They read in order: the court gets dressed and dances, then comes the battle, and the last room closes with more dancing and a ritual. There are 281 human figures, a third of them with their names written alongside. The first outside visitors only arrived in 1946, when the Lacandon, a Maya people of the region, still came to pray in the temples. It is painting, court chronicle and a lesson in sequential storytelling."
+  },
+  "urna-marajoara": {
+    "slug": "marajoara-burial-urn",
+    "titulo": "Marajoara burial urn",
+    "autoria": [
+      "Marajoara potters"
+    ],
+    "cliente": "Marajoara people",
+    "epoca": "1000 to 1250",
+    "pais": "Brazil",
+    "porque": "A burial urn from Marajó Island, in northern Brazil, with a face, arms and a pattern that follows every curve of the clay. From a distance, you see a person. Up close, you see spirals, bands and lines that lock together and leave no empty space. The Marajoara lived at the mouth of the Amazon between the years 400 and 1400, in houses built on artificial mounds, safe from the floods. The urns held the remains of important people, and the piece deserves to be seen with that respect. Today it is at the American Museum of Natural History, in New York."
+  },
+  "codice-de-dresden": {
+    "slug": "dresden-codex",
+    "titulo": "Dresden Codex",
+    "autoria": [
+      "Maya scribes"
+    ],
+    "cliente": "Unidentified",
+    "epoca": "c. 1300 (date debated)",
+    "pais": "Mexico",
+    "porque": "One of the four Maya books that have reached us. It is 39 leaves of tree bark, folded like an accordion, more than three and a half meters long when opened. Each page has a red border, usually splits into three bands and combines glyphs, numbers in dots and bars and figures of gods. This is technical book layout, with tables for Venus and for eclipses. It was key to deciphering Maya writing. The date is debated: the library in Dresden places it between 1300 and 1521, and other studies point earlier. The library itself says the book comes from a colonial context and is researching how it got to Europe."
+  },
+  "quipu-inca": {
+    "slug": "inca-khipu",
+    "titulo": "Inca khipu",
+    "autoria": [
+      "Inca quipucamayocs"
+    ],
+    "cliente": "Inca administration",
+    "epoca": "c. 1400 to 1532",
+    "pais": "Peru",
+    "porque": "A database made of cord. The Inca Empire kept census, tax and calendar records in knotted strings: the position of a knot gives its value, in a decimal system, and the color and order of the strings say what is being counted. The people who could read them were the quipucamayocs, specialists in the job. What researchers have understood so far is almost all numbers, and there may be more than sums in there. This one is at the Cleveland Museum of Art and, fanned out, it already looks like a chart.",
+    "resumo": "A database made of cord: the Inca Empire kept census, tax and calendar records in knots, colors and the order of strings."
+  },
+  "machu-picchu": {
+    "titulo": "Machu Picchu",
+    "autoria": [
+      "Inca builders"
+    ],
+    "cliente": "Pachacuti (attributed)",
+    "epoca": "c. 1450",
+    "pais": "Peru",
+    "porque": "An Inca city fitted onto a ridge in the Andes, about 2,430 meters above sea level. The finest walls are cut stone, joined without mortar, with doorways and niches shaped as trapezoids. The terraces do three jobs at once: they grow food, drain the rain and hold the slope in place. The site is attributed to the emperor Pachacuti, around 1450, and radiocarbon tests published in 2021 suggest people were there by about 1420. Instead of flattening the mountain, the design starts from it."
+  },
+  "tunica-de-tocapus": {
+    "slug": "all-tocapu-tunic",
+    "titulo": "All-tocapu tunic",
+    "autoria": [
+      "Inca weavers"
+    ],
+    "cliente": "The Inca emperor",
+    "epoca": "15th to 16th century",
+    "pais": "Peru",
+    "porque": "An Inca tunic covered from top to bottom in tocapus, the small geometric squares that signaled power. Only weavers employed by the state could make them, and only the emperor could wear them all at once. A recent study saw the work of two women in it, a master and a student, because one side is more precise than the other, and dates it to 1528 to 1533, during the Spanish conquest. The embroidered edge was never finished. It is a complete modular system: a fixed grid, a limited set of pieces and a mix that never tires the eye."
+  },
+  "te-whare-runanga": {
+    "titulo": "Te Whare Rūnanga",
+    "autoria": [
+      "Māori carvers"
+    ],
+    "pais": "New Zealand",
+    "porque": "The carved meeting house at Waitangi, New Zealand, opened on February 6, 1940, a hundred years after the first signing of the treaty between Māori and the British Crown. Carving began in 1934 and brings together the styles of iwi (tribes) from across the country. The architecture is a body: the ridge beam is the backbone, the rafters are the ribs and the center pole is the heart. That body usually belongs to an ancestor; here, it stands for the unity of all Māori.",
+    "resumo": "The carved meeting house at Waitangi, New Zealand, opened in 1940. The architecture is a body, with a backbone, ribs and a heart."
+  },
+  "bandeira-aborigene": {
+    "slug": "australian-aboriginal-flag",
+    "titulo": "Australian Aboriginal flag",
+    "cliente": "Land rights movement",
+    "pais": "Australia",
+    "porque": "Two bands and a circle. Harold Thomas, a Luritja artist, designed the flag for the land rights movement, and it was first raised on July 9, 1971, in Adelaide. Black is the Aboriginal people, red is the earth and yellow is the sun. In 1995 it became an official flag of Australia. The artist held the copyright until 2022, when it passed to the Australian government, and today the design can be freely reproduced (only the making of the flags themselves is under exclusive license). Three shapes, three colors and a whole country inside."
+  },
+  "bandeira-tino-rangatiratanga": {
+    "slug": "tino-rangatiratanga-flag",
+    "titulo": "Tino Rangatiratanga flag",
+    "pais": "New Zealand",
+    "porque": "A white koru runs between black and red and curls up near the pole. Hiraina Marsden, Jan Dobson and Linda Munn designed the flag in 1989, for the group Te Kawariki, and it was first shown in public on Waitangi Day 1990. The name speaks of Māori sovereignty. In 2009, a consultation on what the national Māori flag should be drew 1,200 submissions, and 80% chose this one. A single curve, and nobody mistakes it for anything else.",
+    "resumo": "A white koru runs between black and red. Hiraina Marsden, Jan Dobson and Linda Munn designed the national Māori flag in 1989."
+  },
+  "wunala-dreaming": {
+    "titulo": "Wunala Dreaming",
+    "pais": "Australia",
+    "porque": "A whole Boeing 747 covered in Aboriginal art. Balarinji, the studio of John Moriarty, a Yanyuwa man, and Ros Moriarty, created the livery for Qantas in 1994. Wunala means kangaroo in the Yanyuwa language, and the design follows the tracks of the kangaroo spirit ancestors, who lead the people to water and food. To reach the plane, the art was enlarged a hundred times and became 2 km of paper, with 67 patterns and 1,324 irregular dots. It flew on one aircraft until 2003 and on another, the one in the photo, until 2011."
+  },
+  "te-ara-i-whiti": {
+    "titulo": "Te Ara I Whiti (Lightpath)",
+    "cliente": "NZ Transport Agency, Auckland Transport and Auckland Council",
+    "pais": "New Zealand",
+    "porque": "An abandoned motorway off-ramp, in Auckland, turned into a hot-pink cycleway. The pink refers to the heartwood of the tōtara, a native tree. More than 300 LED boxes run along the path and respond to whoever goes by, which explains the name: path of light, in Māori. Māori artist Katz Maihi engraved the plates on the barrier and made the 27-meter artwork that turns the pink back into asphalt. It opened in December 2015 and, the following year, took the spatial Purple Pin at the Best Design Awards."
+  },
+  "selva-mae-do-rio-menino": {
+    "titulo": "Selva Mãe do Rio Menino",
+    "cliente": "CURA, urban art circuit",
+    "pais": "Brazil",
+    "porque": "The forest is the mother, and the river is the boy in her arms. Daiara Tukano, an artist of the Tukano people, painted them both on the side of the Levy building, on Avenida Amazonas, in Belo Horizonte, 48 meters high by 28 wide. That is more than a thousand square meters of flat color and graphic pattern, made to be read from across the avenue. The mural was created for CURA, the city’s urban art circuit, and is often described as the largest ever painted by an Indigenous artist.",
+    "resumo": "The forest is the mother, and the river is the boy in her arms: a mural of over a thousand square meters by Daiara Tukano, in Belo Horizonte."
+  },
+  "kapewe-pukeni": {
+    "titulo": "Kapewë Pukeni",
+    "pais": "Brazil",
+    "porque": "The façade of the Central Pavilion at the 2024 Venice Biennale, painted by MAHKU, the Huni Kuin Artists Movement, from Acre, in the Brazilian Amazon. The story is that of kapewë pukeni, the alligator bridge: to cross the Bering Strait, people ride on the back of an alligator, who asks for food in return. Around 750 square meters of pattern, animals and plants climb the columns and cover even the ceiling of the entrance. The collective has existed since 2013 and paints the chants and myths of its people."
   }
 }

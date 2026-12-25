@@ -1,5 +1,200 @@
 [
   {
+    "slug": "murais-de-bonampak",
+    "titulo": "Murais de Bonampak",
+    "autoria": [
+      "Artistas maias"
+    ],
+    "cliente": "Corte de Bonampak",
+    "ano": 790,
+    "epoca": "c. 790",
+    "pais": "México",
+    "disciplinas": [
+      "belas-artes"
+    ],
+    "esteticas": [
+      "arte-maia"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Bonampak",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Bonampak_painting.jpg",
+    "foto": {
+      "autor": "Jacob Rus",
+      "licenca": "CC BY-SA 2.0",
+      "recortada": true
+    },
+    "cor": "#6B4A33",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Bonampak",
+      "https://en.wikipedia.org/wiki/Ancient_Maya_art"
+    ],
+    "porque": "Três salas com as paredes e os tetos cobertos de pintura, em Chiapas, no México, por volta do ano 790. A leitura segue uma ordem: a corte se veste e dança, vem a batalha, e a última sala fecha com mais dança e um ritual. São 281 figuras humanas, um terço delas com o nome escrito ao lado. Os primeiros visitantes de fora só chegaram em 1946, quando os lacandones, um povo maia da região, ainda iam rezar nos templos. É pintura, é crônica da corte e é uma aula de narrativa em sequência."
+  },
+  {
+    "slug": "urna-marajoara",
+    "titulo": "Urna funerária marajoara",
+    "autoria": [
+      "Ceramistas marajoaras"
+    ],
+    "cliente": "Povo marajoara",
+    "ano": 1000,
+    "epoca": "1000 a 1250",
+    "pais": "Brasil",
+    "disciplinas": [
+      "artesanato"
+    ],
+    "esteticas": [
+      "arte-indigena-brasileira"
+    ],
+    "selos": [
+      "classico",
+      "brasil"
+    ],
+    "link": "https://commons.wikimedia.org/wiki/File:Burian_urn,_AD_1000-1250,_Marajoara_culture_-_AMNH_-_DSC06177.JPG",
+    "foto": {
+      "autor": "Daderot",
+      "licenca": "CC0",
+      "recortada": true
+    },
+    "cor": "#8C7A52",
+    "fontes": [
+      "https://pt.wikipedia.org/wiki/Cultura_marajoara",
+      "https://commons.wikimedia.org/wiki/File:Burian_urn,_AD_1000-1250,_Marajoara_culture_-_AMNH_-_DSC06177.JPG"
+    ],
+    "porque": "Uma urna funerária da Ilha de Marajó, no Pará, com rosto, braços e um desenho que acompanha cada curva do barro. De longe, é uma pessoa. De perto, são espirais, faixas e linhas que se encaixam sem deixar vazio. O povo marajoara viveu na foz do Amazonas entre os anos 400 e 1400, em casas erguidas sobre morros artificiais, a salvo das cheias. As urnas guardavam os restos de pessoas importantes, e é com esse respeito que a peça deve ser vista. Hoje ela está no Museu Americano de História Natural, em Nova York."
+  },
+  {
+    "slug": "codice-de-dresden",
+    "titulo": "Códice de Dresden",
+    "autoria": [
+      "Escribas maias"
+    ],
+    "cliente": "Não identificado",
+    "ano": 1300,
+    "epoca": "c. 1300 (data discutida)",
+    "pais": "México",
+    "disciplinas": [
+      "design-editorial"
+    ],
+    "esteticas": [
+      "arte-maia"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex",
+    "origemPrint": "https://digital.slub-dresden.de/werkansicht/dlf/2967/1",
+    "foto": {
+      "autor": "SLUB Dresden",
+      "licenca": "dominio-publico",
+      "recortada": true
+    },
+    "cor": "#B9AFA0",
+    "fontes": [
+      "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex",
+      "https://en.wikipedia.org/wiki/Dresden_Codex"
+    ],
+    "porque": "Um dos quatro livros maias que chegaram até nós. São 39 folhas de casca de árvore, dobradas em sanfona, que abertas passam de três metros e meio. A página tem borda vermelha, costuma se dividir em três faixas e combina glifos, números em pontos e barras e figuras de deuses. Diagramação de livro técnico, com tabelas de Vênus e dos eclipses. Foi peça-chave para decifrar a escrita maia. A data é discutida: a biblioteca de Dresden fala em algo entre 1300 e 1521, e outros estudos apontam para antes. A própria biblioteca diz que o livro vem de um contexto colonial e pesquisa como ele chegou à Europa."
+  },
+  {
+    "slug": "quipu-inca",
+    "titulo": "Quipu inca",
+    "autoria": [
+      "Quipucamayocs incas"
+    ],
+    "cliente": "Administração inca",
+    "ano": 1400,
+    "epoca": "c. 1400 a 1532",
+    "pais": "Peru",
+    "disciplinas": [
+      "visualizacao-de-dados",
+      "artesanato"
+    ],
+    "esteticas": [
+      "arte-inca"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.clevelandart.org/art/1940.469",
+    "foto": {
+      "autor": "The Cleveland Museum of Art",
+      "licenca": "CC0"
+    },
+    "cor": "#D9C3A3",
+    "fontes": [
+      "https://www.clevelandart.org/art/1940.469",
+      "https://en.wikipedia.org/wiki/Quipu"
+    ],
+    "porque": "Um banco de dados feito de cordão. O Império Inca registrava censos, impostos e calendário em fios com nós: a posição do nó dá o valor, em sistema decimal, e a cor e a ordem dos fios dizem do que se trata. Quem lia eram os quipucamayocs, especialistas no assunto. O que os pesquisadores entenderam até hoje são quase só números, e pode haver mais do que contas ali. Este está no Museu de Arte de Cleveland e, aberto em leque, já parece um gráfico.",
+    "resumo": "Um banco de dados feito de cordão: nos quipus, o Império Inca registrava censos, impostos e calendário com nós, cores e ordem."
+  },
+  {
+    "slug": "machu-picchu",
+    "titulo": "Machu Picchu",
+    "autoria": [
+      "Construtores incas"
+    ],
+    "cliente": "Pachacuti (atribuído)",
+    "ano": 1450,
+    "epoca": "c. 1450",
+    "pais": "Peru",
+    "disciplinas": [
+      "arquitetura",
+      "paisagismo"
+    ],
+    "esteticas": [
+      "arte-inca"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.machupicchu.gob.pe/",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.2.jpg",
+    "foto": {
+      "autor": "Martin St-Amant",
+      "licenca": "CC BY-SA 3.0",
+      "recortada": true
+    },
+    "cor": "#5E5A3C",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "https://en.wikipedia.org/wiki/Inca_architecture"
+    ],
+    "porque": "Uma cidade inca encaixada numa crista dos Andes, a cerca de 2.430 metros de altitude. As melhores paredes são de pedra cortada e encaixada sem argamassa, com portas e nichos em forma de trapézio. Os terraços fazem três trabalhos ao mesmo tempo: plantam, drenam a chuva e seguram a encosta. A obra é atribuída ao imperador Pachacuti, por volta de 1450, e testes de carbono-14 publicados em 2021 indicam gente ali já por volta de 1420. Em vez de aplainar a montanha, o projeto começa por ela."
+  },
+  {
+    "slug": "tunica-de-tocapus",
+    "titulo": "Túnica de tocapus",
+    "autoria": [
+      "Tecelãs incas"
+    ],
+    "cliente": "Imperador inca",
+    "ano": 1500,
+    "epoca": "séculos XV a XVI",
+    "pais": "Peru",
+    "disciplinas": [
+      "design-textil",
+      "design-de-superficie"
+    ],
+    "esteticas": [
+      "arte-inca"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.harvardmagazine.com/2024/07/woven-tunic-inca-textile",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Tupa-inca-tunic.png",
+    "cor": "#A33A22",
+    "fontes": [
+      "https://www.harvardmagazine.com/2024/07/woven-tunic-inca-textile",
+      "https://en.wikipedia.org/wiki/Tocapu"
+    ],
+    "porque": "Uma túnica inca inteira coberta de tocapus, os pequenos quadros geométricos que marcavam poder. Só quem tecia para o Estado podia fazê-los, e só o imperador podia vestir todos de uma vez. Um estudo recente viu nela o trabalho de duas mulheres, uma mestra e uma aprendiz, porque um lado é mais preciso que o outro, e propõe a data de 1528 a 1533, já na conquista espanhola. A borda bordada ficou por terminar. É um sistema modular completo: grade fixa, repertório limitado e uma combinação que não cansa o olho."
+  },
+  {
     "slug": "coca-cola",
     "titulo": "Logo da Coca-Cola",
     "autoria": [
@@ -30,6 +225,39 @@
       "https://www.creativebloq.com/news/coca-cola-logo-history"
     ],
     "porque": "A assinatura da Coca-Cola, escrita por Frank Mason Robinson, contador e sócio de John Pemberton, que também deu o nome à bebida. No primeiro anúncio, de maio de 1886, o nome saiu em letra comum de jornal, com serifa e ponto final. Robinson achava que os dois C ficariam bem na propaganda e adaptou a caligrafia spenceriana, usada na correspondência comercial da época. A empresa conta essa história a partir de 1886; o registro da marca nos Estados Unidos declara o uso desde junho de 1887. O desenho passou por ajustes, e continua reconhecível de longe."
+  },
+  {
+    "slug": "te-whare-runanga",
+    "titulo": "Te Whare Rūnanga",
+    "autoria": [
+      "Entalhadores maori"
+    ],
+    "cliente": "Waitangi Treaty Grounds",
+    "ano": 1940,
+    "pais": "Nova Zelândia",
+    "disciplinas": [
+      "arquitetura",
+      "artesanato"
+    ],
+    "esteticas": [
+      "arte-maori"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.waitangi.org.nz/visit/te-whare-runanga",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:NZL-waitangi-te_whare_runanga.JPG",
+    "foto": {
+      "autor": "Bgabel",
+      "licenca": "CC BY-SA 3.0",
+      "recortada": true
+    },
+    "cor": "#5A2416",
+    "fontes": [
+      "https://www.waitangi.org.nz/visit/te-whare-runanga"
+    ],
+    "porque": "A casa de reunião entalhada de Waitangi, na Nova Zelândia, aberta em 6 de fevereiro de 1940, cem anos depois da primeira assinatura do tratado entre os maori e a Coroa britânica. Os entalhes começaram em 1934 e reúnem estilos de iwi (tribos) de todo o país. A arquitetura é um corpo: a viga mestra é a coluna, os caibros são as costelas e o poste central é o coração. Em geral esse corpo é o de um ancestral; aqui, ele representa a união de todos os maori.",
+    "resumo": "A casa de reunião entalhada de Waitangi, na Nova Zelândia, aberta em 1940. A arquitetura é um corpo, com coluna, costelas e coração."
   },
   {
     "slug": "botafogo",
@@ -1039,6 +1267,34 @@
     "porque": "Em 1971, Raymond Loewy tirou o nome de dentro da concha da Shell, engrossou o contorno e deixou só sete linhas. O primeiro logo da empresa, de 1900, era um mexilhão, trocado quatro anos depois por uma vieira que foi mudando aos poucos. Em 1964, a Shell convidou quatro designers para modernizar a imagem: Yusaku Kamekura, FHK Henrion, Karl Gerstner e Loewy. O pedido era que a concha fosse igual em qualquer lugar do mundo, do posto ao navio. A de Loewy levou seis anos para ficar pronta e dispensou o nome: hoje ela trabalha sozinha, em amarelo e vermelho."
   },
   {
+    "slug": "bandeira-aborigene",
+    "titulo": "Bandeira aborígene",
+    "autoria": [
+      "Harold Thomas"
+    ],
+    "cliente": "Movimento pelos direitos à terra",
+    "ano": 1971,
+    "pais": "Austrália",
+    "disciplinas": [
+      "design-grafico"
+    ],
+    "esteticas": [
+      "arte-aborigene"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://aiatsis.gov.au/explore/aboriginal-flag",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Australian_Aboriginal_Flag.svg",
+    "cor": "#CC0000",
+    "fontes": [
+      "https://aiatsis.gov.au/explore/aboriginal-flag",
+      "https://en.wikipedia.org/wiki/Australian_Aboriginal_flag"
+    ],
+    "porque": "Duas faixas e um círculo. Harold Thomas, artista do povo luritja, desenhou a bandeira para o movimento pelos direitos à terra, e ela subiu pela primeira vez em 9 de julho de 1971, em Adelaide. O preto é o povo aborígene, o vermelho é a terra e o amarelo é o sol. Em 1995, virou bandeira oficial da Austrália. O direito autoral foi do artista até 2022, quando passou para o governo australiano, e hoje o desenho pode ser reproduzido livremente (só a fabricação das bandeiras segue com licença exclusiva). Três formas, três cores e um país inteiro dentro.",
+    "resumo": "Duas faixas e um círculo: a bandeira que Harold Thomas, artista luritja, desenhou para o movimento pelos direitos à terra, em 1971."
+  },
+  {
     "slug": "besiktas",
     "titulo": "Águia do Beşiktaş",
     "autoria": [
@@ -1675,6 +1931,36 @@
     "porque": "De longe, duas formas brancas dentro de um círculo preto. De perto, cada borda é uma fila de rostos de perfil, um embaixo do outro. Shigeo Fukuda, conhecido como o Escher japonês, fez carreira com imagens que mudam quando a gente olha de novo. O Logobook registra o cliente como Sukuwall Kojimachi, um hotel, que é como a palavra Square soa em japonês. Tudo indica que é o Square Kojimachi, na frente da estação Yotsuya, em Tóquio, hoje um espaço para festas e reuniões."
   },
   {
+    "slug": "bandeira-tino-rangatiratanga",
+    "titulo": "Bandeira Tino Rangatiratanga",
+    "autoria": [
+      "Hiraina Marsden",
+      "Jan Dobson",
+      "Linda Munn"
+    ],
+    "cliente": "Te Kawariki",
+    "ano": 1989,
+    "pais": "Nova Zelândia",
+    "disciplinas": [
+      "design-grafico"
+    ],
+    "esteticas": [
+      "arte-maori"
+    ],
+    "selos": [
+      "classico"
+    ],
+    "link": "https://www.toiiho.org.nz/artists/linda-munn",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Tino_Rangatiratanga_Maori_sovereignty_movement_flag.svg",
+    "cor": "#CC0000",
+    "fontes": [
+      "https://www.toiiho.org.nz/artists/linda-munn",
+      "https://en.wikipedia.org/wiki/Tino_Rangatiratanga_flag",
+      "https://en.wikipedia.org/wiki/Koru"
+    ],
+    "porque": "Um koru branco corre entre o preto e o vermelho e se enrola perto do mastro. Hiraina Marsden, Jan Dobson e Linda Munn desenharam a bandeira em 1989, para o grupo Te Kawariki, e ela apareceu em público no Dia de Waitangi de 1990. O nome fala da soberania maori. Em 2009, uma consulta sobre qual deveria ser a bandeira nacional maori recebeu 1.200 respostas, e 80% escolheram esta. Uma curva só, e ninguém confunde."
+  },
+  {
     "slug": "uefa-champions-league",
     "titulo": "Bola de estrelas da UEFA Champions League",
     "autoria": [
@@ -1763,6 +2049,37 @@
       "https://en.wikipedia.org/wiki/PlayStation"
     ],
     "porque": "O símbolo do PlayStation, de Manabu Sakamoto, criado em 1994 para o primeiro console da Sony. O P fica de pé e o S se deita no chão, como uma sombra: duas letras planas que juntas ganham profundidade. A novidade do aparelho eram os gráficos em 3D, e Sakamoto quis passar essa ideia sem dar espessura às letras, só com uma ilusão de ótica discreta. As cores são quatro que todo mundo sabe nomear: vermelho, amarelo, verde e azul. Antes desta, ele desenhou muitas outras versões."
+  },
+  {
+    "slug": "wunala-dreaming",
+    "titulo": "Wunala Dreaming",
+    "autoria": [
+      "Balarinji"
+    ],
+    "cliente": "Qantas",
+    "ano": 1994,
+    "pais": "Austrália",
+    "disciplinas": [
+      "design-de-superficie"
+    ],
+    "esteticas": [
+      "arte-aborigene"
+    ],
+    "selos": [],
+    "link": "https://www.balarinji.com.au/projects/qantas-balarinji-flying-art-series/",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Qantas_Boeing_747-438-ER_VH-OEJ_%22Wunala_Dreaming%22_(24062968631).jpg",
+    "foto": {
+      "autor": "Kambui",
+      "licenca": "CC BY 2.0",
+      "recortada": true
+    },
+    "cor": "#C8202A",
+    "fontes": [
+      "https://www.qantas.com/en-au/onboard/fleet/flying-art",
+      "https://www.balarinji.com.au/projects/qantas-balarinji-flying-art-series/"
+    ],
+    "porque": "Um Boeing 747 inteiro coberto de arte aborígene. O Balarinji, estúdio de John Moriarty, do povo yanyuwa, e de Ros Moriarty, criou a pintura para a Qantas em 1994. Wunala é canguru na língua yanyuwa, e o desenho segue os caminhos dos ancestrais cangurus, que levam o povo até a água e a comida. Para chegar ao avião, a arte foi ampliada cem vezes e virou 2 km de papel, com 67 padrões e 1.324 pontos irregulares. Voou num avião até 2003 e em outro, o da foto, até 2011.",
+    "resumo": "Um Boeing 747 inteiro coberto de arte aborígene, criado pelo Balarinji para a Qantas em 1994. Wunala é canguru na língua yanyuwa."
   },
   {
     "slug": "fh-daglarca",
@@ -2730,6 +3047,46 @@
     ],
     "porque": "Quem já estudou para o Enem conhece a mesa: equação de um lado, filósofo do outro, prova chegando. A Descomplica, empresa brasileira de educação online, quis que essa mesa fosse mais divertida. Victor Sahate chegou em 2015 como diretor de criação e refez a comunicação com os estúdios Relâmpago e Cajamanga, do logo e da tipografia ao material das aulas. Na imagem, uma letra inclinada, com ginga de letra feita à mão, dá o mesmo ritmo à fórmula e à lista de pensadores, em cima de recortes que parecem fita adesiva. A meta era fazer do estudo uma experiência épica. Durkheim nunca pareceu tão animado para uma segunda-feira.",
     "resumo": "A Descomplica, de educação on-line, queria uma mesa de estudo mais divertida. Victor Sahate renovou a marca com Relâmpago e Cajamanga."
+  },
+  {
+    "slug": "te-ara-i-whiti",
+    "titulo": "Te Ara I Whiti (Lightpath)",
+    "autoria": [
+      "Monk Mackenzie",
+      "LandLAB",
+      "GHD",
+      "Novare Design",
+      "Katz Maihi"
+    ],
+    "cliente": "NZ Transport Agency, Auckland Transport e Auckland Council",
+    "ano": 2015,
+    "pais": "Nova Zelândia",
+    "disciplinas": [
+      "paisagismo",
+      "arquitetura"
+    ],
+    "esteticas": [
+      "arte-maori",
+      "neon-noturno"
+    ],
+    "selos": [
+      "premiado"
+    ],
+    "link": "https://www.landlab.studio/work/te-ara-i-whiti-light-path",
+    "origemPrint": "https://commons.wikimedia.org/wiki/File:Lightpath,_Auckland_PA02.jpg",
+    "foto": {
+      "autor": "Paora",
+      "licenca": "CC0",
+      "recortada": true
+    },
+    "cor": "#23263A",
+    "fontes": [
+      "https://designersinstitute.nz/case-study/lightpathakl",
+      "https://www.landlab.studio/work/te-ara-i-whiti-light-path",
+      "https://exploreauckland.nz/cycling-at-te-ara-i-whiti-lightpath-auckland",
+      "https://en.wikipedia.org/wiki/Nelson_Street_Cycleway"
+    ],
+    "porque": "Uma saída de rodovia abandonada, em Auckland, que virou ciclovia rosa-choque. O rosa lembra o cerne da madeira do tōtara, árvore nativa do país. Mais de 300 caixas de LED acompanham a pista e reagem a quem passa, e daí vem o nome: caminho de luz, em maori. O artista maori Katz Maihi gravou desenhos nas placas da mureta e criou a arte de 27 metros que faz o rosa voltar a ser asfalto. Abriu em dezembro de 2015 e, no ano seguinte, levou o Purple Pin de projetos espaciais do Best Design Awards."
   },
   {
     "slug": "spotify-wrapped",
@@ -5132,6 +5489,39 @@
     ],
     "porque": "Dá vontade de comprar ingresso, mas os shows não estão à venda. Dope Sound é um conceito de identidade e de site para um selo musical, publicado em março de 2020 por Abstract Logic, de Moscou, e Oris Sheol, de Tula, na Rússia. É tudo em preto e branco. O ponto de partida é um círculo fatiado e repetido, como uma onda sonora vista de perto, e dele saem os padrões de ingressos, cartazes, discos de vinil e um aplicativo em que as capas dos álbuns também viram círculos. Nesta imagem, cada ingresso tem um desenho próprio: triângulos, grades, meias-luas e listras que começam a vibrar quando o olho tenta parar nelas. É op art com horário marcado e código de barras. O sistema se sustenta porque a regra é curta e as variações são muitas, e por isso até um monte de ingressos misturados parece da mesma família. Só não tente passar o código de barras na portaria.",
     "resumo": "Dope Sound é um conceito de identidade e de site para um selo musical, feito por Abstract Logic, de Moscou, e Oris Sheol, de Tula."
+  },
+  {
+    "slug": "selva-mae-do-rio-menino",
+    "titulo": "Selva Mãe do Rio Menino",
+    "autoria": [
+      "Daiara Tukano"
+    ],
+    "cliente": "CURA, Circuito Urbano de Arte",
+    "ano": 2020,
+    "pais": "Brasil",
+    "disciplinas": [
+      "arte-urbana"
+    ],
+    "esteticas": [
+      "arte-indigena-brasileira",
+      "muralismo"
+    ],
+    "selos": [
+      "brasil"
+    ],
+    "link": "https://www.socioambiental.org/noticias-socioambientais/daiara-tukano-celebrar-ancestralidade-e-desenhar-o-mundo",
+    "foto": {
+      "autor": "Caio Flávio/Área de Serviço",
+      "recortada": true
+    },
+    "cor": "#2F55B8",
+    "fontes": [
+      "https://www.socioambiental.org/noticias-socioambientais/daiara-tukano-celebrar-ancestralidade-e-desenhar-o-mundo",
+      "https://www.premiopipa.com/daiara-tukano/",
+      "https://abra.com.br/artigos/daiara-tukano-autora-do-maior-mural-de-um-artista-indigena-no-mundo"
+    ],
+    "porque": "A floresta é a mãe, e o rio é o filho no colo. Daiara Tukano, artista do povo Tukano, pintou os dois na lateral do Edifício Levy, na Avenida Amazonas, em Belo Horizonte, com 48 metros de altura por 28 de largura. São mais de mil metros quadrados de cor chapada e grafismo, para ler do outro lado da avenida. O mural foi feito para o CURA, o circuito de arte urbana da cidade, e costuma ser apresentado como o maior já pintado por uma artista indígena no mundo.",
+    "resumo": "A floresta é a mãe, e o rio é o filho no colo: mural de Daiara Tukano com mais de mil metros quadrados, em Belo Horizonte."
   },
   {
     "slug": "c40",
@@ -8694,6 +9084,35 @@
       "https://axeldurand.eu/work/clement-cases"
     ],
     "porque": "O designer de tipos e diretor de arte francês, que trabalha em Londres, desenhou o próprio site, e Axel Durand o programou. Abre com o monograma CC em preto e branco e passa a duas colunas de imagens dos projetos, como as fontes e letterings que ele fez, que correm em sentidos opostos, sem fim; o texto é todo monoespaçado, e cruzes de linha fina fazem as vezes de botões."
+  },
+  {
+    "slug": "kapewe-pukeni",
+    "titulo": "Kapewë Pukeni",
+    "autoria": [
+      "MAHKU"
+    ],
+    "cliente": "La Biennale di Venezia",
+    "ano": 2024,
+    "pais": "Brasil",
+    "disciplinas": [
+      "arte-urbana",
+      "belas-artes"
+    ],
+    "esteticas": [
+      "arte-indigena-brasileira"
+    ],
+    "selos": [
+      "brasil",
+      "atual"
+    ],
+    "link": "https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/mahku-movimento-dos-artistas-huni-kuin",
+    "cor": "#1F4E8C",
+    "fontes": [
+      "https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/mahku-movimento-dos-artistas-huni-kuin",
+      "https://en.wikipedia.org/wiki/Mahku_-_Huni_Kuin_Artists_Movement",
+      "https://masp.org.br/exposicoes/mahku-miracoes"
+    ],
+    "porque": "A fachada do Pavilhão Central da Bienal de Veneza de 2024, pintada pelo MAHKU, o Movimento dos Artistas Huni Kuin, do Acre. A história é a de kapewë pukeni, a ponte-jacaré: para atravessar o Estreito de Bering, as pessoas pegam carona nas costas de um jacaré, em troca de comida. São cerca de 750 metros quadrados de grafismo, bicho e planta, que sobem pelas colunas e cobrem até o teto da entrada. O coletivo existe desde 2013 e pinta os cantos e os mitos do seu povo."
   },
   {
     "slug": "visit-south-bank",

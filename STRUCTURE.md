@@ -175,7 +175,7 @@ Candidatos para depois do lançamento: podcasts, newsletters, museus e acervos, 
 
 Cada projeto leva de **1 a 3 estéticas**, a principal primeiro. As pessoas herdam as estéticas recorrentes dos projetos delas (cálculo automático). Cada estética tem um verbete no glossário, e o verbete mostra sozinho todas as obras do catálogo que a usam.
 
-São 177 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
+São 182 estéticas em 11 grupos, todas com verbete checado em fontes (dezembro de 2026). Estética nova só entra com verbete pronto.
 
 **1. Antes de 1900:** Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts
 
@@ -196,6 +196,10 @@ São 177 estéticas em 10 grupos, todas com verbete checado em fontes (dezembro 
 **9. Atitude e tom:** Maximalismo · Rústico · Artesanal / handmade · Wabi-sabi · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Retrofuturismo · Brega / kitsch · Vernacular popular brasileiro (letreiros pintados à mão) · Tropical · Neon noturno · Corporativo · Lúdico
 
 **10. Fotografia:** Analógico · Flash direto · Cinematográfico · Alto contraste · Preto e branco · Dupla exposição · Pastel / dreamy · Documental · Boudoir · Portrait · Still life
+
+**11. Povos originários:** Arte aborígene · Arte maori · Arte inca · Arte maia · Arte indígena brasileira
+
+Regras deste grupo: são povos vivos, com muitos estilos dentro de cada nome. O verbete diz isso, não explica o que é sagrado ou secreto e não faz piada com a cultura (a piada é com a vida do designer). A obra credita quem fez e o povo; sem nome registrado, o crédito é coletivo ("Escribas maias").
 
 Fontes para semear: os 50 movimentos e as 63 técnicas da Biblioteca de Arte e os 38 termos da Biblioteca de Design.
 
@@ -282,7 +286,9 @@ Projetos e Pessoas não mostram número (desde 2026-12-12). A etiqueta azul da s
   "print": "mastercard-2016.png",
   "print_antes": "mastercard-2016-antes.png", // só em redesign
   "decada": true,                         // opcional: `ano` é o começo da década e o site mostra "anos 1960"
+  "epoca": "c. 790",                      // opcional, nos dois idiomas: data aproximada de obra antiga; é o que o site mostra, e `ano` só dá a posição na lista
   "origemPrint": "https://…",            // opcional: de onde veio a imagem, quando não é print do link; a legenda usa o domínio dela
+  "foto": { "autor": "Jacob Rus", "licenca": "CC BY-SA 2.0", "recortada": true }, // opcional: a imagem é fotografia de outra pessoa; a legenda credita e leva à licença e à página da foto
   "alt": { "pt": "…", "en": "…" },
   "foco": "50% 40%",                     // ponto focal do recorte nas grades
   "porque": { "pt": "…", "en": "…" },     // duas frases, preciso; a piada não mora aqui
@@ -465,7 +471,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 
 **No lançamento**
 - Prancheta infinita na home (§10)
-- Listagens com filtros por família, disciplina, estética, selo, década e país. Os filtros ficam no endereço, então qualquer recorte vira link.
+- Listagens com filtros por família, disciplina, estética, selo, década e país. Os filtros ficam no endereço, então qualquer recorte vira link. Em Projetos, a partir de telas médias, as 52 disciplinas ficam sempre à vista, em lista por área, como na página inicial; no celular, a área aberta mostra as suas disciplinas.
 - Ficha de projeto em formato de etiqueta de museu, com obras relacionadas (mesma autoria, mesma estética)
 - Pessoas filtráveis pelas mesmas áreas do catálogo: as 10 famílias, as 52 disciplinas e as estéticas. Os filtros são os mesmos componentes de Projetos (`src/islands/filtros.jsx`), também guardados no endereço, e o logo completa a frase do mesmo jeito.
   - **Ranking** (desde 2026-12-23): página dentro de Pessoas, com atalho no alto da lista. Conta quantas obras do catálogo cada estúdio e cada designer assina, a partir da autoria das fichas (`ranking()`, em `src/lib/dados.js`), e se refaz a cada build. Só entra quem tem duas obras ou mais; empate divide a posição. Filiais e nomes antigos de uma mesma agência se juntam em `escritorios`, no `src/data/autoria.json`. Ficam fora "Autoria não identificada" e as equipes internas. A página diz que a conta mede presença, não talento.
@@ -1065,3 +1071,10 @@ gef/
   - **Campo novo `decada`:** com `"decada": true`, `ano` guarda o começo da década (1960) e o site mostra "anos 1960" ou "1960s". O JSON-LD não leva data nesse caso.
   - **Glossário:** entram Medianiz (Gutter) e Imagem sangrada (Full-bleed image), com figura; Sangria passa para Página e layout, ao lado de Margem. São 98 termos.
   - **Links externos:** links mortos ou errados de obras, fontes e dois livros trocados por páginas que abrem e dizem o que a ficha diz.
+- **2026-12-25, povos originários e disciplinas à vista:** a pedido do Julio, o glossário ganha arte aborígene, arte maori, arte inca, arte maia e arte indígena brasileira, num grupo novo, **Povos originários** (Indigenous peoples), o 11º. São 182 estéticas.
+  - **Obras:** entram treze, e o catálogo vai a 464: Murais de Bonampak, Urna funerária marajoara, Códice de Dresden, Quipu inca, Machu Picchu, Túnica de tocapus, Te Whare Rūnanga, Bandeira aborígene, Bandeira Tino Rangatiratanga, Wunala Dreaming, Te Ara I Whiti, Selva Mãe do Rio Menino e Kapewë Pukeni. Seis disciplinas que estavam vazias passam a ter obra: Belas artes, Arte urbana, Design têxtil, Design de superfície, Arquitetura e Paisagismo.
+  - **Campo novo `epoca`:** data aproximada em texto, nos dois idiomas. Com ela, o JSON-LD não leva data.
+  - **Campo novo `foto`:** quem fotografou, a licença e se a imagem foi recortada, porque as licenças Creative Commons pedem o crédito. A legenda da ficha mostra os três. As licenças aceitas estão em `licencas`, de `src/lib/dados.js`.
+  - **Lista nova `povos`,** em `src/data/autoria.json`: créditos coletivos de obras antigas. Aparecem na ficha, mas não em Pessoas nem no Ranking.
+  - **Datas discutidas:** a ficha do Códice de Dresden, a de Machu Picchu e a da Túnica de tocapus dizem quando as fontes discordam.
+  - **Filtros de Projetos:** as disciplinas ficam à vista, em lista por área, na mesma ordem da página inicial (`ListaDeAreas`, em `src/islands/filtros.jsx`). Pessoas segue com os filtros de antes.

@@ -361,6 +361,26 @@
   }
   .chip:hover { color: var(--color-papel); background: var(--color-linha); }
   .chip[aria-pressed="true"] { background: var(--color-papel); color: var(--color-breu); }
+
+  /* Filtros de Projetos em lista: área em cinza e disciplinas em texto, como na página inicial. */
+  .filtro-texto {
+    min-height: 30px;
+    margin-inline: -8px;
+    padding-inline: 8px;
+    border-radius: 3px;
+    font-size: 15px;
+    line-height: 1.3;
+    text-align: left;
+    color: var(--color-papel);
+    transition: color 0.2s, background-color 0.2s;
+  }
+  .filtro-texto.filtro-area { font-size: 14px; color: var(--color-grafite); }
+  .filtro-texto.filtro-vazio { color: var(--color-grafite); }
+  .filtro-texto .mono { color: var(--color-grafite); }
+  .filtro-texto:not(:disabled):hover { background: var(--color-linha); color: var(--color-papel); }
+  .filtro-texto:disabled { opacity: 0.45; }
+  .filtro-texto.filtro-texto[aria-pressed="true"], .filtro-texto.filtro-texto[aria-pressed="true"]:hover { background: var(--color-papel); color: var(--color-breu); }
+  .filtro-texto[aria-pressed="true"] .mono { color: inherit; }
 }
 
 /* Glossário: a estética procurada ganha a caixa de seleção da marca. */
@@ -420,7 +440,7 @@
    Sem categoria, um cursor pisca depois do "For". Abaixo de 1280 px o complemento desce
    para uma segunda linha menor, para caber ao lado do menu. */
 .logo[data-logo] { display: inline-flex; flex-direction: column; line-height: 1; }
-.logo-para { margin-top: 3px; font-size: 10px; color: var(--color-selecao); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.logo-para { margin-top: calc(3px - 0.35em); padding-top: 0.35em; font-size: 10px; color: var(--color-selecao); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .logo-para[hidden] { display: none; }
 .logo-para.digitando { animation: digitar 0.55s steps(var(--letras, 12), end) both; }
 @keyframes digitar { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }

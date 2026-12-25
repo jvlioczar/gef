@@ -70,8 +70,57 @@ export function useFiltros(familias, esteticas, extras = {}, selos = SEM_SELOS) 
   return { filtros, setFiltros, mudar, limpar, familiaDaDisciplina };
 }
 
-// As famílias sempre à vista; a família aberta mostra as suas disciplinas.
-export function FiltroArea({ lang, familias, filtros, setFiltros, mudar, contarFamilia, contarDisciplina }) {
+// Todas as áreas com as suas disciplinas, na mesma ordem da página inicial (pedido do Julio em 2026-12-25).
+// Escolher uma disciplina marca também a área dela, como já acontece quando o filtro vem pela URL.
+function ListaDeAreas({ lang, familias, filtros, setFiltros, mudar, contarFamilia, contarDisciplina }) {
+  const t = textos[lang];
+  const linha = 'grid grid-cols-[220px_minmax(0,1fr)] items-baseline gap-x-4 py-1';
+  const botao = 'filtro-texto';
+  const escolher = (f, d) => setFiltros((a) => (a.d === d ? { ...a, f: null, d: null } : { ...a, f, d }));
+  return (
+    <div className="hidden md:block">
+      <div className={linha}>
+        <button type="button" className={`${botao} justify-self-start`} aria-pressed={!filtros.f && !filtros.d} onClick={() => setFiltros((a) => ({ ...a, f: null, d: null }))}>
+          {t.filtros.todas}
+        </button>
+      </div>
+      {familias.map((f) => {
+        const total = contarFamilia(f.slug);
+        return (
+          <div key={f.slug} className={linha} role="group" aria-label={f.nome}>
+            <button type="button" className={`${botao} filtro-area justify-self-start`} aria-pressed={filtros.f === f.slug && !filtros.d} disabled={total === 0} onClick={() => (filtros.d ? setFiltros((a) => ({ ...a, f: f.slug, d: null })) : mudar('f', f.slug))}>
+              {f.nome} <span className="mono ml-1">{total}</span>
+            </button>
+            <div className="flex flex-wrap gap-x-5">
+              {f.disciplinas.map((d) => {
+                const quantas = contarDisciplina(d.slug);
+                return (
+                  <button key={d.slug} type="button" className={`${botao}${quantas ? '' : ' filtro-vazio'}`} aria-pressed={filtros.d === d.slug} onClick={() => escolher(f.slug, d.slug)}>
+                    {d.nome} <span className={quantas ? 'mono ml-1' : 'sr-only'}>{quantas || t.emCuradoria}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+// As famílias sempre à vista; a família aberta mostra as suas disciplinas. Com `aberta`, as disciplinas
+// ficam todas à vista a partir de telas médias; no celular, onde seriam uma parede de botões, continua assim.
+export function FiltroArea({ aberta = false, ...props }) {
+  if (!aberta) return <FiltroPorArea {...props} />;
+  return (
+    <>
+      <div className="flex flex-col gap-4 md:hidden"><FiltroPorArea {...props} /></div>
+      <ListaDeAreas {...props} />
+    </>
+  );
+}
+
+function FiltroPorArea({ lang, familias, filtros, setFiltros, mudar, contarFamilia, contarDisciplina }) {
   const t = textos[lang];
   const familiaAtual = familias.find((f) => f.slug === filtros.f);
   return (

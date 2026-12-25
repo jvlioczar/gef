@@ -31,6 +31,7 @@ export async function paraIlha(obra, largura = 720) {
     disciplinas: obra.disciplinas,
     esteticas: obra.esteticas,
     selos: obra.selos,
+    ...(obra.foto && { foto: true }),
     src: await versao(obra.print, largura),
     largura: obra.print?.width ?? null,
     altura: obra.print?.height ?? null,

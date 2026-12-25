@@ -1,5 +1,5 @@
 {
-  "_sobre": "Quem aparece na página Pessoas. A autoria das obras fica como foi creditada; aqui se diz o que é organização (marca, estúdio, empresa ou órgão, fora de Pessoas) e quais créditos de dupla viram duas pessoas. Equipes internas já ficam de fora pelo texto (equipe interna). \"escritorios\" junta, só no Ranking, os nomes diferentes de uma mesma agência (filial ou nome antigo).",
+  "_sobre": "Quem aparece na página Pessoas. A autoria das obras fica como foi creditada; aqui se diz o que é organização (marca, estúdio, empresa ou órgão, fora de Pessoas) e quais créditos de dupla viram duas pessoas. Equipes internas já ficam de fora pelo texto (equipe interna). \"escritorios\" junta, só no Ranking, os nomes diferentes de uma mesma agência (filial ou nome antigo). \"povos\" são créditos coletivos de obras antigas, sem nome registrado: aparecem na ficha, mas não em Pessoas nem no Ranking.",
   "organizacoes": [
     "&Something",
     "A Unified Whole",
@@ -270,7 +270,22 @@
     "Design Has No Name",
     "Satellite Design",
     "Browns",
-    "Sok"
+    "Sok",
+    "Balarinji",
+    "Monk Mackenzie",
+    "LandLAB",
+    "GHD",
+    "Novare Design",
+    "MAHKU"
+  ],
+  "povos": [
+    "Artistas maias",
+    "Ceramistas marajoaras",
+    "Escribas maias",
+    "Quipucamayocs incas",
+    "Construtores incas",
+    "Tecelãs incas",
+    "Entalhadores maori"
   ],
   "duplas": {
     "Kuntzel + Deygas": [

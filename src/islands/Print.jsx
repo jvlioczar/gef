@@ -9,7 +9,7 @@ export default function Print({ obra }) {
     return (
       <img
         src={obra.src}
-        alt={t.alt(obra.titulo, obra.autoria)}
+        alt={(obra.foto ? t.altFoto : t.alt)(obra.titulo, obra.autoria)}
         loading="lazy"
         decoding="async"
         draggable={false}

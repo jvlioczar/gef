@@ -1945,5 +1945,60 @@
     ],
     "piada": "Used to mean you forgot to wind the film.",
     "nota": "On film, you open the shutter twice without winding on. On a computer, it takes two layers and a blend mode."
+  },
+  "arte-aborigene": {
+    "epoca": "tens of thousands of years old, and very much alive",
+    "definicao": "The art of Australia’s Aboriginal peoples: painting on rock, bark, body and canvas, carving and weaving, with symbols that belong to each people.",
+    "sinais": [
+      "fine cross-hatching (rarrk) in bark paintings from Arnhem Land",
+      "fields of dots on Western Desert canvases, since the 1970s",
+      "ochers taken from the land itself, on bark and rock"
+    ],
+    "piada": "Tens of thousands of years of visual references. And you thought your moodboard was getting long.",
+    "nota": "There is no single style: symbols change from one people to the next, and not all Aboriginal art uses dots. Dot painting reached the world through the Papunya Tula cooperative, formed in 1972, and the dots also helped cover what is sacred and secret. The oldest reliably dated rock painting still in place in the country is about 17,300 years old. The art of Torres Strait Islander peoples is a separate tradition. Need this language in a project? Hire Aboriginal artists, with credit, a contract and a license."
+  },
+  "arte-maori": {
+    "epoca": "since the 14th century, and very much alive",
+    "definicao": "The art of the Māori people of Aotearoa New Zealand: carving (whakairo), painted patterns (kōwhaiwhai), woven panels and tattooing (tā moko), always in conversation with the ancestors.",
+    "sinais": [
+      "the koru, the spiral of an unfurling fern frond",
+      "figures carved in wood, with spirals across the surface",
+      "repeating patterns along the rafters of meeting houses"
+    ],
+    "piada": "A koru unfurls at its own pace. Try explaining that to a client on a Friday afternoon.",
+    "nota": "The koru stands for new life, growth, strength and peace. A meeting house often represents the body of an ancestor: the ridge beam is the backbone and the rafters are the ribs. Te Papa museum, in Wellington, holds carvings from the 1300s to the present day. Air New Zealand’s logo has carried a koru since 1973."
+  },
+  "arte-inca": {
+    "epoca": "15th and 16th centuries",
+    "definicao": "The art of the Inca Empire, in the Andes: stone, cloth, ceramics and metal worked out through geometry, tight joints and repetition.",
+    "sinais": [
+      "cut stones that fit together without mortar",
+      "doors, windows and niches shaped as trapezoids",
+      "tocapus: small geometric squares, side by side, woven into clothing"
+    ],
+    "piada": "Stone on stone, no mortar, still standing after the earthquakes. Your layout breaks when the headline gains a word.",
+    "nota": "The empire was called Tawantinsuyu, the land of four parts, in Quechua. Much has been lost: almost all the worked gold and silver was melted down during the Spanish conquest. The perfectly fitted stone was kept for important buildings, while many were made of fieldstone and adobe. The Incas were one chapter of a much longer Andean story, and Quechua peoples are alive today."
+  },
+  "arte-maia": {
+    "epoca": "peak from 250 to 950; the Maya people are still here",
+    "definicao": "The art of the Maya cities, in southern Mexico and Central America: stone and stucco reliefs, murals, ceramics and a glyph script that is drawing as much as writing.",
+    "sinais": [
+      "glyphs in blocks, read in columns two by two",
+      "numbers in dots and bars: a dot is one, a bar is five",
+      "Maya blue, a turquoise that has lasted for centuries"
+    ],
+    "piada": "The same word could be written several ways, all of them correct. Somewhere, a brand manual just fainted.",
+    "nota": "The Bonampak murals, from around 790, show court life, war and celebration across three fully painted rooms. Only four Maya books are known today, and the Dresden Codex was key to deciphering the script. Zero was drawn as a shell. More than 11 million people are Maya today, most of them in Guatemala and Mexico."
+  },
+  "arte-indigena-brasileira": {
+    "epoca": "from long before 1500 to the present day",
+    "definicao": "The art of Brazil’s Indigenous peoples: graphic patterns on bodies, ceramics and basketry and, today, signed canvases, murals and installations too.",
+    "sinais": [
+      "geometric patterns that change from one people to the next",
+      "red from annatto and black from genipap",
+      "the same pattern on the body, the basket and the pot"
+    ],
+    "piada": "391 peoples, each with its own visual language. And the brief just says “something tribal.”",
+    "nota": "Brazil’s 2022 census recorded 391 Indigenous peoples and 295 languages, so there is no single style. Kusiwa, the body painting and graphic art of the Wajãpi people, in Amapá, was listed as Brazilian heritage in 2002 and recognized by UNESCO the following year. In contemporary art, Jaider Esbell (1979–2021), of the Macuxi people, and Daiara Tukano both showed at the 34th Bienal de São Paulo. The word “art” itself came from outside: many of these peoples have no equivalent term."
   }
 }

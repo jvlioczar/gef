@@ -37,6 +37,15 @@ const slugsDisciplina = disciplinas.map((d) => d.slug);
 const slugsEstetica = esteticas.map((e) => e.slug);
 const slugUrl = z.string().regex(/^[a-z0-9-]+$/);
 
+// Licenças das fotografias, com o endereço do texto de cada uma.
+export const licencas = {
+  CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'dominio-publico': 'https://creativecommons.org/publicdomain/mark/1.0/',
+  'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
+  'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/',
+  'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/',
+};
+
 const Projeto = z.object({
   slug: slugUrl,
   titulo: z.string().min(1),
@@ -45,6 +54,8 @@ const Projeto = z.object({
   ano: z.number().int(),
   // Só a década é conhecida: `ano` guarda o começo dela (1960) e o site mostra "anos 1960".
   decada: z.literal(true).optional(),
+  // Data aproximada, para obra antiga ("c. 790"): é o que o site mostra; `ano` só dá a posição na lista.
+  epoca: z.string().min(1).optional(),
   pais: z.string().min(1),
   disciplinas: z.array(z.enum(slugsDisciplina)).min(1),
   esteticas: z.array(z.enum(slugsEstetica)).min(1).max(3),
@@ -53,6 +64,8 @@ const Projeto = z.object({
   captura: z.string().url().optional(),
   // De onde veio a imagem, quando não é um print do `link` (logos montados a partir da Wikimedia, por exemplo).
   origemPrint: z.string().url().optional(),
+  // Quando a imagem é uma fotografia de outra pessoa: quem fotografou e a licença (as Creative Commons pedem o crédito).
+  foto: z.object({ autor: z.string().min(1), licenca: z.enum(Object.keys(licencas)).optional(), recortada: z.literal(true).optional() }).optional(),
   cor: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   foco: z.string().optional(),
   // Fontes da ficha, como o link do prêmio de um Premiado. Aparecem pelo nome do site.
@@ -68,6 +81,7 @@ const ProjetoEn = z.object({
   titulo: z.string().min(1),
   autoria: z.array(z.string().min(1)).min(1).optional(),
   cliente: z.string().min(1).optional(),
+  epoca: z.string().min(1).optional(),
   pais: z.string().min(1),
   porque: z.string().min(40),
   resumo: z.string().optional(),
@@ -102,6 +116,7 @@ const verbetesEn = z.record(z.string(), VerbeteEn).parse(verbetesEnBrutos);
 
 for (const p of projetosBase) {
   if (!projetosEn[p.slug]) throw new Error(`Ficha sem versão em inglês (src/data/en/projetos.json): ${p.slug}`);
+  if (Boolean(p.epoca) !== Boolean(projetosEn[p.slug].epoca)) throw new Error(`Ficha ${p.slug}: a época existe num idioma e falta no outro`);
 }
 for (const v of verbetesBase) {
   const en = verbetesEn[v.slug];
@@ -149,17 +164,17 @@ for (const d of disciplinas) {
 
 // Pessoas: só gente. Organizações (marcas, estúdios, empresas, órgãos) e equipes internas ficam fora;
 // o crédito de uma dupla vira as duas pessoas. A autoria exibida nas obras não muda.
-const Autoria = z.object({ _sobre: z.string().optional(), organizacoes: z.array(z.string()), duplas: z.record(z.string(), z.array(z.string()).min(2)), escritorios: z.record(z.string(), z.string()) });
+const Autoria = z.object({ _sobre: z.string().optional(), organizacoes: z.array(z.string()), povos: z.array(z.string()), duplas: z.record(z.string(), z.array(z.string()).min(2)), escritorios: z.record(z.string(), z.string()) });
 const autoria = Autoria.parse(autoriaBruta);
 {
   const creditados = new Set(projetosBase.flatMap((p) => p.autoria));
-  const parados = [...autoria.organizacoes, ...Object.keys(autoria.duplas)].filter((n) => !creditados.has(n));
+  const parados = [...autoria.organizacoes, ...autoria.povos, ...Object.keys(autoria.duplas)].filter((n) => !creditados.has(n));
   if (parados.length) throw new Error(`src/data/autoria.json cita nomes que nenhuma obra credita: ${parados.join(', ')}`);
   const soltos = Object.entries(autoria.escritorios).flat().filter((n) => !autoria.organizacoes.includes(n));
   if (soltos.length) throw new Error(`src/data/autoria.json: escritório fora de organizacoes: ${soltos.join(', ')}`);
 }
 const pessoasDoCredito = (nome) => {
-  if (/equipe interna/.test(nome) || autoria.organizacoes.includes(nome)) return [];
+  if (/equipe interna/.test(nome) || autoria.organizacoes.includes(nome) || autoria.povos.includes(nome)) return [];
   return autoria.duplas[nome] ?? [nome];
 };
 // Os estúdios de um crédito, para o Ranking. Filial e nome antigo contam para a mesma agência.
@@ -262,7 +277,7 @@ function montar(lang) {
     const url = urlProjeto(lang, p.slug);
     return {
       ...p,
-      ano: p.decada ? (en ? `${p.ano}s` : `anos ${p.ano}`) : p.ano,
+      ano: p.epoca ?? (p.decada ? (en ? `${p.ano}s` : `anos ${p.ano}`) : p.ano),
       lang,
       url,
       // Projetos não têm número (pedido do Julio em 2026-12-12). A etiqueta azul da seleção

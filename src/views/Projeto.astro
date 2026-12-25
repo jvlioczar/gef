@@ -4,7 +4,7 @@ import { caber } from '../lib/titulos.js';
 import Base from '../layouts/Base.astro';
 import GradeObras from '../components/GradeObras.astro';
 import AntesDepois from '../islands/AntesDepois.jsx';
-import { dadosDe } from '../lib/dados.js';
+import { dadosDe, licencas } from '../lib/dados.js';
 import { descricaoDe } from '../lib/resumo.js';
 import { paraIlha, versao, versaoOg } from '../lib/imagens.js';
 import { tintaSobre } from '../islands/cor.js';
@@ -21,6 +21,7 @@ const grande = await versao(obra.print, 1600);
 const imagemOg = await versaoOg(obra.print);
 const descricao = descricaoDe(obra, lang === 'pt' ? 'Por' : 'By');
 const tinta = tintaSobre(obra.cor);
+const alt = obra.foto ? tt.print.altFoto(obra.titulo, obra.autoriaTexto) : tt.print.alt(obra.titulo, obra.autoriaTexto);
 const relacionadas = projetos
   .filter((p) => p.slug !== obra.slug)
   .map((p) => ({ p, pontos: p.esteticas.filter((e) => obra.esteticas.includes(e)).length * 2 + p.disciplinas.filter((d) => obra.disciplinas.includes(d)).length }))
@@ -35,7 +36,7 @@ const origem = obra.origemPrint ? new URL(obra.origemPrint).hostname.replace(/^w
 // Fontes (o prêmio de um Premiado, por exemplo) aparecem pelo nome do site, sem autor.
 const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 ---
-<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={descricao} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa} imagem={imagemOg} imagemAlt={tt.print.alt(obra.titulo, obra.autoriaTexto)} passos={[[tt.nav.projetos, rota(lang, 'projetos')], [obra.titulo, obra.href]]} ld={[paginaDaObra({ lang, obra, descricao, imagem: imagemOg, origem: Astro.site })]}>
+<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={descricao} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa} imagem={imagemOg} imagemAlt={alt} passos={[[tt.nav.projetos, rota(lang, 'projetos')], [obra.titulo, obra.href]]} ld={[paginaDaObra({ lang, obra, descricao, imagem: imagemOg, origem: Astro.site })]}>
   <article class="margem pt-8">
     <nav aria-label={t.caminho} class="mono flex gap-2 text-grafite">
       <a href={rota(lang, 'projetos')} class="hover:text-papel">{tt.nav.projetos}</a><span aria-hidden="true">/</span>
@@ -47,7 +48,7 @@ const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostn
         <div class="colorido relative mt-8">
           <div class="overflow-hidden rounded-[3px] bg-superficie" transition:name={`print-${obra.slug}`}>
             {grande ? (
-              <img src={grande} alt={tt.print.alt(obra.titulo, obra.autoriaTexto)} class="print block w-full" style={`background-color:${obra.corCarregando}`} width={obra.print.width} height={obra.print.height} />
+              <img src={grande} alt={alt} class="print block w-full" style={`background-color:${obra.corCarregando}`} width={obra.print.width} height={obra.print.height} />
             ) : (
               <div class="print @container flex aspect-[4/3] flex-col justify-end p-6" style={`background-color:${obra.cor};color:${tinta}`} role="img" aria-label={tt.print.pendenteRotulo(obra.titulo)}>
                 <span>
@@ -60,7 +61,13 @@ const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostn
           <span class="selecao" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="etiqueta-selecao" aria-hidden="true">{obra.arquivo}</span>
         </div>
-        {grande && <p class="mono mt-4 text-grafite">{t.printDe(origem)}</p>}
+        {grande && (obra.foto ? (
+          <p class="mono mt-4 text-grafite">
+            {t.fotoDe(obra.foto.autor, obra.foto.recortada)}{obra.foto.licenca && (<>, <a href={licencas[obra.foto.licenca]} target="_blank" rel="noopener license" class="sublinhado hover:text-selecao">{t.licenca(obra.foto.licenca)}</a></>)}, {t.fotoEm} <a href={obra.origemPrint ?? obra.link} target="_blank" rel="noopener" class="sublinhado hover:text-selecao">{origem}</a>. {t.dono}
+          </p>
+        ) : (
+          <p class="mono mt-4 text-grafite">{t.printDe(origem)}</p>
+        ))}
       </div>
 
       <div class="@container lg:col-span-5">

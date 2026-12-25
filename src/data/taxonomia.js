@@ -72,7 +72,7 @@ export const disciplinas = [
   { n: '25', slug: 'vibe-coding', nome: 'Vibe coding', familia: 'criacao-com-ia', en: 'Vibe coding' },
 ];
 
-// Estéticas em 10 grupos. O slug sai do nome (sem acento, minúsculo, hífens).
+// Estéticas em 11 grupos. O slug sai do nome (sem acento, minúsculo, hífens).
 const gruposBrutos = [
   ['antes-de-1900', 'Antes de 1900', 'Arte rupestre · Arte egípcia · Arte grega clássica · Arte romana · Arte bizantina · Arte islâmica · Gótico · Iluminura · Renascimento · Barroco · Rococó · Neoclassicismo · Romantismo · Realismo · Pré-Rafaelita · Ukiyo-e · Impressionismo · Pontilhismo · Vitoriano · Arts & Crafts'],
   ['vanguardas', 'Vanguardas e modernismo', 'Art Nouveau · Simbolismo · Fauvismo · Expressionismo · Cubismo · Futurismo · Dadaísmo · Surrealismo · Construtivismo · Suprematismo · De Stijl · Bauhaus · Art Déco · Streamline Moderne · Abstracionismo · Modernismo brasileiro · Muralismo · Rubber hose · Pin-up'],
@@ -84,6 +84,7 @@ const gruposBrutos = [
   ['textura', 'Textura e técnica', 'Risografia · Serigrafia · Estêncil · Linogravura · Letterpress · Retícula / halftone · Duotone · Xerox · Colagem · Técnica mista · Overpainting · Papercraft · Mosaico · Vitral · Aquarela · Guache · Grão de filme · Glitch · Dithering · Arte generativa · ASCII art · Pixel art · Vetorial · Vexel · Low poly · Voxel · Cel shading · Holográfico / iridescente · Cromado · Massinha / claymation · Stop motion · Gradiente granulado'],
   ['atitude', 'Atitude e tom', 'Maximalismo · Rústico · Artesanal / handmade · Wabi-sabi · Vintage / retrô · Brutalismo · Anti-design / New ugly · Blanding · Luxo editorial · Orgânico · Futurista · Retrofuturismo · Brega / kitsch · Vernacular popular brasileiro · Tropical · Neon noturno · Corporativo · Lúdico'],
   ['fotografia', 'Fotografia', 'Analógico · Flash direto · Cinematográfico · Alto contraste · Preto e branco · Dupla exposição · Pastel / dreamy · Documental · Boudoir · Portrait · Still life'],
+  ['povos-originarios', 'Povos originários', 'Arte aborígene · Arte maori · Arte inca · Arte maia · Arte indígena brasileira'],
 ];
 
 export function slugify(texto) {
@@ -275,6 +276,11 @@ const esteticasEn = {
   'afrofuturismo': ['Afrofuturism'],
   'arte-conceitual': ['Conceptual art'],
   'design-escandinavo': ['Scandinavian design'],
+  'arte-aborigene': ['Aboriginal art'],
+  'arte-maori': ['Māori art'],
+  'arte-inca': ['Inca art'],
+  'arte-maia': ['Maya art'],
+  'arte-indigena-brasileira': ['Brazilian Indigenous art'],
 };
 
 // Nome dos grupos do glossário na versão em inglês.
@@ -289,6 +295,7 @@ const gruposEn = {
   textura: 'Texture & technique',
   atitude: 'Attitude & tone',
   fotografia: 'Photography',
+  'povos-originarios': 'Indigenous peoples',
 };
 
 export const gruposEsteticas = gruposBrutos.map(([slug, nome]) => {

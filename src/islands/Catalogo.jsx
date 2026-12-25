@@ -54,6 +54,7 @@ function Catalogo({ lang, obras, familias, esteticas, selos }) {
     <div>
       <div className="flex flex-col gap-4 py-5">
         <FiltroArea
+          aberta
           lang={lang}
           familias={familias}
           filtros={filtros}

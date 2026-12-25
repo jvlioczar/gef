@@ -28,6 +28,7 @@ export const textos = {
     emCuradoria: 'em curadoria',
     print: {
       alt: (titulo, autoria) => `Print de ${titulo}, de ${autoria}`,
+      altFoto: (titulo, autoria) => `Foto da obra ${titulo}, de ${autoria}`,
       pendente: 'imagem em breve',
       pendenteRotulo: (titulo) => `${titulo}: imagem em breve`,
     },
@@ -112,6 +113,10 @@ export const textos = {
       projeto: {
         caminho: 'Caminho',
         printDe: (dominio) => `Print de ${dominio}. A obra pertence a quem fez.`,
+        fotoDe: (autor, recortada) => `Foto de ${autor}${recortada ? ' (recortada)' : ''}`,
+        licenca: (codigo) => (codigo === 'dominio-publico' ? 'domínio público' : codigo),
+        fotoEm: 'em',
+        dono: 'A obra pertence a quem fez.',
         pendente: 'A imagem entra em breve. Enquanto isso, dá para ver no original.',
         porque: 'Por que está aqui',
         cliente: 'Cliente',
@@ -257,6 +262,7 @@ export const textos = {
     emCuradoria: 'in curation',
     print: {
       alt: (titulo, autoria) => `Screenshot of ${titulo}, by ${autoria}`,
+      altFoto: (titulo, autoria) => `Photo of ${titulo}, by ${autoria}`,
       pendente: 'image coming soon',
       pendenteRotulo: (titulo) => `${titulo}: image coming soon`,
     },
@@ -341,6 +347,10 @@ export const textos = {
       projeto: {
         caminho: 'Breadcrumb',
         printDe: (dominio) => `Screenshot from ${dominio}. The work belongs to whoever made it.`,
+        fotoDe: (autor, recortada) => `Photo by ${autor}${recortada ? ' (cropped)' : ''}`,
+        licenca: (codigo) => (codigo === 'dominio-publico' ? 'public domain' : codigo),
+        fotoEm: 'at',
+        dono: 'The work belongs to whoever made it.',
         pendente: 'Image coming soon. Until then, you can see it at the original.',
         porque: 'Why it’s here',
         cliente: 'Client',
