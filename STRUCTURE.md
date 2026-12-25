@@ -1078,3 +1078,7 @@ gef/
   - **Lista nova `povos`,** em `src/data/autoria.json`: créditos coletivos de obras antigas. Aparecem na ficha, mas não em Pessoas nem no Ranking.
   - **Datas discutidas:** a ficha do Códice de Dresden, a de Machu Picchu e a da Túnica de tocapus dizem quando as fontes discordam.
   - **Filtros de Projetos:** as disciplinas ficam à vista, em lista por área, na mesma ordem da página inicial (`ListaDeAreas`, em `src/islands/filtros.jsx`). Pessoas segue com os filtros de antes.
+- **2026-12-25: Ombak Coffee**
+  - **Obra:** entra uma, pedida pelo Julio, e o catálogo vai a 465: Ombak Coffee (2026, Playful Branding com a Kreativore, Indonésia), em `design-de-embalagem` e `naive-design`.
+  - **Crédito:** Marco Muliyanto aparece na versão do projeto no Contra, e não na do Behance.
+  - **Mesa da home:** comentário próprio em português e em inglês (`src/data/piadas.js`). Com a chegada dela, a CHAT Café saiu da mesa.
