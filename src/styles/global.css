@@ -42,6 +42,11 @@
   :focus-visible { outline: 1.5px solid var(--color-selecao); outline-offset: 3px; }
 }
 
+/* Quem lê em português: até a troca de idioma (script do <head>, em Pagina.astro), o miolo e o rodapé em inglês
+   não são desenhados, e o topo só aparece traduzido. */
+.traduzindo :is(#conteudo, body > footer) { display: none; }
+.traduzindo body > header:not([data-traduzido]) { visibility: hidden; }
+
 /* Cursores do mouse na família dos ícones (desenhos em src/data/icones.js; as variáveis
    --cursor-* vêm no <head> de cada página). Só para mouse: no toque não há cursor. */
 @media (pointer: fine) {

@@ -463,6 +463,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 - **Um endereço por página, nos dois idiomas** (2026-12-26). A página é escrita em inglês, que é o que os buscadores leem, e leva dentro dela o português, guardado num `<template>`. Quem lê em português vê a troca feita pelo navegador antes de a página aparecer.
   - **Que idioma abre:** o do link (`?lang=pt` ou `?lang=en`), senão o último escolhido no botão EN/PT, senão o do navegador. O botão guarda a escolha e recarrega a página, com os mesmos filtros.
   - **Onde está:** `src/layouts/Base.astro` recebe cada view duas vezes, primeiro em inglês (`Pagina.astro`, a página inteira com o script da troca) e depois em português (`Traducao.astro`, o `<template>`). O topo e o rodapé são os mesmos: a tradução vai em `data-pt` e `data-pt-rotulo`.
+  - **Sem espera:** em português, o topo aparece traduzido assim que chega, e o miolo em inglês não é desenhado (`.traduzindo`, em `global.css`).
   - **Scripts:** valem os do inglês. A troca descarta as cópias que o Astro repete no `<template>`.
   - **O que se perde:** o português não aparece no Google, e a prévia de um link compartilhado sai em inglês (menos a de `/pt/`).
 - Os endereços saem do nome em inglês: o verbete (`/learn/glossary/cave-art/`) e a ficha de projeto, que usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design`); o slug em português (`?d=design-grafico`) também é aceito.

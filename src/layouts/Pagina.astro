@@ -35,7 +35,9 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
   <head>
     <meta charset="utf-8" />
     {/* Que idioma abrir: o do link (?lang=pt), senão o último escolhido no botão EN/PT, senão o do navegador.
-        Em português, a página fica escondida até a troca, para o inglês não piscar. O `traduzir` serve à primeira
+        Em português, o topo aparece já traduzido (`traduzirTopo`, chamado logo depois dele), e o miolo e o rodapé
+        ficam sem desenho até a troca (`.traduzindo`, em global.css), para o inglês não piscar nem atrasar a página.
+        O `traduzir` serve à primeira
         página (chamado no fim dela, em Traducao.astro) e a cada navegação dentro do site. Os scripts valem uma vez só:
         ficam os do miolo em inglês, no fim do <body>, e saem as cópias que o Astro repete no português. */}
     <script is:inline>
@@ -53,9 +55,21 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
         }
         if (!/^pt/i.test(pedido || escolha || navigator.languages?.[0] || navigator.language)) return;
         const raiz = document.documentElement;
-        const mostrar = () => (raiz.style.visibility = '');
-        raiz.style.visibility = 'hidden';
+        const mostrar = () => raiz.classList.remove('traduzindo');
+        raiz.classList.add('traduzindo');
         setTimeout(mostrar, 3000);
+        const rotulos = (parte) => {
+          for (const el of parte.querySelectorAll('[data-pt]')) el.textContent = el.dataset.pt;
+          for (const el of parte.querySelectorAll('[data-pt-rotulo]')) {
+            el.setAttribute('aria-label', el.dataset.ptRotulo);
+            if (el.title) el.title = el.dataset.ptRotulo;
+          }
+          for (const el of parte.querySelectorAll('[data-idioma]')) el.dataset.idioma = el.lang = 'en';
+        };
+        window.traduzirTopo = (topo) => {
+          rotulos(topo);
+          topo.dataset.traduzido = '';
+        };
         window.traduzir = (doc) => {
           const molde = doc.querySelector('template[data-idioma-pt]');
           if (molde) {
@@ -68,12 +82,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
             molde.remove();
           }
           doc.documentElement.lang = 'pt-BR';
-          for (const el of doc.querySelectorAll('[data-pt]')) el.textContent = el.dataset.pt;
-          for (const el of doc.querySelectorAll('[data-pt-rotulo]')) {
-            el.setAttribute('aria-label', el.dataset.ptRotulo);
-            if (el.title) el.title = el.dataset.ptRotulo;
-          }
-          for (const el of doc.querySelectorAll('[data-idioma]')) el.dataset.idioma = el.lang = 'en';
+          rotulos(doc);
           mostrar();
         };
         document.addEventListener('astro:before-swap', (e) => traduzir(e.newDocument));
@@ -162,6 +171,7 @@ const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].ma
         ))}
       </nav>
     </header>
+    <script is:inline>window.traduzirTopo?.(document.querySelector('body > header'))</script>
 
     <main id="conteudo" class="flex-1">
       <slot />

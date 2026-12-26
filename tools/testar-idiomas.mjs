@@ -21,6 +21,7 @@ const servidor = createServer((pedido, resposta) => {
 await new Promise((ok) => servidor.listen(0, '127.0.0.1', ok));
 
 const BASE = process.argv[2] ?? `http://localhost:${servidor.address().port}`;
+const NO_AR = !!process.argv[2]; // pela internet, as páginas demoram mais e o teste faz menos partes ao mesmo tempo
 const erros = [];
 let feitos = 0;
 const confere = (ok, nome, detalhe = '') => { feitos++; if (!ok) erros.push(`${nome} ${typeof detalhe === 'string' ? detalhe : JSON.stringify(detalhe)}`); };
@@ -29,10 +30,10 @@ const navegador = await chromium.launch({ channel: 'msedge' });
 async function abrir(locale, opcoes = {}) {
   const contexto = await navegador.newContext({ locale, viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce', ...opcoes });
   const pagina = await contexto.newPage();
-  pagina.setDefaultTimeout(8000);
+  pagina.setDefaultTimeout(NO_AR ? 25000 : 8000);
   // React 424: a pessoa saiu da página antes de uma ilha terminar de acordar. O React se recupera (ver pressado).
   pagina.on('pageerror', (e) => !/#424/.test(e.message) && erros.push(`erro na página ${pagina.url()} (${locale}): ${e.message}`));
-  pagina.on('console', (m) => m.type() === 'error' && !/404 \(Not Found\)/.test(m.text()) && erros.push(`console ${pagina.url()} (${locale}): ${m.text()}`));
+  pagina.on('console', (m) => m.type() === 'error' && !/status of 404 /.test(m.text()) && erros.push(`console ${pagina.url()} (${locale}): ${m.text()}`));
   return pagina;
 }
 const estado = (p) => p.evaluate(() => ({
@@ -41,13 +42,16 @@ const estado = (p) => p.evaluate(() => ({
   titulo: document.title,
   h1: document.querySelector('h1')?.innerText ?? '',
   menu: document.querySelector('header nav a')?.textContent.trim(),
-  visivel: getComputedStyle(document.documentElement).visibility === 'visible' && !document.documentElement.hidden,
+  visivel: !document.documentElement.classList.contains('traduzindo') && document.querySelector('#conteudo').offsetHeight > 0 && document.querySelector('body > footer').offsetHeight > 0 && getComputedStyle(document.querySelector('body > header')).visibility === 'visible',
   moldes: document.querySelectorAll('template[data-idioma-pt]').length,
   botao: document.querySelector('header [data-idioma]')?.textContent.trim(),
 }));
 
 // As ilhas da página já acordaram (as que só acordam ao aparecer na tela ficam de fora)
-const acordar = (p) => p.waitForFunction(() => document.readyState === 'complete' && !document.querySelector('astro-island[ssr]:is([client="load"], [client="idle"])'));
+const acordar = async (p) => {
+  await p.waitForFunction(() => document.readyState === 'complete' && !document.querySelector('astro-island[ssr]:is([client="load"], [client="idle"])'));
+  await p.waitForTimeout(150); // o React ainda leva uns milésimos para ouvir o teclado e os cliques
+};
 
 // Espera o filtro terminar: a página chega com todas as obras, e as que saem somem com animação
 const filtrar = async (p, quantas) => {
@@ -68,9 +72,6 @@ async function cadaPagina() {
     confere(a.lang === 'en' && a.menu === 'Projects' && a.visivel && a.moldes === 1 && a.botao === 'PT', `EN ${caminho}`, a);
     confere(b.lang === 'pt-BR' && b.menu === 'Projetos' && b.visivel && b.moldes === 0 && b.botao === 'EN', `PT ${caminho}`, b);
     confere(a.titulo !== b.titulo || /blog|branding|ranking/.test(caminho), `título igual nos dois idiomas em ${caminho}`, b.titulo);
-    // O primeiro desenho da tela já sai em português
-    const tempos = await pt.evaluate(() => ({ pintou: performance.getEntriesByName('first-contentful-paint')[0]?.startTime ?? Infinity, html: performance.getEntriesByType('navigation')[0].responseStart }));
-    confere(tempos.pintou > tempos.html, `ordem da pintura em ${caminho}`, tempos);
     const buscas = await en.evaluate(() => performance.getEntriesByType('resource').filter((r) => r.name.includes('/busca/')).length);
     confere(buscas === 0, `a lista da busca baixou sem ninguém pedir em ${caminho}`);
   }
@@ -115,8 +116,18 @@ async function navegar() {
   // Voltar e avançar do navegador
   await ir('/people/', 'pessoas');
   await p.goBack();
-  await p.waitForFunction(() => location.pathname === '/about/' && !document.querySelector('template[data-idioma-pt]'));
+  // O endereço muda antes de a página chegar: espera o conteúdo
+  await p.waitForFunction(() => location.pathname === '/about/' && !/pessoas/i.test(document.title) && !document.querySelector('template[data-idioma-pt]'));
   confere((await estado(p)).titulo.startsWith('Sobre'), 'voltar em português', await estado(p));
+
+  // Um link com # leva ao trecho certo
+  await p.goto(BASE + '/learn/glossary/');
+  const alvo = await p.evaluate(() => [...document.querySelectorAll('#conteudo [id]')].filter((el) => el.offsetHeight > 0 && el.getBoundingClientRect().top > innerHeight * 2)[0]?.id);
+  confere(!!alvo, 'não achei um trecho com id para testar no Glossário');
+  await p.goto('about:blank');
+  await p.goto(BASE + '/learn/glossary/#' + alvo, { waitUntil: 'load' });
+  const parou = await p.evaluate((id) => [Math.round(scrollY), Math.round(document.getElementById(id).getBoundingClientRect().top)], alvo);
+  confere(parou[0] > 300 && parou[1] > -50 && parou[1] < 300, `link com # em português (#${alvo})`, parou);
 
   // Filtro antigo, com o endereço em português
   await p.goto(BASE + '/projects/?d=publicidade');
@@ -189,8 +200,8 @@ async function links() {
     if (velho) casos.push([pasta + velho + '/', base + novo + '/', pasta.startsWith('/pt/')]);
   }
   casos.push(['/pt/projetos/coca-cola/', '/projects/coca-cola/', true], ['/pt/projetos/coca-cola', '/projects/coca-cola/', true], ['/pt/projetos/?d=design-grafico', '/projects/?d=design-grafico', true], ['/pt/', '/', true]);
+  await p.goto(BASE + '/privacy/');
   for (const [velho, novo, emPt] of casos) {
-    await p.goto(BASE + '/privacy/');
     await p.evaluate(() => localStorage.removeItem('idioma'));
     await p.goto(BASE + velho).catch(() => {}); // o redirecionamento interrompe a primeira carga
     await p.waitForFunction((n) => location.pathname === new URL(n, location.origin).pathname && !location.search.includes('lang='), novo).catch(() => {});
@@ -209,7 +220,35 @@ async function links() {
 }
 
 const marcar = async (nome, f) => { try { return await f(); } catch (e) { erros.push(`${nome} parou na linha ${/testar-idiomas\.mjs:(\d+)/.exec(e.stack)?.[1]}: ${e.message.split('\n')[0]}`); } };
-const [, , , , quantos] = await Promise.all([marcar('páginas', cadaPagina), marcar('navegação', navegar), marcar('busca fora do ar', buscaFora), marcar('com pressa', apressado), marcar('links antigos', links)]);
+// 6. Nenhum texto em inglês chega a ser desenhado para quem lê em português, e o topo não espera o miolo
+async function semPiscar() {
+  const p = await abrir('pt-BR');
+  await p.addInitScript(() => {
+    window.vistos = [];
+    const olhar = () => {
+      const topo = document.querySelector('body > header');
+      const miolo = document.querySelector('#conteudo');
+      if (topo && getComputedStyle(topo).visibility === 'visible') window.vistos.push(topo.querySelector('nav a')?.textContent.trim());
+      if (miolo?.offsetHeight && document.querySelector('template[data-idioma-pt]')) window.vistos.push('miolo em inglês');
+      requestAnimationFrame(olhar);
+    };
+    requestAnimationFrame(olhar);
+  });
+  for (const caminho of ['/', '/projects/', '/people/', '/about/', '/learn/glossary/']) {
+    await p.goto(BASE + caminho, { waitUntil: 'load' });
+    await p.waitForTimeout(200);
+    const vistos = await p.evaluate(() => [...new Set(window.vistos)]);
+    confere(vistos.join() === 'Projetos', `piscou outro idioma em ${caminho}`, vistos);
+  }
+  await p.context().close();
+}
+
+const partes = [['páginas', cadaPagina], ['navegação', navegar], ['busca fora do ar', buscaFora], ['com pressa', apressado], ['links antigos', links], ['sem piscar', semPiscar]];
+const saidas = {};
+const fila = [...partes];
+const trabalhar = async () => { for (let parte; (parte = fila.shift()); ) saidas[parte[0]] = await marcar(...parte); };
+await Promise.all(Array.from({ length: NO_AR ? 2 : 3 }, trabalhar));
+const quantos = saidas['links antigos'];
 await navegador.close();
 servidor.close();
 const reais = erros.filter((e) => !/500 \(Internal Server Error\)/.test(e));
