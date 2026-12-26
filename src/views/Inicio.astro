@@ -10,7 +10,7 @@ import ListaDisciplinas from '../islands/ListaDisciplinas.jsx';
 import { dadosDe } from '../lib/dados.js';
 import { paraIlha, paraIlhas } from '../lib/imagens.js';
 import { piadas, semPiada } from '../data/piadas.js';
-import { rota, outroIdioma } from '../i18n/rotas.js';
+import { rota } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 import { site } from '../lib/ld.js';
 import Marca from '../components/Marca.astro';
@@ -54,21 +54,21 @@ const familiasLista = await Promise.all(familias.map(async (f) => ({
   disciplinas: await Promise.all(disciplinas.filter((d) => d.familia === f.slug).map(async (d) => {
     const lista = obrasDaDisciplina(d.slug);
     const comPrint = lista.find((o) => o.print) ?? lista[0];
-    return { slug: d.slug, nome: d.nome, href: hrefDisciplina(d.slug), total: lista.length, previa: comPrint ? await paraIlha(comPrint, 640) : null };
+    return { slug: d.slug, nome: d.nome, href: hrefDisciplina(d.slug), total: lista.length, previa: comPrint ? await paraIlha(comPrint, 760) : null };
   })),
 })));
 
 const portas = [
-  { href: rota(lang, 'projetos'), icone: 'projetos', titulo: t.nav.projetos, contagem: t.obras(projetos.length), descricao: t.inicio.portas.projetos },
-  { href: rota(lang, 'pessoas'), icone: 'pessoas', titulo: t.nav.pessoas, contagem: t.pessoas.contagem(new Set(projetos.flatMap((p) => p.autoriaPessoas)).size), descricao: t.inicio.portas.pessoas },
-  { href: rota(lang, 'aprender'), icone: 'aprender', titulo: t.nav.aprender, contagem: t.inicio.portas.aprenderContagem, descricao: t.inicio.portas.aprender },
-  { href: rota(lang, 'glossario'), icone: 'glossario', titulo: t.nav.glossario, contagem: t.inicio.esteticas(esteticas.length, termos.length), descricao: t.inicio.portas.glossario },
+  { href: rota('projetos'), icone: 'projetos', titulo: t.nav.projetos, contagem: t.obras(projetos.length), descricao: t.inicio.portas.projetos },
+  { href: rota('pessoas'), icone: 'pessoas', titulo: t.nav.pessoas, contagem: t.pessoas.contagem(new Set(projetos.flatMap((p) => p.autoriaPessoas)).size), descricao: t.inicio.portas.pessoas },
+  { href: rota('aprender'), icone: 'aprender', titulo: t.nav.aprender, contagem: t.inicio.portas.aprenderContagem, descricao: t.inicio.portas.aprender },
+  { href: rota('glossario'), icone: 'glossario', titulo: t.nav.glossario, contagem: t.inicio.esteticas(esteticas.length, termos.length), descricao: t.inicio.portas.glossario },
 ];
 
 // O espaço vira espaço fixo: num span inline-block, um espaço comum some.
 const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
 ---
-<Base lang={lang} alternativa={rota(outroIdioma(lang), 'inicio')} ld={[{ ...site(Astro.site), description: t.base.descricao, inLanguage: ['en', 'pt-BR'] }]}>
+<Base lang={lang} ld={[{ ...site(Astro.site), description: t.base.descricao, inLanguage: ['en', 'pt-BR'] }]}>
   <section class="margem @container pb-14 pt-[clamp(48px,9vh,110px)]">
     <div class="relative">
       <!-- O olho da marca (sem a caixa de seleção) vem antes do nome; no hero não há cursor piscando.
@@ -107,7 +107,7 @@ const letras = [...'Good Eye For'].map((l) => (l === ' ' ? '\u00a0' : l));
     </div>
   </section>
 
-  <Prancheta client:only="react" lang={lang} obras={obras} comentarios={comentarios} hrefLista={rota(lang, 'projetos')} />
+  <Prancheta client:only="react" lang={lang} obras={obras} comentarios={comentarios} hrefLista={rota('projetos')} />
 
   <section class="margem py-[clamp(96px,16vh,200px)]">
     <Manifesto client:visible texto={t.inicio.manifesto} />

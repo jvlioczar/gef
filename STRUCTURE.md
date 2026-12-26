@@ -438,31 +438,38 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 
 ## 8. Mapa do site
 
-| Página | EN (raiz) | PT |
-|---|---|---|
-| Home | `/` | `/pt/` |
-| Projetos | `/projects/` | `/pt/projetos/` |
-| Ficha de projeto | `/projects/<slug>/` | `/pt/projetos/<slug>/` |
-| Pessoas | `/people/` | `/pt/pessoas/` |
-| Ranking | `/people/ranking/` | `/pt/pessoas/ranking/` |
-| Aprender | `/learn/` | `/pt/aprender/` |
-| Livros de design | `/learn/design-books/` | `/pt/aprender/livros-de-design/` |
-| Livros de arte | `/learn/art-books/` | `/pt/aprender/livros-de-arte/` |
-| Redes | `/learn/networks/` | `/pt/aprender/redes/` |
-| Glossário | `/learn/glossary/` | `/pt/aprender/glossario/` |
-| Verbete | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
-| Termo (73) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
-| Disciplina (34) | `/learn/glossary/<slug-en>/` | `/pt/aprender/glossario/<slug>/` |
-| Blog | `/blog/` | `/pt/blog/` |
-| Post do blog | `/blog/<slug-en>/` | `/pt/blog/<slug>/` |
-| Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` | `/pt/sobre/` |
-| Política de privacidade | `/privacy/` | `/pt/privacidade/` |
+| Página | Endereço |
+|---|---|
+| Home | `/` |
+| Projetos | `/projects/` |
+| Ficha de projeto | `/projects/<slug>/` |
+| Pessoas | `/people/` |
+| Ranking | `/people/ranking/` |
+| Aprender | `/learn/` |
+| Livros de design | `/learn/design-books/` |
+| Livros de arte | `/learn/art-books/` |
+| Redes | `/learn/networks/` |
+| Glossário | `/learn/glossary/` |
+| Verbete | `/learn/glossary/<slug-en>/` |
+| Termo (73) | `/learn/glossary/<slug-en>/` |
+| Disciplina (34) | `/learn/glossary/<slug-en>/` |
+| Blog | `/blog/` |
+| Post do blog | `/blog/<slug-en>/` |
+| Sobre (quem faz, critérios, imagens, remoção, sugestões) | `/about/` |
+| Política de privacidade | `/privacy/` |
 
 - Os livros têm uma página por estante (design e arte, desde 2026-12-12), em ordem de ano, do mais novo ao mais antigo (2026-12-23; vale o ano da primeira edição); cada livro abre o link direto, com o "por quê" no próprio card. As redes sociais também têm uma página só, em três grupos (portfólio e comunidade, fotografia, vídeo). Os outros tipos de Aprender (cursos, sites) seguem sem página no lançamento.
 - O glossário tem página por verbete, porque é o que as pessoas buscam ("o que é rubber hose").
-- Cada idioma tem os seus endereços. Em inglês, o verbete sai do nome em inglês (`/learn/glossary/cave-art/`), e a ficha de projeto usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design` em inglês, `?d=design-grafico` em português). Cada página aponta para a sua versão no outro idioma (botão PT/EN no topo, link no rodapé e `hreflang`).
-- As rotas são arquivos curtos em `src/pages/` (EN) e `src/pages/pt/` (PT). Todos chamam a mesma view, em `src/views/`, com `lang`.
-- Total: cerca de 450 páginas por idioma.
+- **Um endereço por página, nos dois idiomas** (2026-12-26). A página é escrita em inglês, que é o que os buscadores leem, e leva dentro dela o português, guardado num `<template>`. Quem lê em português vê a troca feita pelo navegador antes de a página aparecer.
+  - **Que idioma abre:** o do link (`?lang=pt` ou `?lang=en`), senão o último escolhido no botão EN/PT, senão o do navegador. O botão guarda a escolha e recarrega a página, com os mesmos filtros.
+  - **Onde está:** `src/layouts/Base.astro` recebe cada view duas vezes, primeiro em inglês (`Pagina.astro`, a página inteira com o script da troca) e depois em português (`Traducao.astro`, o `<template>`). O topo e o rodapé são os mesmos: a tradução vai em `data-pt` e `data-pt-rotulo`.
+  - **Scripts:** valem os do inglês. A troca descarta as cópias que o Astro repete no `<template>`.
+  - **O que se perde:** o português não aparece no Google, e a prévia de um link compartilhado sai em inglês (menos a de `/pt/`).
+- Os endereços saem do nome em inglês: o verbete (`/learn/glossary/cave-art/`) e a ficha de projeto, que usa o `slug` de `src/data/en/projetos.json` quando o slug em português não serve (`/projects/catch-me-if-you-can/`). Os filtros na URL seguem a mesma regra (`?d=graphic-design`); o slug em português (`?d=design-grafico`) também é aceito.
+- **Endereços antigos** (`/pt/…`, `/places/…`, `/learn/books/`): não têm página. O GitHub Pages entrega o `404.html`, e o script dele (`src/views/NaoEncontrada.astro`, com a lista de `src/i18n/antigos.js`) leva ao endereço novo; quem vem de `/pt/` chega em português. Só `/pt/` tem uma página pequena, para a prévia do link sair em português.
+- As rotas são arquivos curtos em `src/pages/`. Cada um chama a mesma view, em `src/views/`, com `lang="en"` e depois com `lang="pt"`.
+- **A lista da busca** fica em `/busca/en.json` e `/busca/pt.json` (`src/pages/busca/[lang].json.js`) e só é baixada quando alguém vai buscar.
+- Total: 835 páginas. O HTML soma cerca de 45 MB, e o site inteiro, cerca de 140 MB.
 - **A home é sinalização** (lição do How To Make Friends): prancheta, três portas, as famílias, a seleção do mês. Sem blocos longos de texto.
 
 ---
@@ -488,7 +495,7 @@ Por isso o "por quê" é obrigatório: é ele que transforma o print em citaçã
 - Antes/depois em Redesign
 - **Me surpreenda:** na mesa da home, leva até uma obra sorteada e a seleciona, sem repetir a anterior; em Projetos, abre uma obra aleatória
 - **Modo cliente** (segredo, §11)
-- PT + EN
+- EN + PT no mesmo endereço (§8)
 
 **Depois**
 - Coleções editoriais ("Identidades que mudaram o jogo", "Embalagens brasileiras")
@@ -651,18 +658,18 @@ O rigor está na seleção; a graça está no jeito de falar. A diagramação im
 
 **Decidido: Astro com ilhas React.** O protótipo roda em Astro 7.5, React 19, Tailwind 4.3, motion 15 e lucide-react; `npm run dev` na porta 8864 (entrada "gef" no launch.json da pasta biblioverse).
 
-São cerca de 900 páginas (450 por idioma) que precisam ser HTML de verdade, para o Google e para o llms.txt. O Astro gera tudo estático (GitHub Pages, como os outros projetos) e só carrega React onde há interação. Um app inteiro em React (Vite SPA) deixaria as fichas invisíveis para a busca sem um trabalho extra de pré-renderização.
+São mais de 800 páginas que precisam ser HTML de verdade, para o Google e para o llms.txt. O Astro gera tudo estático (GitHub Pages, como os outros projetos) e só carrega React onde há interação. Um app inteiro em React (Vite SPA) deixaria as fichas invisíveis para a busca sem um trabalho extra de pré-renderização.
 
 | Peça | Uso |
 |---|---|
-| Astro | páginas estáticas, rotas PT/EN, imagens otimizadas (sharp), View Transitions entre páginas |
+| Astro | páginas estáticas, com os dois idiomas em cada uma (§8), imagens otimizadas (sharp), View Transitions entre páginas |
 | React 19 (ilhas) | prancheta, grade filtrável, ⌘K, antes/depois, modo cliente |
 | Tailwind CSS v4 | tokens da identidade no `@theme` (cores, fontes, espaços) |
 | Motion (o antigo Framer Motion, pacote `motion`) | animações de layout, layoutId, AnimatePresence, molas, drag; com LazyMotion para pesar menos |
 | Lucide | `lucide-react` nas ilhas e a versão para Astro nas partes estáticas |
 | Coleções de conteúdo + Zod | esquema das fichas; o build falha se faltar print, link, crédito, estética, "por quê" ou aprovação |
-| MiniSearch | busca ⌘K sobre um índice JSON gerado no build (no protótipo, um filtro simples basta) |
-| Playwright | captura automática de prints (`playwright-core` com o Edge instalado, sem baixar navegador) |
+| Busca ⌘K | um filtro simples sobre um JSON por idioma, gerado no build e baixado só no uso (§8) |
+| Playwright | captura automática de prints e teste dos dois idiomas (`npm run testar`, depois do build), com `playwright-core` e o Edge instalado, sem baixar navegador |
 | Lenis (opcional) | rolagem suave; testar no protótipo e descartar se atrapalhar |
 
 A regra da casa continua valendo: editar dados e componentes, nunca o HTML gerado.
@@ -696,7 +703,7 @@ gef/
     prints/             originais, um por slug (+ <slug>-antes para redesign)
     content.config.ts   esquemas
     i18n/               textos de interface, pt e en (piadas escritas em cada idioma)
-    pages/              EN na raiz, PT em /pt/
+    pages/              um endereço por página, com os dois idiomas (§8)
     components/         partes estáticas (.astro)
     islands/            React + Motion
     styles/global.css   Tailwind + tokens
@@ -733,7 +740,7 @@ gef/
 ## 16. Decisões pendentes
 
 1. ~~Nome~~ decidido: **Good Eye For** (§1). Falta verificar homônimos.
-2. ~~Idiomas~~ feito (2026-12-12): **inglês na raiz, português em /pt/**. Textos da interface em `src/i18n/textos.js`, piadas por idioma em `src/data/piadas.js`, fichas e verbetes em inglês em `src/data/en/`. O build falha se uma ficha ou um verbete não tiver a versão em inglês.
+2. ~~Idiomas~~ feito (2026-12-12; um endereço só para os dois desde 2026-12-26, §8). Textos da interface em `src/i18n/textos.js`, piadas por idioma em `src/data/piadas.js`, fichas e verbetes em inglês em `src/data/en/`. O build falha se uma ficha ou um verbete não tiver a versão em inglês.
 3. **Pessoas inclui estúdios?** Recomendado sim, com o campo `tipo`: estúdios como Pentagram, Collins e Koto assinam boa parte das identidades de referência
 4. **Escopo** de Design digital, Interatividade e Design futuro
 5. **Redesign** como coleção transversal com antes/depois (recomendado)
@@ -1089,3 +1096,17 @@ gef/
   - **Easy24:** o texto da página do Archive descreve outro projeto e não foi usado.
   - **Sem piada:** Sensitive Content Exposed, Hay números que transforman al mundo e Pill Box Couch entraram em `semPiada`.
   - **Mesa da home:** entram Rock Radio Made in Curitiba, stc Camel, Easy24 e Grinch x Coca-Cola, com comentários próprios, e saem Home Is a Feeling, Site da Pacific, Site da Roof Studio, Redesign da Petra.
+- **2026-12-26, um endereço por página:** a pedido do Julio, para o site ocupar menos espaço, o português deixa de ter páginas próprias em `/pt/` e passa a ir dentro de cada página, trocado pelo navegador (§8). Ele não precisa ser indexado.
+  - **Tamanho:** de 2.335 para 835 páginas, e de 483 para cerca de 140 MB. O maior peso era a lista da busca, repetida em todas as páginas; ela agora é um arquivo por idioma.
+  - **Páginas grandes:** Projetos e Pessoas mandam as listas empacotadas (`src/islands/tabela.js`), e os desenhos dos serviços entram uma vez só na página (`src/components/SimbolosServicos.astro`). Pessoas não usa mais o código `P-001`.
+  - **Cursores:** saem do `<head>` para `/cursores.css`.
+  - **Imagens:** só duas larguras no site todo, 760 e 1600.
+  - **Privacidade:** a política diz que todas as páginas olham o idioma do navegador, e não só a inicial.
+  - **Teste novo:** `npm run testar` abre o site montado nos dois idiomas e confere páginas, navegação, filtros, busca, botão de idioma e endereços antigos.
+  - **Posts:** as legendas em português de `_social/` trocaram os links de `/pt/` pelos novos.
+- **2026-12-26: mais duas de publicidade**
+  - **Obras:** entram duas, pedidas pelo Julio a partir do Lürzer’s Archive, e o catálogo vai a 488: No Pain, No Fame (Ogilvy Health) e The X-tinction Timeline (McCann Germany, WWF Alemanha). As duas em `publicidade`.
+  - **Datas:** o Archive diz 2024, mas as duas saíram em 2023 (outubro e julho), e vale o ano em que saíram.
+  - **Imagens:** a primeira vem do Illusion CGI Studio; a segunda, do Famous Campaigns, em recorte do quadrado original.
+  - **Selo Premiado:** a da WWF tem bronze no Effie da Alemanha (página da GWA) e em Cannes, os dois em 2024. Os três bronzes do PHNX da Ogilvy Health só aparecem na página do estúdio, então ela fica sem o selo.
+  - **Sem piada:** The X-tinction Timeline entrou em `semPiada`.

@@ -1,64 +1,53 @@
 ---
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
+import SimbolosServicos from '../components/SimbolosServicos.astro';
 import Pessoas from '../islands/Pessoas.jsx';
+import { empacotar } from '../islands/tabela.js';
 import { ArrowRight } from 'lucide-react';
-import { dadosDe } from '../lib/dados.js';
-import { iconesDaPessoa } from '../lib/iconesPessoa.js';
-import { paraIlha } from '../lib/imagens.js';
-import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { dadosDe, linksDaPessoa } from '../lib/dados.js';
+import { rotulosServicos } from '../lib/iconesPessoa.js';
+import { paraIlhas } from '../lib/imagens.js';
+import { rota, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 import { colecao } from '../lib/ld.js';
 
 const { lang } = Astro.props;
 const t = textos[lang].paginas.pessoas;
 const tr = textos[lang].paginas.ranking;
-const { projetos, disciplinas, esteticas, familiasComDisciplinas } = dadosDe(lang);
+const { projetos, esteticas, familiasComDisciplinas } = dadosDe(lang);
 const ordem = locais[lang].ordem;
 
 // Enquanto as fichas de pessoas não chegam, a lista sai da autoria das obras, só com gente:
 // marcas, estúdios e equipes internas ficam fora (src/data/autoria.json).
-// Cada nome junta as obras que assina, e com elas as disciplinas e as estéticas.
-// O código P-001 segue a ordem alfabética em português, para ser o mesmo nos dois idiomas.
+// Cada nome junta as obras que assina, e com elas as disciplinas e as estéticas (a conta é da ilha).
+// Cada obra vai uma vez só, e as pessoas apontam para ela pelo slug.
 const porNome = new Map();
-for (const obra of projetos) {
-  for (const nome of obra.autoriaPessoas) {
-    if (!porNome.has(nome)) porNome.set(nome, []);
-    porNome.get(nome).push(obra);
-  }
-}
+for (const obra of projetos) for (const nome of obra.autoriaPessoas) porNome.set(nome, [...(porNome.get(nome) ?? []), obra]);
 
-const ordemDisciplina = Object.fromEntries(disciplinas.map((d, i) => [d.slug, i]));
-
-const pessoas = await Promise.all(
-  [...porNome.entries()]
-    .sort(([a], [b]) => a.localeCompare(b, 'pt'))
-    .map(async ([nome, obras], i) => {
-      const slugsDisciplina = [...new Set(obras.flatMap((o) => o.disciplinas))].sort((a, b) => ordemDisciplina[a] - ordemDisciplina[b]);
-      const comPrint = obras.find((o) => o.print);
-      return {
-        codigo: `P-${String(i + 1).padStart(3, '0')}`, // só identifica a linha (hover e chave); não aparece na página
-        nome,
-        links: iconesDaPessoa(nome, lang, t.site),
-        disciplinas: slugsDisciplina,
-        esteticas: [...new Set(obras.flatMap((o) => o.esteticas))],
-        obras: obras.map((o) => ({ titulo: o.titulo, href: o.href, disciplinas: o.disciplinas })),
-        previa: comPrint ? await paraIlha(comPrint, 640) : null,
-      };
-    })
+const lista = [...porNome].sort(([a], [b]) => a.localeCompare(b, 'pt'));
+const pessoas = empacotar(['nome', 'links*', 'obras*'], lista.map(([nome, obras]) => ({
+  nome,
+  links: linksDaPessoa(nome, lang).map((l) => `${l.servico}=${l.href}`),
+  obras: obras.map((o) => o.slug),
+})));
+const obras = empacotar(
+  ['slug', 'titulo', 'autoria', 'href', 'src', 'foco', 'cor', 'corCarregando', 'foto', 'disciplinas*', 'esteticas*'],
+  await paraIlhas(projetos.filter((o) => o.autoriaPessoas.length), 760),
 );
 
 const esteticasUsadas = esteticas
-  .map((e) => ({ slug: e.slug, nome: e.nome, en: e.en, para: e.para, url: e.url, total: pessoas.filter((p) => p.esteticas.includes(e.slug)).length }))
+  .map((e) => ({ slug: e.slug, nome: e.nome, en: e.en, para: e.para, url: e.url, total: lista.filter(([, obras]) => obras.some((o) => o.esteticas.includes(e.slug))).length }))
   .filter((e) => e.total > 0)
   .sort((a, b) => a.nome.localeCompare(b.nome, ordem));
 ---
-<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'pessoas')} passos={[[t.titulo, rota(lang, 'pessoas')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'pessoas'), origem: Astro.site })]}>
+<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} passos={[[t.titulo, rota('pessoas')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota('pessoas'), origem: Astro.site })]}>
+  <SimbolosServicos />
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="pessoas" intro={t.intro} class="mb-10" />
     <p class="mb-4">
-      <a href={rota(lang, 'ranking')} class="titulo inline-flex items-center gap-3 text-[clamp(18px,2vw,26px)] hover:text-selecao">{tr.atalho} <ArrowRight size={22} strokeWidth={1.75} aria-hidden="true" /></a>
+      <a href={rota('ranking')} class="titulo inline-flex items-center gap-3 text-[clamp(18px,2vw,26px)] hover:text-selecao">{tr.atalho} <ArrowRight size={22} strokeWidth={1.75} aria-hidden="true" /></a>
     </p>
-    <Pessoas client:load lang={lang} pessoas={pessoas} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} />
+    <Pessoas client:load lang={lang} pessoas={pessoas} obras={obras} servicos={rotulosServicos(t.site)} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} />
   </section>
 </Base>

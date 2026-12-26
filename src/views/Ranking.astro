@@ -5,10 +5,11 @@ import { Globe } from 'lucide-react';
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import Cartao from '../components/Cartao.astro';
+import SimbolosServicos from '../components/SimbolosServicos.astro';
 import { dadosDe } from '../lib/dados.js';
 import { iconesDaPessoa } from '../lib/iconesPessoa.js';
 import { caber } from '../lib/titulos.js';
-import { rota, outroIdioma } from '../i18n/rotas.js';
+import { rota } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 import { colecao } from '../lib/ld.js';
 
@@ -21,9 +22,10 @@ const secoes = [
   { id: 'designers', nome: t.pessoas, linhas: pessoas.map((l) => ({ ...l, links: iconesDaPessoa(l.nome, lang, tt.paginas.pessoas.site) })) },
 ];
 ---
-<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'ranking')} passos={[[textos[lang].nav.pessoas, rota(lang, 'pessoas')], [t.titulo, rota(lang, 'ranking')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'ranking'), origem: Astro.site })]}>
+<Base lang={lang} titulo={t.titulo} atual="pessoas" descricao={t.descricao} passos={[[textos[lang].nav.pessoas, rota('pessoas')], [t.titulo, rota('ranking')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota('ranking'), origem: Astro.site })]}>
+  <SimbolosServicos />
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
-    <p class="mono text-grafite"><a href={rota(lang, 'pessoas')} class="hover:text-papel">{tt.nav.pessoas}</a> / {t.titulo}</p>
+    <p class="mono text-grafite"><a href={rota('pessoas')} class="hover:text-papel">{tt.nav.pessoas}</a> / {t.titulo}</p>
     <CabecalhoSecao titulo={t.titulo} icone="pessoas" intro={t.intro} class="mt-4" />
     <nav class="mt-10 flex flex-wrap gap-x-8 gap-y-2" aria-label={t.titulo}>
       {secoes.map((s) => <a href={`#${s.id}`} class="titulo text-[clamp(18px,2vw,26px)] hover:text-selecao">{s.nome}</a>)}
@@ -45,8 +47,8 @@ const secoes = [
                       {l.links.map((k) => (
                         <li>
                           <a href={k.href} target="_blank" rel="noopener" aria-label={tt.pessoas.link(k.rotulo, l.nome)} title={k.rotulo} class="grid size-8 place-items-center rounded-full text-grafite transition-colors hover:bg-superficie hover:text-papel">
-                            {k.d
-                              ? <svg viewBox="0 0 24 24" class="size-4" fill="currentColor" aria-hidden="true" focusable="false"><path d={k.d} /></svg>
+                            {k.icone
+                              ? <svg class="size-4" fill="currentColor" aria-hidden="true"><use href={`#servico-${k.servico}`} /></svg>
                               : <Globe className="size-4" aria-hidden="true" strokeWidth={2} />}
                           </a>
                         </li>

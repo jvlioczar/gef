@@ -1,16 +1,31 @@
 ---
 import Base from '../layouts/Base.astro';
 import { caber } from '../lib/titulos.js';
-import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { rota } from '../i18n/rotas.js';
+import { antigos } from '../i18n/antigos.js';
 import { textos } from '../i18n/textos.js';
 
-// O GitHub Pages só serve um 404.html, na raiz: ele sai em inglês e aponta para o português.
+// O GitHub Pages entrega o 404.html em todo endereço que não existe. Antes de mostrar a página, um script confere
+// se é um endereço antigo do site (src/i18n/antigos.js) e leva ao novo. Quem vem de /pt/ chega em português.
 const { lang } = Astro.props;
 const t = textos[lang].paginas.naoEncontrada;
-const outra = outroIdioma(lang);
 ---
 <Base lang={lang} titulo={t.titulo} semBusca>
-  <meta slot="head" name="robots" content="noindex" />
+  <script is:inline slot="head" define:vars={{ mapa: antigos() }}>
+    const velho = location.pathname.replace(/\/*$/, '/');
+    let novo = mapa.fixos[velho];
+    if (!novo) {
+      const [, pasta, nome] = /^(.*\/)([^/]+)\/$/.exec(velho) ?? [];
+      const [destino, tipo] = mapa.pastas[pasta] ?? [];
+      if (destino) novo = destino + (mapa.nomes[tipo][nome] ?? nome) + '/';
+    }
+    if (novo) {
+      const url = new URL(novo + location.search + location.hash, location.origin);
+      if (velho.startsWith('/pt/')) url.searchParams.set('lang', 'pt');
+      document.documentElement.hidden = true;
+      location.replace(url);
+    }
+  </script>
   <section class="margem @container pt-[clamp(60px,14vh,160px)]">
     <p class="mono text-grafite">404</p>
     <h1 class="titulo mt-4 max-w-[14ch]" style={caber(t.salvaComo, 'clamp(40px,7vw,120px)')}>{t.salvaComo}</h1>
@@ -20,8 +35,7 @@ const outra = outroIdioma(lang);
     </p>
     <p class="mt-8 max-w-[44ch] text-[19px] text-grafite">{t.texto}</p>
     <div class="mt-10 flex flex-wrap items-center gap-6">
-      <a href={rota(lang, 'inicio')} class="botao botao-primario">{t.voltar}</a>
-      <a href={rota(outra, 'inicio')} hreflang={locais[outra].html} lang={locais[outra].html} data-astro-reload class="text-[15px] text-grafite sublinhado hover:text-papel">{textos[outra].paginas.naoEncontrada.voltar}</a>
+      <a href={rota('inicio')} class="botao botao-primario">{t.voltar}</a>
     </div>
   </section>
 </Base>

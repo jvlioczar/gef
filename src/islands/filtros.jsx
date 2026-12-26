@@ -7,8 +7,8 @@ const SEM_SELOS = [];
 
 // Filtros por área (família → disciplina) e por estética, compartilhados por Projetos e Pessoas.
 // Ficam na URL (?f=&d=&e=&s=), para o link filtrado poder ser enviado a alguém. Na URL vai o
-// endereço de cada item no idioma da página (`url`: "graphic-design" em inglês, "design-grafico"
-// em português); por dentro, os filtros usam sempre o slug. O slug também é aceito na URL.
+// endereço de cada item, igual nos dois idiomas (`url`: "graphic-design"); por dentro, os filtros usam
+// sempre o slug. O slug ("design-grafico") também é aceito na URL: é o que os links antigos em português trazem.
 export function useFiltros(familias, esteticas, extras = {}, selos = SEM_SELOS) {
   const [padrao] = useState(() => ({ f: null, d: null, e: null, ...extras }));
   const [filtros, setFiltros] = useState(padrao);

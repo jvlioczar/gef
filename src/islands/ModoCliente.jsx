@@ -3,9 +3,11 @@ import { AnimatePresence, motion } from 'motion/react';
 import { piadas } from '../data/piadas.js';
 import { textos } from '../i18n/textos.js';
 import { comMovimentoReduzido } from './movimento.jsx';
+import { idiomaDaPagina } from './idioma.js';
 
 // Modo cliente: segredo. Liga com o botão "Não clique aqui" ou digitando "cliente" ("client" em inglês).
-function ModoCliente({ lang }) {
+function ModoCliente() {
+  const lang = idiomaDaPagina();
   const t = textos[lang].modoCliente;
   const [ligado, setLigado] = useState(false);
 

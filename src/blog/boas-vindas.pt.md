@@ -23,7 +23,7 @@ O primeiro sentido pede bom gosto, familiaridade e muita busca. O segundo só pe
 
 ## O logo termina a frase
 
-O nome é uma frase aberta, e quem completa são as categorias. Abra uma e repare no logo, lá em cima. Good Eye For [Branding](/pt/aprender/glossario/branding/). Good Eye For [Typography](/pt/aprender/glossario/tipografia/). Good Eye For [Naive design](/pt/aprender/glossario/naive-design/). Good Eye For o que você veio procurar.
+O nome é uma frase aberta, e quem completa são as categorias. Abra uma e repare no logo, lá em cima. Good Eye For [Branding](/learn/glossary/branding/). Good Eye For [Typography](/learn/glossary/typography/). Good Eye For [Naive design](/learn/glossary/naive-design/). Good Eye For o que você veio procurar.
 
 Nas redes sociais, a mesma frase também trabalha no sarcasmo, e encaixa bem até demais. Good Eye For Feedback. Good Eye For 2 pixels.
 
@@ -31,21 +31,21 @@ Nas redes sociais, a mesma frase também trabalha no sarcasmo, e encaixa bem at�
 
 A curadoria é de duas pessoas, e cada obra precisa do sim das duas. A pergunta é sempre a mesma: um designer exigente mudaria alguma coisa aqui? Se mudaria, fica de fora.
 
-Fama não conta ponto. O [logo da Coca-Cola](/pt/projetos/coca-cola/) divide o catálogo com uma [enciclopédia sobre serpentes](/pt/projetos/milenaria-serpiente/) feita para uma matéria de faculdade em Buenos Aires. As duas passaram pela mesma porta.
+Fama não conta ponto. O [logo da Coca-Cola](/projects/coca-cola/) divide o catálogo com uma [enciclopédia sobre serpentes](/projects/milenaria-serpiente/) feita para uma matéria de faculdade em Buenos Aires. As duas passaram pela mesma porta.
 
 ## Sim, tem ranking
 
-Todo designer diz que não liga para ranking e depois procura o próprio nome. Por isso fizemos [o nosso](/pt/pessoas/ranking/), com as agências, os estúdios e os designers que têm mais obras no catálogo. Cada obra vale um ponto, empate divide a posição, e a lista muda sozinha quando entra trabalho novo.
+Todo designer diz que não liga para ranking e depois procura o próprio nome. Por isso fizemos [o nosso](/people/ranking/), com as agências, os estúdios e os designers que têm mais obras no catálogo. Cada obra vale um ponto, empate divide a posição, e a lista muda sozinha quando entra trabalho novo.
 
 Ele mede presença aqui dentro, não talento. Quem tem uma obra só passou pela mesma régua.
 
 ## Por onde começar
 
-- [Projetos](/pt/projetos/): as obras, com filtro por disciplina, estética e selo.
-- [Pessoas](/pt/pessoas/): quem assina, com o caminho para o trabalho de cada um.
-- [Ranking](/pt/pessoas/ranking/): quem tem mais obras no catálogo, por estúdio e por designer.
-- [Aprender](/pt/aprender/): livros e redes que valem o seu tempo.
-- [Glossário](/pt/aprender/glossario/): estéticas e termos do ofício, de rubber hose a kerning, uma frase para cada.
+- [Projetos](/projects/): as obras, com filtro por disciplina, estética e selo.
+- [Pessoas](/people/): quem assina, com o caminho para o trabalho de cada um.
+- [Ranking](/people/ranking/): quem tem mais obras no catálogo, por estúdio e por designer.
+- [Aprender](/learn/): livros e redes que valem o seu tempo.
+- [Glossário](/learn/glossary/): estéticas e termos do ofício, de rubber hose a kerning, uma frase para cada.
 
 ## Para que serve o blog
 

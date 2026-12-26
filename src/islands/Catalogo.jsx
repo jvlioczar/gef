@@ -6,6 +6,7 @@ import Print from './Print.jsx';
 import Painel from './Painel.jsx';
 import { comMovimentoReduzido } from './movimento.jsx';
 import { FiltroArea, FiltroEstetica, useFiltros } from './filtros.jsx';
+import { desempacotar } from './tabela.js';
 import { textos } from '../i18n/textos.js';
 
 const mola = { type: 'spring', stiffness: 380, damping: 36 };
@@ -33,8 +34,10 @@ function Card({ obra }) {
   );
 }
 
-function Catalogo({ lang, obras, familias, esteticas, selos }) {
+// `obras` vem empacotada (tabela.js).
+function Catalogo({ lang, obras: pacote, familias, esteticas, selos }) {
   const t = textos[lang];
+  const obras = useMemo(() => desempacotar(pacote, { lang }), [pacote, lang]);
   const [extras] = useState({ s: null });
   const { filtros, setFiltros, mudar, limpar, familiaDaDisciplina } = useFiltros(familias, esteticas, extras, selos);
 

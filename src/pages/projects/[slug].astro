@@ -3,9 +3,11 @@ import Projeto from '../../views/Projeto.astro';
 import { dadosDe } from '../../lib/dados.js';
 
 export function getStaticPaths() {
-  return dadosDe('en').projetos.map((item) => ({ params: { slug: item.url }, props: { item } }));
+  const pt = dadosDe('pt').projetos;
+  return dadosDe('en').projetos.map((en, i) => ({ params: { slug: en.url }, props: { en, pt: pt[i] } }));
 }
 
-const { item } = Astro.props;
+const { en, pt } = Astro.props;
 ---
-<Projeto lang="en" obra={item} />
+<Projeto lang="en" obra={en} />
+<Projeto lang="pt" obra={pt} />

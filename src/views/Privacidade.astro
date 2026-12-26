@@ -4,11 +4,11 @@
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import { instagram } from '../data/autores.js';
-import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { locais } from '../i18n/rotas.js';
 
 const { lang } = Astro.props;
 
-const ATUALIZADA = '2026-12-24';
+const ATUALIZADA = '2026-12-26';
 const quando = new Date(`${ATUALIZADA}T12:00:00Z`).toLocaleDateString(locais[lang].datas, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const link = (href, texto) => `<a href="${href}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -29,10 +29,10 @@ const conteudo = {
         titulo: 'No seu navegador',
         paragrafos: [
           'Três coisas ficam guardadas no seu aparelho, para o site funcionar. Nenhuma é enviada para a gente.',
-          'Enquanto você não escolhe um idioma, a página inicial olha o do seu navegador para decidir se abre em português. Isso acontece no seu aparelho e não é registrado.',
+          'Enquanto você não escolhe um idioma, o site olha o do seu navegador para decidir se abre em português. Isso acontece no seu aparelho e não é registrado.',
         ],
         lista: [
-          '<strong>O idioma.</strong> Quando você clica em EN ou PT, a escolha fica guardada para a página inicial abrir certo na próxima visita. Ela fica lá até você limpar os dados do site no navegador.',
+          '<strong>O idioma.</strong> Quando você clica em EN ou PT, ou chega por um link em um dos dois idiomas, a escolha fica guardada para o site abrir certo na próxima visita. Ela fica lá até você limpar os dados do site no navegador.',
           '<strong>Onde você parou.</strong> Até onde você rolou cada página, para o botão voltar funcionar. Some quando você fecha a aba.',
           '<strong>O “Não clique aqui” do rodapé.</strong> Se ele está ligado ou não. Também some quando você fecha a aba.',
         ],
@@ -93,10 +93,10 @@ const conteudo = {
         titulo: 'In your browser',
         paragrafos: [
           'Three things are stored on your device so the site can work. None of them are sent to us.',
-          'Until you pick a language, the home page checks your browser’s language to decide whether to open in Portuguese. That happens on your device and isn’t recorded.',
+          'Until you pick a language, the site checks your browser’s language to decide whether to open in Portuguese. That happens on your device and isn’t recorded.',
         ],
         lista: [
-          '<strong>Your language.</strong> When you click EN or PT, the choice is saved so the home page opens the right way next time. It stays until you clear the site’s data in your browser.',
+          '<strong>Your language.</strong> When you click EN or PT, or arrive through a link in either language, the choice is saved so the site opens the right way next time. It stays until you clear the site’s data in your browser.',
           '<strong>Where you left off.</strong> How far you scrolled on each page, so the back button works. Gone when you close the tab.',
           '<strong>The “Don’t click here” button in the footer.</strong> Whether it’s on or off. Also gone when you close the tab.',
         ],
@@ -145,7 +145,7 @@ const conteudo = {
 };
 const c = conteudo[lang];
 ---
-<Base lang={lang} titulo={c.titulo} descricao={c.descricao} alternativa={rota(outroIdioma(lang), 'privacidade')}>
+<Base lang={lang} titulo={c.titulo} descricao={c.descricao}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={c.titulo} intro={c.intro} />
 

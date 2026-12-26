@@ -1,4 +1,5 @@
 // Gera versões otimizadas dos prints e prepara dados leves para as ilhas React.
+// São duas larguras no site todo, 760 e 1600: uma largura nova soma centenas de arquivos.
 import { getImage } from 'astro:assets';
 
 export async function versao(img, largura) {
@@ -14,16 +15,15 @@ export async function versaoOg(img) {
   return r.src;
 }
 
-// O que uma ilha precisa saber de cada obra (sem objetos pesados).
-export async function paraIlha(obra, largura = 720) {
+// O que uma ilha precisa saber de cada obra (sem objetos pesados). `cor` só serve à ficha de espera.
+export async function paraIlha(obra, largura) {
   return {
     lang: obra.lang,
     slug: obra.slug,
-    arquivo: obra.arquivo,
     titulo: obra.titulo,
     autoria: obra.autoriaTexto,
     ano: obra.ano,
-    cor: obra.cor,
+    ...(!obra.print && { cor: obra.cor }),
     corCarregando: obra.corCarregando,
     foco: obra.foco,
     href: obra.href,

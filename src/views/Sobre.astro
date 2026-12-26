@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import { dadosDe } from '../lib/dados.js';
 import { autores, instagram } from '../data/autores.js';
-import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { rota, locais } from '../i18n/rotas.js';
 import cabecaTaina from '../criadores/taina.webp';
 import cabecaJulio from '../criadores/julio.webp';
 
@@ -164,7 +164,7 @@ const ld = {
   '@type': 'AboutPage',
   name: c.ld.nome,
   inLanguage: locais[lang].html,
-  url: new URL(rota(lang, 'sobre'), Astro.site).href,
+  url: new URL(rota('sobre'), Astro.site).href,
   about: {
     '@type': 'CollectionPage',
     name: 'Good Eye For',
@@ -173,7 +173,7 @@ const ld = {
   },
 };
 ---
-<Base lang={lang} titulo={c.titulo} descricao={c.descricao} atual="sobre" alternativa={rota(outroIdioma(lang), 'sobre')}>
+<Base lang={lang} titulo={c.titulo} descricao={c.descricao} atual="sobre">
   <script is:inline type="application/ld+json" slot="head" set:html={JSON.stringify(ld)} />
 
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">

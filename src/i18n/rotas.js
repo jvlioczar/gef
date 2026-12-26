@@ -1,26 +1,28 @@
-// Endereços do site nos dois idiomas: inglês na raiz, português em /pt/ (STRUCTURE.md §9).
+// Endereços do site: um por página, em inglês. O português não tem endereço próprio: vai guardado dentro
+// da mesma página e o navegador troca (src/layouts/Base.astro; STRUCTURE.md §8).
+// Os endereços antigos, de quando o português ficava em /pt/, estão em src/i18n/antigos.js.
 
 const caminhos = {
-  inicio: { en: '/', pt: '/pt/' },
-  projetos: { en: '/projects/', pt: '/pt/projetos/' },
-  pessoas: { en: '/people/', pt: '/pt/pessoas/' },
-  ranking: { en: '/people/ranking/', pt: '/pt/pessoas/ranking/' },
-  aprender: { en: '/learn/', pt: '/pt/aprender/' },
-  glossario: { en: '/learn/glossary/', pt: '/pt/aprender/glossario/' },
-  livrosDesign: { en: '/learn/design-books/', pt: '/pt/aprender/livros-de-design/' },
-  livrosArte: { en: '/learn/art-books/', pt: '/pt/aprender/livros-de-arte/' },
-  redes: { en: '/learn/networks/', pt: '/pt/aprender/redes/' },
-  blog: { en: '/blog/', pt: '/pt/blog/' },
-  sobre: { en: '/about/', pt: '/pt/sobre/' },
-  privacidade: { en: '/privacy/', pt: '/pt/privacidade/' },
+  inicio: '/',
+  projetos: '/projects/',
+  pessoas: '/people/',
+  ranking: '/people/ranking/',
+  aprender: '/learn/',
+  glossario: '/learn/glossary/',
+  livrosDesign: '/learn/design-books/',
+  livrosArte: '/learn/art-books/',
+  redes: '/learn/networks/',
+  blog: '/blog/',
+  sobre: '/about/',
+  privacidade: '/privacy/',
 };
 
 // As páginas fixas, para o mapa do site (src/pages/sitemap.xml.js).
 export const paginas = Object.keys(caminhos);
 
-// rota('en', 'glossario', 'rubber-hose') → /learn/glossary/rubber-hose/
-export function rota(lang, chave, slug) {
-  const base = caminhos[chave][lang];
+// rota('glossario', 'rubber-hose') → /learn/glossary/rubber-hose/
+export function rota(chave, slug) {
+  const base = caminhos[chave];
   return slug ? `${base}${slug}/` : base;
 }
 

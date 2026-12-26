@@ -19,10 +19,10 @@ const vejaTambem = verbete.veja_tambem.map((s) => esteticas.find((e) => e.slug =
 const fontes = (verbete.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 const conferido = verbete.verificado_em && new Date(`${verbete.verificado_em}T12:00:00`).toLocaleDateString(locais[lang].datas, { month: 'long', year: 'numeric' });
 ---
-<Base lang={lang} titulo={verbete.nome} atual="glossario" descricao={verbete.definicao} para={verbete.para ?? verbete.en} alternativa={verbete.alternativa} passos={[[tt.nav.glossario, rota(lang, 'glossario')], [verbete.nome, verbete.href]]} ld={[definicao({ lang, nome: verbete.nome, outroNome: verbete.outroNome, texto: verbete.definicao, url: verbete.href, glossario: tt.nav.glossario, origem: Astro.site })]}>
+<Base lang={lang} titulo={verbete.nome} atual="glossario" descricao={verbete.definicao} para={verbete.para ?? verbete.en} passos={[[tt.nav.glossario, rota('glossario')], [verbete.nome, verbete.href]]} ld={[definicao({ lang, nome: verbete.nome, outroNome: verbete.outroNome, texto: verbete.definicao, url: verbete.href, glossario: tt.nav.glossario, origem: Astro.site })]}>
   <article class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite">
-      <a href={rota(lang, 'glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / {grupo.nome}
+      <a href={rota('glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / {grupo.nome}
     </p>
     <h1 class="titulo mt-5 leading-[0.86]" style={caber(verbete.nome, 'clamp(52px,10vw,190px)')}>{verbete.nome}</h1>
     <p class="mono mt-5 text-grafite">{verbete.epoca}</p>

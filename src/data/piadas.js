@@ -3,7 +3,7 @@
 
 // Obras de assunto sério: na mesa da home, ficam sem comentário do cliente
 // (junto com tudo o que está na disciplina Impacto social).
-export const semPiada = ['elas-no-congresso', 'faces-of-assassination', 'sp-invisivel', 'todes-telecom', 'resystance', 'wwf-poachers', 'sensitive-content-exposed', 'paga-todo-numbers', 'pill-box-couch'];
+export const semPiada = ['elas-no-congresso', 'faces-of-assassination', 'sp-invisivel', 'todes-telecom', 'resystance', 'wwf-poachers', 'sensitive-content-exposed', 'paga-todo-numbers', 'pill-box-couch', 'wwf-x-tinction-timeline'];
 
 export const piadas = {
   pt: {

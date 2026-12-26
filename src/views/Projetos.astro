@@ -4,7 +4,8 @@ import CabecalhoSecao from '../components/CabecalhoSecao.astro';
 import Catalogo from '../islands/Catalogo.jsx';
 import { dadosDe } from '../lib/dados.js';
 import { paraIlhas } from '../lib/imagens.js';
-import { rota, outroIdioma, locais } from '../i18n/rotas.js';
+import { empacotar } from '../islands/tabela.js';
+import { rota, locais } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 import { colecao } from '../lib/ld.js';
 
@@ -12,13 +13,14 @@ const { lang } = Astro.props;
 const t = textos[lang].paginas.projetos;
 const { projetos, esteticas, selos, obrasComEstetica, familiasComDisciplinas } = dadosDe(lang);
 
-const obras = await paraIlhas(projetos, 760);
+const campos = ['slug', 'titulo', 'autoria', 'ano', 'disciplina', 'href', 'src', 'foco', 'cor', 'corCarregando', 'foto', 'disciplinas*', 'esteticas*', 'selos*'];
+const obras = empacotar(campos, await paraIlhas(projetos, 760));
 const esteticasUsadas = esteticas
   .map((e) => ({ slug: e.slug, nome: e.nome, en: e.en, para: e.para, url: e.url, total: obrasComEstetica(e.slug).length }))
   .filter((e) => e.total > 0)
   .sort((a, b) => a.nome.localeCompare(b.nome, locais[lang].ordem));
 ---
-<Base lang={lang} titulo={t.titulo} atual="projetos" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'projetos')} passos={[[t.titulo, rota(lang, 'projetos')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'projetos'), origem: Astro.site })]}>
+<Base lang={lang} titulo={t.titulo} atual="projetos" descricao={t.descricao} passos={[[t.titulo, rota('projetos')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota('projetos'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="projetos" intro={t.intro} class="mb-10" />
     <Catalogo client:load lang={lang} obras={obras} familias={familiasComDisciplinas()} esteticas={esteticasUsadas} selos={selos} />

@@ -3,9 +3,11 @@ import Post from '../../views/Post.astro';
 import { postsDe } from '../../lib/blog.js';
 
 export function getStaticPaths() {
-  return postsDe('en').map((post) => ({ params: { slug: post.endereco }, props: { post } }));
+  const pt = postsDe('pt');
+  return postsDe('en').map((en) => ({ params: { slug: en.url }, props: { en, pt: pt.find((p) => p.par === en.par) } }));
 }
 
-const { post } = Astro.props;
+const { en, pt } = Astro.props;
 ---
-<Post lang="en" post={post} />
+<Post lang="en" post={en} />
+<Post lang="pt" post={pt} />

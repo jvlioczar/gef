@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import CabecalhoSecao from '../components/CabecalhoSecao.astro';
-import { rota, outroIdioma } from '../i18n/rotas.js';
+import { rota } from '../i18n/rotas.js';
 import { textos } from '../i18n/textos.js';
 import { colecao } from '../lib/ld.js';
 
@@ -9,7 +9,7 @@ import { colecao } from '../lib/ld.js';
 const { lang } = Astro.props;
 const t = textos[lang].paginas.aprender;
 ---
-<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} alternativa={rota(outroIdioma(lang), 'aprender')} passos={[[t.titulo, rota(lang, 'aprender')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota(lang, 'aprender'), origem: Astro.site })]}>
+<Base lang={lang} titulo={t.titulo} atual="aprender" descricao={t.descricao} passos={[[t.titulo, rota('aprender')]]} ld={[colecao({ lang, nome: t.titulo, descricao: t.descricao, url: rota('aprender'), origem: Astro.site })]}>
   <section class="margem @container pt-[clamp(40px,8vh,96px)]">
     <CabecalhoSecao titulo={t.titulo} icone="aprender" intro={t.intro} />
 
@@ -21,7 +21,7 @@ const t = textos[lang].paginas.aprender;
             {g.tipos.map((tipo) => (
               <li class="titulo text-[20px]">
                 {tipo.pagina
-                  ? <a href={`${rota(lang, tipo.pagina)}${tipo.ancora ? `#${tipo.ancora}` : ''}`} class="text-papel hover:text-selecao">{tipo.nome}</a>
+                  ? <a href={`${rota(tipo.pagina)}${tipo.ancora ? `#${tipo.ancora}` : ''}`} class="text-papel hover:text-selecao">{tipo.nome}</a>
                   : <span class="text-papel/50">{tipo.nome}</span>}
               </li>
             ))}

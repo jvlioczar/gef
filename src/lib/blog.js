@@ -1,6 +1,6 @@
 // Posts do Blog: um arquivo markdown por idioma em src/blog/, com o mesmo nome (boas-vindas.pt.md e
 // boas-vindas.en.md). No cabeçalho do arquivo:
-//   endereco      o fim do endereço da página naquele idioma
+//   endereco      o fim do endereço da página. Vale o do arquivo em inglês; o português só serve aos links antigos
 //   titulo, descricao, data (AAAA-MM-DD)
 //   autoria       ids de src/data/autores.js
 //   capa          "criadores" (as duas cabeças) ou o slug de uma obra do catálogo
@@ -19,7 +19,6 @@ const todos = Object.entries(arquivos).map(([caminho, md]) => {
   const data = String(f.data instanceof Date ? f.data.toISOString() : f.data).slice(0, 10);
   return {
     ...f, par, lang, data, Content: md.Content,
-    href: rota(lang, 'blog', f.endereco),
     quando: new Date(`${data}T12:00:00`).toLocaleDateString(locais[lang].datas, { day: 'numeric', month: 'long', year: 'numeric' }),
     minutos: Math.max(1, Math.round(md.rawContent().split(/\s+/).length / 200)),
     autores: f.autoria.map((id) => {
@@ -33,7 +32,8 @@ const todos = Object.entries(arquivos).map(([caminho, md]) => {
 for (const p of todos) {
   const par = todos.find((x) => x.par === p.par && x.lang === outroIdioma(p.lang));
   if (!par) throw new Error(`Post ${p.par}: falta a versão em ${outroIdioma(p.lang)}`);
-  p.alternativa = par.href;
+  p.url = p.lang === 'en' ? p.endereco : par.endereco;
+  p.href = rota('blog', p.url);
 }
 
 // Do mais novo para o mais antigo.

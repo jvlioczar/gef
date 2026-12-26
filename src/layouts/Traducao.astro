@@ -1,0 +1,10 @@
+---
+// O miolo da página em português. Um <template> não aparece, não carrega imagem nem roda script: fica guardado
+// até o `traduzir` (no <head>, em Pagina.astro) pôr o conteúdo dele no lugar do inglês.
+// Precisa vir depois da página em inglês: é ela que traz os scripts, e a troca só acontece com as duas prontas.
+import { textos } from '../i18n/textos.js';
+
+const { titulo } = Astro.props;
+---
+<template data-idioma-pt data-titulo={titulo ? `${titulo} · Good Eye For` : textos.pt.base.tituloInicio}><slot /></template>
+<script is:inline>window.traduzir?.(document)</script>

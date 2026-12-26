@@ -14,7 +14,7 @@ import definicoesEnBrutas from '../data/en/disciplinas.json';
 import autoriaBruta from '../data/autoria.json';
 import pessoasBrutas from '../data/pessoas.json';
 import { familias, disciplinas, esteticas, gruposEsteticas, gruposTermos, slugify } from '../data/taxonomia.js';
-import { rota, outroIdioma } from '../i18n/rotas.js';
+import { rota } from '../i18n/rotas.js';
 import { slugsComFigura } from './figuras.js';
 
 const coresArquivo = import.meta.glob('../data/cores.json', { eager: true, import: 'default' });
@@ -217,11 +217,10 @@ export function linksDaPessoa(nome, lang) {
 const sobras = [...Object.keys(projetosEn).filter((s) => !projetosBase.some((p) => p.slug === s)), ...Object.keys(verbetesEn).filter((s) => !verbetesBase.some((v) => v.slug === s))];
 if (sobras.length) throw new Error(`Textos em inglês sem ficha ou verbete em português: ${sobras.join(', ')}`);
 
-// O endereço de cada coisa em cada idioma: em português, o slug; em inglês, o nome em inglês.
-const urlProjeto = (lang, slug) => (lang === 'en' ? projetosEn[slug].slug ?? slug : slug);
+// O fim do endereço de cada coisa sai do nome em inglês e é o mesmo nos dois idiomas.
+const urlProjeto = (slug) => projetosEn[slug].slug ?? slug;
 const esteticaPorSlug = Object.fromEntries(esteticas.map((e) => [e.slug, e]));
-const urlTermo = (lang, termo) => (lang === 'en' ? slugify(termo.en) : termo.slug);
-const urlEstetica = (lang, slug) => (lang === 'en' ? slugify(esteticaPorSlug[slug].en) : slug);
+const urlEstetica = (slug) => slugify(esteticaPorSlug[slug].en);
 
 function semRepetir(lista, onde) {
   const vistos = new Set();
@@ -233,33 +232,29 @@ function semRepetir(lista, onde) {
 
 function montar(lang) {
   const en = lang === 'en';
-  const outra = outroIdioma(lang);
 
-  const familiasL = familias.map((f) => ({ ...f, nome: en ? f.en : f.nome, url: en ? slugify(f.en) : f.slug }));
-  const urlDisciplina = (l, d) => (l === 'en' ? slugify(d.en) : d.slug);
+  const familiasL = familias.map((f) => ({ ...f, nome: en ? f.en : f.nome, url: slugify(f.en) }));
   const disciplinasL = disciplinas.map((d) => ({
     ...d,
     nome: en ? d.en : d.nome,
     outroNome: en ? d.nome : d.en,
-    url: urlDisciplina(lang, d),
+    url: slugify(d.en),
     definicao: definicoes[lang][d.slug],
     // Página própria no glossário, ao lado dos verbetes das estéticas.
-    href: rota(lang, 'glossario', urlDisciplina(lang, d)),
-    alternativa: rota(outra, 'glossario', urlDisciplina(outra, d)),
+    href: rota('glossario', slugify(d.en)),
   }));
-  const esteticasL = esteticas.map((e) => ({ ...e, nome: en ? e.en : e.nome, outroNome: en ? e.nome : e.en, url: urlEstetica(lang, e.slug) }));
+  const esteticasL = esteticas.map((e) => ({ ...e, nome: en ? e.en : e.nome, outroNome: en ? e.nome : e.en, url: urlEstetica(e.slug) }));
   const termos = termosBase.map((t) => ({
     ...t,
     ...(en ? termosEn[t.slug] : {}),
     nome: en ? t.en : t.nome,
     outroNome: en ? t.nome : t.en,
-    url: urlTermo(lang, t),
-    href: rota(lang, 'glossario', urlTermo(lang, t)),
-    alternativa: rota(outra, 'glossario', urlTermo(outra, t)),
+    url: slugify(t.en),
+    href: rota('glossario', slugify(t.en)),
   }));
   const gruposTermosL = gruposTermos.map((g) => ({ ...g, nome: en ? g.en : g.nome }));
   const gruposL = gruposEsteticas.map((g) => ({ ...g, nome: en ? g.en : g.nome }));
-  const selos = Object.entries(selosNomes).map(([slug, nomes]) => ({ slug, nome: nomes[lang], url: en ? slugify(nomes.en) : slug }));
+  const selos = Object.entries(selosNomes).map(([slug, nomes]) => ({ slug, nome: nomes[lang], url: slugify(nomes.en) }));
   semRepetir(familiasL, 'famílias');
   semRepetir(disciplinasL, 'disciplinas');
   semRepetir(esteticasL, 'estéticas');
@@ -269,20 +264,20 @@ function montar(lang) {
   const familiaPorSlug = Object.fromEntries(familiasL.map((f) => [f.slug, f]));
   const esteticaL = Object.fromEntries(esteticasL.map((e) => [e.slug, e]));
   const seloPorSlug = Object.fromEntries(selos.map((s) => [s.slug, s]));
-  const projetosRota = rota(lang, 'projetos');
+  const projetosRota = rota('projetos');
 
   const projetos = projetosBase.map((base) => {
     const p = en ? { ...base, resumo: undefined, ...projetosEn[base.slug], slug: base.slug } : base;
     const principal = disciplinaPorSlug[p.disciplinas[0]];
-    const url = urlProjeto(lang, p.slug);
+    const url = urlProjeto(p.slug);
     return {
       ...p,
       ano: p.epoca ?? (p.decada ? (en ? `${p.ano}s` : `anos ${p.ano}`) : p.ano),
       lang,
       url,
       // Projetos não têm número (pedido do Julio em 2026-12-12). A etiqueta azul da seleção
-      // mostra um nome de arquivo, como monument_valley_for_review.
-      arquivo: `${url.replace(/-/g, '_')}_for_review`,
+      // mostra um nome de arquivo, como monument_valley_for_review, no idioma da página.
+      arquivo: `${(en ? url : p.slug).replace(/-/g, '_')}_for_review`,
       disciplina: principal,
       disciplinasObj: p.disciplinas.map((s) => disciplinaPorSlug[s]),
       familia: familiaPorSlug[principal.familia],
@@ -296,8 +291,7 @@ function montar(lang) {
       printAntes: prints[`${p.slug}-antes`] ?? null,
       corCarregando: coresExtraidas[p.slug] ?? p.cor,
       foco: p.foco ?? '50% 20%',
-      href: rota(lang, 'projetos', url),
-      alternativa: rota(outra, 'projetos', urlProjeto(outra, p.slug)),
+      href: rota('projetos', url),
       redesign: p.disciplinas.includes('redesign'),
     };
   });
@@ -306,8 +300,7 @@ function montar(lang) {
     ...base,
     ...(en ? verbetesEn[base.slug] : {}),
     ...esteticaL[base.slug],
-    href: rota(lang, 'glossario', urlEstetica(lang, base.slug)),
-    alternativa: rota(outra, 'glossario', urlEstetica(outra, base.slug)),
+    href: rota('glossario', urlEstetica(base.slug)),
   }));
   const verbetePorSlug = Object.fromEntries(verbetes.map((v) => [v.slug, v]));
 
@@ -332,7 +325,7 @@ function montar(lang) {
     obrasComEstetica,
     obrasDaDisciplina,
     ranking: () => ({ estudios: classificar(projetos, 'autoriaEstudios'), pessoas: classificar(projetos, 'autoriaPessoas') }),
-    hrefEstetica: (slug) => verbetePorSlug[slug]?.href ?? `${rota(lang, 'glossario')}#${esteticaL[slug].url}`,
+    hrefEstetica: (slug) => verbetePorSlug[slug]?.href ?? `${rota('glossario')}#${esteticaL[slug].url}`,
     hrefDisciplina: (slug) => `${projetosRota}?d=${disciplinaPorSlug[slug].url}`,
     // Famílias com as suas disciplinas, no formato que as ilhas de filtro esperam.
     familiasComDisciplinas: () => familiasL.map(({ slug, nome, en: nomeEn, para, url }) => ({

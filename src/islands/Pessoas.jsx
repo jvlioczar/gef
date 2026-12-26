@@ -3,12 +3,31 @@ import { Globe } from 'lucide-react';
 import PreviaCursor, { usePosicaoCursor } from './PreviaCursor.jsx';
 import { comMovimentoReduzido } from './movimento.jsx';
 import { FiltroArea, FiltroEstetica, useFiltros } from './filtros.jsx';
+import { desempacotar } from './tabela.js';
 import { textos } from '../i18n/textos.js';
+
+const unicos = (lista) => [...new Set(lista)];
 
 // Quem assina as obras, separado por área, na ordem do site. Cada pessoa herda as disciplinas e as
 // estéticas das próprias obras, e aparece em cada área em que tem obra (com as obras daquela área).
-function Pessoas({ lang, pessoas, familias, esteticas }) {
+// `pessoas` e `obras` vêm empacotadas (tabela.js); cada pessoa traz os slugs das obras e os links ("behance=https://…").
+// `servicos` dá o nome de cada serviço; o desenho está na página, em SimbolosServicos.astro.
+function Pessoas({ lang, pessoas: pacotePessoas, obras: pacoteObras, servicos, familias, esteticas }) {
   const t = textos[lang];
+  const pessoas = useMemo(() => {
+    const porSlug = Object.fromEntries(desempacotar(pacoteObras, { lang }).map((o) => [o.slug, o]));
+    return desempacotar(pacotePessoas).map(({ nome, links, obras: slugs }) => {
+      const obras = slugs.map((slug) => porSlug[slug]);
+      return {
+        nome,
+        links: links.map((l) => ({ servico: l.slice(0, l.indexOf('=')), href: l.slice(l.indexOf('=') + 1) })),
+        obras,
+        disciplinas: unicos(obras.flatMap((o) => o.disciplinas)),
+        esteticas: unicos(obras.flatMap((o) => o.esteticas)),
+        previa: obras.find((o) => o.src) ?? null,
+      };
+    });
+  }, [pacotePessoas, pacoteObras, lang]);
   const { filtros, setFiltros, mudar, limpar, familiaDaDisciplina } = useFiltros(familias, esteticas);
   const [ativa, setAtiva] = useState(null);
   const posicao = usePosicaoCursor();
@@ -38,7 +57,7 @@ function Pessoas({ lang, pessoas, familias, esteticas }) {
 
   const contar = (teste) => pessoas.filter(teste).length;
   const temFiltro = filtros.f || filtros.d || filtros.e;
-  const previa = pessoas.find((p) => p.codigo === ativa)?.previa ?? null;
+  const previa = pessoas.find((p) => p.nome === ativa)?.previa ?? null;
 
   return (
     <div>
@@ -80,11 +99,11 @@ function Pessoas({ lang, pessoas, familias, esteticas }) {
         <ul className="mt-2">
           {s.linhas.map((p) => (
             <li
-              key={`${s.slug}-${p.codigo}`}
-              onPointerEnter={() => setAtiva(p.codigo)}
-              onFocus={(e) => { setAtiva(p.codigo); posicao.noFoco(e.target); }}
+              key={`${s.slug}-${p.nome}`}
+              onPointerEnter={() => setAtiva(p.nome)}
+              onFocus={(e) => { setAtiva(p.nome); posicao.noFoco(e.target); }}
               onBlur={() => setAtiva(null)}
-              className={`grid items-baseline gap-x-4 gap-y-1 py-4 transition-opacity duration-300 lg:grid-cols-[1fr_240px_300px] ${ativa && ativa !== p.codigo ? 'opacity-30' : ''}`}
+              className={`grid items-baseline gap-x-4 gap-y-1 py-4 transition-opacity duration-300 lg:grid-cols-[1fr_240px_300px] ${ativa && ativa !== p.nome ? 'opacity-30' : ''}`}
             >
               <div>
                 <p className="titulo text-[clamp(20px,2.4vw,34px)] leading-[1.02]">{p.nome}</p>
@@ -92,10 +111,10 @@ function Pessoas({ lang, pessoas, familias, esteticas }) {
                   <ul className="mt-2.5 flex flex-wrap gap-1">
                     {p.links.map((l) => (
                       <li key={l.servico}>
-                        <a href={l.href} target="_blank" rel="noopener" aria-label={t.pessoas.link(l.rotulo, p.nome)} title={l.rotulo} className="grid size-8 place-items-center rounded-full text-grafite transition-colors hover:bg-superficie hover:text-papel">
-                          {l.d
-                            ? <svg viewBox="0 0 24 24" className="size-4" fill="currentColor" aria-hidden="true" focusable="false"><path d={l.d} /></svg>
-                            : <Globe className="size-4" aria-hidden="true" strokeWidth={2} />}
+                        <a href={l.href} target="_blank" rel="noopener" aria-label={t.pessoas.link(servicos[l.servico], p.nome)} title={servicos[l.servico]} className="grid size-8 place-items-center rounded-full text-grafite transition-colors hover:bg-superficie hover:text-papel">
+                          {l.servico === 'site'
+                            ? <Globe className="size-4" aria-hidden="true" strokeWidth={2} />
+                            : <svg className="size-4" fill="currentColor" aria-hidden="true"><use href={`#servico-${l.servico}`} /></svg>}
                         </a>
                       </li>
                     ))}

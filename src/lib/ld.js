@@ -23,7 +23,7 @@ export const definicao = ({ lang, nome, outroNome, texto, url, glossario, origem
   ...(outroNome && outroNome !== nome && { alternateName: outroNome }),
   description: texto,
   url: new URL(url, origem).href,
-  inDefinedTermSet: { '@type': 'DefinedTermSet', name: `${glossario} · ${NOME}`, url: new URL(rota(lang, 'glossario'), origem).href, inLanguage: locais[lang].html },
+  inDefinedTermSet: { '@type': 'DefinedTermSet', name: `${glossario} · ${NOME}`, url: new URL(rota('glossario'), origem).href, inLanguage: locais[lang].html },
 });
 
 // Uma obra do catálogo. O endereço da obra é o do original; a página daqui só fala dela.
@@ -56,9 +56,9 @@ export const paginaDaObra = ({ lang, obra, descricao, imagem, origem }) => {
 export const livro = (l) => ({ '@type': 'Book', name: l.titulo, author: l.autoria.map((name) => ({ '@type': 'Person', name })), datePublished: String(l.ano), url: l.link });
 
 // O caminho até a página: [[nome, endereço], …], sem o início, que entra sozinho.
-export const trilha = ({ passos, lang, origem }) => ({
+export const trilha = ({ passos, origem }) => ({
   '@type': 'BreadcrumbList',
-  itemListElement: [[NOME, rota(lang, 'inicio')], ...passos].map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: new URL(href, origem).href })),
+  itemListElement: [[NOME, rota('inicio')], ...passos].map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: new URL(href, origem).href })),
 });
 
 // O texto do <script>. O "<" vira código, para nenhum texto fechar a tag.

@@ -1,0 +1,237 @@
+---
+// A página inteira, em inglês. O português vem depois dela, num <template> (Traducao.astro), e o script do
+// <head> troca um pelo outro. No topo e no rodapé, iguais em todas as páginas, a tradução vai no próprio
+// elemento: `data-pt` é o texto e `data-pt-rotulo`, o aria-label (e o title, quando existe).
+import { ClientRouter } from 'astro:transitions';
+import { Search } from 'lucide-react';
+import { siInstagram } from 'simple-icons';
+import '../styles/global.css';
+import Busca from '../islands/Busca.jsx';
+import ModoCliente from '../islands/ModoCliente.jsx';
+import Icone from '../components/Icone.astro';
+import Marca from '../components/Marca.astro';
+import { autores, instagram } from '../data/autores.js';
+import { rota, locais } from '../i18n/rotas.js';
+import { textos } from '../i18n/textos.js';
+import { escrever, trilha } from '../lib/ld.js';
+
+const { titulo, descricao, atual = '', para = '', imagem, imagemAlt, artigo, ld = [], passos, semBusca = false } = Astro.props;
+const lang = 'en';
+const t = textos.en;
+const pt = textos.pt;
+
+const descricaoPagina = descricao ?? t.base.descricao;
+// Endereço canônico no domínio do site (astro.config.mjs), sem parâmetros de filtro nem de idioma.
+const canonico = new URL(Astro.url.pathname, Astro.site).href;
+const tituloPagina = titulo ? `${titulo} · Good Eye For` : t.base.tituloInicio;
+const imagemOg = new URL(imagem ?? '/og/en.jpg', Astro.site).href;
+const imagemOgAlt = imagem ? imagemAlt : `Good Eye For · ${t.inicio.lema}`;
+const estruturados = [...ld, ...(passos ? [trilha({ passos, origem: Astro.site })] : [])];
+
+const nav = ['projetos', 'pessoas', 'aprender', 'glossario', 'blog', 'sobre'].map((chave) => ({ chave, href: rota(chave), rotulo: t.nav[chave], pt: pt.nav[chave] }));
+---
+<!doctype html>
+<html lang={locais[lang].html}>
+  <head>
+    <meta charset="utf-8" />
+    {/* Que idioma abrir: o do link (?lang=pt), senão o último escolhido no botão EN/PT, senão o do navegador.
+        Em português, a página fica escondida até a troca, para o inglês não piscar. O `traduzir` serve à primeira
+        página (chamado no fim dela, em Traducao.astro) e a cada navegação dentro do site. Os scripts valem uma vez só:
+        ficam os do miolo em inglês, no fim do <body>, e saem as cópias que o Astro repete no português. */}
+    <script is:inline>
+      (() => {
+        const url = new URL(location.href);
+        const pedido = /^(en|pt)$/.exec(url.searchParams.get('lang'))?.[0];
+        let escolha;
+        try {
+          if (pedido) localStorage.setItem('idioma', pedido);
+          escolha = localStorage.getItem('idioma');
+        } catch {}
+        if (url.searchParams.has('lang')) {
+          url.searchParams.delete('lang');
+          history.replaceState(history.state, '', url);
+        }
+        if (!/^pt/i.test(pedido || escolha || navigator.languages?.[0] || navigator.language)) return;
+        const raiz = document.documentElement;
+        const mostrar = () => (raiz.style.visibility = '');
+        raiz.style.visibility = 'hidden';
+        setTimeout(mostrar, 3000);
+        window.traduzir = (doc) => {
+          const molde = doc.querySelector('template[data-idioma-pt]');
+          if (molde) {
+            const miolo = doc.getElementById('conteudo');
+            const scripts = miolo.querySelectorAll('script');
+            molde.content.querySelectorAll('script').forEach((s) => s.remove());
+            miolo.replaceChildren(molde.content);
+            doc.body.append(...scripts);
+            doc.title = molde.dataset.titulo;
+            molde.remove();
+          }
+          doc.documentElement.lang = 'pt-BR';
+          for (const el of doc.querySelectorAll('[data-pt]')) el.textContent = el.dataset.pt;
+          for (const el of doc.querySelectorAll('[data-pt-rotulo]')) {
+            el.setAttribute('aria-label', el.dataset.ptRotulo);
+            if (el.title) el.title = el.dataset.ptRotulo;
+          }
+          for (const el of doc.querySelectorAll('[data-idioma]')) el.dataset.idioma = el.lang = 'en';
+          mostrar();
+        };
+        document.addEventListener('astro:before-swap', (e) => traduzir(e.newDocument));
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloPagina}</title>
+    <meta name="description" content={descricaoPagina} />
+    {semBusca ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonico} />}
+    <meta property="og:type" content={artigo ? 'article' : 'website'} />
+    {artigo && <meta property="article:published_time" content={artigo} />}
+    <meta property="og:site_name" content="Good Eye For" />
+    <meta property="og:locale" content={locais[lang].og} />
+    <meta property="og:title" content={tituloPagina} />
+    <meta property="og:description" content={descricaoPagina} />
+    <meta property="og:url" content={canonico} />
+    <meta property="og:image" content={imagemOg} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    {imagemOgAlt && <meta property="og:image:alt" content={imagemOgAlt} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    {estruturados.length > 0 && <script is:inline type="application/ld+json" set:html={escrever(estruturados)} />}
+    <slot name="head" />
+    <meta name="theme-color" content="#121212" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/cursores.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@600..900&family=Zalando+Sans:wght@400..700&family=Geist+Mono:wght@400;500&display=swap" />
+    <ClientRouter />
+  </head>
+  <body class="flex min-h-dvh flex-col">
+    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-selecao focus:px-3 focus:py-2" data-pt={pt.base.pular}>{t.base.pular}</a>
+
+    <header class="sticky top-0 z-40 bg-breu/80 backdrop-blur-md">
+      <div class="margem flex h-14 items-center gap-3 sm:gap-6">
+      <a href={rota('inicio')} class="com-icone flex min-w-0 items-center gap-2.5" aria-label={t.base.inicio} data-pt-rotulo={pt.base.inicio}>
+        <Marca class="size-[26px] shrink-0" />
+        <span class="logo titulo min-w-0 text-[15px] tracking-tight" data-logo>
+          <span class="whitespace-nowrap">Good Eye For<i class="cursor" data-logo-cursor hidden={!!para} aria-hidden="true"></i></span>
+          <span class:list={['logo-para', para && 'digitando']} data-logo-para hidden={!para} style={para ? `--letras:${para.length}` : undefined}><span data-logo-complemento>{para}</span></span>
+        </span>
+      </a>
+      <nav aria-label={t.base.menu} data-pt-rotulo={pt.base.menu} class="ml-auto hidden items-center gap-1 min-[1260px]:flex">
+        {nav.map((item) => (
+          <a
+            href={item.href}
+            class:list={['titulo com-icone flex items-center gap-2 rounded-full px-3 py-2 text-[12px] tracking-normal transition-colors', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite hover:text-papel']}
+            aria-current={atual === item.chave ? 'page' : undefined}
+          ><Icone nome={item.chave} class:list={['size-[14px]', atual === item.chave && 'text-selecao']} /><span data-pt={item.pt}>{item.rotulo}</span></a>
+        ))}
+        <a href={instagram} target="_blank" rel="noopener" aria-label={t.base.instagram} title={t.base.instagram} data-pt-rotulo={pt.base.instagram} class="grid size-9 place-items-center rounded-full text-selecao transition-colors hover:text-papel">
+          <svg viewBox="0 0 24 24" class="size-[18px]" fill="currentColor" aria-hidden="true"><path d={siInstagram.path} /></svg>
+        </a>
+      </nav>
+      <div class="ml-auto flex items-center gap-2 min-[1260px]:ml-0">
+        <!-- Abaixo de 1260 px o menu desce e já está cheio: o Instagram fica na linha de cima. -->
+        <a href={instagram} target="_blank" rel="noopener" aria-label={t.base.instagram} title={t.base.instagram} data-pt-rotulo={pt.base.instagram} class="grid size-9 shrink-0 place-items-center rounded-full bg-superficie text-selecao transition-colors hover:bg-linha hover:text-papel max-[349px]:hidden min-[1260px]:hidden">
+          <svg viewBox="0 0 24 24" class="size-[17px]" fill="currentColor" aria-hidden="true"><path d={siInstagram.path} /></svg>
+        </a>
+        <button type="button" data-abrir-busca class="flex h-9 items-center gap-2 rounded-full bg-superficie pl-3 pr-2 text-[14px] text-grafite transition-colors hover:bg-linha hover:text-papel">
+          <Search size={15} strokeWidth={1.75} aria-hidden="true" />
+          <span class="hidden sm:inline" data-pt={pt.base.buscar}>{t.base.buscar}</span>
+          <kbd class="mono hidden whitespace-nowrap rounded-md bg-breu/60 px-1.5 py-0.5 text-[11px] sm:max-[1259px]:inline min-[1340px]:inline" data-atalho>Ctrl K</kbd>
+          <script is:inline data-astro-rerun>if (/Mac|iPhone|iPad/.test(navigator.platform)) document.querySelector('[data-atalho]').textContent = '⌘K';</script>
+        </button>
+        <button
+          type="button"
+          lang="pt-BR"
+          aria-label={t.base.idioma.rotulo}
+          title={t.base.idioma.rotulo}
+          data-idioma="pt"
+          data-pt={pt.base.idioma.sigla}
+          data-pt-rotulo={pt.base.idioma.rotulo}
+          class="mono grid h-9 min-w-9 place-items-center rounded-full bg-superficie px-2.5 text-[12px] text-grafite transition-colors hover:bg-linha hover:text-papel"
+        >{t.base.idioma.sigla}</button>
+      </div>
+      </div>
+      <nav aria-label={t.base.menu} data-pt-rotulo={pt.base.menu} class="margem -mt-1 grid grid-cols-[repeat(6,auto)] pb-2 max-sm:px-1.5 min-[1260px]:hidden">
+        {nav.map((item) => (
+          <a
+            href={item.href}
+            class:list={['titulo com-icone flex flex-col items-center gap-1.5 rounded-[10px] px-[2px] py-2 text-[min(10px,2.4vw)] sm:px-1 tracking-normal', atual === item.chave ? 'bg-superficie text-papel' : 'text-grafite']}
+            aria-current={atual === item.chave ? 'page' : undefined}
+          ><Icone nome={item.chave} class:list={['size-[18px]', atual === item.chave && 'text-selecao']} /><span data-pt={item.pt}>{item.rotulo}</span></a>
+        ))}
+      </nav>
+    </header>
+
+    <main id="conteudo" class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="margem mt-32 pb-10 pt-14">
+      <div class="grid gap-10 md:grid-cols-12">
+        <div class="md:col-span-6">
+          <p class="titulo text-[clamp(28px,4vw,52px)]">Good Eye For</p>
+          <p class="mt-5 max-w-[46ch] text-[17px] leading-relaxed text-papel/90">
+            {[0, 1].map((i) => (<><span data-pt={pt.base.feitoPor[i]}>{t.base.feitoPor[i]}</span><a href={autores[i].behance} target="_blank" rel="noopener" class="sublinhado">{autores[i].nome}</a></>))}<span data-pt={pt.base.feitoPor[2]}>{t.base.feitoPor[2]}</span>
+          </p>
+          <p class="mt-2 max-w-[46ch] text-[15px] text-grafite" data-pt={pt.base.rodapePiada}>{t.base.rodapePiada}</p>
+        </div>
+        <nav aria-label={t.base.rodape} data-pt-rotulo={pt.base.rodape} class="grid grid-flow-col grid-cols-2 grid-rows-4 items-center gap-x-8 gap-y-2.5 text-[15px] md:col-span-5 md:col-start-8 lg:col-span-4">
+          {nav.slice(0, -1).map((item) => <a href={item.href} class="titulo self-center text-[14px] tracking-normal text-grafite hover:text-papel" data-pt={item.pt}>{item.rotulo}</a>)}
+          <a href={rota('sobre')} class="text-grafite hover:text-papel" data-pt={pt.nav.sobre}>{t.nav.sobre}</a>
+          <button type="button" lang="pt-BR" data-idioma="pt" data-pt={pt.base.idioma.nome} class="text-left text-grafite hover:text-papel">{t.base.idioma.nome}</button>
+          <button type="button" data-modo-cliente class="text-left text-grafite hover:text-postit" data-pt={pt.base.naoClique}>{t.base.naoClique}</button>
+        </nav>
+      </div>
+      <div class="mono mt-14 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-grafite">
+        <p data-pt={pt.base.prints}>{t.base.prints}</p>
+        <p><a href={rota('privacidade')} class="hover:text-papel" data-pt={pt.base.privacidade}>{t.base.privacidade}</a></p>
+        <p class="flex items-center gap-2"><Marca class="size-[18px] text-papel" /><span><span class="text-papel">Good Eye For.</span> <span data-pt={pt.base.direitos}>{t.base.direitos}</span></span></p>
+      </div>
+    </footer>
+
+    <Busca client:idle transition:persist="busca" />
+    <ModoCliente client:idle transition:persist="modo-cliente" />
+    <script>
+      // O print voa do card para a ficha e, na volta, da ficha para o card. Só ele ganha nome de transição:
+      // com um nome em cada card, o navegador fotografava centenas deles e a troca de página travava.
+      const nomeados = new Set<HTMLElement>();
+      const nomear = (el?: HTMLElement | null) => {
+        if (!el) return;
+        el.style.viewTransitionName = `print-${el.dataset.print}`;
+        nomeados.add(el);
+      };
+      const limpar = () => {
+        nomeados.forEach((el) => (el.style.viewTransitionName = ''));
+        nomeados.clear();
+      };
+      const naTela = (el: HTMLElement) => {
+        const r = el.getBoundingClientRect();
+        return r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
+      };
+      const prints = (doc: Document, caminho: string) => [...doc.querySelectorAll<HTMLElement>(`a[href="${caminho}"] [data-print]`)];
+      document.addEventListener('astro:before-preparation', (e) => {
+        limpar();
+        const daObra = prints(document, e.to.pathname);
+        nomear(daObra.find((el) => e.sourceElement?.contains(el)) ?? daObra.find(naTela));
+      });
+      document.addEventListener('astro:before-swap', (e) => {
+        nomear(prints(e.newDocument, e.from.pathname)[0]);
+        e.viewTransition.finished.finally(limpar);
+      });
+    </script>
+    <script>
+      // O botão EN/PT (topo e rodapé) guarda a escolha e recarrega a página, no mesmo lugar e com os mesmos filtros.
+      document.addEventListener('click', (e) => {
+        const idioma = (e.target as Element).closest?.<HTMLElement>('[data-idioma]')?.dataset.idioma;
+        if (!idioma) return;
+        try {
+          localStorage.setItem('idioma', idioma);
+          location.reload();
+        } catch {
+          location.search = `?lang=${idioma}`;
+        }
+      });
+    </script>
+  </body>
+</html>

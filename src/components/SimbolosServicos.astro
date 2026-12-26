@@ -1,0 +1,5 @@
+---
+// Os desenhos dos serviços (Behance, Instagram…), uma vez por página. Os links usam <use href="#servico-…">.
+import { desenhos } from '../lib/iconesPessoa.js';
+---
+<svg hidden aria-hidden="true">{desenhos.map(({ servico, path }) => <symbol id={`servico-${servico}`} viewBox="0 0 24 24"><path d={path} /></symbol>)}</svg>

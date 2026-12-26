@@ -6,16 +6,18 @@ import { dadosDe } from '../../../lib/dados.js';
 
 // Cada estética, cada termo e cada disciplina tem a sua página, na mesma pasta do glossário.
 export function getStaticPaths() {
-  const { verbetes, termos, disciplinas } = dadosDe('en');
-  return [
-    ...verbetes.map((item) => ({ params: { slug: item.url }, props: { item, tipo: 'verbete' } })),
-    ...termos.map((item) => ({ params: { slug: item.url }, props: { item, tipo: 'termo' } })),
-    ...disciplinas.map((item) => ({ params: { slug: item.url }, props: { item, tipo: 'disciplina' } })),
-  ];
+  const [en, pt] = ['en', 'pt'].map(dadosDe);
+  return Object.entries({ verbete: 'verbetes', termo: 'termos', disciplina: 'disciplinas' }).flatMap(([tipo, lista]) =>
+    en[lista].map((item, i) => ({ params: { slug: item.url }, props: { tipo, itens: { en: item, pt: pt[lista][i] } } }))
+  );
 }
 
-const { item, tipo } = Astro.props;
+const { itens, tipo } = Astro.props;
 ---
-{tipo === 'verbete' && <Verbete lang="en" verbete={item} />}
-{tipo === 'termo' && <Termo lang="en" termo={item} />}
-{tipo === 'disciplina' && <Disciplina lang="en" disciplina={item} />}
+{['en', 'pt'].map((lang) => (
+  <>
+    {tipo === 'verbete' && <Verbete lang={lang} verbete={itens[lang]} />}
+    {tipo === 'termo' && <Termo lang={lang} termo={itens[lang]} />}
+    {tipo === 'disciplina' && <Disciplina lang={lang} disciplina={itens[lang]} />}
+  </>
+))}

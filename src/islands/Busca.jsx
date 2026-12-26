@@ -3,14 +3,24 @@ import { AnimatePresence, motion } from 'motion/react';
 import { CornerDownLeft, Search } from 'lucide-react';
 import { navigate } from 'astro:transitions/client';
 import { comMovimentoReduzido } from './movimento.jsx';
+import { idiomaDaPagina } from './idioma.js';
 import { textos } from '../i18n/textos.js';
 
 const normalizar = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
+// A lista vem de um arquivo por idioma (src/pages/busca/[lang].json.js), baixado uma vez só: quando o mouse chega
+// perto do botão ou quando a busca abre. Se falhar, a próxima abertura tenta de novo.
+let pedido = null;
+const baixarIndice = () => (pedido ??= fetch(`/busca/${idiomaDaPagina()}.json`)
+  .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`busca: ${r.status}`))))
+  .catch((erro) => { pedido = null; throw erro; }));
+
 // Paleta de comandos (⌘K): busca obras, estéticas, termos, posts do Blog e disciplinas.
-function Busca({ lang, indice }) {
-  const t = textos[lang].busca;
+function Busca() {
+  const t = textos[idiomaDaPagina()].busca;
   const [aberta, setAberta] = useState(false);
+  const [indice, setIndice] = useState(null);
+  const [falhou, setFalhou] = useState(false);
   const [termo, setTermo] = useState('');
   const [indiceAtivo, setIndiceAtivo] = useState(0);
   const campo = useRef(null);
@@ -29,13 +39,26 @@ function Busca({ lang, indice }) {
     const clique = (e) => {
       if (e.target.closest?.('[data-abrir-busca]')) setAberta(true);
     };
+    const chegando = (e) => {
+      if (e.target.closest?.('[data-abrir-busca]')) baixarIndice().catch(() => {});
+    };
     window.addEventListener('keydown', teclado);
     document.addEventListener('click', clique);
+    document.addEventListener('pointerover', chegando);
     return () => {
       window.removeEventListener('keydown', teclado);
       document.removeEventListener('click', clique);
+      document.removeEventListener('pointerover', chegando);
     };
   }, []);
+
+  useEffect(() => {
+    if (!aberta || indice) return;
+    let vale = true;
+    setFalhou(false);
+    baixarIndice().then((lista) => vale && setIndice(lista), () => vale && setFalhou(true));
+    return () => { vale = false; };
+  }, [aberta, indice]);
 
   useEffect(() => {
     if (!aberta) return;
@@ -50,6 +73,7 @@ function Busca({ lang, indice }) {
   }, [aberta]);
 
   const resultados = useMemo(() => {
+    if (!indice) return [];
     const q = normalizar(termo.trim());
     const bate = (...campos) => !q || q.split(/\s+/).every((p) => campos.some((c) => normalizar(String(c)).includes(p)));
     const obras = indice.obras.filter((o) => bate(o.titulo, o.autoria, o.disciplina)).slice(0, q ? 8 : 5)
@@ -133,7 +157,7 @@ function Busca({ lang, indice }) {
             <ul ref={lista} id="resultados-busca" role="listbox" aria-label={t.rotulo} className="max-h-[52vh] overflow-y-auto p-2">
               {resultados.length === 0 && (
                 <li className="px-3 py-8 text-center text-[15px] text-grafite">
-                  {t.vazio}
+                  {indice ? t.vazio : falhou ? t.falhou : t.carregando}
                 </li>
               )}
               {resultados.map((r, i) => {

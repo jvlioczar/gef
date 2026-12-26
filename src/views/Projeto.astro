@@ -36,10 +36,10 @@ const origem = obra.origemPrint ? new URL(obra.origemPrint).hostname.replace(/^w
 // Fontes (o prêmio de um Premiado, por exemplo) aparecem pelo nome do site, sem autor.
 const fontes = (obra.fontes ?? []).map((url) => ({ url, site: new URL(url).hostname.replace(/^www\./, '') }));
 ---
-<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={descricao} para={obra.disciplina.para ?? obra.disciplina.en} alternativa={obra.alternativa} imagem={imagemOg} imagemAlt={alt} passos={[[tt.nav.projetos, rota(lang, 'projetos')], [obra.titulo, obra.href]]} ld={[paginaDaObra({ lang, obra, descricao, imagem: imagemOg, origem: Astro.site })]}>
+<Base lang={lang} titulo={obra.titulo} atual="projetos" descricao={descricao} para={obra.disciplina.para ?? obra.disciplina.en} imagem={imagemOg} imagemAlt={alt} passos={[[tt.nav.projetos, rota('projetos')], [obra.titulo, obra.href]]} ld={[paginaDaObra({ lang, obra, descricao, imagem: imagemOg, origem: Astro.site })]}>
   <article class="margem pt-8">
     <nav aria-label={t.caminho} class="mono flex gap-2 text-grafite">
-      <a href={rota(lang, 'projetos')} class="hover:text-papel">{tt.nav.projetos}</a><span aria-hidden="true">/</span>
+      <a href={rota('projetos')} class="hover:text-papel">{tt.nav.projetos}</a><span aria-hidden="true">/</span>
       <a href={hrefDisciplina(obra.disciplina.slug)} class="hover:text-papel">{obra.disciplina.nome}</a>
     </nav>
 

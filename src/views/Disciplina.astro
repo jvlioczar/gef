@@ -25,10 +25,10 @@ const esteticasAqui = [...contagem]
   .map(([slug, n]) => ({ ...esteticas.find((e) => e.slug === slug), n }))
   .sort((a, b) => b.n - a.n || a.nome.localeCompare(b.nome, lang));
 ---
-<Base lang={lang} titulo={disciplina.nome} atual="glossario" descricao={disciplina.definicao} para={disciplina.para ?? disciplina.en} alternativa={disciplina.alternativa} passos={[[tt.nav.glossario, rota(lang, 'glossario')], [disciplina.nome, disciplina.href]]} ld={[definicao({ lang, nome: disciplina.nome, outroNome: disciplina.outroNome, texto: disciplina.definicao, url: disciplina.href, glossario: tt.nav.glossario, origem: Astro.site })]}>
+<Base lang={lang} titulo={disciplina.nome} atual="glossario" descricao={disciplina.definicao} para={disciplina.para ?? disciplina.en} passos={[[tt.nav.glossario, rota('glossario')], [disciplina.nome, disciplina.href]]} ld={[definicao({ lang, nome: disciplina.nome, outroNome: disciplina.outroNome, texto: disciplina.definicao, url: disciplina.href, glossario: tt.nav.glossario, origem: Astro.site })]}>
   <article class="margem @container pt-[clamp(40px,8vh,96px)]">
     <p class="mono text-grafite">
-      <a href={rota(lang, 'glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / {area.nome}
+      <a href={rota('glossario')} class="hover:text-papel">{tt.nav.glossario}</a> / {area.nome}
     </p>
     <h1 class="titulo mt-5 leading-[0.86]" style={caber(disciplina.nome, 'clamp(52px,10vw,190px)')}>{disciplina.nome}</h1>
     <p class="mono mt-5 text-grafite">{tt.obras(obras.length)}</p>

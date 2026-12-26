@@ -166,7 +166,7 @@ export function svgCursor(c) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" width="28" height="28"><path d="${c.d}" fill="${c.cor ?? '#f0eee8'}" fill-rule="evenodd" stroke="#121212" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/></svg>`;
 }
 
-// As variáveis CSS (--cursor-pena etc.) que o global.css usa. Ficam no <head> de cada página.
+// As variáveis CSS (--cursor-pena etc.) que o global.css usa. Saem em /cursores.css (src/pages/cursores.css.js).
 export function cssCursores() {
   const kebab = (s) => s.replace(/[A-Z]/g, (m) => '-' + m.toLowerCase());
   const linhas = Object.entries(cursores).map(([chave, c]) =>
