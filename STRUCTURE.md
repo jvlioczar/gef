@@ -1082,3 +1082,10 @@ gef/
   - **Obra:** entra uma, pedida pelo Julio, e o catálogo vai a 465: Ombak Coffee (2026, Playful Branding com a Kreativore, Indonésia), em `design-de-embalagem` e `naive-design`.
   - **Crédito:** Marco Muliyanto aparece na versão do projeto no Contra, e não na do Behance.
   - **Mesa da home:** comentário próprio em português e em inglês (`src/data/piadas.js`). Com a chegada dela, a CHAT Café saiu da mesa.
+- **2026-12-26: publicidade**
+  - **Obras:** entram 21, pedidas pelo Julio a partir de páginas do Lürzer’s Archive, e o catálogo vai a 486. Todas em `publicidade`, a única disciplina que ele indicou. Plastic Fish e Grinch x Coca-Cola entram também em `sintografia`, porque os autores dizem que usaram inteligência artificial.
+  - **Datas:** valem as da agência ou de quem fez, quando diferem do Archive. Magnum e UOMO são de 2024, Heinz, Médicos Sem Fronteiras e o hospital de Montreal são de 2025, Plastic Fish é de 2024 e Pringles é de 2023.
+  - **Imagens:** vêm da fonte original sempre que ela existe. Só do Archive vieram stc Camel, Grinch, Davivienda e Toggenburger. As duas últimas estão em baixa resolução (400 px, o que a página mostra a quem não assina) e por isso ficam menores, sobre um fundo liso.
+  - **Easy24:** o texto da página do Archive descreve outro projeto e não foi usado.
+  - **Sem piada:** Sensitive Content Exposed, Hay números que transforman al mundo e Pill Box Couch entraram em `semPiada`.
+  - **Mesa da home:** entram Rock Radio Made in Curitiba, stc Camel, Easy24 e Grinch x Coca-Cola, com comentários próprios, e saem Home Is a Feeling, Site da Pacific, Site da Roof Studio, Redesign da Petra.

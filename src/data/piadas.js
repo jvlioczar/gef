@@ -3,7 +3,7 @@
 
 // Obras de assunto sério: na mesa da home, ficam sem comentário do cliente
 // (junto com tudo o que está na disciplina Impacto social).
-export const semPiada = ['elas-no-congresso', 'faces-of-assassination', 'sp-invisivel', 'todes-telecom', 'resystance', 'wwf-poachers'];
+export const semPiada = ['elas-no-congresso', 'faces-of-assassination', 'sp-invisivel', 'todes-telecom', 'resystance', 'wwf-poachers', 'sensitive-content-exposed', 'paga-todo-numbers', 'pill-box-couch'];
 
 export const piadas = {
   pt: {
@@ -14,6 +14,10 @@ export const piadas = {
       cuphead: 'Dá pra fazer em 3D?',
       openrouter: 'Dá pra arredondar o quadrado?',
       'ombak-coffee': 'Adorei o polvo. Dá pra tirar uns braços?',
+      'mundo-livre-fm': 'Dá pra capivara olhar pra câmera?',
+      'stc-camel': 'Camelo não tem duas corcovas?',
+      'easy-24': 'A preguiça pode parecer mais animada?',
+      'grinch-coca-cola': 'Dá pra deixar ele menos verde?',
       'artificial-analysis': 'Amei o roxo. Tem em outra cor?',
       'this-is-random-18': 'Esse aqui eu já aprovei?',
       'wicked-tales': 'Dá pra todo mundo sorrir na foto?',
@@ -76,6 +80,10 @@ export const piadas = {
       cuphead: 'Can we get it in 3D?',
       openrouter: 'Can the square be a bit rounder?',
       'ombak-coffee': 'Can the fish look more awake?',
+      'mundo-livre-fm': 'Do we have the rights to the capybara?',
+      'stc-camel': 'Isn’t the camel missing a hump?',
+      'easy-24': 'Can the sloth look busier?',
+      'grinch-coca-cola': 'Can he be red? Red is our color.',
       'artificial-analysis': 'Love the purple. Does it come in blue?',
       'this-is-random-18': 'Did I already approve this one?',
       'wicked-tales': 'Can everyone smile for this one?',
